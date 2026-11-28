@@ -38,11 +38,14 @@ Verdict: **likely_open**. R2 proves a conditional result for hook-shaped coeffic
 Run in the MathResearchLab sandbox. Code and results are in `computations/`.
 
 - **Exact minimum in the eight-by-eight box** [succeeded, finite computation]: Exact exhaustive minima and attaining pairs. ([code](computations/mrl_5e261778.py), [result](computations/mrl_5e261778.result.json))
+  - [Computational Mathematician] Exact exhaustive verification for the specified box, area, and two indices. The run finished, evaluated $24{,}737$ classes of blocks, and recovered the independent count of $1{,}834{,}995$ padded pairs after weighting each class by its placements. The character, Kostka, and direct-versus-block sanity checks passed. The histogram contains $67{,}878$ strictly positive values counted with multiplicity, and all other pairs have value zero. The code also generated full Schur coefficient tables for connected eight-row rectangle-containing shapes and for the requested smaller component indices. The supplied output excerpt ends inside the nonzero class table, before those expansion tables. An unprinted class entry therefore cannot be read as zero from this excerpt.
 - **Independent test of the rectangle-free expansion** [succeeded, heuristic search]: Exact equality on every tested input. Shape selection was sampled. ([code](computations/mrl_065edcd1.py), [result](computations/mrl_065edcd1.result.json))
+  - [Computational Mathematician] The direct permutation sum and the displayed contracted-determinant formula agreed as symmetric functions on all $2{,}604$ tested shape-index pairs. The counts for $n=1,2,3,4,5,6$ were respectively $27,180,288,485,623,1001$. The run sampled rectangle-free shapes with seed $431642$ and tested every $\lambda\vdash n$ on each selected shape. Equality was exact in the complete homogeneous basis. Shape coverage was sampled. The formula checked is specified in the run, while the lead solver's statement labeled C1 was not supplied for comparison.
 
 ## AI research runs
 
 Reports from the six-agent research team. Everything in them is AI-generated and unverified unless the report lists it under *Established facts*.
 
-- [2026-11-28 run 8c9afb79](research/2026-11-28-run-8c9afb79.md): running. 
+- [2026-11-28 run 8c9afb79](research/2026-11-28-run-8c9afb79.md): completed. focused round complete
+- [2026-11-28 run cf0837e5](research/2026-11-28-run-cf0837e5.md): running. 
 
