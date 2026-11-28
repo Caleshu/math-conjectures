@@ -33,3 +33,16 @@ Source: Michael Ruofan Zeng, Junaid Hasan, Xuanyu Yang, Emily Xia Meng, Henry Kv
 
 Verdict: **likely_open**. R2 proves a conditional result for hook-shaped coefficient partitions θ. R17 proves Kazhdan–Lusztig positivity for hook-shaped immanant indices λ. These results cover different indices and leave the case where both are non-hooks unresolved. R3 and R5 do not identify a theorem covering every monomial immanant. The absence of such a theorem in the supplied records is not proof of openness.
 
+## Computations
+
+Run in the MathResearchLab sandbox. Code and results are in `computations/`.
+
+- **Exact minimum in the eight-by-eight box** [succeeded, finite computation]: Exact exhaustive minima and attaining pairs. ([code](computations/mrl_5e261778.py), [result](computations/mrl_5e261778.result.json))
+- **Independent test of the rectangle-free expansion** [succeeded, heuristic search]: Exact equality on every tested input. Shape selection was sampled. ([code](computations/mrl_065edcd1.py), [result](computations/mrl_065edcd1.result.json))
+
+## AI research runs
+
+Reports from the six-agent research team. Everything in them is AI-generated and unverified unless the report lists it under *Established facts*.
+
+- [2026-11-28 run 8c9afb79](research/2026-11-28-run-8c9afb79.md): running. 
+
