@@ -51,5 +51,6 @@ Run in the MathResearchLab sandbox. Code and results are in `computations/`.
 Reports from the six-agent research team. Everything in them is AI-generated and unverified unless the report lists it under *Established facts*.
 
 - [2026-11-28 run 8c9afb79](research/2026-11-28-run-8c9afb79.md): completed. focused round complete
-- [2026-11-28 run cf0837e5](research/2026-11-28-run-cf0837e5.md): running. 
+- [2026-11-28 run cf0837e5](research/2026-11-28-run-cf0837e5.md): completed. focused round complete
+- [2026-11-28 run 14071972](research/2026-11-28-run-14071972.md): running. 
 
