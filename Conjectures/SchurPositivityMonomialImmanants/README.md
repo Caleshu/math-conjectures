@@ -46,6 +46,7 @@ Run in the MathResearchLab sandbox. Code and results are in `computations/`.
 - **All rectangle-free Jacobi–Trudi specializations in the six-column box** [succeeded, finite computation]: Exhaustive through the configured bounds. ([code](computations/mrl_f24d1167.py), [result](computations/mrl_f24d1167.result.json))
   - [Computational Mathematician] The supplied run reports completion for the requested box $1\le n\le6$, $\nu\subseteq\mu\subseteq(6^n)$, $(\mu_{i+2}-\nu_i)_+\le1$, including empty shapes, all $\lambda\vdash n$, and all $\theta\vdash|D|$. It constructs the contracted partitions, checks the subdiagonal degrees, compares specialized determinant monomials with the direct permutation monomials, and converts both sums to Schur coefficients by Pieri. Completion certifies that the termwise assertions passed. Every fully displayed dimension-and-area record has zero Schur discrepancies and zero negatives. The excerpt ends during $n=5$ and the program records final sign failures without asserting their absence, so the omitted $n=6$ counters cannot be read from the completion flag. The proof below establishes equality and nonnegativity throughout the requested box and for arbitrary width and dimension.
 - **Unsigned lower KL traces, independent word certificates, and exact rook-cone membership** [succeeded, finite computation]: Completed all requested degrees. Per-degree minima, singular indices and their vectors, exact word tests, checksum tests, and rook-cone certificates are in degrees. ([code](computations/mrl_be155b27.py), [result](computations/mrl_be155b27.result.json))
+  - [Computational Mathematician] The completion message and assertions certify exact KL-column support, coefficientwise equality with an independently constructed group-algebra word, both trace checksums, and agreement of the singularity test with occurrence of $3412$ throughout $1\le n\le7$. There are $729$ columns and $9{,}563$ trace entries in this range. The visible minima for $n=1,2,3,4$ are $1,0,0,0$, and all $1,2,6,18$ corresponding cone decisions are YES. The excerpt omits the degree summaries for $n=5,6,7$. The LP code checks any returned primal or separating certificate in exact rational arithmetic, but it also permits UNKNOWN. The historical audit processed zero tuples.
 
 ## AI research runs
 
@@ -53,5 +54,6 @@ Reports from the six-agent research team. Everything in them is AI-generated and
 
 - [2026-11-28 run 8c9afb79](research/2026-11-28-run-8c9afb79.md): completed. focused round complete
 - [2026-11-28 run cf0837e5](research/2026-11-28-run-cf0837e5.md): completed. focused round complete
-- [2026-11-28 run 14071972](research/2026-11-28-run-14071972.md): running. 
+- [2026-11-28 run 14071972](research/2026-11-28-run-14071972.md): completed. focused round complete
+- [2026-11-28 run 0f25b78d](research/2026-11-28-run-0f25b78d.md): running. 
 
