@@ -27,7 +27,7 @@ It is conjectured that just the first 5 numbers in this sequence are primes. · 
 
 ## Novelty pre-check
 
-Verdict: **likely_open**. Whether any Fermat number beyond F(4) is prime is a genuine research question. R3, R4, and R7 concern factors, primality, and divisibility, but their titles report no result settling any of the three claims. No repository match is apparent. The records lack abstracts, so the absence of a reported resolution does not prove openness.
+Verdict: **likely_open**. The records on factors, primality, and divisibility have titles only. None states a resolution, and absence of such evidence does not prove openness. All three full claims appear unresolved. Earlier work reports that the least-factor bound remains to be shown for products of two distinct primes. For the divisibility characterization, it reports the forward implication and the converse when n−1 is a power of two. The remaining candidates have 4 dividing n−1 and an odd prime factor of n−1. The reported finite search leaves that converse open.
 
 ## Computations
 
@@ -67,10 +67,30 @@ The filter counts are also consistent: even $m$: $4999998$; strong filters 1–2
 For $m^2+1\mid2^m-1$, the even solutions up to $10^7$ are $16,256,8208,65536,649800,1382400$, all with $4\mid m$. There are no odd solutions up to $10^6$, which is trivial since $m^2+1$ is even and $2^m-1$ is odd. This list matches E-875865's compiled list, which was itself cross-checked against Python up to $2\cdot10^5$.
 
 This confirms E-875865 on $[6,10^7]$ by an independent method. It is still a finite check only.
+- **Check the sole residual prime** [succeeded, finite computation]: Checked 1 residual odd prime(s) and found 0 exception(s). ([code](computations/mrl_6afc2c22.py), [result](computations/mrl_6afc2c22.result.json))
+  - [Computational Mathematician] The run exhaustively checked the odd primes $3\le p\le 4$, namely $p=3$. It found $(2^{12}-1)\bmod 11=3$, so the required divisibility fails already modulo $4p-1=11$. The full remainder was $4095$, and the positive control at $m=16$ returned zero as expected. The run itself covers only $p=3$.
+- **Exhaustive residue test through ten million** [succeeded, finite computation]: Search complete. Tested 387406 eligible pairs and found 0 counterexamples. ([code](computations/mrl_5e06b9f2.py), [result](computations/mrl_5e06b9f2.result.json))
+  - [Computational Mathematician] The program directly evaluated $2^m\bmod(m^4-1)$ for every odd prime $p$ with $2\le a\le12$ and $2^{a-1}\le p\le\lfloor10^7/2^a\rfloor$. This covers the entire requested range because $m\ge2^{2a-1}$. The run completed, both residue controls passed, and an independent enumeration agreed on all $187$ eligible pairs with $m\le2048$. Exactly one pair at $a=4$ and one at $a=7$ passed the $m-1$ test. Neither passed the $m+1$ test. Thus the two linear factors alone decide the finite range. The run gives no coverage for $m>10^7$.
+- **Certify the Fermat factor table** [succeeded, finite computation]: Factorization certificates complete for divisor searches at a = [7, 8, 9, 10] ([code](computations/mrl_be114290.py), [result](computations/mrl_be114290.result.json))
+  - [Computational Mathematician] All twelve rows passed the exact product and distinctness checks. Every entry in rows $F_0,\ldots,F_9$ passed an exact primality check, so those rows give complete prime factorizations. Rows $F_{10}$ and $F_{11}$ each have at least one entry whose primality remains uncertified. The run succeeded and its sanity checks passed.
+- **Exhaust the exact valuation class and test the two remaining factors** [succeeded, finite computation]: Completed exclusions conditional on the factor table: [7, 8, 9, 10, 11]. Indices with certified counterexamples: [] ([code](computations/mrl_5d552f32.py), [result](computations/mrl_5d552f32.result.json))
+  - [Computational Mathematician] For $a=7,8,9,10,11$, respectively, the enumeration exhausted 32, 64, 128, 128, and 7,168 subset products with $v_2(D+1)=a$. These counts precede the threshold and compositeness filters. Every product was accounted for, with zero survivors. At $a=12$, the run reached its internal time limit after accounting for 102,661 matching products, with zero survivors in that prefix. The valuation and modular-test sanity checks passed.
+- **Exhaustive divisor and residue log for the four levels** [succeeded, finite computation]: Verified exhaustively at a = 7, 8, 9, 10. The sole passing m is 256 at a = 8. ([code](computations/mrl_7b17facc.py), [result](computations/mrl_7b17facc.result.json))
+  - [Computational Mathematician] This was an exact exhaustive check using the supplied certified prime factorizations of $F_0,\ldots,F_9$. The run exited successfully, passed its three sanity checks, reported `complete: true`, and returned an empty counterexample list. The code sets `complete` only after inspecting every divisor at all four levels. It logs the first residue for every candidate and the second whenever the first equals $1$. The displayed JSON excerpt ends during the $a=8$ log, so the verdict for $a=9,10$ rests on the visible completion and counterexample fields and the fully visible code. Primality certification is an input to this run.
+- **Exhaustive divisibility check through $10^7$** [succeeded, finite computation]: Exhaustively checked positive m through 10000000 of 10000000. Found 3 hits. ([code](computations/mrl_f6182628.py), [result](computations/mrl_f6182628.result.json))
+  - [Computational Mathematician] The run exited successfully, passed its comparison with literal divisibility for every $2\le m\le256$, and reported `complete: true` with `checked_through` equal to $10^7$. Its only hits were $16$, $256$, and $65536$. This is an exact, exhaustive finite check.
+- **Exhaustive scan for the reverse direction of Part 3** [succeeded, finite computation]: EMPTY. Exhaustively checked 10000000 < m <= 1000000000 and found 0 solutions there. ([code](computations/mrl_24303dd6.py), [result](computations/mrl_24303dd6.result.json))
+  - [Computational Mathematician] Exact, exhaustive finite verification. The block loop reached its requested upper endpoint and its coverage count matched $\lfloor10^9/4\rfloor-\lfloor10^7/4\rfloor$. For every $1\le m\le10^4$, the program compared final acceptance with literal divisibility using the full integers. Both methods gave exactly $16$ and $256$, and the two intermediate survivor lists also matched their literal references. At $m=999{,}999{,}996$ and $m=10^9$, all three modular residues agreed with arbitrary-precision modular exponentiation.
 
 ## AI research runs
 
 Reports from the six-agent research team. Everything in them is AI-generated and unverified unless the report lists it under *Established facts*.
 
 - [2026-11-27 run 17a5e61d](research/2026-11-27-run-17a5e61d.md): completed. orchestrator: Iteration 2 of 2 and all four experiments are complete. The remaining mathematical gaps are a universal primality exclusion, a stronger estimate for semiprimes, and an exclusion of non-power-of-two solutions to P3. The supplied work identifies no lemma likely to close one of these gaps in another round.
+- [2026-11-28 run f5f704ff](research/2026-11-28-run-f5f704ff.md): completed. focused round complete
+- [2026-11-28 run fb494a74](research/2026-11-28-run-fb494a74.md): completed. focused round complete
+- [2026-11-28 run bb21e07e](research/2026-11-28-run-bb21e07e.md): completed. focused round complete
+- [2026-11-28 run e75208e2](research/2026-11-28-run-e75208e2.md): completed. focused round complete
+- [2026-11-28 run 04c41b2e](research/2026-11-28-run-04c41b2e.md): completed. focused round complete
+- [2026-11-28 run ac08048d](research/2026-11-28-run-ac08048d.md): completed. focused round complete
 

@@ -30,13 +30,7 @@ Source: Feliú Sagols, Guillermo Morales-Luna, *Parity balance of the $i$-th dim
 
 ## Novelty pre-check
 
-Verdict: **likely_open**. This is worth a full run, though the evidence for openness is thin. The only relevant search result is the source paper itself [R1]. It leaves the general value of α_=(Q_n) as an open calculation and only tabulates small cases. None of the other results is about this problem, and one search source (Semantic Scholar) failed with HTTP 429, so not finding a resolution does not show the problem is open.
-
-The repository does not already contain it. Conjectures/HypercubeSquares computed α_=(Q_m) for m ≤ 7 only as a tool for the inscribed-square question; it does not attempt a formula for all n.
-
-Results already recorded in this app don't settle it, but they help in two ways. First, CP-SAT computations give α_= = 0, 0, 2, 4, 10, 20, 44 for m = 1..7. The m = 5..7 values come from a solver, not brute force. Second, the paper's own table appears to be wrong at n = 6 (16 reported, 20 found and checked by an explicit witness) and probably at n = 7 (40 reported, 44 found). So reliable data exists only for very small n.
-
-The problem is a real question in hypercube isoperimetry. It asks for the largest k such that some set of k even vertices has at most 2^{n-1} − k odd neighbours. Known results on the even and odd halves of the hypercube (I have in mind Körner–Wei-type work, which is not among the search results) might give the asymptotics, or even exact values. Before investing heavily, a run should first check that literature.
+Verdict: **likely_open**. HypercubeSquares records exact values through dimension 7. R5 concerns hypercube isoperimetry, but its title alone does not establish the proposed formula. The earlier agents’ all-dimension upper bound remains unverified. The supplied records therefore leave the question unresolved, and the incomplete search is not proof of openness.
 
 ## Computations
 
@@ -78,10 +72,13 @@ The run found $L_m(k)=H_m(k)$ for every $k\in[0,2^m]$ and every $m=1,\dots,12$ (
 At the critical points: in $Q_7$, $L=H=84$ at $k=44$ and $87$ at $k=45$. Since $45+87=132>128$, $\alpha_=(Q_8)\le88$. In $Q_8$, $L=H=163$ at $k=93$ and $167$ at $k=94$. Since $94+167=261>256$, $\alpha_=(Q_9)\le186$.
 
 Limitations: the JSON was truncated for $m\ge9$, but the summary line reports gaps=0 and exactness through $n=13$. It is a single implementation and has not been independently re-run. It is a finite check only; nothing is shown for $n\ge14$.
+- **Check the first excluded size in simplicial order** [succeeded, finite computation]: All checks passed for m=0 through 14. ([code](computations/mrl_17be1b44.py), [result](computations/mrl_17be1b44.result.json))
+  - [Computational Mathematician] For $0\le m\le14$ ($1\le n\le15$), the program measured the closed neighborhood of the first $k+1$ vertices in simplicial order and found excess $\lfloor m/2\rfloor+1$ in every row. For $0\le m\le4$, exhaustive enumeration of every $(k+1)$-vertex set independently gave the same minima, respectively $1,2,4,7,13$. For $5\le m\le14$, the program evaluated one initial segment per dimension. Harper’s theorem identifies each measured size as the minimum.
 
 ## AI research runs
 
 Reports from the six-agent research team. Everything in them is AI-generated and unverified unless the report lists it under *Established facts*.
 
 - [2026-11-27 run bf46b0d7](research/2026-11-27-run-bf46b0d7.md): completed. orchestrator: This was the final allowed iteration. The main question is answered with an exact closed form. The reduction, constructions and monotonicity are reviewed; the upper bound uses only the standard Harper theorem, and the $n\le7$ values are confirmed independently. The remaining gaps are bibliographic (Harper, the source definition, Barber) or a code re-check, and another round of model 
+- [2026-11-27 run d4ef53fa](research/2026-11-27-run-d4ef53fa.md): completed. focused round complete
 

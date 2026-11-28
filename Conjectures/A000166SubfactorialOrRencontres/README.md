@@ -24,7 +24,7 @@ Conjecture: a(n) with n > 2 is a perfect power only for n = 4 with a(4) = 3^2. T
 
 ## Novelty pre-check
 
-Verdict: **likely_open**. No matching problem in the repository. None of the returned records (R1-R22) mentions perfect powers among derangement numbers. They cover identities, permutation statistics and unrelated topics. The search was degraded because Semantic Scholar and OpenAlex returned HTTP 429, so not finding a resolution is weak evidence of openness. The problem is a genuine Diophantine question about a factorial-type recurrence, a(n) = n·a(n-1) + (-1)^n. The congruence a(n) ≡ ±1 mod n does not settle it trivially, and the only support is the stated check for n ≤ 1000. It looks like an OEIS-style conjecture (possibly Z.-W. Sun's) with no known proof.
+Verdict: **likely_open**. No supplied title or abstract reports a resolution, and the repository index lists no matching problem. The earlier run reports that 4 was the only qualifying index through 20,000. Even if its density-zero claim is correct, it allows exceptions beyond that range. The absence of a resolution in these search results does not prove openness.
 
 ## Computations
 
@@ -38,10 +38,22 @@ Run in the MathResearchLab sandbox. Code and results are in `computations/`.
   - [Computational Mathematician] All sanity checks passed: two recurrences agree, brute force for n≤8, residue counts, Wilson's theorem for each prime, numpy vs pure Python for p<3000, and the spot values from C-0c22cb. Part 1 is an exact computation of $D(n)\bmod q$ over a full period $2q$; periodicity was checked to n≈210 and is also proved (C-c7e48b), so the class lists hold for all n. Only q≤41 is fully visible because the JSON is truncated at q=43. Mod-7 square non-residue classes mod 14 are {6,7,9,10,11,12}, which refutes the mod-7 part of C-9e6d13. Mod-3 and mod-5 square classes and all mod-7 statements of C-62ce82 are confirmed. Part 4 is an exhaustive check of all primes ≤99991 and did not time out: P* has exactly the elements {3,11}, and the three criteria agree. One internal flag, 'n=4_class_never_obstructed', mixes all exponents k. It would be False because of the mod-7 cube class (D(4)=9 is not a cube), so it is meaningless and I draw nothing from it.
 - **Exact 3-adic valuations of D_n for n<=5000, the valuation lemma for all p | n-1, and the Kurepa-type congruence** [succeeded, finite computation]: N=5000. Sanity rec=True, brute=True. v3 table={'0': {'0': 3332}, '1': {'2': 1111}, '2': {'4': 185, '5': 123, '6': 42, '7': 14, '8': 4, '9': 1, '10': 1}, '3': {'5': 124}, '4': {'6': 41}, '5': {'7': 14}, '6': {'8': 4}, '7': {'9': 2}}. C-f782d1 violations: A=0, B=0, iv=0. C-55c254 (v3(n-1)>=3) violations=0; v3(F3'(1))=2. Good-prime valuation lemma: 9616 pairs, 0 violations. Kurepa congruence n<=2000: 0 violations. P* below N: [3, 11]. ([code](computations/mrl_7753e0b0.py), [result](computations/mrl_7753e0b0.result.json))
   - [Computational Mathematician] Sanity checks passed: recurrences, brute force, D(4)=9, P* membership. The run gives exact big-integer valuations for 3≤n≤5000. The joint (v3(n-1), v3(D_n)) table confirms every part of C-f782d1 and the v3(n-1)≥3 formula of C-55c254 within this range, with 0 violations. Statements fixed by D mod 3^e can be lifted to all n by periodicity (period 2·3^e), because 3..5000 covers full periods for e≤5. That covers the mod-3 and mod-27 parts of C-f782d1 and the v3(n-1)=2 split by n mod 27. The v3(n-1)≥3 formula with unbounded valuation is not covered by periodicity; it remains a finite check (cases up to v3(n-1)=7) backed by the p-adic sketch. The good-prime valuation lemma had 0 violations in 9616 pairs (finite check). The Kurepa-type congruence was checked only for n≤2000.
+- **A single prime witness modulo 103** [succeeded, finite computation]: D(131073) is not a perfect power. ([code](computations/mrl_5f5e5ced.py), [result](computations/mrl_5f5e5ced.result.json))
+  - [Computational Mathematician] The run passed the sanity check $D_4\equiv9\pmod{103}$. For the single target $n=131073$, it reduced the index to $57$ and returned $D_n\equiv22\pmod{103}$ and $22^6\equiv79\pmod{103}$. These exact residues certify the exclusion of a seventeenth power at this index.
+- **Check the single residue shared by the target class** [succeeded, finite computation]: The residue excludes a seventeenth power. ([code](computations/mrl_cca762c2.py), [result](computations/mrl_cca762c2.result.json))
+  - [Computational Mathematician] The run checked one recurrence segment modulo $103$, starting at $r_0=1$ and updating at exactly the offsets $1\le j\le57$. The sanity check $r_4=9$ passed. The run returned $r_{57}=22$ and checked one modular exponentiation, $22^6\equiv79\pmod{103}$. The recurrence argument below shows why this single segment covers every target index.
 
 ## AI research runs
 
 Reports from the six-agent research team. Everything in them is AI-generated and unverified unless the report lists it under *Established facts*.
 
 - [2026-11-27 run 5f997de2](research/2026-11-27-run-5f997de2.md): completed. orchestrator: Both authorized iterations and all four experiments are complete. The outstanding gap is to exclude every index beyond the finite search. The reviews identify no pending local calculation that would close that gap.
+- [2026-11-28 run 0d7e75ba](research/2026-11-28-run-0d7e75ba.md): completed. focused round complete
+- [2026-11-28 run 63097342](research/2026-11-28-run-63097342.md): completed. focused round complete
+- [2026-11-28 run 4677ea6c](research/2026-11-28-run-4677ea6c.md): completed. focused round complete
+- [2026-11-28 run 282e308a](research/2026-11-28-run-282e308a.md): completed. focused round complete
+- [2026-11-28 run c502fd07](research/2026-11-28-run-c502fd07.md): completed. focused round complete
+- [2026-11-28 run 918c5270](research/2026-11-28-run-918c5270.md): completed. focused round complete
+- [2026-11-28 run 72654f2c](research/2026-11-28-run-72654f2c.md): completed. focused round complete
+- [2026-11-28 run c1d591eb](research/2026-11-28-run-c1d591eb.md): completed. focused round complete
 

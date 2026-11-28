@@ -21,7 +21,7 @@ Conjecture: starting with offset 1 represents the numbers of ordered composition
 
 ## Novelty pre-check
 
-Verdict: **unclear**. The entry bundles three claims. The supplied statement identifies the signed-composition identity as a consequence of the pentagonal number theorem. The perfect-power claim and the representation by pairwise nondividing summands of the form p(k) + 2 are separate research questions. The reported check through 7140 applies only to the representation claim. No supplied record settles either remaining question, and that absence does not establish openness.
+Verdict: **likely_open**. The original note settles the signed-composition clause under the signed-weight interpretation: “this is true by the pentagonal number theorem.” The perfect-power and pairwise-nondividing sum clauses appear open. Earlier scans reported no perfect power through index 20000 and no missing sum except 6 through 250000, but both scans lack complete certification. No supplied record settles either clause, and absence of a resolution in these results is not proof of openness.
 
 ## Computations
 
@@ -110,10 +110,28 @@ def attainable(values, bound, deadline):
     for i in range(size):
         for j in range(i + 1, size):
             if values[j] %
+- **Exact coverage by pairwise nondividing partition weights** [succeeded, finite computation]: 250000 of 250000 targets have validated index lists. 0 certified gaps. 0 unresolved targets. ([code](computations/mrl_a97b81ca.py), [result](computations/mrl_a97b81ca.result.json))
+  - [Computational Mathematician] The run succeeded, and its search agreed with exhaustive enumeration on the sanity instance $\{3,4,12,17\}$. For the target interval, the decisive check was direct validation of every witness. The program checked its sum against its assigned target and checked every divisibility conflict. This establishes the existential claim throughout the stated finite interval. Every target had a witness, so an exhaustive exclusion certificate was unnecessary.
+- **Extend the antichain by one index and certify any remaining gaps** [failed, finite computation] ([code](computations/mrl_381a7346.py), [result](computations/mrl_381a7346.result.json))
+  - [Computational Mathematician] The assertion required the witness $(1,2)$ for $7$, since $3+4=7$. But $p(4)+2=7$ is also a legal singleton, and the search tries the largest eligible weight first, so it returns $(4,)$. The assertion stopped execution before the target loop and no result file was produced.  (marked UNTRUSTWORTHY by the agent)
+- **Exact greedy trace from the 27 seed indices and index 58** [succeeded, finite computation]: increasing: empty_window, final M=159674704403672, minimum eligible=0 at M=159674704403672 | literal: reached_target, final M=17242681614666977586621263007510624376178, minimum eligible=8 at M=1000000 ([code](computations/mrl_c916de76.py), [result](computations/mrl_c916de76.result.json))
+  - [Computational Mathematician] Both runs passed the partition and seed checks. Each count is exhaustive for its visited window. In the literal run, eligibility counts use exactly the stated one-way divisibility test. The program separately checked reverse divisibility for every selected weight, including backward choices. The empty window in the increasing-index run is an exact obstruction to that variant. The finite scope ends at the first threshold crossing or the first empty window.
+- **Replay the two-sided greedy and audit its final antichain** [succeeded, finite computation]: Finite trajectory claim false. Status reached_target. Minimum top-window count observed 0. Final audit found 0 divisibilities in 22650 ordered pairs. ([code](computations/mrl_25d43eba.py), [result](computations/mrl_25d43eba.result.json))
+  - [Computational Mathematician] This was an exact, exhaustive replay of the specified trajectory from $M=1817584$ through its first crossing of $10^{40}$. Write $w_k=p(k)+2$. The ascending partition recurrence gives exact weights through $k=2048$. Appending a part $1$ shows that $p(k)$ is nondecreasing, so $w_{2048}>10^{40}-47$ excludes every larger index at every tested state. The run checked both divisibility directions for each unchosen candidate under the limit and selected the largest surviving index.
+- **Replay the two-sided greedy and certify its covered endpoint** [succeeded, finite computation]: Certified integer coverage [48,17242681614666977586621263007510624361940] by 151 pairwise nondividing weights. Across 121 additions the minimum full-range eligible count was 4. The final pick ceiling is 17242681614666977586621263007510624361893. ([code](computations/mrl_1e277e16.py), [result](computations/mrl_1e277e16.result.json))
+  - [Computational Mathematician] The seed and partition-table sanity checks passed before the program emitted row $1$. Each visible row through step $47$ gives the eligible count and selected weight. Row $47$ also gives enough information to recover its truncated endpoint by addition. Exit code $0$ cannot certify the missing suffix because the program catches validation errors, and it records several target comparisons as booleans without asserting them. The historical-log comparison is also outside the visible output.
+- **Print the certificate and independently audit its three conditions** [succeeded, finite computation]: All three checks pass for the printed set. ([code](computations/mrl_57c4375e.py), [result](computations/mrl_57c4375e.result.json))
+  - [Computational Mathematician] The run completed and passed its sanity check against $p(0),\ldots,p(10)$. The audit took the printed indices as input and independently computed $p(t)$ for $0\le t\le1558$. Starting with $q[0]=1$ and all other entries zero, it processed part sizes $d$ in increasing order and updated $q[t]\gets q[t]+q[t-d]$ in ascending order of $t$. The first term counts partitions omitting $d$. The second counts those containing $d$, since removing one copy leaves a partition with parts at most $d$. Thus the final entries are exact partition numbers. The three checks use these entries independently of the greedy choices and their order. The run did not test subset-sum coverage of the base interval.
 
 ## AI research runs
 
 Reports from the six-agent research team. Everything in them is AI-generated and unverified unless the report lists it under *Established facts*.
 
 - [2026-11-27 run 8d2ba2a0](research/2026-11-27-run-8d2ba2a0.md): completed. orchestrator: Iteration $2$ of $2$ and all four experiments are complete. The outstanding review issues concern evidence presentation and a missing qualification. Resolving them would improve the record while leaving both universal clauses open.
+- [2026-11-28 run a161debe](research/2026-11-28-run-a161debe.md): completed. focused round complete
+- [2026-11-28 run cd8ef158](research/2026-11-28-run-cd8ef158.md): completed. focused round complete
+- [2026-11-28 run 8c92028e](research/2026-11-28-run-8c92028e.md): completed. focused round complete
+- [2026-11-28 run 9371818e](research/2026-11-28-run-9371818e.md): completed. focused round complete
+- [2026-11-28 run 4709c5eb](research/2026-11-28-run-4709c5eb.md): completed. focused round complete
+- [2026-11-28 run b218ea04](research/2026-11-28-run-b218ea04.md): completed. focused round complete
 
