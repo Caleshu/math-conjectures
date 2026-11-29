@@ -155,7 +155,11 @@ def repo_index() -> str:
     items = [l for l in text.split("\n") if l.startswith("- [") and not l.rstrip().endswith("(MathResearchLab)")]
     folders = sorted(p.name for p in (repo / "Conjectures").iterdir()
                      if p.is_dir() and not (p / MARKER).exists()) if (repo / "Conjectures").exists() else []
-    return "\n".join(items) + "\nFolders: " + ", ".join(folders)
+    # The user's ResearchNotes index lists scoped results (often on problems with no Conjectures/ folder yet).
+    notes_md = repo / "ResearchNotes" / "README.md"
+    notes = [l for l in notes_md.read_text().split("\n") if l.startswith("| [")] if notes_md.exists() else []
+    return ("\n".join(items) + "\nFolders: " + ", ".join(folders)
+            + ("\nResearch notes (user's scoped results):\n" + "\n".join(notes) if notes else ""))
 
 
 def precheck(conjecture_id: str) -> dict:
