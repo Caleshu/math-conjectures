@@ -21,13 +21,18 @@ const STATS: { key: string; label: string; href: string; hint?: string }[] = [
   { key: "completed_research_runs", label: "Completed research runs", href: "/research" },
 ];
 
+const RESULTS = [
+  { status: "SOLVED", label: "Proved", className: "text-good" },
+  { status: "DISPROVED", label: "Disproved", className: "text-bad" },
+];
+
 const JOB_LABEL: Record<string, string> = {
   ingest_identifier: "Ingest paper", process_paper: "Process paper", llm_extract: "AI extraction", run_experiment: "Experiment",
 };
 
 export default function Dashboard() {
   const { data, error, loading, reload } = useApi<Dash>("/api/dashboard", {
-    pollMs: 4000, shouldPoll: (d) => d.counts.jobs_active > 0,
+    pollMs: 10000,
   });
   return (
     <>
@@ -37,6 +42,16 @@ export default function Dashboard() {
       {loading && !data && <Loading />}
       {data && (
         <div className="space-y-6">
+          <section aria-label="Resolved conjectures" className="grid grid-cols-2 gap-px overflow-hidden rounded-md border border-rule bg-rule">
+            {RESULTS.map(({ status, label, className }) => (
+              <Link key={status} href={'/conjectures?status=' + status}
+                className="flex items-baseline gap-3 bg-surface px-4 py-4 hover:bg-paper sm:px-5"
+                aria-label={(data.status_breakdown[status] ?? 0) + " " + label.toLowerCase() + " conjectures"}>
+                <span className={'font-serif text-[2rem] leading-none tabular ' + className}>{data.status_breakdown[status] ?? 0}</span>
+                <span className="text-sm font-medium text-ink">{label}</span>
+              </Link>
+            ))}
+          </section>
           <div className="grid grid-cols-3 gap-px overflow-hidden rounded-md border border-rule bg-rule xl:grid-cols-6">
             {STATS.map((s) => (
               <Link key={s.key} href={s.href} className="group bg-surface px-4 py-4 hover:bg-paper">

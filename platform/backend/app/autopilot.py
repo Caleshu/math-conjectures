@@ -1,20 +1,7 @@
-"""Autopilot: keeps the Research Lab busy on problems that are open and not already known.
+"""Autopilot shortlists three problems and runs one bounded, resumable campaign at a time.
 
-Each tick (once a minute, while enabled):
-  1. If a research run is active, wait. If the last run stopped on a provider usage limit (HTTP 429), wait for
-     a cooldown and then resume it from its checkpoints.
-  2. Otherwise pick the next eligible conjecture: status UNVERIFIED / LIKELY_OPEN / VERIFIED_OPEN, never
-     researched, not skipped. Before spending a research run, do a *novelty pre-check* (one model call). It
-     uses real searches (title queries and works citing the source paper) plus the index of the user's
-     math-conjectures repository. Problems judged already resolved, already in the repo, or trivial are
-     skipped, with the reason recorded. They are never re-solved.
-  3. If nothing is eligible, promote AI-extracted open problems from indexed papers. This requires the
-     verbatim wording to have been verified against the source and stated confidence >= 0.75. If none
-     remain, run AI extraction on papers that only have heuristic candidates. If those are exhausted too,
-     discover new arXiv papers (math.CO, recent, mentioning conjectures/open problems) and ingest them.
-  4. Every finished run, status change and new problem is exported to GitHub by the repo exporter.
-
-State lives in DATA_DIR/autopilot.json, so it survives restarts. Nothing is promoted to "established".
+Novelty and tractability are screened before work. Each round either hands off a specific next
+target or records why the problem was parked. Discovery on an empty queue is opt-in.
 """
 from __future__ import annotations
 
@@ -29,10 +16,11 @@ from sqlalchemy import func, select
 
 from app.config import get_settings
 from app.db import session_scope
-from app.models import CandidatePassage, Conjecture, ConjectureEvent, Job, Paper, ResearchRun
+from app.models import AgentTask, CandidatePassage, Conjecture, ConjectureEvent, Job, Paper, ResearchRun
+from app.research import focus
+from app.research.focus import ELIGIBLE
 
 log = logging.getLogger("mrl.autopilot")
-ELIGIBLE = ("UNVERIFIED", "LIKELY_OPEN", "VERIFIED_OPEN")
 _state_lock = threading.Lock()
 
 
@@ -62,6 +50,7 @@ def save_state(st: dict) -> None:
         if disk.get("control_at", "") > st.get("control_at", ""):
             st["enabled"] = disk.get("enabled")
             st["control_at"] = disk["control_at"]
+            st["discover_when_empty"] = disk.get("discover_when_empty", False)
             if "cooldown_until" not in disk:
                 st.pop("cooldown_until", None)
         if disk.get("last_export", {}).get("at", "") > (st.get("last_export") or {}).get("at", ""):
@@ -115,8 +104,12 @@ PRECHECK_SCHEMA = {
         "evidence_refs": {"type": "array", "items": {"type": "string"},
                           "description": "R-refs of search results that support the verdict"},
         "reason": {"type": "string"},
+        "attack": {"type": "object", "properties": {
+            "target": {"type": "string"}, "priority": {"type": "integer"}, "blocker": {"type": "string"},
+            "goal": {"type": "string", "enum": list(focus.GOALS)},
+        }, "required": ["target", "priority", "blocker", "goal"], "additionalProperties": False},
     },
-    "required": ["verdict", "repo_match", "evidence_refs", "reason"],
+    "required": ["verdict", "repo_match", "evidence_refs", "reason", "attack"],
     "additionalProperties": False,
 }
 PRECHECK_SYSTEM = """You decide whether a conjecture is worth a full AI research run. You are NOT solving it.
@@ -132,12 +125,21 @@ Verdicts:
   ...", or a later note giving a counterexample. Quote that phrase in the reason. When the text bundles several
   conjectures, use likely_resolved only if every one of them is marked settled or follows from a cited theorem.
   Otherwise use likely_open, and in the reason say which parts are already settled and which remain open.
-- trivial_or_ill_posed: it is false or true by a one-line argument from its own definitions, or it is too
-  vague to investigate. This includes a statement cut off mid-sentence, so that the claim cannot be
-  reconstructed.
+- trivial_or_ill_posed: the intended statement cannot be reconstructed or verified, for example it is cut off
+  mid-sentence. If the intended claim is clear and a short proof or counterexample seems possible, give it
+  a focused close_proof or counterexample target rather than discarding a verifiable result.
 - likely_open: no evidence of resolution, and it is a genuine research question.
 - unclear: the evidence is mixed.
-Never cite anything that is not an R-ref. Absence of evidence is not proof of openness; say so in the reason."""
+Never cite anything that is not an R-ref. Absence of evidence is not proof of openness; say so in the reason.
+For an unresolved problem, name ONE falsifiable next target (a decisive finite case, construction, or precise lemma)
+and explain its connection to the main problem in that target. Use earlier work if available; do not repeat it.
+Priority 3 means an auditable result may close the problem; 2 means a likely useful reduction or finite result;
+1 means a tractable exploratory test; 0 means no credible next target. If 0, leave target empty and name the blocker.
+Select a goal: counterexample (one exact witness would refute the original), close_proof (name the last gap
+in an existing proof), decisive_case (an exact bounded result but not a full resolution), or explore.
+Prefer a short exact counterexample or closing one specific existing proof gap to a larger bounded search.
+Only choose priority 3 for counterexample or close_proof if there is a plausible concrete route to a decisive artifact.
+Do not rank an agent's claimed solution as already established; audit the actual candidate instead."""
 
 
 def repo_index() -> str:
@@ -164,6 +166,7 @@ def precheck(conjecture_id: str) -> dict:
     with session_scope() as db:
         c = db.get(Conjecture, conjecture_id)
         title, stmt, orig = c.title, c.normalized_statement, c.original_statement
+        oeis_id = re.match(r"^(A[0-9]{6}):", title)
         src = db.get(Paper, c.source_paper_id) if c.source_paper_id else None
         src_info = (src.title, src.openalex_id, src.arxiv_id) if src else None
         # what this app has already established about problems from the same paper
@@ -178,6 +181,30 @@ def precheck(conjecture_id: str) -> dict:
                     if isinstance(summ, str):
                         sib.append(f"    computed: {e.title}: {summ[:600]}")
         sib_text = "\n".join(sib)
+        earlier = db.scalars(select(ResearchRun).where(
+            ResearchRun.conjecture_id == c.id, ResearchRun.status == "completed"
+        ).order_by(ResearchRun.created_at.desc()).limit(2)).all()
+        previous = []
+        for run in earlier:
+            summary = db.scalars(select(AgentTask).where(
+                AgentTask.research_run_id == run.id, AgentTask.agent_role == "orchestrator",
+                AgentTask.status == "completed"
+            ).order_by(AgentTask.iteration.desc()).limit(1)).first()
+            if summary:
+                previous.append(json.dumps(summary.output or {}, default=str)[:2200])
+        prior_text = "\n".join(previous)
+    # Use publicly sourced queries only. Never send proof drafts or private conjecture text to Asta.
+    public_search = (src_info[0] if src_info and src_info[2] else
+                     oeis_id.group(1) if oeis_id else None)
+    asta_rows, asta_error = [], None
+    if public_search and get_settings().asta_literature_enabled:
+        from concurrent.futures import ThreadPoolExecutor
+        from app.sources.asta import search as asta_search
+        asta_pool = ThreadPoolExecutor(max_workers=1)
+        asta_future = asta_pool.submit(asta_search, public_search[:300])
+        asta_pool.shutdown(wait=False)
+    else:
+        asta_future = None
     recs, errors = [], {}
     queries = [title]
     words = [w for w in re.findall(r"[A-Za-z][A-Za-z\-]{3,}", title) if w.lower() not in
@@ -202,14 +229,22 @@ def precheck(conjecture_id: str) -> dict:
         seen.add(key)
         rows.append(r)
     rows = rows[:40]
+    if asta_future:
+        asta_rows, asta_error = asta_future.result()
+        if asta_error:
+            errors["asta"] = asta_error
     listing = "\n".join(f"[R{i}] {r.title} ({r.published_date.year if r.published_date else 'n.d.'}"
                         f"{'; arXiv:' + r.arxiv_id if r.arxiv_id else ''}){' [cites the source paper]' if r in citing else ''}\n"
                         f"     {(r.abstract or '')[:500]}" for i, r in enumerate(rows, 1))
+    primary_count = len(rows)
+    for i, hit in enumerate(asta_rows, primary_count + 1):
+        listing += f"\\n[R{i}] {hit['title']} [Ai2 Asta; {hit['url']}]\\n     {hit['abstract']}"
     prompt = (f"# Conjecture: {title}\nOriginal statement:\n{orig}\n\nNormalized:\n{stmt}\n"
               f"Source paper: {src_info[0] if src_info else 'unknown'}\n\n"
               f"# The user's repository already contains:\n{repo_index()}\n\n"
               + (f"# Already recorded in this app for problems from the same source paper (sandbox results are "
                  f"finite computations):\n{sib_text}\n\n" if sib_text else "")
+              + (f"# Earlier research assessments (unverified)\n{prior_text}\n\n" if prior_text else "")
               + f"# Search results\n{listing or '(none returned)'}\n"
               + (f"\nSource errors: {errors}\n" if errors else ""))
     res = tracked_json_call(purpose="autopilot:precheck", system=PRECHECK_SYSTEM, prompt=prompt,
@@ -218,7 +253,12 @@ def precheck(conjecture_id: str) -> dict:
     refs = {f"R{i}": r for i, r in enumerate(rows, 1)}
     out["evidence"] = [{"ref": x, "title": refs[x].title, "arxiv_id": refs[x].arxiv_id, "doi": refs[x].doi}
                        for x in out.get("evidence_refs", []) if x in refs]  # only real records survive
-    out["searched"] = {"queries": queries, "records": len(rows), "citing_works": len(citing), "errors": errors}
+    refs_asta = {f"R{i}": hit for i, hit in enumerate(asta_rows, primary_count + 1)}
+    out["asta_leads"] = asta_rows
+    out["evidence"] += [{"ref": ref, "title": refs_asta[ref]["title"], "url": refs_asta[ref]["url"],
+                         "source": "asta"} for ref in out.get("evidence_refs", []) if ref in refs_asta]
+    out["searched"] = {"queries": queries, "records": len(rows) + len(asta_rows),
+                       "citing_works": len(citing), "asta_records": len(asta_rows), "errors": errors}
     out["at"] = _now().isoformat()
     return out
 
@@ -422,32 +462,36 @@ def tick() -> None:
     save_state(st)
 
 
-def _launch(db, cid: str, st: dict) -> None:
+def _launch(db, cid: str, st: dict, attack: dict) -> None:
     from app.jobs.queue import enqueue
     from app.research.orchestrator import normalize_limits
-    lim = normalize_limits(st.get("limits") or {})
-    # One run at a time uses the Claude+GPT team; extra parallel runs go to the GPT provider alone, so they
-    # spend ChatGPT-plan capacity instead of Claude's.
-    team_active = any(not (r.limits or {}).get("provider") or (r.limits or {}).get("provider") == "team"
-                      for r in db.scalars(select(ResearchRun).where(ResearchRun.status.in_(["queued", "running"]))))
-    if team_active and not lim.get("provider"):
-        from app.llm.registry import available_providers
-        gpt = next((p for p in ("codex", "openai") if p in available_providers()), None)
-        if gpt:
-            lim["provider"] = gpt
-    run = ResearchRun(conjecture_id=cid, status="queued", limits=lim, checkpoint={"phase": "queued", "launched_by": "autopilot"})
+
+    # Each bounded round writes a handoff before the next round is scheduled.
+    lim = normalize_limits({**(st.get("limits") or {}), "max_iterations": 1})
+    run = ResearchRun(conjecture_id=cid, status="queued", limits=lim, checkpoint={
+        "phase": "queued", "launched_by": "autopilot", "attack": attack, "attack_open": True,
+    })
     db.add(run)
     db.flush()
     job = enqueue(db, "research_run", {"research_run_id": run.id}, subject_type="research_run", subject_id=run.id, max_attempts=2)
     run.checkpoint = {**run.checkpoint, "job_id": job.id}
     db.add(ConjectureEvent(conjecture_id=cid, event_type="research_run", actor="autopilot",
-                           summary="Research run launched by autopilot", details={"research_run_id": run.id}))
+                           summary=f"Focused round {attack['round']}: {attack['target'][:180]}",
+                           details={"research_run_id": run.id, "attack_target": attack["target"]}))
+
+
+def _park(db, c: Conjecture, reason: str, run_id: str | None = None, *, outcome: str = "not_started") -> None:
+    details = dict(c.extraction_details or {})
+    details["autopilot"] = {**focus.metadata(c), "parked": {"reason": reason, "run_id": run_id, "outcome": outcome}}
+    c.extraction_details = details
+    db.add(ConjectureEvent(conjecture_id=c.id, event_type="autopilot_parked", actor="autopilot",
+                           summary=reason[:240], details={"reason": reason, "research_run_id": run_id, "outcome": outcome}))
 
 
 def _tick(st: dict) -> None:
     from app.jobs.queue import enqueue
     from app.llm.registry import next_available_at
-    parallel = max(1, get_settings().autopilot_parallel_runs)
+    st.pop("waiting", None)
     with session_scope() as db:
         actives = db.scalars(select(ResearchRun).where(ResearchRun.status.in_(["queued", "running", "cancelling"]))
                              .order_by(ResearchRun.created_at)).all()
@@ -456,12 +500,25 @@ def _tick(st: dict) -> None:
                              "active_runs": [r.id for r in actives]}
         else:
             st.pop("current", None)
-        if len(actives) >= parallel:
+        if actives:
             return
         # resume a run that stopped on a usage limit, as soon as any provider has capacity
         last = db.scalars(select(ResearchRun).where(ResearchRun.status == "failed")
                           .order_by(ResearchRun.created_at.desc()).limit(10)).all()
-        last = next((r for r in last if is_rate_limit(r.error)
+        pending = focus.pending_round(db)
+        # Legacy Autopilot runs may finish/resume, but don't let manual failures pre-empt a campaign.
+        pending_problem = db.get(Conjecture, pending.conjecture_id) if pending else None
+        pool = ([pending] if pending and pending.status == "failed"
+                and pending_problem and pending_problem.status in ELIGIBLE
+                and not focus.metadata(pending_problem).get("parked") else ([] if pending else last))
+        def resumable(r):
+            problem = db.get(Conjecture, r.conjecture_id)
+            return (problem is not None and problem.status in ELIGIBLE
+                    and not (focus.metadata(problem).get("parked") or focus.metadata(problem).get("skipped"))
+                    and (r.checkpoint or {}).get("attack_open") is not False)
+
+        last = next((r for r in pool if is_rate_limit(r.error) and resumable(r)
+                     and (r.checkpoint or {}).get("launched_by") == "autopilot"
                      and (r.checkpoint or {}).get("autopilot_resumes", 0) < 20), None)
         if last:
             t = next_available_at()
@@ -482,12 +539,50 @@ def _tick(st: dict) -> None:
             note(st, f"resumed run {last.id[:8]} after a usage limit")
             return
 
-        researched = set(db.scalars(select(ResearchRun.conjecture_id)))
-        cands = [c for c in db.scalars(select(Conjecture).where(Conjecture.status.in_(ELIGIBLE))
-                                       .order_by(Conjecture.created_at))
-                 if c.id not in researched and not (c.extraction_details or {}).get("autopilot", {}).get("skipped")]
-        target = cands[0].id if cands else None
-        if target is None:
+        if pending:
+            cp = pending.checkpoint or {}
+            c = db.get(Conjecture, pending.conjecture_id)
+            pending.checkpoint = {**cp, "attack_open": False}
+            if c and c.status in ELIGIBLE and not focus.metadata(c).get("parked"):
+                plan, reason = focus.next_round(
+                    cp["attack"], cp.get("attack_handoff") or {}, pending.status, cp.get("stop_reason") or pending.error,
+                )
+                if plan:
+                    _launch(db, c.id, st, plan)
+                    note(st, f"continuing {c.title[:75]} (round {plan['round']}): {plan['target'][:150]}")
+                else:
+                    handoff = cp.get("attack_handoff") or {}
+                    if handoff.get("review_solution") and pending.status == "completed":
+                        outcome, label = "candidate_review", "Candidate for review"
+                    elif pending.status != "completed" or (cp.get("stop_reason") or "").startswith(
+                            ("runtime limit", "model-call limit", "token limit")):
+                        outcome, label = "interrupted", "Interrupted"
+                    else:
+                        outcome, label = "tried_failed", "Tried and failed"
+                    _park(db, c, reason, pending.id, outcome=outcome)
+                    note(st, f"{label}: {c.title[:75]}: {reason[:180]}")
+                    _request_export(db)
+            return
+
+        cands = focus.shortlist(db)
+        target = None
+        if cands:
+            unchecked = next((c for c in cands if "attack" not in (focus.metadata(c).get("precheck") or {})), None)
+            if unchecked:
+                target = unchecked.id
+                title = unchecked.title
+            else:
+                best = max(cands, key=lambda c: focus.selection_key(focus.metadata(c)["precheck"]["attack"]))
+                attack = focus.metadata(best)["precheck"]["attack"]
+                _launch(db, best.id, st, {"round": 1, "stalls": 0, "target": attack["target"], "history": [],
+                                          "goal": attack.get("goal"), "mode": "hyperfocus",
+                                          "in_reach": focus.selection_key(attack)[0] == 1})
+                note(st, f"started a focused attack on {best.title[:75]}: {attack['target'][:150]}")
+                return
+        elif not st.get("discover_when_empty"):
+            st["waiting"] = "No eligible problems. Discovery is off; add a different problem to continue."
+            return
+        else:
             new = promote_candidate(db)
             if new:
                 note(st, "promoted an AI-extracted open problem to the library", conjecture_id=new)
@@ -521,31 +616,37 @@ def _tick(st: dict) -> None:
         discover(st)
         return
 
-    # novelty pre-check (outside the DB session: it makes network and model calls)
+    # Never hold a DB transaction open across literature and model calls.
+    note(st, f"pre-checking '{title[:80]}'")
+    save_state(st)
+    pc = precheck(target)
+    raw = pc.get("attack") or {}
+    plan = {
+        "target": str(raw.get("target") or "").strip()[:1200],
+        "priority": max(0, min(3, int(raw.get("priority") or 0))),
+        "blocker": str(raw.get("blocker") or "").strip()[:1200],
+        "goal": raw.get("goal") if raw.get("goal") in focus.GOALS else "explore",
+    }
+    pc["attack"] = plan
     with session_scope() as db:
         c = db.get(Conjecture, target)
-        pc = (c.extraction_details or {}).get("autopilot", {}).get("precheck")
-        title = c.title
-    if not pc:
-        note(st, f"pre-checking '{title[:80]}'")
-        save_state(st)
-        pc = precheck(target)
-        with session_scope() as db:
-            c = db.get(Conjecture, target)
-            ap = {**(c.extraction_details or {}).get("autopilot", {}), "precheck": pc}
-            if pc["verdict"] in ("likely_resolved", "already_in_repo", "trivial_or_ill_posed"):
-                ap["skipped"] = pc["verdict"]
-            c.extraction_details = {**(c.extraction_details or {}), "autopilot": ap}
-            db.add(ConjectureEvent(conjecture_id=target, event_type="autopilot_precheck", actor="autopilot",
-                                   summary=f"Novelty pre-check: {pc['verdict']}", details=pc))
-            if ap.get("skipped"):
-                note(st, f"skipped '{title[:80]}': {pc['verdict']}. {pc['reason'][:200]}")
-                _request_export(db)
-                return
-    with session_scope() as db:
-        _launch(db, target, st)
-        note(st, f"launched research on '{title[:80]}' (pre-check: {pc['verdict']})", conjecture_id=target)
-        save_state(st)
+        if not c or c.status not in ELIGIBLE:
+            return
+        ap = {**focus.metadata(c), "precheck": pc}
+        if pc["verdict"] in ("likely_resolved", "already_in_repo", "trivial_or_ill_posed"):
+            ap["skipped"] = pc["verdict"]
+        c.extraction_details = {**(c.extraction_details or {}), "autopilot": ap}
+        db.add(ConjectureEvent(conjecture_id=target, event_type="autopilot_precheck", actor="autopilot",
+                               summary=f"Novelty pre-check: {pc['verdict']}", details=pc))
+        if ap.get("skipped"):
+            note(st, f"skipped '{title[:80]}': {pc['verdict']}. {pc['reason'][:200]}")
+        elif not plan["priority"] or not plan["target"]:
+            blocker = plan["blocker"] or "No bounded, checkable target identified."
+            _park(db, c, blocker)
+            note(st, f"parked '{title[:75]}': {blocker[:180]}")
+        else:
+            note(st, f"shortlisted '{title[:75]}': {plan['target'][:150]}")
+        _request_export(db)
 
 
 def _request_export(db) -> None:

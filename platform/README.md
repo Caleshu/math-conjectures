@@ -83,18 +83,21 @@ Every claim keeps its authoring agent, the author's own rating of its support (`
 
 ## Autopilot and GitHub sync
 
-**Autopilot** (Research Lab → Autopilot → Start) keeps researching open problems one after another:
+**Autopilot** (Research Lab → Autopilot → Start) works on one problem at a time:
 
-1. It picks a conjecture that is not settled (UNVERIFIED / LIKELY_OPEN / VERIFIED_OPEN) and has never been researched.
-2. It runs a **novelty pre-check** (one model call): real searches by title, works citing the source paper, your
-   repository's README index and folders, and results this app already recorded for problems from the same
-   paper. Problems that are `likely_resolved`, `already_in_repo` or `trivial_or_ill_posed` are **skipped**, with
-   the reason recorded. Already-known problems are never re-solved.
-3. It launches a research run with the default limits.
-4. When nothing is eligible, it promotes AI-extracted open problems from indexed papers. These need wording
-   verified verbatim against the source and confidence ≥ 0.75. Next it runs AI extraction on papers that lack
-   it, and after that it discovers recent math.CO arXiv papers.
-5. On a usage-limit error (HTTP 429), it waits 30 minutes and resumes the run from its checkpoints.
+1. It shortlists up to three unresolved problems, including ones with earlier research. The novelty check searches
+   the literature, earlier app results, and your repository before naming a concrete target and ranking its tractability.
+2. It prioritizes a credible way to falsify the original statement or close the last proof gap over a larger bounded
+   search. If neither route is available, it tries to settle the smallest useful exact case. An independent agent
+   challenges the argument, witness, and the actual saved computation.
+3. Each round saves evidence IDs, failed paths, the blocker, and the exact next target. Later rounds load the actual
+   proofs and computation code and results, not just a summary. Prompt excerpts are explicitly marked. A proposed
+   repeat of a previously covered target or two rounds without checkable progress marks the attack Tried and failed.
+   Progress keeps the same problem active with no fixed round cap. One lead solver follows the line, using computation
+   for an exact check when useful. A candidate solution pauses work for human review; Autopilot does not mark it solved.
+   Tried-and-failed attacks are not requeued. Technical interruptions are shown separately and can be retried manually.
+4. Discovery is off by default. If opted in, it adds problems only after exhausting the existing shortlist.
+   Provider usage limits resume the same round from checkpoints; existing or manual runs aren't cancelled.
 
 **GitHub sync** (always on; `REPO_EXPORT_*` settings). Within about a minute of any change to a problem (a status,
 known result, experiment or finished run), the app pushes to `main` of `math-conjectures`:

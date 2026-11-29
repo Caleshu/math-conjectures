@@ -91,6 +91,8 @@ def build_report(db, run: ResearchRun) -> dict:
                 "started_at": run.started_at.isoformat() if run.started_at else None,
                 "finished_at": run.finished_at.isoformat() if run.finished_at else None,
                 "stop_reason": cp.get("stop_reason"), "usage": cp.get("usage"), "error": run.error},
+        "attack": { "round": cp["attack"]["round"], "target": cp["attack"]["target"],
+                    "handoff": cp.get("attack_handoff") or {} } if cp.get("attack") else None,
         "conjecture": {"id": c.id, "slug": c.slug, "title": c.title, "status": c.status,
                        "original_statement": c.original_statement, "normalized_statement": c.normalized_statement,
                        "definitions": c.definitions},
@@ -150,6 +152,17 @@ def to_markdown(r: dict) -> str:
          "agents and is **not established**. \"No issues found\" means an AI reviewer did not find an error. It is "
          "not a certification. Only results under *Established facts* carry a citation or a reproduced computation.",
          "", "## Original conjecture", "", c["original_statement"], ""]
+    if r.get("attack"):
+        a = r["attack"]
+        h = a["handoff"]
+        L += ["## Focused attack", "", f"**Round {a['round']} target:** {a['target']}",
+              f"**Progress (not a certified result):** {h.get('progress') or 'None recorded.'}",
+              f"**Evidence references:** {', '.join(h.get('refs') or []) or 'None.'}",
+              f"**Blocker:** {h.get('blocker') or 'None recorded.'}",
+              f"**Next target:** {h.get('next_target') or 'None recorded.'}", ""]
+        if h.get("failed_paths"):
+            L += ["Failed approaches (do not repeat without new evidence):",
+                  *[f"- {x}" for x in h["failed_paths"]], ""]
     if c.get("normalized_statement"):
         L += ["**Normalized statement.** " + c["normalized_statement"], ""]
     L += ["## Source", "", f"{', '.join(s['authors'] or [])}, *{s['title']}* ({s['year']})"

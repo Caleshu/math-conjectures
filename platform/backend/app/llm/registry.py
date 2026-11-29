@@ -143,8 +143,11 @@ def provider_status() -> list[dict]:
     for p in available_providers():
         r, until, why = resting(p)
         h = load_health().get(p) or {}
+        # A window whose reset time has passed no longer describes current usage; hide it until the next report.
+        now = time.time()
+        windows = {k: w for k, w in (h.get("windows") or {}).items() if (w.get("resets_at") or 0) > now}
         out.append({"provider": p, "resting": r, "until": datetime.fromtimestamp(until, timezone.utc).isoformat() if until else None,
-                    "reason": why or None, "windows": h.get("windows") or {}})
+                    "reason": why or None, "windows": windows})
     return out
 
 

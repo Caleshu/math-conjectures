@@ -293,3 +293,40 @@ incompatible things, or a claim contradicted by a computation or review). Choose
 tasks, at most one per agent, only where another iteration is likely to change the picture: test a promising lemma,
 attack a disputed claim, run a requested computation, or check novelty. Set continue_research to false if the
 remaining questions are unlikely to move with another round. Never treat an unreviewed claim as established.""" + COMMON_RULES
+
+
+ATTACK_SYNTHESIS_SCHEMA = {
+    **SYNTHESIS_SCHEMA,
+    "properties": {**SYNTHESIS_SCHEMA["properties"], "attack_handoff": {
+        "type": "object", "properties": {
+            "progress": {"type": "string"},
+            "refs": {"type": "array", "items": {"type": "string"}},
+            "next_target": {"type": "string"},
+            "blocker": {"type": "string"},
+            "failed_paths": {"type": "array", "items": {"type": "string"}},
+            "outcome": {"type": "string", "enum": ["continue", "review_solution"]},
+        },
+        "required": ["progress", "refs", "next_target", "blocker", "failed_paths", "outcome"],
+        "additionalProperties": False,
+    }},
+    "required": [*SYNTHESIS_SCHEMA["required"], "attack_handoff"],
+}
+
+ATTACK_SYNTHESIS_SYSTEM = ORCHESTRATOR_SYSTEM + """
+You are closing a bounded attack round, not the conjecture. In attack_handoff, report progress only if a
+new checked lemma, counterexample, or trusted finite computation materially narrows the target. Cite its
+current C-, P-, or E- references. An idea, solver timeout, repetition, or unchecked claim is not progress.
+Name precisely what is still blocked. List failed approaches and why, so they aren't repeated. Give one
+concrete next target and name the method that can attack it, not a brainstorm. After a stalled round, the
+next target must use a genuinely different method. If there is no credible next route, leave next_target
+empty. A checkable side result counts as progress only if it removes a specific obstacle to solving the
+original problem; do not count finite searches whose only achievement is a larger bound. Don't propose a rerun of a covered subset when a complete
+earlier result is available. Prioritize one exact counterexample or the last missing proof step over increasing
+a search bound. If there is a checkable candidate for a full solution, name the exact original claim resolved
+and the witness or complete argument, and choose review_solution so a human can assess it. A finite verification
+of a universal claim is partial unless a proved reduction establishes that the finite range suffices.
+If the target begins with "VERIFY", this round is an independent audit of a candidate solution. Choose
+review_solution only if the team rebuilt every step and found no gap. Repeat the full claim and argument in progress,
+citing this round's checked references. If any step fails or is unproved, choose continue, and make next_target
+the exact gap to repair.
+"""

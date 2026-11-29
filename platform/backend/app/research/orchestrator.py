@@ -31,6 +31,7 @@ from app.llm.registry import available_providers, tracked_json_call
 from app.models import (AgentTask, Claim, Conjecture, ConjectureEvent, Experiment, LLMUsage, ProofAttempt,
                         ResearchRun, ValidationLevel, utcnow)
 from app.research import agents as A
+from app.research.focus import attack_plan, carried_evidence, experiment_block, handoff
 
 log = logging.getLogger("mrl.research")
 
@@ -163,6 +164,7 @@ class Orchestrator:
             run = db.get(ResearchRun, run_id)
             self.limits = normalize_limits(run.limits)
             self.conjecture_id = run.conjecture_id
+            self.attack = (run.checkpoint or {}).get("attack")
             if run.started_at is None:
                 run.started_at = utcnow()
             self.started_at = run.started_at
@@ -307,12 +309,38 @@ class Orchestrator:
             return t.output
 
     # ---- agent steps -------------------------------------------------------------------------
+    def attack_context(self) -> str:
+        if not self.attack:
+            return ""
+        lines = [f"## Active attack: round {self.attack['round']}", f"Target: {self.attack['target']}"]
+        history = self.attack.get("history", [])
+        older_paths = list(dict.fromkeys(path for item in history[:-8] for path in item.get("failed_paths", [])))
+        if older_paths:
+            lines.append("Earlier failed approaches to avoid: " + "; ".join(older_paths[-16:]))
+        for n, item in enumerate(history[-8:], max(1, len(history) - 7)):
+            lines.extend([
+                f"Earlier round {n} (reported evidence; check before using it): {item.get('progress') or 'no verified narrowing'}",
+                f"Blocker: {item.get('blocker') or 'not recorded'}",
+                f"Do not repeat without new evidence: {'; '.join(item.get('failed_paths') or []) or 'none recorded'}",
+            ])
+        return "\n".join(lines)
+
     def base_prompt(self, iteration: int, focus: str | None) -> str:
         with session_scope() as db:
             c = db.get(Conjecture, self.conjecture_id)
             parts = [conjecture_context(db, c), prior_runs_context(db, c, self.run_id)]
+            if self.attack:
+                parts.append(carried_evidence(db, self.conjecture_id, self.attack, run_id=self.run_id))
+                leads = (((c.extraction_details or {}).get("autopilot") or {}).get("precheck") or {}).get("asta_leads", [])
+                if leads:
+                    parts.append("## Asta literature leads (unverified abstracts; not proof evidence)\\n" +
+                                 "\\n".join(f"- {hit['title']} ({hit['url']}): {hit['abstract']}" for hit in leads[:5]))
             if iteration > 1:
                 parts.append(team_context(db, self.run_id, upto_iteration=iteration - 1))
+        if self.attack:
+            parts.append(self.attack_context() + "\nWork on the original conjecture through the stated target. "
+                         "Return a full proof or exact counterexample when possible; otherwise show the "
+                         "checked advancement and the exact gap it leaves.")
         if focus:
             parts.append(f"## Your task in this iteration\n{focus}\n")
         else:
@@ -398,11 +426,9 @@ class Orchestrator:
             for eid in exp_ids:
                 e = db.get(Experiment, eid)
                 blocks.append(
-                    f"### {_ref('E', e.id)}: {e.title}\nQuestion: {e.problem}\nKind: {e.result_kind}\n"
-                    f"Status: {e.status} (exit {e.exit_code}, {e.runtime_seconds}s)\n"
-                    f"result.json:\n{json.dumps(e.result, indent=1)[:12000] if e.result is not None else '(none)'}\n"
-                    f"stdout (tail):\n{(e.stdout or '')[-3000:]}\nstderr (tail):\n{(e.stderr or '')[-2000:]}\n"
-                    f"Code:\n```python\n{e.code[:8000]}\n```")
+                    experiment_block(e, 24000, 12000)
+                    + f"\nExit: {e.exit_code}; runtime: {e.runtime_seconds}s"
+                    + f"\nstdout (tail):\n{(e.stdout or '')[-3000:]}\nstderr (tail):\n{(e.stderr or '')[-2000:]}")
         prompt = (self.base_prompt(iteration, focus) +
                   "\n## Real outputs of your programs (executed in the sandbox)\n" + "\n\n".join(blocks) +
                   "\nInterpret each run. A claim of type observation/bound/counterexample_candidate based on a run "
@@ -542,10 +568,12 @@ class Orchestrator:
                             f"{cl.details.get('author_support')})\n{cl.statement}\nJustification given: {ev}")
             if exps:
                 body.append("## Computations run in this research (real sandbox outputs; check that they test what is claimed)")
-                for e in exps:
-                    body.append(f"- {_ref('E', e.id)} [{e.status}] {e.title}: "
-                                f"{json.dumps(e.result)[:1500] if e.result is not None else '(no result)'}\n"
-                                f"  code (head): {e.code[:1500]}")
+                # Spend the review prompt on actual runnable artifacts, not silently cut code.
+                budget = 36000
+                for index, e in enumerate(exps):
+                    share = min(24000, budget // (len(exps) - index))
+                    body.append(experiment_block(e, share))
+                    budget -= min(share, len(e.code or ""))
         prompt = ctx + "\n" + "\n\n".join(body) + "\nReview EVERY item listed.\n"
         try:
             data = self.call(role, iteration, A.AGENTS[role]["system"], prompt, A.REVIEW_SCHEMA)
@@ -591,7 +619,11 @@ class Orchestrator:
                       f"\nThis was iteration {iteration} of at most {self.limits['max_iterations']}. "
                       f"Usage so far: {self.usage()} against limits {self.limits}.\n")
         try:
-            data = self.call("orchestrator", iteration, A.ORCHESTRATOR_SYSTEM, prompt, A.SYNTHESIS_SCHEMA)
+            if self.attack:
+                data = self.call("orchestrator", iteration, A.ATTACK_SYNTHESIS_SYSTEM,
+                                 prompt + "\n" + self.attack_context(), A.ATTACK_SYNTHESIS_SCHEMA)
+            else:
+                data = self.call("orchestrator", iteration, A.ORCHESTRATOR_SYSTEM, prompt, A.SYNTHESIS_SCHEMA)
         except (LLMError, LimitReached) as e:
             self.finish_task(tid, {}, status="failed", error=str(e))
             raise
@@ -601,6 +633,7 @@ class Orchestrator:
     # ---- main loop -----------------------------------------------------------------------------
     def run(self) -> dict:
         stop_reason = None
+        syn = {}
         try:
             it = 1
             while it <= self.limits["max_iterations"]:
@@ -608,7 +641,9 @@ class Orchestrator:
                     db.get(ResearchRun, self.run_id).iteration = it
                 self.progress("iteration", {"iteration": it})
                 if it == 1:
-                    plan = {r: None for r in (*REASONING, "computational", "literature")}
+                    plan = attack_plan(self.attack) if self.attack else {
+                        r: None for r in (*REASONING, "computational", "literature")
+                    }
                 else:
                     prev = self.run_synthesis_cached(it - 1)
                     plan = {}
@@ -630,8 +665,27 @@ class Orchestrator:
                     return self.run_reasoning(role, it, focus)
 
                 errors = []
+                if (self.attack or {}).get("mode") == "hyperfocus":
+                    lead = "strategist"
+                    try:
+                        primary = work(lead) or {}
+                    except (LLMError, LLMUnavailable, LLMBudgetExceeded) as e:
+                        errors.append(f"{lead}: {e}")
+                        primary = {}
+                    # Computation is a tool for the lead, not a separate competing line of research.
+                    requests = primary.get("experiment_requests") or []
+                    tools_plan = {}
+                    if "computational" in plan and not errors and self.limits["max_experiments"] > 0 and (
+                            requests or self.attack.get("goal") in ("counterexample", "decisive_case")):
+                        tools_plan["computational"] = plan["computational"]
+                        if requests:
+                            tools_plan["computational"] += "\nThe lead solver requests these exact checks:\n" + json.dumps(requests[:4])[:4000]
+                    plan = {lead: plan[lead], **tools_plan}
+                    workers = tools_plan
+                else:
+                    workers = plan
                 with ThreadPoolExecutor(max_workers=self.limits["concurrency"]) as ex:
-                    futs = {r: ex.submit(work, r) for r in plan}
+                    futs = {r: ex.submit(work, r) for r in workers}
                     for r, f in futs.items():
                         try:
                             f.result()
@@ -649,6 +703,9 @@ class Orchestrator:
                 self.run_review(it)
                 self.checkpoint(phase=f"iteration {it}: synthesis")
                 syn = self.run_synthesis(it)
+                if self.attack:
+                    stop_reason = "focused round complete"
+                    break
                 if not syn.get("continue_research"):
                     stop_reason = f"orchestrator: {syn.get('reason')}"
                     break
@@ -674,6 +731,8 @@ class Orchestrator:
             run.finished_at = utcnow()
             cp = dict(run.checkpoint or {})
             cp.update(phase="finished", stop_reason=stop_reason, usage=self.usage())
+            if self.attack and final_status == "completed":
+                cp["attack_handoff"] = handoff(db, run, syn.get("attack_handoff") or {})
             run.checkpoint = cp
             if final_status == "failed":
                 run.error = stop_reason

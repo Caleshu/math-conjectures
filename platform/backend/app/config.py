@@ -56,8 +56,7 @@ class Settings(BaseSettings):
     claude_handoff_utilization: float = 0.90
     # Novelty pre-checks and paper extraction go here when available, saving Claude usage for research.
     background_llm_provider: str = "codex"
-    # How many research runs the autopilot keeps going at once (each runs on its own job worker). Only the first
-    # uses the Claude+GPT team; the rest run on the GPT provider alone so Claude usage stays focused.
+    # Embedded research worker pool size. Focused Autopilot itself schedules one run at a time.
     autopilot_parallel_runs: int = 3
     # "auto" = anthropic if a key is set, else claude_code if the CLI is installed, else openai.
     default_llm_provider: str = "auto"  # "auto" | "anthropic" | "claude_code" | "openai"
@@ -66,6 +65,8 @@ class Settings(BaseSettings):
 
     # --- Paper sources --------------------------------------------------------------------
     semantic_scholar_api_key: str = ""
+    asta_api_key: str = ""
+    asta_literature_enabled: bool = False
     # OpenAlex / Crossref "polite pool" contact. Optional; never filled in automatically.
     contact_email: str = ""
     grobid_url: str = ""  # e.g. http://localhost:8070 ; falls back to pdfminer when empty
