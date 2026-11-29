@@ -88,6 +88,8 @@ For $d=2$ at $n=5,7,11,13,17,19,23,29,31$, respectively, the gaps $B_2(n)-\log F
   - [Computational Mathematician] The run reports $528$ admissible lines in $22$ signed-coordinate-permutation orbits. Its planted positive and negative controls passed. The control plane met all $841$ cosets in each of the $13$ attack directions and had translation stabilizer of size $841$. The supplied output cuts off during the twentieth representative. The last two representatives and their direction counts are derived below from projective incidences. Together the data and that calculation decide the full scalar-invariant case for $(d,p)=(3,29)$. There is no positive instance requiring a $30$-ray witness audit.
 - **Exact multiplicity search with parity constraints and direct witness verification** [succeeded, finite computation]: Search budget reached. Only the listed root branches are certified closed by this run. ([code](computations/mrl_e8af567b.py), [result](computations/mrl_e8af567b.result.json))
   - [Computational Mathematician] The program exited normally. Its known-plane check passed, and direct expansion agreed with the parity filter on all $36$ admissible signed pairs of distinct rays on the root line. The decision search reached its internal $80$-second deadline after $121171$ nodes. It recorded $33390$ empty-domain leaves, $58947$ parity contradictions, one consistent profile, and one periodic orientation modulo global sign flip. No root representative was exhausted, and no replayable exhaustion certificate or list of $60$ witness half-rays was returned. The status is UNKNOWN for both existence questions. The requested direct verification of an aperiodic witness therefore has no input.  (marked UNTRUSTWORTHY by the agent)
+- **Single-slot repair with a reproducible height-vector certificate** [succeeded, heuristic search]: independent baseline-matched seed: lowest visited V=18 from V=18 in 100000 proposals. No witness visited. ([code](computations/mrl_85054d99.py), [result](computations/mrl_85054d99.result.json))
+  - [Computational Mathematician] At $(d,p)=(3,29)$, the run completed $100{,}000$ single-slot proposal steps on assignments of $60$ square orbits. It preserved exact vertical coverage and quadratic rank $6$, accepting $3{,}029$ moves, including $247$ uphill moves. No visited assignment improved on the seed. The score and rank of the returned assignment passed the sanity checks. The search was heuristic and gives no lower bound on the attainable score.
 
 ## AI research runs
 
@@ -106,5 +108,6 @@ Reports from the six-agent research team. Everything in them is AI-generated and
 - [2026-11-29 run 3a83490f](research/2026-11-29-run-3a83490f.md): completed. focused round complete
 - [2026-11-29 run 72f6923a](research/2026-11-29-run-72f6923a.md): completed. focused round complete
 - [2026-11-29 run d9830a40](research/2026-11-29-run-d9830a40.md): completed. focused round complete
-- [2026-11-29 run c90122c0](research/2026-11-29-run-c90122c0.md): running. 
+- [2026-11-29 run c90122c0](research/2026-11-29-run-c90122c0.md): completed. focused round complete
+- [2026-11-29 run 00fd9fac](research/2026-11-29-run-00fd9fac.md): running. 
 
