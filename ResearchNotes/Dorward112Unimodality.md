@@ -32,3 +32,5 @@ The polynomial identity identifies rank sizes, not an isomorphism between Dorwar
 - [Dorward, Theorem 3.3 and Conjecture 4.1](https://arxiv.org/abs/2003.05073)
 - [Kresch and Tamvakis, *Quantum cohomology of the Lagrangian Grassmannian*](https://arxiv.org/abs/math/0306337)
 - [Buch, Kresch and Tamvakis, *Quantum cohomology of isotropic Grassmannians*](https://cims.nyu.edu/~tschinke/princeton/papers/.miami/submitted/tamvakis.pdf)
+
+**Follow-up, not a proof of Conjecture 4.2:** [Exact finite Sperner checks through m=18 and the comparison of orders](DorwardSpernerFinite.md).
