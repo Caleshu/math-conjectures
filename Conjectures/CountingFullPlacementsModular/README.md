@@ -65,7 +65,15 @@ Run in the MathResearchLab sandbox. Code and results are in `computations/`.
 - **Signed pair terms, finite-size fits, and the absolute-value obstruction** [succeeded, finite computation]: Exact rational ratios, even-order moments, and signed pair coefficients. The least-squares fits and saddle estimates are numerical. The input counts are supplied data. ([code](computations/mrl_46d152b4.py), [result](computations/mrl_46d152b4.result.json))
   - [Computational Mathematician] The equal-weight fit of $R_r/c_r-1$ to $a_r/p+b_r/p^2$ used supplied counts and fixed $c_r=e^{-\binom r2/2}$. For $r=2$, $(a_2,b_2)=(0.465752,-2.961665)$. The observed-minus-fitted residuals at $p=11,13,17,19,23,29,31$ are $(-0.001207,0.001455,0.000790,0.000402,-0.000347,-0.000788,-0.000856)$. For the consecutive three slopes, $(a_3,b_3)=(-16.748749,495.219784)$. The residuals at $p=17,19,23,29,31$ are $(0.049847,-0.072411,-0.002289,0.011314,0.018238)$. Forcing $a_3=3a_2=1.397257$ raises the root-mean-square residual from $0.040482$ to $0.054029$. Omitting $17$ alone gives $a_3=0.131574$. The requested fit gives no stable evidence for first-order additivity. The run also evaluated $\rho(n)$ by exact integer recurrence for every even $2\le n\le200$, with checks $\rho(2)=1$ and $\rho(4)=7/6$. On even $50\le n\le200$, the fit of $n^{-1}\log\rho(n)$ to $A+B/n+C/n^2$ gave $(A,B,C)=(0.089580014952,-0.230786859,0.106663918)$, with maximum absolute residual $1.08\times10^{-9}$ or less. The fitted intercept is within $6.0\times10^{-9}$ of the numerical saddle rate. The signed-pair calculation in the source covers $p=31,101,1009$, through $k=8$ for $r=2$ and $k=5$ for $r=3,7$. Its exact coefficient admits the general argument below.
 - **Enclose the finite entropy bound and its gap above each supplied benchmark** [succeeded, finite computation]: Enclosed 48 bounds and compared 11 supplied counts. ([code](computations/mrl_9bf80e3f.py), [result](computations/mrl_9bf80e3f.result.json))
+  - [Computational Mathematician] The run enclosed $B_d(n)$ in intervals of width below $10^{-12}$ for $d\in\{2,3\}$ and every odd $3\le n\le49$. Its independent closed-form sanity check passed. In ascending order of $n=3,5,\ldots,49$, the values rounded to three decimals are
+
+$B_2(n)$: $1.030, 2.761, 4.952, 7.490, 10.311, 13.369, 16.635, 20.083, 23.695, 27.455, 31.352, 35.375, 39.515, 43.764, 48.115, 52.563, 57.103, 61.728, 66.437, 71.223, 76.085, 81.019, 86.022, 91.091$.
+
+$B_3(n)$: $0.982, 4.467, 11.357, 22.304, 37.826, 58.358, 84.275, 115.910, 153.558, 197.492, 247.959, 305.187, 369.390, 440.768, 519.508, 605.787, 699.773, 801.625, 911.496, 1029.530, 1155.866, 1290.639, 1433.975, 1585.999$.
+
+For $d=2$ at $n=5,7,11,13,17,19,23,29,31$, respectively, the gaps $B_2(n)-\log F_2(n)$ against the supplied counts round to $0.458,1.619,5.833,4.952,8.228,10.077,12.678,16.634,17.889$. For $d=3$, the gaps above $\log264$ at $n=11$ and $\log624$ at $n=13$ round to $32.250$ and $51.921$. Every gap interval has a strictly positive lower endpoint. The counts were inputs to this comparison. No benchmark was supplied for the admissible two-dimensional orders $25,35,37,41,43,47,49$.
 - **Exhaust every cell displacement and recover even-order witnesses** [succeeded, finite computation]: Exhausted nonzero displacements for 21 boards, checking line sizes and total incidences. ([code](computations/mrl_8b60477d.py), [result](computations/mrl_8b60477d.result.json))
+  - [Computational Mathematician] For every $d\in\{2,3,4\}$ and $n\in\{3,5,7,9,15\}$, the maximum number of lines shared by distinct cells was exactly one. The check is exhaustive on these 15 boards because translation reduces every pair to the origin and a nonzero displacement. Line sizes and total incidences passed their checks. At each of $n=4,6$, the maxima in dimensions $2,3,4$ were $2,4,8$, respectively. In every even test board, the origin and $(n/2,n/2,0,\ldots,0)$ share the lines of directions $(1,1,0,\ldots,0)$ and $(1,-1,0,\ldots,0)$. The points with first coordinate $1$ distinguish those two lines.
 
 ## AI research runs
 
@@ -78,5 +86,6 @@ Reports from the six-agent research team. Everything in them is AI-generated and
 - [2026-11-29 run d672beb9](research/2026-11-29-run-d672beb9.md): completed. focused round complete
 - [2026-11-29 run 7683fb22](research/2026-11-29-run-7683fb22.md): completed. focused round complete
 - [2026-11-29 run 6e705709](research/2026-11-29-run-6e705709.md): completed. focused round complete
-- [2026-11-29 run d69dd0a3](research/2026-11-29-run-d69dd0a3.md): running. 
+- [2026-11-29 run d69dd0a3](research/2026-11-29-run-d69dd0a3.md): completed. focused round complete
+- [2026-11-29 run 5fa7bfed](research/2026-11-29-run-5fa7bfed.md): running. 
 
