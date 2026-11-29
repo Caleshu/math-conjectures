@@ -1,0 +1,13437 @@
+{
+ "status": "succeeded",
+ "runtime_seconds": 110.186,
+ "result": {
+  "status": "PARTIAL",
+  "scope": "d=3, p=19, labeled boards",
+  "shards": [
+   {
+    "id": 0,
+    "weight": 4,
+    "proof_root": 0,
+    "transfer": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "completions": 12,
+    "planes": 12,
+    "periodic": 12
+   },
+   {
+    "id": 1,
+    "weight": 72,
+    "proof_root": 1,
+    "transfer": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 5,
+    "weight": 72,
+    "proof_root": 1,
+    "transfer": [
+     0,
+     1,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 6,
+    "weight": 72,
+    "proof_root": 1,
+    "transfer": [
+     0,
+     8,
+     18,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 14,
+    "weight": 72,
+    "proof_root": 1,
+    "transfer": [
+     0,
+     5,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 15,
+    "weight": 72,
+    "proof_root": 1,
+    "transfer": [
+     0,
+     10,
+     9,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 29,
+    "weight": 36,
+    "proof_root": 1,
+    "transfer": [
+     0,
+     2,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 30,
+    "weight": 72,
+    "proof_root": 1,
+    "transfer": [
+     0,
+     7,
+     18,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 58,
+    "weight": 72,
+    "proof_root": 1,
+    "transfer": [
+     0,
+     6,
+     10,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 154,
+    "weight": 72,
+    "proof_root": 1,
+    "transfer": [
+     1,
+     10,
+     13,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 548,
+    "weight": 72,
+    "proof_root": 1,
+    "transfer": [
+     1,
+     1,
+     10,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 2,
+    "weight": 72,
+    "proof_root": 2,
+    "transfer": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 4,
+    "weight": 72,
+    "proof_root": 2,
+    "transfer": [
+     0,
+     11,
+     14,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 7,
+    "weight": 72,
+    "proof_root": 2,
+    "transfer": [
+     0,
+     5,
+     14,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 8,
+    "weight": 72,
+    "proof_root": 2,
+    "transfer": [
+     0,
+     1,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 13,
+    "weight": 72,
+    "proof_root": 2,
+    "transfer": [
+     0,
+     7,
+     2,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 41,
+    "weight": 36,
+    "proof_root": 2,
+    "transfer": [
+     0,
+     2,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 43,
+    "weight": 72,
+    "proof_root": 2,
+    "transfer": [
+     0,
+     8,
+     17,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 61,
+    "weight": 72,
+    "proof_root": 2,
+    "transfer": [
+     0,
+     6,
+     17,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 331,
+    "weight": 72,
+    "proof_root": 2,
+    "transfer": [
+     1,
+     3,
+     4,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 434,
+    "weight": 72,
+    "proof_root": 2,
+    "transfer": [
+     1,
+     1,
+     11,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 3,
+    "weight": 72,
+    "proof_root": 3,
+    "transfer": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 10,
+    "weight": 72,
+    "proof_root": 3,
+    "transfer": [
+     0,
+     3,
+     18,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 16,
+    "weight": 72,
+    "proof_root": 3,
+    "transfer": [
+     0,
+     10,
+     14,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 17,
+    "weight": 72,
+    "proof_root": 3,
+    "transfer": [
+     0,
+     1,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 34,
+    "weight": 72,
+    "proof_root": 3,
+    "transfer": [
+     0,
+     2,
+     5,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 65,
+    "weight": 72,
+    "proof_root": 3,
+    "transfer": [
+     1,
+     10,
+     3,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 75,
+    "weight": 72,
+    "proof_root": 3,
+    "transfer": [
+     0,
+     5,
+     17,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 97,
+    "weight": 72,
+    "proof_root": 3,
+    "transfer": [
+     1,
+     17,
+     16,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 117,
+    "weight": 72,
+    "proof_root": 3,
+    "transfer": [
+     0,
+     4,
+     2,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 122,
+    "weight": 72,
+    "proof_root": 3,
+    "transfer": [
+     0,
+     13,
+     5,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 125,
+    "weight": 72,
+    "proof_root": 3,
+    "transfer": [
+     0,
+     6,
+     14,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 163,
+    "weight": 72,
+    "proof_root": 3,
+    "transfer": [
+     1,
+     1,
+     12,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 167,
+    "weight": 72,
+    "proof_root": 3,
+    "transfer": [
+     0,
+     11,
+     11,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 219,
+    "weight": 72,
+    "proof_root": 3,
+    "transfer": [
+     0,
+     17,
+     14,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 244,
+    "weight": 72,
+    "proof_root": 3,
+    "transfer": [
+     0,
+     12,
+     5,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 257,
+    "weight": 72,
+    "proof_root": 3,
+    "transfer": [
+     0,
+     16,
+     11,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 258,
+    "weight": 72,
+    "proof_root": 3,
+    "transfer": [
+     0,
+     18,
+     8,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 440,
+    "weight": 72,
+    "proof_root": 3,
+    "transfer": [
+     1,
+     12,
+     8,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 598,
+    "weight": 72,
+    "proof_root": 3,
+    "transfer": [
+     0,
+     15,
+     5,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 9,
+    "weight": 72,
+    "proof_root": 9,
+    "transfer": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 12,
+    "weight": 72,
+    "proof_root": 9,
+    "transfer": [
+     0,
+     3,
+     18,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 46,
+    "weight": 72,
+    "proof_root": 9,
+    "transfer": [
+     0,
+     1,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 56,
+    "weight": 72,
+    "proof_root": 9,
+    "transfer": [
+     0,
+     2,
+     18,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 68,
+    "weight": 72,
+    "proof_root": 9,
+    "transfer": [
+     0,
+     6,
+     6,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 95,
+    "weight": 72,
+    "proof_root": 9,
+    "transfer": [
+     0,
+     4,
+     14,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 115,
+    "weight": 72,
+    "proof_root": 9,
+    "transfer": [
+     0,
+     15,
+     5,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 149,
+    "weight": 72,
+    "proof_root": 9,
+    "transfer": [
+     0,
+     10,
+     6,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 217,
+    "weight": 72,
+    "proof_root": 9,
+    "transfer": [
+     0,
+     9,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 271,
+    "weight": 72,
+    "proof_root": 9,
+    "transfer": [
+     1,
+     18,
+     18,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 298,
+    "weight": 72,
+    "proof_root": 9,
+    "transfer": [
+     1,
+     3,
+     7,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 334,
+    "weight": 72,
+    "proof_root": 9,
+    "transfer": [
+     0,
+     17,
+     12,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 370,
+    "weight": 72,
+    "proof_root": 9,
+    "transfer": [
+     0,
+     18,
+     15,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 401,
+    "weight": 72,
+    "proof_root": 9,
+    "transfer": [
+     1,
+     17,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 413,
+    "weight": 72,
+    "proof_root": 9,
+    "transfer": [
+     0,
+     7,
+     13,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 480,
+    "weight": 72,
+    "proof_root": 9,
+    "transfer": [
+     0,
+     11,
+     6,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 481,
+    "weight": 72,
+    "proof_root": 9,
+    "transfer": [
+     1,
+     14,
+     12,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 528,
+    "weight": 72,
+    "proof_root": 9,
+    "transfer": [
+     0,
+     8,
+     15,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 572,
+    "weight": 72,
+    "proof_root": 9,
+    "transfer": [
+     1,
+     15,
+     12,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 11,
+    "weight": 72,
+    "proof_root": 11,
+    "transfer": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 245,
+    "weight": 8,
+    "proof_root": 11,
+    "transfer": [
+     0,
+     15,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 573,
+    "weight": 72,
+    "proof_root": 11,
+    "transfer": [
+     1,
+     1,
+     8,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 18,
+    "weight": 72,
+    "proof_root": 18,
+    "transfer": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 22,
+    "weight": 72,
+    "proof_root": 18,
+    "transfer": [
+     0,
+     2,
+     18,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 28,
+    "weight": 72,
+    "proof_root": 18,
+    "transfer": [
+     0,
+     12,
+     15,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 37,
+    "weight": 72,
+    "proof_root": 18,
+    "transfer": [
+     0,
+     7,
+     8,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 121,
+    "weight": 72,
+    "proof_root": 18,
+    "transfer": [
+     0,
+     4,
+     18,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 135,
+    "weight": 72,
+    "proof_root": 18,
+    "transfer": [
+     0,
+     1,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 185,
+    "weight": 72,
+    "proof_root": 18,
+    "transfer": [
+     0,
+     6,
+     14,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 186,
+    "weight": 72,
+    "proof_root": 18,
+    "transfer": [
+     0,
+     10,
+     15,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 220,
+    "weight": 72,
+    "proof_root": 18,
+    "transfer": [
+     1,
+     8,
+     2,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 336,
+    "weight": 72,
+    "proof_root": 18,
+    "transfer": [
+     0,
+     15,
+     6,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 344,
+    "weight": 72,
+    "proof_root": 18,
+    "transfer": [
+     0,
+     18,
+     2,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 385,
+    "weight": 72,
+    "proof_root": 18,
+    "transfer": [
+     1,
+     17,
+     16,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 406,
+    "weight": 72,
+    "proof_root": 18,
+    "transfer": [
+     1,
+     10,
+     8,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 414,
+    "weight": 72,
+    "proof_root": 18,
+    "transfer": [
+     1,
+     15,
+     10,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 416,
+    "weight": 72,
+    "proof_root": 18,
+    "transfer": [
+     1,
+     3,
+     10,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 426,
+    "weight": 72,
+    "proof_root": 18,
+    "transfer": [
+     0,
+     3,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 526,
+    "weight": 72,
+    "proof_root": 18,
+    "transfer": [
+     1,
+     1,
+     11,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 586,
+    "weight": 72,
+    "proof_root": 18,
+    "transfer": [
+     0,
+     17,
+     8,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 607,
+    "weight": 72,
+    "proof_root": 18,
+    "transfer": [
+     0,
+     14,
+     18,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 19,
+    "weight": 72,
+    "proof_root": 19,
+    "transfer": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 48,
+    "weight": 72,
+    "proof_root": 19,
+    "transfer": [
+     1,
+     9,
+     15,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 52,
+    "weight": 72,
+    "proof_root": 19,
+    "transfer": [
+     0,
+     2,
+     18,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 67,
+    "weight": 72,
+    "proof_root": 19,
+    "transfer": [
+     0,
+     12,
+     5,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 93,
+    "weight": 72,
+    "proof_root": 19,
+    "transfer": [
+     0,
+     1,
+     14,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 98,
+    "weight": 72,
+    "proof_root": 19,
+    "transfer": [
+     0,
+     17,
+     6,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 137,
+    "weight": 72,
+    "proof_root": 19,
+    "transfer": [
+     0,
+     6,
+     14,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 138,
+    "weight": 72,
+    "proof_root": 19,
+    "transfer": [
+     0,
+     13,
+     5,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 157,
+    "weight": 72,
+    "proof_root": 19,
+    "transfer": [
+     0,
+     4,
+     14,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 223,
+    "weight": 72,
+    "proof_root": 19,
+    "transfer": [
+     0,
+     7,
+     6,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 224,
+    "weight": 72,
+    "proof_root": 19,
+    "transfer": [
+     0,
+     14,
+     8,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 354,
+    "weight": 72,
+    "proof_root": 19,
+    "transfer": [
+     0,
+     15,
+     6,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 412,
+    "weight": 72,
+    "proof_root": 19,
+    "transfer": [
+     0,
+     9,
+     17,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 438,
+    "weight": 72,
+    "proof_root": 19,
+    "transfer": [
+     1,
+     1,
+     13,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 442,
+    "weight": 72,
+    "proof_root": 19,
+    "transfer": [
+     1,
+     10,
+     6,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 459,
+    "weight": 72,
+    "proof_root": 19,
+    "transfer": [
+     1,
+     7,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 514,
+    "weight": 72,
+    "proof_root": 19,
+    "transfer": [
+     0,
+     5,
+     12,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 555,
+    "weight": 72,
+    "proof_root": 19,
+    "transfer": [
+     1,
+     13,
+     5,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 578,
+    "weight": 72,
+    "proof_root": 19,
+    "transfer": [
+     1,
+     6,
+     7,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 20,
+    "weight": 72,
+    "proof_root": 20,
+    "transfer": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 51,
+    "weight": 72,
+    "proof_root": 20,
+    "transfer": [
+     0,
+     5,
+     3,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 72,
+    "weight": 72,
+    "proof_root": 20,
+    "transfer": [
+     1,
+     3,
+     4,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 102,
+    "weight": 72,
+    "proof_root": 20,
+    "transfer": [
+     0,
+     2,
+     18,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 131,
+    "weight": 72,
+    "proof_root": 20,
+    "transfer": [
+     0,
+     3,
+     15,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 132,
+    "weight": 72,
+    "proof_root": 20,
+    "transfer": [
+     0,
+     7,
+     4,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 165,
+    "weight": 72,
+    "proof_root": 20,
+    "transfer": [
+     0,
+     1,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 202,
+    "weight": 72,
+    "proof_root": 20,
+    "transfer": [
+     0,
+     4,
+     14,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 365,
+    "weight": 72,
+    "proof_root": 20,
+    "transfer": [
+     1,
+     17,
+     7,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 428,
+    "weight": 36,
+    "proof_root": 20,
+    "transfer": [
+     0,
+     18,
+     3,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 21,
+    "weight": 72,
+    "proof_root": 21,
+    "transfer": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 36,
+    "weight": 72,
+    "proof_root": 21,
+    "transfer": [
+     0,
+     2,
+     18,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 166,
+    "weight": 72,
+    "proof_root": 21,
+    "transfer": [
+     0,
+     1,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 213,
+    "weight": 72,
+    "proof_root": 21,
+    "transfer": [
+     1,
+     13,
+     11,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 218,
+    "weight": 72,
+    "proof_root": 21,
+    "transfer": [
+     1,
+     9,
+     5,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 243,
+    "weight": 72,
+    "proof_root": 21,
+    "transfer": [
+     1,
+     15,
+     12,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 249,
+    "weight": 72,
+    "proof_root": 21,
+    "transfer": [
+     0,
+     12,
+     6,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 276,
+    "weight": 72,
+    "proof_root": 21,
+    "transfer": [
+     0,
+     4,
+     11,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 283,
+    "weight": 72,
+    "proof_root": 21,
+    "transfer": [
+     0,
+     3,
+     16,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 317,
+    "weight": 72,
+    "proof_root": 21,
+    "transfer": [
+     1,
+     17,
+     9,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 342,
+    "weight": 72,
+    "proof_root": 21,
+    "transfer": [
+     0,
+     9,
+     3,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 346,
+    "weight": 72,
+    "proof_root": 21,
+    "transfer": [
+     1,
+     10,
+     7,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 358,
+    "weight": 72,
+    "proof_root": 21,
+    "transfer": [
+     0,
+     10,
+     1,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 450,
+    "weight": 72,
+    "proof_root": 21,
+    "transfer": [
+     0,
+     11,
+     18,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 498,
+    "weight": 72,
+    "proof_root": 21,
+    "transfer": [
+     1,
+     16,
+     3,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 556,
+    "weight": 72,
+    "proof_root": 21,
+    "transfer": [
+     1,
+     3,
+     6,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 569,
+    "weight": 72,
+    "proof_root": 21,
+    "transfer": [
+     0,
+     16,
+     14,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 584,
+    "weight": 72,
+    "proof_root": 21,
+    "transfer": [
+     1,
+     18,
+     10,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 600,
+    "weight": 72,
+    "proof_root": 21,
+    "transfer": [
+     0,
+     6,
+     13,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 23,
+    "weight": 72,
+    "proof_root": 23,
+    "transfer": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 100,
+    "weight": 72,
+    "proof_root": 23,
+    "transfer": [
+     0,
+     6,
+     15,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 103,
+    "weight": 72,
+    "proof_root": 23,
+    "transfer": [
+     1,
+     10,
+     7,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 123,
+    "weight": 72,
+    "proof_root": 23,
+    "transfer": [
+     1,
+     9,
+     13,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 140,
+    "weight": 72,
+    "proof_root": 23,
+    "transfer": [
+     1,
+     5,
+     13,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 143,
+    "weight": 72,
+    "proof_root": 23,
+    "transfer": [
+     1,
+     8,
+     6,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 194,
+    "weight": 72,
+    "proof_root": 23,
+    "transfer": [
+     0,
+     8,
+     7,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 195,
+    "weight": 36,
+    "proof_root": 23,
+    "transfer": [
+     0,
+     1,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 522,
+    "weight": 72,
+    "proof_root": 23,
+    "transfer": [
+     1,
+     7,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 563,
+    "weight": 72,
+    "proof_root": 23,
+    "transfer": [
+     1,
+     6,
+     6,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 24,
+    "weight": 72,
+    "proof_root": 24,
+    "transfer": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 59,
+    "weight": 72,
+    "proof_root": 24,
+    "transfer": [
+     0,
+     2,
+     18,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 174,
+    "weight": 72,
+    "proof_root": 24,
+    "transfer": [
+     1,
+     10,
+     12,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 181,
+    "weight": 72,
+    "proof_root": 24,
+    "transfer": [
+     0,
+     3,
+     15,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 182,
+    "weight": 72,
+    "proof_root": 24,
+    "transfer": [
+     1,
+     15,
+     18,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 189,
+    "weight": 72,
+    "proof_root": 24,
+    "transfer": [
+     0,
+     13,
+     5,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 196,
+    "weight": 72,
+    "proof_root": 24,
+    "transfer": [
+     0,
+     1,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 239,
+    "weight": 72,
+    "proof_root": 24,
+    "transfer": [
+     1,
+     8,
+     17,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 290,
+    "weight": 72,
+    "proof_root": 24,
+    "transfer": [
+     0,
+     14,
+     14,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 347,
+    "weight": 72,
+    "proof_root": 24,
+    "transfer": [
+     0,
+     4,
+     16,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 376,
+    "weight": 72,
+    "proof_root": 24,
+    "transfer": [
+     1,
+     11,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 382,
+    "weight": 72,
+    "proof_root": 24,
+    "transfer": [
+     1,
+     9,
+     15,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 391,
+    "weight": 72,
+    "proof_root": 24,
+    "transfer": [
+     0,
+     8,
+     9,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 395,
+    "weight": 72,
+    "proof_root": 24,
+    "transfer": [
+     1,
+     1,
+     9,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 424,
+    "weight": 72,
+    "proof_root": 24,
+    "transfer": [
+     0,
+     6,
+     10,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 460,
+    "weight": 72,
+    "proof_root": 24,
+    "transfer": [
+     0,
+     17,
+     4,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 471,
+    "weight": 72,
+    "proof_root": 24,
+    "transfer": [
+     0,
+     10,
+     5,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 506,
+    "weight": 72,
+    "proof_root": 24,
+    "transfer": [
+     0,
+     7,
+     3,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 588,
+    "weight": 72,
+    "proof_root": 24,
+    "transfer": [
+     1,
+     12,
+     18,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 25,
+    "weight": 72,
+    "proof_root": 25,
+    "transfer": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 94,
+    "weight": 72,
+    "proof_root": 25,
+    "transfer": [
+     0,
+     6,
+     15,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 105,
+    "weight": 72,
+    "proof_root": 25,
+    "transfer": [
+     1,
+     10,
+     7,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 190,
+    "weight": 72,
+    "proof_root": 25,
+    "transfer": [
+     0,
+     8,
+     7,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 199,
+    "weight": 36,
+    "proof_root": 25,
+    "transfer": [
+     0,
+     1,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 444,
+    "weight": 72,
+    "proof_root": 25,
+    "transfer": [
+     0,
+     5,
+     18,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 461,
+    "weight": 72,
+    "proof_root": 25,
+    "transfer": [
+     1,
+     9,
+     15,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 500,
+    "weight": 72,
+    "proof_root": 25,
+    "transfer": [
+     1,
+     6,
+     3,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 571,
+    "weight": 72,
+    "proof_root": 25,
+    "transfer": [
+     0,
+     10,
+     17,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 577,
+    "weight": 72,
+    "proof_root": 25,
+    "transfer": [
+     0,
+     3,
+     16,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 26,
+    "weight": 72,
+    "proof_root": 26,
+    "transfer": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 31,
+    "weight": 72,
+    "proof_root": 26,
+    "transfer": [
+     0,
+     2,
+     18,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 50,
+    "weight": 72,
+    "proof_root": 26,
+    "transfer": [
+     1,
+     2,
+     13,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 83,
+    "weight": 72,
+    "proof_root": 26,
+    "transfer": [
+     1,
+     12,
+     14,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 99,
+    "weight": 72,
+    "proof_root": 26,
+    "transfer": [
+     1,
+     8,
+     6,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 114,
+    "weight": 72,
+    "proof_root": 26,
+    "transfer": [
+     1,
+     15,
+     12,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 155,
+    "weight": 72,
+    "proof_root": 26,
+    "transfer": [
+     1,
+     5,
+     14,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 175,
+    "weight": 72,
+    "proof_root": 26,
+    "transfer": [
+     0,
+     4,
+     1,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 206,
+    "weight": 72,
+    "proof_root": 26,
+    "transfer": [
+     0,
+     14,
+     18,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 255,
+    "weight": 72,
+    "proof_root": 26,
+    "transfer": [
+     0,
+     8,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 256,
+    "weight": 72,
+    "proof_root": 26,
+    "transfer": [
+     0,
+     17,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 301,
+    "weight": 72,
+    "proof_root": 26,
+    "transfer": [
+     1,
+     1,
+     16,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 324,
+    "weight": 72,
+    "proof_root": 26,
+    "transfer": [
+     0,
+     12,
+     7,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 378,
+    "weight": 72,
+    "proof_root": 26,
+    "transfer": [
+     1,
+     18,
+     11,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 383,
+    "weight": 72,
+    "proof_root": 26,
+    "transfer": [
+     0,
+     16,
+     3,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 443,
+    "weight": 72,
+    "proof_root": 26,
+    "transfer": [
+     1,
+     7,
+     13,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 451,
+    "weight": 72,
+    "proof_root": 26,
+    "transfer": [
+     1,
+     17,
+     12,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 553,
+    "weight": 72,
+    "proof_root": 26,
+    "transfer": [
+     0,
+     10,
+     2,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 566,
+    "weight": 72,
+    "proof_root": 26,
+    "transfer": [
+     0,
+     6,
+     2,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 27,
+    "weight": 72,
+    "proof_root": 27,
+    "transfer": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 32,
+    "weight": 72,
+    "proof_root": 27,
+    "transfer": [
+     0,
+     15,
+     4,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 42,
+    "weight": 72,
+    "proof_root": 27,
+    "transfer": [
+     0,
+     6,
+     15,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 55,
+    "weight": 72,
+    "proof_root": 27,
+    "transfer": [
+     0,
+     2,
+     18,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 172,
+    "weight": 72,
+    "proof_root": 27,
+    "transfer": [
+     0,
+     14,
+     18,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 198,
+    "weight": 72,
+    "proof_root": 27,
+    "transfer": [
+     1,
+     15,
+     11,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 225,
+    "weight": 72,
+    "proof_root": 27,
+    "transfer": [
+     0,
+     1,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 248,
+    "weight": 72,
+    "proof_root": 27,
+    "transfer": [
+     1,
+     3,
+     10,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 254,
+    "weight": 72,
+    "proof_root": 27,
+    "transfer": [
+     0,
+     18,
+     3,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 295,
+    "weight": 72,
+    "proof_root": 27,
+    "transfer": [
+     0,
+     11,
+     7,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 297,
+    "weight": 72,
+    "proof_root": 27,
+    "transfer": [
+     0,
+     12,
+     16,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 307,
+    "weight": 72,
+    "proof_root": 27,
+    "transfer": [
+     0,
+     3,
+     17,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 361,
+    "weight": 72,
+    "proof_root": 27,
+    "transfer": [
+     1,
+     17,
+     14,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 373,
+    "weight": 72,
+    "proof_root": 27,
+    "transfer": [
+     1,
+     5,
+     5,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 397,
+    "weight": 72,
+    "proof_root": 27,
+    "transfer": [
+     0,
+     16,
+     4,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 479,
+    "weight": 72,
+    "proof_root": 27,
+    "transfer": [
+     0,
+     17,
+     16,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 567,
+    "weight": 72,
+    "proof_root": 27,
+    "transfer": [
+     1,
+     18,
+     10,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 582,
+    "weight": 72,
+    "proof_root": 27,
+    "transfer": [
+     1,
+     8,
+     18,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 591,
+    "weight": 72,
+    "proof_root": 27,
+    "transfer": [
+     1,
+     16,
+     3,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 33,
+    "weight": 72,
+    "proof_root": 33,
+    "transfer": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 39,
+    "weight": 72,
+    "proof_root": 33,
+    "transfer": [
+     1,
+     2,
+     8,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 57,
+    "weight": 72,
+    "proof_root": 33,
+    "transfer": [
+     0,
+     2,
+     18,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 96,
+    "weight": 72,
+    "proof_root": 33,
+    "transfer": [
+     0,
+     4,
+     7,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 116,
+    "weight": 72,
+    "proof_root": 33,
+    "transfer": [
+     1,
+     1,
+     3,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 327,
+    "weight": 36,
+    "proof_root": 33,
+    "transfer": [
+     1,
+     14,
+     8,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 435,
+    "weight": 72,
+    "proof_root": 33,
+    "transfer": [
+     0,
+     14,
+     14,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 497,
+    "weight": 72,
+    "proof_root": 33,
+    "transfer": [
+     1,
+     12,
+     13,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 537,
+    "weight": 72,
+    "proof_root": 33,
+    "transfer": [
+     0,
+     12,
+     4,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 546,
+    "weight": 72,
+    "proof_root": 33,
+    "transfer": [
+     1,
+     3,
+     6,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 35,
+    "weight": 72,
+    "proof_root": 35,
+    "transfer": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 40,
+    "weight": 72,
+    "proof_root": 35,
+    "transfer": [
+     0,
+     2,
+     18,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 60,
+    "weight": 72,
+    "proof_root": 35,
+    "transfer": [
+     1,
+     18,
+     8,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 109,
+    "weight": 72,
+    "proof_root": 35,
+    "transfer": [
+     1,
+     8,
+     7,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 110,
+    "weight": 72,
+    "proof_root": 35,
+    "transfer": [
+     1,
+     11,
+     12,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 247,
+    "weight": 72,
+    "proof_root": 35,
+    "transfer": [
+     1,
+     12,
+     16,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 274,
+    "weight": 72,
+    "proof_root": 35,
+    "transfer": [
+     0,
+     1,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 310,
+    "weight": 72,
+    "proof_root": 35,
+    "transfer": [
+     0,
+     6,
+     14,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 311,
+    "weight": 72,
+    "proof_root": 35,
+    "transfer": [
+     0,
+     9,
+     10,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 323,
+    "weight": 72,
+    "proof_root": 35,
+    "transfer": [
+     1,
+     17,
+     17,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 390,
+    "weight": 72,
+    "proof_root": 35,
+    "transfer": [
+     1,
+     1,
+     11,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 403,
+    "weight": 72,
+    "proof_root": 35,
+    "transfer": [
+     0,
+     5,
+     15,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 466,
+    "weight": 72,
+    "proof_root": 35,
+    "transfer": [
+     0,
+     10,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 525,
+    "weight": 72,
+    "proof_root": 35,
+    "transfer": [
+     0,
+     18,
+     14,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 533,
+    "weight": 72,
+    "proof_root": 35,
+    "transfer": [
+     1,
+     7,
+     5,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 554,
+    "weight": 72,
+    "proof_root": 35,
+    "transfer": [
+     0,
+     14,
+     5,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 560,
+    "weight": 72,
+    "proof_root": 35,
+    "transfer": [
+     1,
+     5,
+     8,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 585,
+    "weight": 72,
+    "proof_root": 35,
+    "transfer": [
+     0,
+     15,
+     1,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 590,
+    "weight": 72,
+    "proof_root": 35,
+    "transfer": [
+     0,
+     13,
+     8,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 38,
+    "weight": 72,
+    "proof_root": 38,
+    "transfer": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 53,
+    "weight": 72,
+    "proof_root": 38,
+    "transfer": [
+     0,
+     5,
+     13,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 76,
+    "weight": 72,
+    "proof_root": 38,
+    "transfer": [
+     0,
+     11,
+     6,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 81,
+    "weight": 72,
+    "proof_root": 38,
+    "transfer": [
+     0,
+     2,
+     18,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 126,
+    "weight": 72,
+    "proof_root": 38,
+    "transfer": [
+     0,
+     8,
+     5,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 141,
+    "weight": 72,
+    "proof_root": 38,
+    "transfer": [
+     0,
+     1,
+     14,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 211,
+    "weight": 72,
+    "proof_root": 38,
+    "transfer": [
+     0,
+     10,
+     18,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 250,
+    "weight": 72,
+    "proof_root": 38,
+    "transfer": [
+     0,
+     15,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 264,
+    "weight": 72,
+    "proof_root": 38,
+    "transfer": [
+     0,
+     16,
+     4,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 269,
+    "weight": 72,
+    "proof_root": 38,
+    "transfer": [
+     0,
+     4,
+     7,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 277,
+    "weight": 72,
+    "proof_root": 38,
+    "transfer": [
+     0,
+     12,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 286,
+    "weight": 72,
+    "proof_root": 38,
+    "transfer": [
+     1,
+     10,
+     9,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 287,
+    "weight": 72,
+    "proof_root": 38,
+    "transfer": [
+     1,
+     9,
+     17,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 303,
+    "weight": 72,
+    "proof_root": 38,
+    "transfer": [
+     0,
+     9,
+     3,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 364,
+    "weight": 72,
+    "proof_root": 38,
+    "transfer": [
+     1,
+     8,
+     10,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 389,
+    "weight": 72,
+    "proof_root": 38,
+    "transfer": [
+     1,
+     5,
+     6,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 398,
+    "weight": 72,
+    "proof_root": 38,
+    "transfer": [
+     1,
+     3,
+     4,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 486,
+    "weight": 72,
+    "proof_root": 38,
+    "transfer": [
+     1,
+     7,
+     8,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 599,
+    "weight": 72,
+    "proof_root": 38,
+    "transfer": [
+     0,
+     17,
+     18,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 44,
+    "weight": 72,
+    "proof_root": 44,
+    "transfer": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 73,
+    "weight": 72,
+    "proof_root": 44,
+    "transfer": [
+     0,
+     2,
+     18,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 91,
+    "weight": 72,
+    "proof_root": 44,
+    "transfer": [
+     0,
+     11,
+     14,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 119,
+    "weight": 72,
+    "proof_root": 44,
+    "transfer": [
+     0,
+     3,
+     5,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 160,
+    "weight": 72,
+    "proof_root": 44,
+    "transfer": [
+     1,
+     14,
+     4,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 252,
+    "weight": 72,
+    "proof_root": 44,
+    "transfer": [
+     0,
+     18,
+     6,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 253,
+    "weight": 72,
+    "proof_root": 44,
+    "transfer": [
+     0,
+     1,
+     11,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 262,
+    "weight": 72,
+    "proof_root": 44,
+    "transfer": [
+     0,
+     13,
+     10,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 275,
+    "weight": 72,
+    "proof_root": 44,
+    "transfer": [
+     0,
+     15,
+     13,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 299,
+    "weight": 72,
+    "proof_root": 44,
+    "transfer": [
+     0,
+     14,
+     11,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 313,
+    "weight": 72,
+    "proof_root": 44,
+    "transfer": [
+     0,
+     4,
+     12,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 332,
+    "weight": 72,
+    "proof_root": 44,
+    "transfer": [
+     0,
+     8,
+     12,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 335,
+    "weight": 72,
+    "proof_root": 44,
+    "transfer": [
+     0,
+     10,
+     12,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 355,
+    "weight": 72,
+    "proof_root": 44,
+    "transfer": [
+     1,
+     10,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 521,
+    "weight": 72,
+    "proof_root": 44,
+    "transfer": [
+     1,
+     16,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 540,
+    "weight": 72,
+    "proof_root": 44,
+    "transfer": [
+     0,
+     17,
+     3,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 568,
+    "weight": 72,
+    "proof_root": 44,
+    "transfer": [
+     1,
+     17,
+     13,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 574,
+    "weight": 72,
+    "proof_root": 44,
+    "transfer": [
+     0,
+     6,
+     10,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 583,
+    "weight": 72,
+    "proof_root": 44,
+    "transfer": [
+     0,
+     12,
+     3,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 45,
+    "weight": 72,
+    "proof_root": 45,
+    "transfer": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 88,
+    "weight": 72,
+    "proof_root": 45,
+    "transfer": [
+     1,
+     6,
+     14,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 148,
+    "weight": 72,
+    "proof_root": 45,
+    "transfer": [
+     0,
+     7,
+     2,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 156,
+    "weight": 72,
+    "proof_root": 45,
+    "transfer": [
+     0,
+     8,
+     9,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 246,
+    "weight": 72,
+    "proof_root": 45,
+    "transfer": [
+     0,
+     10,
+     18,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 268,
+    "weight": 72,
+    "proof_root": 45,
+    "transfer": [
+     0,
+     6,
+     18,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 345,
+    "weight": 72,
+    "proof_root": 45,
+    "transfer": [
+     0,
+     5,
+     13,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 380,
+    "weight": 36,
+    "proof_root": 45,
+    "transfer": [
+     0,
+     1,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 432,
+    "weight": 72,
+    "proof_root": 45,
+    "transfer": [
+     0,
+     4,
+     2,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 483,
+    "weight": 72,
+    "proof_root": 45,
+    "transfer": [
+     1,
+     9,
+     6,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 47,
+    "weight": 72,
+    "proof_root": 47,
+    "transfer": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 84,
+    "weight": 72,
+    "proof_root": 47,
+    "transfer": [
+     1,
+     11,
+     5,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 104,
+    "weight": 72,
+    "proof_root": 47,
+    "transfer": [
+     0,
+     2,
+     18,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 134,
+    "weight": 72,
+    "proof_root": 47,
+    "transfer": [
+     1,
+     12,
+     9,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 139,
+    "weight": 72,
+    "proof_root": 47,
+    "transfer": [
+     1,
+     6,
+     10,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 164,
+    "weight": 72,
+    "proof_root": 47,
+    "transfer": [
+     1,
+     13,
+     4,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 177,
+    "weight": 72,
+    "proof_root": 47,
+    "transfer": [
+     1,
+     16,
+     8,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 260,
+    "weight": 72,
+    "proof_root": 47,
+    "transfer": [
+     0,
+     10,
+     1,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 265,
+    "weight": 72,
+    "proof_root": 47,
+    "transfer": [
+     1,
+     2,
+     4,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 319,
+    "weight": 72,
+    "proof_root": 47,
+    "transfer": [
+     1,
+     10,
+     18,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 359,
+    "weight": 72,
+    "proof_root": 47,
+    "transfer": [
+     0,
+     6,
+     9,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 384,
+    "weight": 72,
+    "proof_root": 47,
+    "transfer": [
+     0,
+     11,
+     18,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 399,
+    "weight": 72,
+    "proof_root": 47,
+    "transfer": [
+     1,
+     9,
+     14,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 418,
+    "weight": 72,
+    "proof_root": 47,
+    "transfer": [
+     0,
+     13,
+     4,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 430,
+    "weight": 72,
+    "proof_root": 47,
+    "transfer": [
+     0,
+     18,
+     3,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 437,
+    "weight": 72,
+    "proof_root": 47,
+    "transfer": [
+     1,
+     14,
+     12,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 446,
+    "weight": 72,
+    "proof_root": 47,
+    "transfer": [
+     0,
+     12,
+     16,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 447,
+    "weight": 72,
+    "proof_root": 47,
+    "transfer": [
+     1,
+     15,
+     16,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 476,
+    "weight": 72,
+    "proof_root": 47,
+    "transfer": [
+     1,
+     3,
+     7,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 49,
+    "weight": 72,
+    "proof_root": 49,
+    "transfer": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 62,
+    "weight": 72,
+    "proof_root": 49,
+    "transfer": [
+     1,
+     9,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 89,
+    "weight": 72,
+    "proof_root": 49,
+    "transfer": [
+     0,
+     5,
+     14,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 113,
+    "weight": 72,
+    "proof_root": 49,
+    "transfer": [
+     1,
+     11,
+     18,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 242,
+    "weight": 72,
+    "proof_root": 49,
+    "transfer": [
+     0,
+     8,
+     7,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 325,
+    "weight": 72,
+    "proof_root": 49,
+    "transfer": [
+     1,
+     7,
+     18,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 352,
+    "weight": 72,
+    "proof_root": 49,
+    "transfer": [
+     1,
+     8,
+     2,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 362,
+    "weight": 72,
+    "proof_root": 49,
+    "transfer": [
+     1,
+     6,
+     8,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 402,
+    "weight": 36,
+    "proof_root": 49,
+    "transfer": [
+     0,
+     1,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 433,
+    "weight": 72,
+    "proof_root": 49,
+    "transfer": [
+     1,
+     5,
+     2,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 54,
+    "weight": 72,
+    "proof_root": 54,
+    "transfer": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 107,
+    "weight": 72,
+    "proof_root": 54,
+    "transfer": [
+     0,
+     2,
+     18,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 176,
+    "weight": 72,
+    "proof_root": 54,
+    "transfer": [
+     1,
+     10,
+     9,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 188,
+    "weight": 72,
+    "proof_root": 54,
+    "transfer": [
+     1,
+     6,
+     14,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 192,
+    "weight": 72,
+    "proof_root": 54,
+    "transfer": [
+     0,
+     8,
+     14,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 232,
+    "weight": 72,
+    "proof_root": 54,
+    "transfer": [
+     1,
+     15,
+     10,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 240,
+    "weight": 72,
+    "proof_root": 54,
+    "transfer": [
+     0,
+     10,
+     12,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 259,
+    "weight": 72,
+    "proof_root": 54,
+    "transfer": [
+     1,
+     8,
+     18,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 300,
+    "weight": 72,
+    "proof_root": 54,
+    "transfer": [
+     0,
+     5,
+     16,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 314,
+    "weight": 72,
+    "proof_root": 54,
+    "transfer": [
+     1,
+     17,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 357,
+    "weight": 72,
+    "proof_root": 54,
+    "transfer": [
+     1,
+     12,
+     4,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 371,
+    "weight": 72,
+    "proof_root": 54,
+    "transfer": [
+     0,
+     17,
+     12,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 381,
+    "weight": 72,
+    "proof_root": 54,
+    "transfer": [
+     1,
+     11,
+     16,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 415,
+    "weight": 72,
+    "proof_root": 54,
+    "transfer": [
+     0,
+     7,
+     1,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 441,
+    "weight": 72,
+    "proof_root": 54,
+    "transfer": [
+     0,
+     1,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 492,
+    "weight": 72,
+    "proof_root": 54,
+    "transfer": [
+     0,
+     15,
+     10,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 531,
+    "weight": 72,
+    "proof_root": 54,
+    "transfer": [
+     0,
+     14,
+     12,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 564,
+    "weight": 72,
+    "proof_root": 54,
+    "transfer": [
+     1,
+     9,
+     7,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 575,
+    "weight": 72,
+    "proof_root": 54,
+    "transfer": [
+     1,
+     7,
+     13,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 63,
+    "weight": 72,
+    "proof_root": 63,
+    "transfer": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 77,
+    "weight": 72,
+    "proof_root": 63,
+    "transfer": [
+     1,
+     6,
+     16,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 120,
+    "weight": 72,
+    "proof_root": 63,
+    "transfer": [
+     1,
+     5,
+     16,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 146,
+    "weight": 72,
+    "proof_root": 63,
+    "transfer": [
+     0,
+     8,
+     16,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 171,
+    "weight": 72,
+    "proof_root": 63,
+    "transfer": [
+     1,
+     8,
+     2,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 222,
+    "weight": 72,
+    "proof_root": 63,
+    "transfer": [
+     1,
+     11,
+     12,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 302,
+    "weight": 72,
+    "proof_root": 63,
+    "transfer": [
+     1,
+     7,
+     18,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 338,
+    "weight": 72,
+    "proof_root": 63,
+    "transfer": [
+     1,
+     9,
+     11,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 367,
+    "weight": 72,
+    "proof_root": 63,
+    "transfer": [
+     0,
+     7,
+     14,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 505,
+    "weight": 36,
+    "proof_root": 63,
+    "transfer": [
+     0,
+     1,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 64,
+    "weight": 72,
+    "proof_root": 64,
+    "transfer": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 201,
+    "weight": 72,
+    "proof_root": 64,
+    "transfer": [
+     1,
+     7,
+     9,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 207,
+    "weight": 72,
+    "proof_root": 64,
+    "transfer": [
+     1,
+     11,
+     12,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 366,
+    "weight": 72,
+    "proof_root": 64,
+    "transfer": [
+     0,
+     7,
+     14,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 393,
+    "weight": 72,
+    "proof_root": 64,
+    "transfer": [
+     0,
+     6,
+     11,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 448,
+    "weight": 72,
+    "proof_root": 64,
+    "transfer": [
+     0,
+     10,
+     15,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 511,
+    "weight": 72,
+    "proof_root": 64,
+    "transfer": [
+     0,
+     5,
+     12,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 512,
+    "weight": 72,
+    "proof_root": 64,
+    "transfer": [
+     1,
+     5,
+     10,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 515,
+    "weight": 36,
+    "proof_root": 64,
+    "transfer": [
+     0,
+     1,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 592,
+    "weight": 72,
+    "proof_root": 64,
+    "transfer": [
+     1,
+     9,
+     13,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 66,
+    "weight": 72,
+    "proof_root": 66,
+    "transfer": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 108,
+    "weight": 72,
+    "proof_root": 66,
+    "transfer": [
+     0,
+     2,
+     18,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 153,
+    "weight": 72,
+    "proof_root": 66,
+    "transfer": [
+     1,
+     2,
+     11,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 214,
+    "weight": 72,
+    "proof_root": 66,
+    "transfer": [
+     0,
+     12,
+     8,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 227,
+    "weight": 72,
+    "proof_root": 66,
+    "transfer": [
+     1,
+     8,
+     15,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 316,
+    "weight": 72,
+    "proof_root": 66,
+    "transfer": [
+     1,
+     18,
+     13,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 408,
+    "weight": 72,
+    "proof_root": 66,
+    "transfer": [
+     1,
+     9,
+     8,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 419,
+    "weight": 72,
+    "proof_root": 66,
+    "transfer": [
+     1,
+     12,
+     11,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 421,
+    "weight": 72,
+    "proof_root": 66,
+    "transfer": [
+     1,
+     13,
+     8,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 423,
+    "weight": 72,
+    "proof_root": 66,
+    "transfer": [
+     0,
+     8,
+     7,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 504,
+    "weight": 72,
+    "proof_root": 66,
+    "transfer": [
+     1,
+     11,
+     12,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 516,
+    "weight": 72,
+    "proof_root": 66,
+    "transfer": [
+     1,
+     7,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 520,
+    "weight": 72,
+    "proof_root": 66,
+    "transfer": [
+     1,
+     15,
+     2,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 530,
+    "weight": 72,
+    "proof_root": 66,
+    "transfer": [
+     1,
+     10,
+     16,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 559,
+    "weight": 72,
+    "proof_root": 66,
+    "transfer": [
+     0,
+     4,
+     7,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 580,
+    "weight": 72,
+    "proof_root": 66,
+    "transfer": [
+     1,
+     14,
+     18,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 587,
+    "weight": 72,
+    "proof_root": 66,
+    "transfer": [
+     1,
+     6,
+     17,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 594,
+    "weight": 72,
+    "proof_root": 66,
+    "transfer": [
+     0,
+     7,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 604,
+    "weight": 72,
+    "proof_root": 66,
+    "transfer": [
+     0,
+     13,
+     2,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 69,
+    "weight": 72,
+    "proof_root": 69,
+    "transfer": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 118,
+    "weight": 72,
+    "proof_root": 69,
+    "transfer": [
+     0,
+     2,
+     18,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 178,
+    "weight": 72,
+    "proof_root": 69,
+    "transfer": [
+     0,
+     17,
+     18,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 191,
+    "weight": 72,
+    "proof_root": 69,
+    "transfer": [
+     0,
+     5,
+     14,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 212,
+    "weight": 72,
+    "proof_root": 69,
+    "transfer": [
+     0,
+     9,
+     18,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 226,
+    "weight": 72,
+    "proof_root": 69,
+    "transfer": [
+     0,
+     18,
+     11,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 289,
+    "weight": 72,
+    "proof_root": 69,
+    "transfer": [
+     0,
+     3,
+     11,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 293,
+    "weight": 72,
+    "proof_root": 69,
+    "transfer": [
+     0,
+     6,
+     17,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 330,
+    "weight": 72,
+    "proof_root": 69,
+    "transfer": [
+     0,
+     16,
+     11,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 339,
+    "weight": 72,
+    "proof_root": 69,
+    "transfer": [
+     0,
+     8,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 387,
+    "weight": 72,
+    "proof_root": 69,
+    "transfer": [
+     1,
+     8,
+     8,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 449,
+    "weight": 72,
+    "proof_root": 69,
+    "transfer": [
+     0,
+     4,
+     3,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 487,
+    "weight": 72,
+    "proof_root": 69,
+    "transfer": [
+     1,
+     7,
+     15,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 491,
+    "weight": 72,
+    "proof_root": 69,
+    "transfer": [
+     0,
+     15,
+     5,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 495,
+    "weight": 72,
+    "proof_root": 69,
+    "transfer": [
+     0,
+     11,
+     9,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 503,
+    "weight": 72,
+    "proof_root": 69,
+    "transfer": [
+     0,
+     14,
+     18,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 543,
+    "weight": 72,
+    "proof_root": 69,
+    "transfer": [
+     0,
+     1,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 576,
+    "weight": 72,
+    "proof_root": 69,
+    "transfer": [
+     1,
+     17,
+     7,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 605,
+    "weight": 72,
+    "proof_root": 69,
+    "transfer": [
+     1,
+     15,
+     4,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 70,
+    "weight": 72,
+    "proof_root": 70,
+    "transfer": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 128,
+    "weight": 72,
+    "proof_root": 70,
+    "transfer": [
+     1,
+     11,
+     3,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 200,
+    "weight": 72,
+    "proof_root": 70,
+    "transfer": [
+     0,
+     9,
+     16,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 280,
+    "weight": 72,
+    "proof_root": 70,
+    "transfer": [
+     1,
+     5,
+     12,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 312,
+    "weight": 72,
+    "proof_root": 70,
+    "transfer": [
+     1,
+     10,
+     12,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 340,
+    "weight": 72,
+    "proof_root": 70,
+    "transfer": [
+     1,
+     6,
+     17,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 394,
+    "weight": 72,
+    "proof_root": 70,
+    "transfer": [
+     0,
+     5,
+     9,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 407,
+    "weight": 72,
+    "proof_root": 70,
+    "transfer": [
+     1,
+     1,
+     17,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 544,
+    "weight": 36,
+    "proof_root": 70,
+    "transfer": [
+     0,
+     1,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 608,
+    "weight": 72,
+    "proof_root": 70,
+    "transfer": [
+     1,
+     9,
+     14,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 71,
+    "weight": 72,
+    "proof_root": 71,
+    "transfer": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 129,
+    "weight": 72,
+    "proof_root": 71,
+    "transfer": [
+     1,
+     11,
+     3,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 235,
+    "weight": 72,
+    "proof_root": 71,
+    "transfer": [
+     0,
+     7,
+     2,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 288,
+    "weight": 72,
+    "proof_root": 71,
+    "transfer": [
+     1,
+     5,
+     16,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 379,
+    "weight": 72,
+    "proof_root": 71,
+    "transfer": [
+     1,
+     6,
+     4,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 392,
+    "weight": 72,
+    "proof_root": 71,
+    "transfer": [
+     0,
+     5,
+     9,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 470,
+    "weight": 72,
+    "proof_root": 71,
+    "transfer": [
+     0,
+     9,
+     14,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 529,
+    "weight": 72,
+    "proof_root": 71,
+    "transfer": [
+     1,
+     1,
+     7,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 545,
+    "weight": 36,
+    "proof_root": 71,
+    "transfer": [
+     0,
+     1,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 595,
+    "weight": 72,
+    "proof_root": 71,
+    "transfer": [
+     0,
+     4,
+     2,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 74,
+    "weight": 72,
+    "proof_root": 74,
+    "transfer": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 92,
+    "weight": 72,
+    "proof_root": 74,
+    "transfer": [
+     0,
+     2,
+     18,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 101,
+    "weight": 72,
+    "proof_root": 74,
+    "transfer": [
+     1,
+     15,
+     16,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 111,
+    "weight": 72,
+    "proof_root": 74,
+    "transfer": [
+     1,
+     8,
+     3,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 112,
+    "weight": 72,
+    "proof_root": 74,
+    "transfer": [
+     0,
+     11,
+     4,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 152,
+    "weight": 72,
+    "proof_root": 74,
+    "transfer": [
+     0,
+     1,
+     5,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 210,
+    "weight": 72,
+    "proof_root": 74,
+    "transfer": [
+     0,
+     18,
+     12,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 221,
+    "weight": 72,
+    "proof_root": 74,
+    "transfer": [
+     1,
+     14,
+     10,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 236,
+    "weight": 72,
+    "proof_root": 74,
+    "transfer": [
+     0,
+     5,
+     14,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 238,
+    "weight": 72,
+    "proof_root": 74,
+    "transfer": [
+     1,
+     16,
+     9,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 272,
+    "weight": 72,
+    "proof_root": 74,
+    "transfer": [
+     0,
+     9,
+     15,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 282,
+    "weight": 72,
+    "proof_root": 74,
+    "transfer": [
+     1,
+     6,
+     3,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 322,
+    "weight": 72,
+    "proof_root": 74,
+    "transfer": [
+     0,
+     6,
+     6,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 333,
+    "weight": 72,
+    "proof_root": 74,
+    "transfer": [
+     0,
+     14,
+     5,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 350,
+    "weight": 72,
+    "proof_root": 74,
+    "transfer": [
+     0,
+     15,
+     16,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 420,
+    "weight": 72,
+    "proof_root": 74,
+    "transfer": [
+     1,
+     7,
+     15,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 458,
+    "weight": 72,
+    "proof_root": 74,
+    "transfer": [
+     0,
+     4,
+     11,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 519,
+    "weight": 72,
+    "proof_root": 74,
+    "transfer": [
+     0,
+     3,
+     13,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 535,
+    "weight": 72,
+    "proof_root": 74,
+    "transfer": [
+     0,
+     17,
+     4,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 78,
+    "weight": 72,
+    "proof_root": 78,
+    "transfer": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 82,
+    "weight": 72,
+    "proof_root": 78,
+    "transfer": [
+     1,
+     7,
+     15,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 90,
+    "weight": 72,
+    "proof_root": 78,
+    "transfer": [
+     0,
+     8,
+     7,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 162,
+    "weight": 72,
+    "proof_root": 78,
+    "transfer": [
+     0,
+     3,
+     11,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 237,
+    "weight": 72,
+    "proof_root": 78,
+    "transfer": [
+     1,
+     8,
+     18,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 436,
+    "weight": 72,
+    "proof_root": 78,
+    "transfer": [
+     0,
+     4,
+     16,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 478,
+    "weight": 72,
+    "proof_root": 78,
+    "transfer": [
+     0,
+     5,
+     17,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 549,
+    "weight": 36,
+    "proof_root": 78,
+    "transfer": [
+     0,
+     1,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 561,
+    "weight": 72,
+    "proof_root": 78,
+    "transfer": [
+     0,
+     7,
+     17,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 597,
+    "weight": 72,
+    "proof_root": 78,
+    "transfer": [
+     1,
+     10,
+     15,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 79,
+    "weight": 72,
+    "proof_root": 79,
+    "transfer": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 86,
+    "weight": 72,
+    "proof_root": 79,
+    "transfer": [
+     0,
+     2,
+     18,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 150,
+    "weight": 72,
+    "proof_root": 79,
+    "transfer": [
+     0,
+     7,
+     16,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 168,
+    "weight": 72,
+    "proof_root": 79,
+    "transfer": [
+     1,
+     8,
+     6,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 180,
+    "weight": 72,
+    "proof_root": 79,
+    "transfer": [
+     0,
+     15,
+     9,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 184,
+    "weight": 72,
+    "proof_root": 79,
+    "transfer": [
+     1,
+     7,
+     7,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 208,
+    "weight": 72,
+    "proof_root": 79,
+    "transfer": [
+     0,
+     10,
+     8,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 233,
+    "weight": 72,
+    "proof_root": 79,
+    "transfer": [
+     1,
+     9,
+     17,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 266,
+    "weight": 72,
+    "proof_root": 79,
+    "transfer": [
+     0,
+     11,
+     11,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 291,
+    "weight": 72,
+    "proof_root": 79,
+    "transfer": [
+     1,
+     12,
+     12,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 315,
+    "weight": 72,
+    "proof_root": 79,
+    "transfer": [
+     1,
+     6,
+     17,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 337,
+    "weight": 72,
+    "proof_root": 79,
+    "transfer": [
+     1,
+     2,
+     7,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 341,
+    "weight": 72,
+    "proof_root": 79,
+    "transfer": [
+     1,
+     18,
+     11,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 363,
+    "weight": 72,
+    "proof_root": 79,
+    "transfer": [
+     1,
+     10,
+     17,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 374,
+    "weight": 72,
+    "proof_root": 79,
+    "transfer": [
+     1,
+     3,
+     13,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 375,
+    "weight": 72,
+    "proof_root": 79,
+    "transfer": [
+     1,
+     13,
+     12,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 439,
+    "weight": 72,
+    "proof_root": 79,
+    "transfer": [
+     0,
+     6,
+     9,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 475,
+    "weight": 72,
+    "proof_root": 79,
+    "transfer": [
+     1,
+     16,
+     6,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 510,
+    "weight": 72,
+    "proof_root": 79,
+    "transfer": [
+     0,
+     9,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 80,
+    "weight": 72,
+    "proof_root": 80,
+    "transfer": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 85,
+    "weight": 72,
+    "proof_root": 80,
+    "transfer": [
+     0,
+     2,
+     18,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 179,
+    "weight": 72,
+    "proof_root": 80,
+    "transfer": [
+     1,
+     3,
+     8,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 284,
+    "weight": 72,
+    "proof_root": 80,
+    "transfer": [
+     0,
+     13,
+     13,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 321,
+    "weight": 72,
+    "proof_root": 80,
+    "transfer": [
+     0,
+     16,
+     6,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 326,
+    "weight": 72,
+    "proof_root": 80,
+    "transfer": [
+     1,
+     12,
+     9,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 348,
+    "weight": 72,
+    "proof_root": 80,
+    "transfer": [
+     0,
+     18,
+     13,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 396,
+    "weight": 72,
+    "proof_root": 80,
+    "transfer": [
+     1,
+     8,
+     17,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 422,
+    "weight": 72,
+    "proof_root": 80,
+    "transfer": [
+     0,
+     12,
+     5,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 453,
+    "weight": 72,
+    "proof_root": 80,
+    "transfer": [
+     0,
+     9,
+     12,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 456,
+    "weight": 72,
+    "proof_root": 80,
+    "transfer": [
+     0,
+     6,
+     8,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 465,
+    "weight": 72,
+    "proof_root": 80,
+    "transfer": [
+     0,
+     17,
+     2,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 488,
+    "weight": 72,
+    "proof_root": 80,
+    "transfer": [
+     0,
+     15,
+     6,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 499,
+    "weight": 72,
+    "proof_root": 80,
+    "transfer": [
+     1,
+     6,
+     17,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 507,
+    "weight": 72,
+    "proof_root": 80,
+    "transfer": [
+     1,
+     2,
+     6,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 509,
+    "weight": 72,
+    "proof_root": 80,
+    "transfer": [
+     1,
+     11,
+     14,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 538,
+    "weight": 72,
+    "proof_root": 80,
+    "transfer": [
+     1,
+     18,
+     13,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 550,
+    "weight": 72,
+    "proof_root": 80,
+    "transfer": [
+     1,
+     13,
+     17,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 551,
+    "weight": 72,
+    "proof_root": 80,
+    "transfer": [
+     0,
+     4,
+     13,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 87,
+    "weight": 72,
+    "proof_root": 87,
+    "transfer": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 106,
+    "weight": 72,
+    "proof_root": 87,
+    "transfer": [
+     0,
+     2,
+     18,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 130,
+    "weight": 72,
+    "proof_root": 87,
+    "transfer": [
+     0,
+     9,
+     3,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 136,
+    "weight": 72,
+    "proof_root": 87,
+    "transfer": [
+     0,
+     10,
+     16,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 169,
+    "weight": 72,
+    "proof_root": 87,
+    "transfer": [
+     0,
+     16,
+     10,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 215,
+    "weight": 72,
+    "proof_root": 87,
+    "transfer": [
+     1,
+     18,
+     10,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 285,
+    "weight": 72,
+    "proof_root": 87,
+    "transfer": [
+     0,
+     7,
+     4,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 305,
+    "weight": 72,
+    "proof_root": 87,
+    "transfer": [
+     0,
+     6,
+     7,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 318,
+    "weight": 72,
+    "proof_root": 87,
+    "transfer": [
+     0,
+     3,
+     6,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 349,
+    "weight": 72,
+    "proof_root": 87,
+    "transfer": [
+     0,
+     18,
+     15,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 409,
+    "weight": 72,
+    "proof_root": 87,
+    "transfer": [
+     1,
+     10,
+     7,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 455,
+    "weight": 72,
+    "proof_root": 87,
+    "transfer": [
+     0,
+     13,
+     18,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 482,
+    "weight": 72,
+    "proof_root": 87,
+    "transfer": [
+     0,
+     8,
+     8,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 502,
+    "weight": 72,
+    "proof_root": 87,
+    "transfer": [
+     1,
+     9,
+     5,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 508,
+    "weight": 72,
+    "proof_root": 87,
+    "transfer": [
+     1,
+     7,
+     9,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 527,
+    "weight": 72,
+    "proof_root": 87,
+    "transfer": [
+     1,
+     2,
+     12,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 536,
+    "weight": 72,
+    "proof_root": 87,
+    "transfer": [
+     1,
+     3,
+     17,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 558,
+    "weight": 72,
+    "proof_root": 87,
+    "transfer": [
+     0,
+     12,
+     16,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 565,
+    "weight": 72,
+    "proof_root": 87,
+    "transfer": [
+     0,
+     17,
+     12,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 124,
+    "weight": 72,
+    "proof_root": 124,
+    "transfer": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 147,
+    "weight": 72,
+    "proof_root": 124,
+    "transfer": [
+     0,
+     10,
+     15,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 183,
+    "weight": 72,
+    "proof_root": 124,
+    "transfer": [
+     0,
+     1,
+     18,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 278,
+    "weight": 72,
+    "proof_root": 124,
+    "transfer": [
+     0,
+     9,
+     12,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 279,
+    "weight": 72,
+    "proof_root": 124,
+    "transfer": [
+     0,
+     8,
+     7,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 281,
+    "weight": 72,
+    "proof_root": 124,
+    "transfer": [
+     1,
+     11,
+     1,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 377,
+    "weight": 72,
+    "proof_root": 124,
+    "transfer": [
+     0,
+     6,
+     18,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 425,
+    "weight": 72,
+    "proof_root": 124,
+    "transfer": [
+     1,
+     12,
+     18,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 469,
+    "weight": 72,
+    "proof_root": 124,
+    "transfer": [
+     1,
+     10,
+     7,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 601,
+    "weight": 36,
+    "proof_root": 124,
+    "transfer": [
+     0,
+     11,
+     4,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 127,
+    "weight": 72,
+    "proof_root": 127,
+    "transfer": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 133,
+    "weight": 72,
+    "proof_root": 127,
+    "transfer": [
+     0,
+     3,
+     18,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 187,
+    "weight": 72,
+    "proof_root": 127,
+    "transfer": [
+     0,
+     10,
+     14,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 205,
+    "weight": 72,
+    "proof_root": 127,
+    "transfer": [
+     1,
+     10,
+     18,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 251,
+    "weight": 72,
+    "proof_root": 127,
+    "transfer": [
+     1,
+     15,
+     3,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 273,
+    "weight": 72,
+    "proof_root": 127,
+    "transfer": [
+     0,
+     2,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 404,
+    "weight": 72,
+    "proof_root": 127,
+    "transfer": [
+     1,
+     14,
+     3,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 427,
+    "weight": 72,
+    "proof_root": 127,
+    "transfer": [
+     0,
+     8,
+     18,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 445,
+    "weight": 72,
+    "proof_root": 127,
+    "transfer": [
+     1,
+     18,
+     13,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 462,
+    "weight": 72,
+    "proof_root": 127,
+    "transfer": [
+     1,
+     13,
+     7,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 473,
+    "weight": 72,
+    "proof_root": 127,
+    "transfer": [
+     0,
+     1,
+     18,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 474,
+    "weight": 72,
+    "proof_root": 127,
+    "transfer": [
+     1,
+     8,
+     4,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 485,
+    "weight": 72,
+    "proof_root": 127,
+    "transfer": [
+     1,
+     17,
+     15,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 489,
+    "weight": 72,
+    "proof_root": 127,
+    "transfer": [
+     0,
+     11,
+     12,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 494,
+    "weight": 72,
+    "proof_root": 127,
+    "transfer": [
+     1,
+     6,
+     15,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 496,
+    "weight": 72,
+    "proof_root": 127,
+    "transfer": [
+     0,
+     12,
+     14,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 523,
+    "weight": 72,
+    "proof_root": 127,
+    "transfer": [
+     1,
+     3,
+     7,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 542,
+    "weight": 72,
+    "proof_root": 127,
+    "transfer": [
+     1,
+     12,
+     4,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 547,
+    "weight": 72,
+    "proof_root": 127,
+    "transfer": [
+     0,
+     4,
+     16,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 142,
+    "weight": 72,
+    "proof_root": 142,
+    "transfer": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 159,
+    "weight": 72,
+    "proof_root": 142,
+    "transfer": [
+     0,
+     6,
+     11,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 216,
+    "weight": 72,
+    "proof_root": 142,
+    "transfer": [
+     1,
+     7,
+     13,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 228,
+    "weight": 72,
+    "proof_root": 142,
+    "transfer": [
+     1,
+     11,
+     18,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 230,
+    "weight": 72,
+    "proof_root": 142,
+    "transfer": [
+     1,
+     13,
+     7,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 241,
+    "weight": 72,
+    "proof_root": 142,
+    "transfer": [
+     0,
+     16,
+     16,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 261,
+    "weight": 72,
+    "proof_root": 142,
+    "transfer": [
+     1,
+     6,
+     5,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 267,
+    "weight": 72,
+    "proof_root": 142,
+    "transfer": [
+     0,
+     13,
+     3,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 294,
+    "weight": 72,
+    "proof_root": 142,
+    "transfer": [
+     1,
+     17,
+     17,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 304,
+    "weight": 72,
+    "proof_root": 142,
+    "transfer": [
+     1,
+     10,
+     14,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 320,
+    "weight": 72,
+    "proof_root": 142,
+    "transfer": [
+     0,
+     1,
+     2,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 328,
+    "weight": 72,
+    "proof_root": 142,
+    "transfer": [
+     0,
+     8,
+     3,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 351,
+    "weight": 72,
+    "proof_root": 142,
+    "transfer": [
+     1,
+     5,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 368,
+    "weight": 72,
+    "proof_root": 142,
+    "transfer": [
+     1,
+     1,
+     4,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 372,
+    "weight": 72,
+    "proof_root": 142,
+    "transfer": [
+     1,
+     16,
+     15,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 431,
+    "weight": 72,
+    "proof_root": 142,
+    "transfer": [
+     0,
+     18,
+     15,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 464,
+    "weight": 72,
+    "proof_root": 142,
+    "transfer": [
+     0,
+     3,
+     3,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 539,
+    "weight": 72,
+    "proof_root": 142,
+    "transfer": [
+     0,
+     11,
+     17,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 541,
+    "weight": 72,
+    "proof_root": 142,
+    "transfer": [
+     0,
+     12,
+     2,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 144,
+    "weight": 72,
+    "proof_root": 144,
+    "transfer": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 145,
+    "weight": 72,
+    "proof_root": 144,
+    "transfer": [
+     0,
+     4,
+     18,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 161,
+    "weight": 72,
+    "proof_root": 144,
+    "transfer": [
+     1,
+     7,
+     17,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 170,
+    "weight": 72,
+    "proof_root": 144,
+    "transfer": [
+     1,
+     6,
+     6,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 173,
+    "weight": 72,
+    "proof_root": 144,
+    "transfer": [
+     0,
+     3,
+     5,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 231,
+    "weight": 72,
+    "proof_root": 144,
+    "transfer": [
+     1,
+     13,
+     7,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 270,
+    "weight": 72,
+    "proof_root": 144,
+    "transfer": [
+     0,
+     17,
+     8,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 292,
+    "weight": 72,
+    "proof_root": 144,
+    "transfer": [
+     1,
+     16,
+     2,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 329,
+    "weight": 72,
+    "proof_root": 144,
+    "transfer": [
+     0,
+     16,
+     16,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 353,
+    "weight": 72,
+    "proof_root": 144,
+    "transfer": [
+     0,
+     10,
+     12,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 356,
+    "weight": 72,
+    "proof_root": 144,
+    "transfer": [
+     0,
+     14,
+     8,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 360,
+    "weight": 72,
+    "proof_root": 144,
+    "transfer": [
+     0,
+     1,
+     18,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 369,
+    "weight": 72,
+    "proof_root": 144,
+    "transfer": [
+     1,
+     3,
+     13,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 386,
+    "weight": 72,
+    "proof_root": 144,
+    "transfer": [
+     1,
+     9,
+     13,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 429,
+    "weight": 72,
+    "proof_root": 144,
+    "transfer": [
+     0,
+     6,
+     4,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 452,
+    "weight": 72,
+    "proof_root": 144,
+    "transfer": [
+     1,
+     4,
+     8,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 477,
+    "weight": 72,
+    "proof_root": 144,
+    "transfer": [
+     1,
+     15,
+     16,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 581,
+    "weight": 72,
+    "proof_root": 144,
+    "transfer": [
+     1,
+     5,
+     12,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 589,
+    "weight": 72,
+    "proof_root": 144,
+    "transfer": [
+     0,
+     18,
+     7,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 151,
+    "weight": 72,
+    "proof_root": 151,
+    "transfer": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 193,
+    "weight": 72,
+    "proof_root": 151,
+    "transfer": [
+     1,
+     1,
+     2,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 197,
+    "weight": 72,
+    "proof_root": 151,
+    "transfer": [
+     0,
+     1,
+     18,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 203,
+    "weight": 72,
+    "proof_root": 151,
+    "transfer": [
+     0,
+     12,
+     7,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 229,
+    "weight": 72,
+    "proof_root": 151,
+    "transfer": [
+     1,
+     16,
+     12,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 306,
+    "weight": 72,
+    "proof_root": 151,
+    "transfer": [
+     0,
+     10,
+     16,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 343,
+    "weight": 72,
+    "proof_root": 151,
+    "transfer": [
+     0,
+     4,
+     4,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 405,
+    "weight": 72,
+    "proof_root": 151,
+    "transfer": [
+     0,
+     15,
+     14,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 417,
+    "weight": 72,
+    "proof_root": 151,
+    "transfer": [
+     1,
+     8,
+     18,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 457,
+    "weight": 72,
+    "proof_root": 151,
+    "transfer": [
+     0,
+     16,
+     5,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 468,
+    "weight": 72,
+    "proof_root": 151,
+    "transfer": [
+     1,
+     18,
+     13,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 490,
+    "weight": 72,
+    "proof_root": 151,
+    "transfer": [
+     0,
+     8,
+     3,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 493,
+    "weight": 72,
+    "proof_root": 151,
+    "transfer": [
+     1,
+     7,
+     1,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 513,
+    "weight": 72,
+    "proof_root": 151,
+    "transfer": [
+     1,
+     4,
+     7,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 524,
+    "weight": 72,
+    "proof_root": 151,
+    "transfer": [
+     0,
+     11,
+     16,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 534,
+    "weight": 72,
+    "proof_root": 151,
+    "transfer": [
+     1,
+     15,
+     18,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 557,
+    "weight": 72,
+    "proof_root": 151,
+    "transfer": [
+     0,
+     17,
+     3,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 562,
+    "weight": 72,
+    "proof_root": 151,
+    "transfer": [
+     0,
+     14,
+     18,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 579,
+    "weight": 72,
+    "proof_root": 151,
+    "transfer": [
+     1,
+     5,
+     7,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 158,
+    "weight": 72,
+    "proof_root": 158,
+    "transfer": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 204,
+    "weight": 72,
+    "proof_root": 158,
+    "transfer": [
+     1,
+     6,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 209,
+    "weight": 72,
+    "proof_root": 158,
+    "transfer": [
+     1,
+     16,
+     8,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 234,
+    "weight": 72,
+    "proof_root": 158,
+    "transfer": [
+     0,
+     6,
+     6,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 296,
+    "weight": 72,
+    "proof_root": 158,
+    "transfer": [
+     0,
+     3,
+     12,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 308,
+    "weight": 72,
+    "proof_root": 158,
+    "transfer": [
+     1,
+     12,
+     9,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 309,
+    "weight": 72,
+    "proof_root": 158,
+    "transfer": [
+     1,
+     14,
+     12,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 388,
+    "weight": 72,
+    "proof_root": 158,
+    "transfer": [
+     1,
+     11,
+     9,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 400,
+    "weight": 72,
+    "proof_root": 158,
+    "transfer": [
+     1,
+     3,
+     7,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 410,
+    "weight": 72,
+    "proof_root": 158,
+    "transfer": [
+     1,
+     7,
+     4,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 411,
+    "weight": 72,
+    "proof_root": 158,
+    "transfer": [
+     1,
+     17,
+     9,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 467,
+    "weight": 72,
+    "proof_root": 158,
+    "transfer": [
+     0,
+     14,
+     8,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 484,
+    "weight": 72,
+    "proof_root": 158,
+    "transfer": [
+     0,
+     8,
+     2,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 501,
+    "weight": 72,
+    "proof_root": 158,
+    "transfer": [
+     0,
+     2,
+     14,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 532,
+    "weight": 72,
+    "proof_root": 158,
+    "transfer": [
+     0,
+     1,
+     8,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 570,
+    "weight": 72,
+    "proof_root": 158,
+    "transfer": [
+     0,
+     7,
+     11,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 596,
+    "weight": 72,
+    "proof_root": 158,
+    "transfer": [
+     1,
+     8,
+     16,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 603,
+    "weight": 72,
+    "proof_root": 158,
+    "transfer": [
+     0,
+     15,
+     3,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 606,
+    "weight": 72,
+    "proof_root": 158,
+    "transfer": [
+     0,
+     5,
+     13,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 263,
+    "weight": 72,
+    "proof_root": 263,
+    "transfer": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 472,
+    "weight": 72,
+    "proof_root": 263,
+    "transfer": [
+     1,
+     1,
+     6,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 609,
+    "weight": 8,
+    "proof_root": 263,
+    "transfer": [
+     0,
+     9,
+     2,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 454,
+    "weight": 72,
+    "proof_root": 454,
+    "transfer": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 463,
+    "weight": 72,
+    "proof_root": 454,
+    "transfer": [
+     0,
+     1,
+     16,
+     -1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 552,
+    "weight": 72,
+    "proof_root": 454,
+    "transfer": [
+     1,
+     7,
+     6,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 610,
+    "weight": 12,
+    "proof_root": 454,
+    "transfer": [
+     0,
+     15,
+     2,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 517,
+    "weight": 72,
+    "proof_root": 517,
+    "transfer": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 518,
+    "weight": 72,
+    "proof_root": 517,
+    "transfer": [
+     1,
+     2,
+     4,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 593,
+    "weight": 72,
+    "proof_root": 517,
+    "transfer": [
+     1,
+     5,
+     9,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 612,
+    "weight": 12,
+    "proof_root": 517,
+    "transfer": [
+     0,
+     13,
+     1,
+     1
+    ],
+    "completions": 0,
+    "planes": 0,
+    "periodic": 0
+   },
+   {
+    "id": 602,
+    "weight": 4,
+    "proof_root": 602,
+    "transfer": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "completions": 10,
+    "planes": 10,
+    "periodic": 10
+   },
+   {
+    "id": 611,
+    "weight": 4,
+    "proof_root": 611,
+    "transfer": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "completions": 10,
+    "planes": 10,
+    "periodic": 10
+   },
+   {
+    "id": 613,
+    "weight": 4,
+    "proof_root": 613,
+    "transfer": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "completions": 10,
+    "planes": 10,
+    "periodic": 10
+   }
+  ],
+  "proofs": {
+   "0": {
+    "counts": [
+     12,
+     12,
+     12
+    ],
+    "initial": [
+     354,
+     354,
+     354,
+     354,
+     354,
+     354,
+     354,
+     354,
+     354,
+     354,
+     354,
+     354,
+     354,
+     354,
+     354,
+     354,
+     354,
+     354
+    ],
+    "post_AC": [
+     12,
+     12,
+     12,
+     12,
+     12,
+     12,
+     12,
+     12,
+     12,
+     12,
+     12,
+     12,
+     12,
+     12,
+     12,
+     12,
+     12,
+     12
+    ],
+    "nodes": 115,
+    "replayed": true,
+    "certificate": "eJzdW8tyG7sO/JesuSD45vZU3d39A5f+/zdONwCOxorjxBk6Vk6qVJElDQji0WhgOC8vElKQEXILtYSewoxB4giSWpBSgjR83TJ+gs/nCElaSLmEVFNIPYY0cG1st/Dtn28hhpcXvn4m731ZYUCnJiZyusjUQ6kBiuDLOYNID5JrkErVZkixh5RqSCXzWojDZ7OHLDVk/BericsQxVeSkGfoNUxcnyCvQN7AtRHXCq6tkNXx98QP4ww5hxpDpVL/+xbS7RZeylmMiLwtB4t/JyuFkihOImwRcXHC//hUCj7j5xX2GrDXhG3wmxSLrSvCheej/h9YGyt0CI9whHBRLFbwd8Vio+iiuiAUShkOwuepQ4mBv2eCBLwk4kWlAmTKoGH//y3ASXA33IVvQw2QKfq22duk31J/bAB///4OoDI0nW6RervdDmf8fojQ6DBN4ovrwBSVquBXiWokrkkrVHGPQYZQDmQi1LMEvBv4ImIx7Esvx8708oZFsauMXWXsitEuBWEAY/ZTQNVre1DHQZEEAalOcxiubx76anW1E8KAHwfoJNBJoJPA0kJLQwEV0GjxqQJgnDYsSBGY8HuqHo7Uup0lfiduiRqiohjUjD0G9lhBXTUm4k80kymvtaNzaCLKytFlJY8HuYgZ2DN0mN1Ck2HRu+0bllQj8pWYT7DJfEin4XlLW53TaFr6pFhVXmYEieLTPMWB6n4XfBb6pkBqz5BFXMFOwFF8itCb40iRlXIf1Je6yqCRsERRRbFAc+/nZWq5aGpRIFQFoLlwUeFlQG4UjsZ4g464ijjLfFrIQPzxLajay7w1lGyKU2n8AF9m1iQ54tY0f7pSpZG2DMH/6Vy1Pn8PFVqxpKg0TsDGG8tEUqxhzFp+JeKz5tL6ce9m1ELTcT3AERxXXsXdHgxlUeOqxPN6DiAmEbbAfJ1NawhKEd7h+jQYvYO2xwaLAWSqlBYQjBYWpmrbAJVWaMdhajqUi71bkoiw41yH2x4lVvZZxQH2Rcc+fMWIQ0QmWIWxnBCRxD5G/auIZ6XRqGeWTMMtaiFmfupOFzjmILY1tF1wZ2YQkLFu1HVtTfhqUPY4xRJQ1+s9Kp5Xe3yDy1D0m70pq+SzHuyBCAutZalJtOB2NMpBzQhMd2qmS6bLub0tqVkXWZ890MhtWBoXI+tHWUNykj8szrD4grIuhXdczhwB7qw8kcY9UP90r4A7UpkaMnSmrk2L40PiMUM03VmOWYnW1nTQdO0lLCBPNO9QjpRqcZeZIAQkot9o0/DEKlR+/ECQFLJU+j6a0JNAlDZQnt5PYizoHuWcr6dSfj3zkBVR8g+qIhNvvKri5G/QikUoEu665tuqlanTvd2TJVlKkA5rZrSVMswgsmXm0bydYvea9zSietfaSjLLXfekYYh0gV8FKjpKpFnV28AFWXVi1YiSTvXhIt4lpSdmp+5sddhKSpCFJPlMCftlM3CH2upkxw8LXS2Pyekk1y+L0C5Okzehhzh6GHNCF3OOFmzMOmt8NklrqA25e9boSYOpDzpctB4pNHtNynQrVKlUhVJWjRpGjgjdtAhUVauwbLCFonVGfEW7Lyq3NKNWy7q0bJ5ePNj2GNfIMBQpalswxnxL0TrfzPT2YOvL+VcUU60YZyNadauMnnZ0MkxmNmCTnZ024sQ41lKiDJAY/8HyI6kkWnY1I4ZYBGetowcZNuC6ovOxmLvSq+/REi3aropE64y0e+dWvf6NNSG4oMgd0xked/xcGNzK9zj6AO6CpNQKwZAjULYZjMFjU4tecS/kFax7bWoIG10RgwcN5Whcn5CqbYlXTqWDhFZs0JE06YRBBw0cRsyFs4lGcVh9u6isDf1gMy2enFzflNLK++aoHo00RZqvSrX8VK13BLP8q6mTF+SoJpfRfI14bojfjYl3ArN7H5wcf8hUm7FVZZDNcgxb0IRmP8YuhEWzOn+BrzO+Q8owAIzaCuHSr1VUH4beFvDN51TM1u7DMAI3uS9XYN7e2U+o+dzKXMW1A2pr97gcdyjh3nRCxlVDp3QOB0QZUybZ1hIqyuM59iC+0Dh0LvGaWA29CEmNgPK6oS7X21Jjb/tqkJqiD3dpPEZcNAUzuGuBtigWbcHLPfYXn1o7Z1rjgmbDTrXmqTdcBJfklqNKuldezT/3+XbawIybKjaFMALI8nouRleB3cZy04qSruIEBNmNhdnDk1gyatigNzP4mqeRNfV8DL6sSzjNdi6ivdkDJLBbygJ1oJBWxfhgk+aO7PdiH8tjW/xzpPlF/yy/aMCl6Llo2MI8RB5YdVTr+MCyOlHXSUg3MOSAwfqwNVfMdtHjTHEN8lekvjF+5sYJzgRhrkFa2ZvXItrMGmIj+sWrUtRW2BpjRtQWhKKFgDeacdbrL8Cl7wjVCtPtPtU/cMtYDsdqhF/rNQ+Mdl92R6O6BY10mMUs34lK1amwA5HL1wGKNDMQqxM9eKpQ9H/z6Go2FCFEFb2ZoaikjZ6hUfHJj3Z0fSdz1sxiA7Q6fqXMyUdz4yCqC6joKBYgOJZznrpYNMN44aRO/uMbQ6wV0PG4C3S6gWLM6FKL4vc+ksWd8jnj1wey6/2PqLQZkUqMmfeeRu+3TOMDktVT2KM3C9PrwSJE3faqpKgYMUr5zKiu4uGKI+q6mpsDm+ECxeVm5IO7YKKLjR8MK9spHuvQvCKVd6bEeRtAaxheseWA3FHPk4sdiUFnlNWVMQu6dmHVm7U1fFzMSu+4JVOS7aNy7qHKkmmxDzGMKMbjtrKtcmcTNFbz+xdHGmtA9DNFfmTta0ZO3tHyQZEVHs7lanqLAVdxqMAALQ7exP6F0wrjWBeAnQy0FdIjp88Gi+15YfEprKnGcsOZEc2gy7xm7dsOJP3D0X4VLL8cXq7i43Oh/XW6+USF+DKSfiEluq2x3RP2rp9MlPf1pH9fz2MA75gegffQkH+Kw79B/m0Hcm5uVPNTd/Xb2uhfH3Ns6UmfZEx0W3ObZ7mN80UTxV+Apv/S4PcixNzvfMTPnspbC7HzTsLccn9DXu/8Ke/5sKEQ9hdWa1h1tOJY8YEWbDVup3u5T3FXrvyFtzQvV6FPu0F8uVh94n3120rHXSeQrh9v/p2jENePJH/0yMd8zpMvG04Tf/w8VXye40sc3CAlleAbvjr6KssnsnPGc6DthsNbdc9hsi2nD//4+b37DfvnOp38sWOY207p/q0HZNkQJ8uNslLGc6drQk22yMc0+cvPM29AuT92APxqTn/hQfs7Jj1Zdtto4M8+h7HjqPL7D+rEz3jwxdTe/IzO/KxHinZAzC89XSa7nuHy2nH9sbK++Xm3Y8j9tz9seBVAHx+qjTsf6fQj8E/3jKuOGMoq6k2LuL6tXs/5bbzHyFc8HTweLfc7Tzevf/8CVYt7Ww==",
+    "aperiodic_witness": null
+   },
+   "1": {
+    "counts": [
+     0,
+     0,
+     0
+    ],
+    "initial": [
+     98,
+     162,
+     72,
+     28,
+     32,
+     36,
+     100,
+     62,
+     26,
+     26,
+     62,
+     100,
+     36,
+     32,
+     28,
+     72,
+     162,
+     98
+    ],
+    "post_AC": [
+     0,
+     162,
+     72,
+     28,
+     32,
+     36,
+     100,
+     62,
+     26,
+     26,
+     62,
+     100,
+     36,
+     32,
+     28,
+     72,
+     162,
+     98
+    ],
+    "nodes": 1,
+    "replayed": true,
+    "certificate": "eJyLjraI1VFyVdIxiAUAEYQCug==",
+    "aperiodic_witness": null
+   },
+   "2": {
+    "counts": [
+     0,
+     0,
+     0
+    ],
+    "initial": [
+     64,
+     132,
+     28,
+     94,
+     72,
+     36,
+     56,
+     38,
+     62,
+     62,
+     38,
+     56,
+     36,
+     72,
+     94,
+     28,
+     132,
+     64
+    ],
+    "post_AC": [
+     0,
+     132,
+     28,
+     94,
+     72,
+     36,
+     56,
+     38,
+     62,
+     62,
+     38,
+     56,
+     36,
+     72,
+     94,
+     28,
+     132,
+     64
+    ],
+    "nodes": 1,
+    "replayed": true,
+    "certificate": "eJyLjjaK1VFyVdIxiAUAEU4CtA==",
+    "aperiodic_witness": null
+   },
+   "3": {
+    "counts": [
+     0,
+     0,
+     0
+    ],
+    "initial": [
+     91,
+     52,
+     38,
+     53,
+     39,
+     45,
+     51,
+     33,
+     50,
+     50,
+     33,
+     51,
+     45,
+     39,
+     53,
+     38,
+     52,
+     91
+    ],
+    "post_AC": [
+     0,
+     52,
+     38,
+     53,
+     39,
+     45,
+     51,
+     33,
+     50,
+     50,
+     33,
+     51,
+     45,
+     39,
+     53,
+     38,
+     52,
+     91
+    ],
+    "nodes": 1,
+    "replayed": true,
+    "certificate": "eJyLjjaP1VFyVdIxiAUAEXsCuQ==",
+    "aperiodic_witness": null
+   },
+   "9": {
+    "counts": [
+     0,
+     0,
+     0
+    ],
+    "initial": [
+     73,
+     65,
+     79,
+     51,
+     50,
+     23,
+     28,
+     43,
+     24,
+     24,
+     43,
+     28,
+     23,
+     50,
+     51,
+     79,
+     65,
+     73
+    ],
+    "post_AC": [
+     0,
+     65,
+     79,
+     51,
+     50,
+     23,
+     28,
+     43,
+     24,
+     24,
+     43,
+     28,
+     23,
+     50,
+     51,
+     79,
+     65,
+     73
+    ],
+    "nodes": 1,
+    "replayed": true,
+    "certificate": "eJyLjjaN1VFyVdIxiAUAEWkCtw==",
+    "aperiodic_witness": null
+   },
+   "11": {
+    "counts": [
+     0,
+     0,
+     0
+    ],
+    "initial": [
+     58,
+     58,
+     58,
+     58,
+     58,
+     58,
+     58,
+     58,
+     58,
+     58,
+     58,
+     58,
+     58,
+     58,
+     58,
+     58,
+     58,
+     58
+    ],
+    "post_AC": [
+     0,
+     58,
+     58,
+     58,
+     58,
+     58,
+     58,
+     58,
+     58,
+     58,
+     58,
+     58,
+     58,
+     58,
+     58,
+     58,
+     58,
+     58
+    ],
+    "nodes": 1,
+    "replayed": true,
+    "certificate": "eJyLjjbUMYrVUXJV0jGIBQAWjwMR",
+    "aperiodic_witness": null
+   },
+   "18": {
+    "counts": [
+     0,
+     0,
+     0
+    ],
+    "initial": [
+     39,
+     43,
+     24,
+     46,
+     44,
+     39,
+     47,
+     42,
+     58,
+     58,
+     42,
+     47,
+     39,
+     44,
+     46,
+     24,
+     43,
+     39
+    ],
+    "post_AC": [
+     0,
+     43,
+     24,
+     46,
+     44,
+     39,
+     47,
+     42,
+     58,
+     58,
+     42,
+     47,
+     39,
+     44,
+     46,
+     24,
+     43,
+     39
+    ],
+    "nodes": 1,
+    "replayed": true,
+    "certificate": "eJyLjjaK1VFyVdIxiAUAEU4CtA==",
+    "aperiodic_witness": null
+   },
+   "19": {
+    "counts": [
+     0,
+     0,
+     0
+    ],
+    "initial": [
+     43,
+     63,
+     44,
+     67,
+     46,
+     27,
+     19,
+     35,
+     37,
+     37,
+     35,
+     19,
+     27,
+     46,
+     67,
+     44,
+     63,
+     43
+    ],
+    "post_AC": [
+     0,
+     63,
+     44,
+     67,
+     46,
+     27,
+     19,
+     35,
+     37,
+     37,
+     35,
+     19,
+     27,
+     46,
+     67,
+     44,
+     63,
+     43
+    ],
+    "nodes": 1,
+    "replayed": true,
+    "certificate": "eJyLjjaL1VFyVdIxiAUAEXICuA==",
+    "aperiodic_witness": null
+   },
+   "20": {
+    "counts": [
+     0,
+     0,
+     0
+    ],
+    "initial": [
+     40,
+     18,
+     18,
+     34,
+     82,
+     54,
+     40,
+     36,
+     34,
+     34,
+     36,
+     40,
+     54,
+     82,
+     34,
+     18,
+     18,
+     40
+    ],
+    "post_AC": [
+     0,
+     18,
+     18,
+     34,
+     82,
+     54,
+     40,
+     36,
+     34,
+     34,
+     36,
+     40,
+     54,
+     82,
+     34,
+     18,
+     18,
+     40
+    ],
+    "nodes": 1,
+    "replayed": true,
+    "certificate": "eJyLjjaM1VFyVdIxiAUAEUUCsw==",
+    "aperiodic_witness": null
+   },
+   "21": {
+    "counts": [
+     0,
+     0,
+     0
+    ],
+    "initial": [
+     47,
+     31,
+     29,
+     55,
+     39,
+     34,
+     34,
+     31,
+     25,
+     25,
+     31,
+     34,
+     34,
+     39,
+     55,
+     29,
+     31,
+     47
+    ],
+    "post_AC": [
+     0,
+     31,
+     29,
+     55,
+     39,
+     34,
+     34,
+     31,
+     25,
+     25,
+     31,
+     34,
+     34,
+     39,
+     55,
+     29,
+     31,
+     47
+    ],
+    "nodes": 1,
+    "replayed": true,
+    "certificate": "eJyLjraI1VFyVdIxiAUAEYQCug==",
+    "aperiodic_witness": null
+   },
+   "23": {
+    "counts": [
+     0,
+     0,
+     0
+    ],
+    "initial": [
+     58,
+     34,
+     66,
+     28,
+     48,
+     30,
+     20,
+     28,
+     34,
+     34,
+     28,
+     20,
+     30,
+     48,
+     28,
+     66,
+     34,
+     58
+    ],
+    "post_AC": [
+     0,
+     34,
+     66,
+     28,
+     48,
+     30,
+     20,
+     28,
+     34,
+     34,
+     28,
+     20,
+     30,
+     48,
+     28,
+     66,
+     34,
+     58
+    ],
+    "nodes": 1,
+    "replayed": true,
+    "certificate": "eJyLjjaL1VFyVdIxiAUAEXICuA==",
+    "aperiodic_witness": null
+   },
+   "24": {
+    "counts": [
+     0,
+     0,
+     0
+    ],
+    "initial": [
+     33,
+     38,
+     46,
+     35,
+     23,
+     41,
+     21,
+     39,
+     23,
+     23,
+     39,
+     21,
+     41,
+     23,
+     35,
+     46,
+     38,
+     33
+    ],
+    "post_AC": [
+     0,
+     38,
+     46,
+     35,
+     23,
+     41,
+     21,
+     39,
+     23,
+     23,
+     39,
+     21,
+     41,
+     23,
+     35,
+     46,
+     38,
+     33
+    ],
+    "nodes": 1,
+    "replayed": true,
+    "certificate": "eJyLjjaL1VFyVdIxiAUAEXICuA==",
+    "aperiodic_witness": null
+   },
+   "25": {
+    "counts": [
+     0,
+     0,
+     0
+    ],
+    "initial": [
+     24,
+     26,
+     34,
+     30,
+     46,
+     52,
+     30,
+     38,
+     30,
+     30,
+     38,
+     30,
+     52,
+     46,
+     30,
+     34,
+     26,
+     24
+    ],
+    "post_AC": [
+     0,
+     26,
+     34,
+     30,
+     46,
+     52,
+     30,
+     38,
+     30,
+     30,
+     38,
+     30,
+     52,
+     46,
+     30,
+     34,
+     26,
+     24
+    ],
+    "nodes": 1,
+    "replayed": true,
+    "certificate": "eJyLjjY0j9VRclXSMYgFABQcAuo=",
+    "aperiodic_witness": null
+   },
+   "26": {
+    "counts": [
+     0,
+     0,
+     0
+    ],
+    "initial": [
+     58,
+     30,
+     39,
+     47,
+     32,
+     40,
+     65,
+     58,
+     40,
+     40,
+     58,
+     65,
+     40,
+     32,
+     47,
+     39,
+     30,
+     58
+    ],
+    "post_AC": [
+     0,
+     30,
+     39,
+     47,
+     32,
+     40,
+     65,
+     58,
+     40,
+     40,
+     58,
+     65,
+     40,
+     32,
+     47,
+     39,
+     30,
+     58
+    ],
+    "nodes": 1,
+    "replayed": true,
+    "certificate": "eJyLjjaM1VFyVdIxiAUAEUUCsw==",
+    "aperiodic_witness": null
+   },
+   "27": {
+    "counts": [
+     0,
+     0,
+     0
+    ],
+    "initial": [
+     36,
+     30,
+     13,
+     36,
+     54,
+     54,
+     34,
+     31,
+     46,
+     46,
+     31,
+     34,
+     54,
+     54,
+     36,
+     13,
+     30,
+     36
+    ],
+    "post_AC": [
+     0,
+     30,
+     13,
+     36,
+     54,
+     54,
+     34,
+     31,
+     46,
+     46,
+     31,
+     34,
+     54,
+     54,
+     36,
+     13,
+     30,
+     36
+    ],
+    "nodes": 1,
+    "replayed": true,
+    "certificate": "eJyLjjaK1VFyVdIxiAUAEU4CtA==",
+    "aperiodic_witness": null
+   },
+   "33": {
+    "counts": [
+     0,
+     0,
+     0
+    ],
+    "initial": [
+     52,
+     44,
+     62,
+     94,
+     62,
+     24,
+     30,
+     46,
+     22,
+     22,
+     46,
+     30,
+     24,
+     62,
+     94,
+     62,
+     44,
+     52
+    ],
+    "post_AC": [
+     0,
+     44,
+     62,
+     94,
+     62,
+     24,
+     30,
+     46,
+     22,
+     22,
+     46,
+     30,
+     24,
+     62,
+     94,
+     62,
+     44,
+     52
+    ],
+    "nodes": 1,
+    "replayed": true,
+    "certificate": "eJyLjraI1VFyVdIxiAUAEYQCug==",
+    "aperiodic_witness": null
+   },
+   "35": {
+    "counts": [
+     0,
+     0,
+     0
+    ],
+    "initial": [
+     60,
+     27,
+     17,
+     23,
+     42,
+     27,
+     79,
+     55,
+     45,
+     45,
+     55,
+     79,
+     27,
+     42,
+     23,
+     17,
+     27,
+     60
+    ],
+    "post_AC": [
+     0,
+     27,
+     17,
+     23,
+     42,
+     27,
+     79,
+     55,
+     45,
+     45,
+     55,
+     79,
+     27,
+     42,
+     23,
+     17,
+     27,
+     60
+    ],
+    "nodes": 1,
+    "replayed": true,
+    "certificate": "eJyLjjaK1VFyVdIxiAUAEU4CtA==",
+    "aperiodic_witness": null
+   },
+   "38": {
+    "counts": [
+     0,
+     0,
+     0
+    ],
+    "initial": [
+     33,
+     38,
+     68,
+     73,
+     31,
+     42,
+     37,
+     19,
+     21,
+     21,
+     19,
+     37,
+     42,
+     31,
+     73,
+     68,
+     38,
+     33
+    ],
+    "post_AC": [
+     0,
+     38,
+     68,
+     73,
+     31,
+     42,
+     37,
+     19,
+     21,
+     21,
+     19,
+     37,
+     42,
+     31,
+     73,
+     68,
+     38,
+     33
+    ],
+    "nodes": 1,
+    "replayed": true,
+    "certificate": "eJyLjjaP1VFyVdIxiAUAEXsCuQ==",
+    "aperiodic_witness": null
+   },
+   "44": {
+    "counts": [
+     0,
+     0,
+     0
+    ],
+    "initial": [
+     73,
+     41,
+     74,
+     67,
+     21,
+     33,
+     46,
+     32,
+     20,
+     20,
+     32,
+     46,
+     33,
+     21,
+     67,
+     74,
+     41,
+     73
+    ],
+    "post_AC": [
+     0,
+     41,
+     74,
+     67,
+     21,
+     33,
+     46,
+     32,
+     20,
+     20,
+     32,
+     46,
+     33,
+     21,
+     67,
+     74,
+     41,
+     73
+    ],
+    "nodes": 1,
+    "replayed": true,
+    "certificate": "eJyLjraI1VFyVdIxiAUAEYQCug==",
+    "aperiodic_witness": null
+   },
+   "45": {
+    "counts": [
+     0,
+     0,
+     0
+    ],
+    "initial": [
+     58,
+     32,
+     56,
+     64,
+     28,
+     12,
+     56,
+     34,
+     56,
+     56,
+     34,
+     56,
+     12,
+     28,
+     64,
+     56,
+     32,
+     58
+    ],
+    "post_AC": [
+     0,
+     32,
+     56,
+     64,
+     28,
+     12,
+     56,
+     34,
+     56,
+     56,
+     34,
+     56,
+     12,
+     28,
+     64,
+     56,
+     32,
+     58
+    ],
+    "nodes": 1,
+    "replayed": true,
+    "certificate": "eJyLjjaN1VFyVdIxiAUAEWkCtw==",
+    "aperiodic_witness": null
+   },
+   "47": {
+    "counts": [
+     0,
+     0,
+     0
+    ],
+    "initial": [
+     31,
+     39,
+     32,
+     60,
+     23,
+     36,
+     33,
+     43,
+     18,
+     18,
+     43,
+     33,
+     36,
+     23,
+     60,
+     32,
+     39,
+     31
+    ],
+    "post_AC": [
+     0,
+     39,
+     32,
+     60,
+     23,
+     36,
+     33,
+     43,
+     18,
+     18,
+     43,
+     33,
+     36,
+     23,
+     60,
+     32,
+     39,
+     31
+    ],
+    "nodes": 1,
+    "replayed": true,
+    "certificate": "eJyLjraI1VFyVdIxiAUAEYQCug==",
+    "aperiodic_witness": null
+   },
+   "49": {
+    "counts": [
+     0,
+     0,
+     0
+    ],
+    "initial": [
+     52,
+     96,
+     22,
+     40,
+     28,
+     26,
+     36,
+     48,
+     22,
+     22,
+     48,
+     36,
+     26,
+     28,
+     40,
+     22,
+     96,
+     52
+    ],
+    "post_AC": [
+     0,
+     96,
+     22,
+     40,
+     28,
+     26,
+     36,
+     48,
+     22,
+     22,
+     48,
+     36,
+     26,
+     28,
+     40,
+     22,
+     96,
+     52
+    ],
+    "nodes": 1,
+    "replayed": true,
+    "certificate": "eJyLjjaK1VFyVdIxiAUAEU4CtA==",
+    "aperiodic_witness": null
+   },
+   "54": {
+    "counts": [
+     0,
+     0,
+     0
+    ],
+    "initial": [
+     71,
+     31,
+     28,
+     29,
+     57,
+     29,
+     27,
+     35,
+     19,
+     19,
+     35,
+     27,
+     29,
+     57,
+     29,
+     28,
+     31,
+     71
+    ],
+    "post_AC": [
+     0,
+     31,
+     28,
+     29,
+     57,
+     29,
+     27,
+     35,
+     19,
+     19,
+     35,
+     27,
+     29,
+     57,
+     29,
+     28,
+     31,
+     71
+    ],
+    "nodes": 1,
+    "replayed": true,
+    "certificate": "eJyLjraI1VFyVdIxiAUAEYQCug==",
+    "aperiodic_witness": null
+   },
+   "63": {
+    "counts": [
+     0,
+     0,
+     0
+    ],
+    "initial": [
+     30,
+     44,
+     30,
+     24,
+     38,
+     46,
+     36,
+     76,
+     60,
+     60,
+     76,
+     36,
+     46,
+     38,
+     24,
+     30,
+     44,
+     30
+    ],
+    "post_AC": [
+     0,
+     44,
+     30,
+     24,
+     38,
+     46,
+     36,
+     76,
+     60,
+     60,
+     76,
+     36,
+     46,
+     38,
+     24,
+     30,
+     44,
+     30
+    ],
+    "nodes": 1,
+    "replayed": true,
+    "certificate": "eJyLjjaO1VFyVdIxiAUAEVcCtQ==",
+    "aperiodic_witness": null
+   },
+   "64": {
+    "counts": [
+     0,
+     0,
+     0
+    ],
+    "initial": [
+     52,
+     16,
+     28,
+     38,
+     48,
+     24,
+     36,
+     52,
+     32,
+     32,
+     52,
+     36,
+     24,
+     48,
+     38,
+     28,
+     16,
+     52
+    ],
+    "post_AC": [
+     0,
+     16,
+     28,
+     38,
+     48,
+     24,
+     36,
+     52,
+     32,
+     32,
+     52,
+     36,
+     24,
+     48,
+     38,
+     28,
+     16,
+     52
+    ],
+    "nodes": 1,
+    "replayed": true,
+    "certificate": "eJyLjjaM1VFyVdIxiAUAEUUCsw==",
+    "aperiodic_witness": null
+   },
+   "66": {
+    "counts": [
+     0,
+     0,
+     0
+    ],
+    "initial": [
+     51,
+     19,
+     14,
+     35,
+     30,
+     24,
+     37,
+     32,
+     36,
+     36,
+     32,
+     37,
+     24,
+     30,
+     35,
+     14,
+     19,
+     51
+    ],
+    "post_AC": [
+     0,
+     19,
+     14,
+     35,
+     30,
+     24,
+     37,
+     32,
+     36,
+     36,
+     32,
+     37,
+     24,
+     30,
+     35,
+     14,
+     19,
+     51
+    ],
+    "nodes": 1,
+    "replayed": true,
+    "certificate": "eJyLjjaK1VFyVdIxiAUAEU4CtA==",
+    "aperiodic_witness": null
+   },
+   "69": {
+    "counts": [
+     0,
+     0,
+     0
+    ],
+    "initial": [
+     60,
+     34,
+     30,
+     41,
+     34,
+     48,
+     39,
+     25,
+     35,
+     35,
+     25,
+     39,
+     48,
+     34,
+     41,
+     30,
+     34,
+     60
+    ],
+    "post_AC": [
+     0,
+     34,
+     30,
+     41,
+     34,
+     48,
+     39,
+     25,
+     35,
+     35,
+     25,
+     39,
+     48,
+     34,
+     41,
+     30,
+     34,
+     60
+    ],
+    "nodes": 1,
+    "replayed": true,
+    "certificate": "eJyLjjbXMTSI1VFyVdIxiAUAGcMDRg==",
+    "aperiodic_witness": null
+   },
+   "70": {
+    "counts": [
+     0,
+     0,
+     0
+    ],
+    "initial": [
+     30,
+     92,
+     26,
+     44,
+     24,
+     48,
+     20,
+     22,
+     58,
+     58,
+     22,
+     20,
+     48,
+     24,
+     44,
+     26,
+     92,
+     30
+    ],
+    "post_AC": [
+     0,
+     92,
+     26,
+     44,
+     24,
+     48,
+     20,
+     22,
+     58,
+     58,
+     22,
+     20,
+     48,
+     24,
+     44,
+     26,
+     92,
+     30
+    ],
+    "nodes": 1,
+    "replayed": true,
+    "certificate": "eJyLjjaL1VFyVdIxiAUAEXICuA==",
+    "aperiodic_witness": null
+   },
+   "71": {
+    "counts": [
+     0,
+     0,
+     0
+    ],
+    "initial": [
+     50,
+     62,
+     22,
+     70,
+     34,
+     38,
+     10,
+     22,
+     22,
+     22,
+     22,
+     10,
+     38,
+     34,
+     70,
+     22,
+     62,
+     50
+    ],
+    "post_AC": [
+     0,
+     62,
+     22,
+     70,
+     34,
+     38,
+     10,
+     22,
+     22,
+     22,
+     22,
+     10,
+     38,
+     34,
+     70,
+     22,
+     62,
+     50
+    ],
+    "nodes": 1,
+    "replayed": true,
+    "certificate": "eJyLjjaL1VFyVdIxiAUAEXICuA==",
+    "aperiodic_witness": null
+   },
+   "74": {
+    "counts": [
+     0,
+     0,
+     0
+    ],
+    "initial": [
+     43,
+     26,
+     21,
+     44,
+     52,
+     88,
+     27,
+     30,
+     39,
+     39,
+     30,
+     27,
+     88,
+     52,
+     44,
+     21,
+     26,
+     43
+    ],
+    "post_AC": [
+     0,
+     26,
+     21,
+     44,
+     52,
+     88,
+     27,
+     30,
+     39,
+     39,
+     30,
+     27,
+     88,
+     52,
+     44,
+     21,
+     26,
+     43
+    ],
+    "nodes": 1,
+    "replayed": true,
+    "certificate": "eJyLjjaK1VFyVdIxiAUAEU4CtA==",
+    "aperiodic_witness": null
+   },
+   "78": {
+    "counts": [
+     0,
+     0,
+     0
+    ],
+    "initial": [
+     66,
+     26,
+     32,
+     42,
+     50,
+     34,
+     36,
+     78,
+     28,
+     28,
+     78,
+     36,
+     34,
+     50,
+     42,
+     32,
+     26,
+     66
+    ],
+    "post_AC": [
+     0,
+     26,
+     32,
+     42,
+     50,
+     34,
+     36,
+     78,
+     28,
+     28,
+     78,
+     36,
+     34,
+     50,
+     42,
+     32,
+     26,
+     66
+    ],
+    "nodes": 1,
+    "replayed": true,
+    "certificate": "eJyLjjaM1VFyVdIxiAUAEUUCsw==",
+    "aperiodic_witness": null
+   },
+   "79": {
+    "counts": [
+     0,
+     0,
+     0
+    ],
+    "initial": [
+     41,
+     57,
+     49,
+     15,
+     44,
+     24,
+     51,
+     34,
+     43,
+     43,
+     34,
+     51,
+     24,
+     44,
+     15,
+     49,
+     57,
+     41
+    ],
+    "post_AC": [
+     0,
+     57,
+     49,
+     15,
+     44,
+     24,
+     51,
+     34,
+     43,
+     43,
+     34,
+     51,
+     24,
+     44,
+     15,
+     49,
+     57,
+     41
+    ],
+    "nodes": 1,
+    "replayed": true,
+    "certificate": "eJyLjjaO1VFyVdIxiAUAEVcCtQ==",
+    "aperiodic_witness": null
+   },
+   "80": {
+    "counts": [
+     0,
+     0,
+     0
+    ],
+    "initial": [
+     61,
+     48,
+     48,
+     45,
+     25,
+     40,
+     40,
+     36,
+     52,
+     52,
+     36,
+     40,
+     40,
+     25,
+     45,
+     48,
+     48,
+     61
+    ],
+    "post_AC": [
+     0,
+     48,
+     48,
+     45,
+     25,
+     40,
+     40,
+     36,
+     52,
+     52,
+     36,
+     40,
+     40,
+     25,
+     45,
+     48,
+     48,
+     61
+    ],
+    "nodes": 1,
+    "replayed": true,
+    "certificate": "eJyLjjaJ1VFyVdIxiAUAEWACtg==",
+    "aperiodic_witness": null
+   },
+   "87": {
+    "counts": [
+     0,
+     0,
+     0
+    ],
+    "initial": [
+     49,
+     33,
+     28,
+     35,
+     53,
+     36,
+     25,
+     39,
+     58,
+     58,
+     39,
+     25,
+     36,
+     53,
+     35,
+     28,
+     33,
+     49
+    ],
+    "post_AC": [
+     0,
+     33,
+     28,
+     35,
+     53,
+     36,
+     25,
+     39,
+     58,
+     58,
+     39,
+     25,
+     36,
+     53,
+     35,
+     28,
+     33,
+     49
+    ],
+    "nodes": 1,
+    "replayed": true,
+    "certificate": "eJyLjjaL1VFyVdIxiAUAEXICuA==",
+    "aperiodic_witness": null
+   },
+   "124": {
+    "counts": [
+     0,
+     0,
+     0
+    ],
+    "initial": [
+     112,
+     30,
+     34,
+     32,
+     46,
+     26,
+     22,
+     92,
+     36,
+     36,
+     92,
+     22,
+     26,
+     46,
+     32,
+     34,
+     30,
+     112
+    ],
+    "post_AC": [
+     0,
+     30,
+     34,
+     32,
+     46,
+     26,
+     22,
+     92,
+     36,
+     36,
+     92,
+     22,
+     26,
+     46,
+     32,
+     34,
+     30,
+     112
+    ],
+    "nodes": 1,
+    "replayed": true,
+    "certificate": "eJyLjjaL1VFyVdIxiAUAEXICuA==",
+    "aperiodic_witness": null
+   },
+   "127": {
+    "counts": [
+     0,
+     0,
+     0
+    ],
+    "initial": [
+     43,
+     37,
+     42,
+     45,
+     90,
+     35,
+     29,
+     42,
+     24,
+     24,
+     42,
+     29,
+     35,
+     90,
+     45,
+     42,
+     37,
+     43
+    ],
+    "post_AC": [
+     0,
+     37,
+     42,
+     45,
+     90,
+     35,
+     29,
+     42,
+     24,
+     24,
+     42,
+     29,
+     35,
+     90,
+     45,
+     42,
+     37,
+     43
+    ],
+    "nodes": 1,
+    "replayed": true,
+    "certificate": "eJyLjraI1VFyVdIxiAUAEYQCug==",
+    "aperiodic_witness": null
+   },
+   "142": {
+    "counts": [
+     0,
+     0,
+     0
+    ],
+    "initial": [
+     53,
+     26,
+     30,
+     34,
+     41,
+     33,
+     25,
+     63,
+     63,
+     63,
+     63,
+     25,
+     33,
+     41,
+     34,
+     30,
+     26,
+     53
+    ],
+    "post_AC": [
+     0,
+     26,
+     30,
+     34,
+     41,
+     33,
+     25,
+     63,
+     63,
+     63,
+     63,
+     25,
+     33,
+     41,
+     34,
+     30,
+     26,
+     53
+    ],
+    "nodes": 1,
+    "replayed": true,
+    "certificate": "eJyLjjaL1VFyVdIxiAUAEXICuA==",
+    "aperiodic_witness": null
+   },
+   "144": {
+    "counts": [
+     0,
+     0,
+     0
+    ],
+    "initial": [
+     37,
+     16,
+     38,
+     38,
+     26,
+     39,
+     50,
+     49,
+     31,
+     31,
+     49,
+     50,
+     39,
+     26,
+     38,
+     38,
+     16,
+     37
+    ],
+    "post_AC": [
+     0,
+     16,
+     38,
+     38,
+     26,
+     39,
+     50,
+     49,
+     31,
+     31,
+     49,
+     50,
+     39,
+     26,
+     38,
+     38,
+     16,
+     37
+    ],
+    "nodes": 1,
+    "replayed": true,
+    "certificate": "eJyLjjaM1VFyVdIxiAUAEUUCsw==",
+    "aperiodic_witness": null
+   },
+   "151": {
+    "counts": [
+     0,
+     0,
+     0
+    ],
+    "initial": [
+     60,
+     26,
+     28,
+     47,
+     16,
+     17,
+     24,
+     38,
+     23,
+     23,
+     38,
+     24,
+     17,
+     16,
+     47,
+     28,
+     26,
+     60
+    ],
+    "post_AC": [
+     0,
+     26,
+     28,
+     47,
+     16,
+     17,
+     24,
+     38,
+     23,
+     23,
+     38,
+     24,
+     17,
+     16,
+     47,
+     28,
+     26,
+     60
+    ],
+    "nodes": 1,
+    "replayed": true,
+    "certificate": "eJyLjjaJ1VFyVdIxiAUAEWACtg==",
+    "aperiodic_witness": null
+   },
+   "158": {
+    "counts": [
+     0,
+     0,
+     0
+    ],
+    "initial": [
+     33,
+     48,
+     40,
+     35,
+     27,
+     39,
+     33,
+     50,
+     22,
+     22,
+     50,
+     33,
+     39,
+     27,
+     35,
+     40,
+     48,
+     33
+    ],
+    "post_AC": [
+     0,
+     48,
+     40,
+     35,
+     27,
+     39,
+     33,
+     50,
+     22,
+     22,
+     50,
+     33,
+     39,
+     27,
+     35,
+     40,
+     48,
+     33
+    ],
+    "nodes": 1,
+    "replayed": true,
+    "certificate": "eJyLjraI1VFyVdIxiAUAEYQCug==",
+    "aperiodic_witness": null
+   },
+   "263": {
+    "counts": [
+     0,
+     0,
+     0
+    ],
+    "initial": [
+     33,
+     33,
+     33,
+     33,
+     33,
+     33,
+     33,
+     33,
+     33,
+     33,
+     33,
+     33,
+     33,
+     33,
+     33,
+     33,
+     33,
+     33
+    ],
+    "post_AC": [
+     0,
+     33,
+     33,
+     33,
+     33,
+     33,
+     33,
+     33,
+     33,
+     33,
+     33,
+     33,
+     33,
+     33,
+     33,
+     33,
+     33,
+     33
+    ],
+    "nodes": 1,
+    "replayed": true,
+    "certificate": "eJyLjjaM1VFyVdIxiAUAEUUCsw==",
+    "aperiodic_witness": null
+   },
+   "454": {
+    "counts": [
+     0,
+     0,
+     0
+    ],
+    "initial": [
+     32,
+     38,
+     38,
+     52,
+     38,
+     52,
+     32,
+     32,
+     52,
+     52,
+     32,
+     32,
+     52,
+     38,
+     52,
+     38,
+     38,
+     32
+    ],
+    "post_AC": [
+     2,
+     0,
+     38,
+     52,
+     38,
+     52,
+     32,
+     32,
+     52,
+     52,
+     32,
+     32,
+     52,
+     38,
+     52,
+     38,
+     38,
+     32
+    ],
+    "nodes": 1,
+    "replayed": true,
+    "certificate": "eJyLjjbTMTTQMTTXMbTQMTKJ1VFyVdIxjAUAPWkFAQ==",
+    "aperiodic_witness": null
+   },
+   "517": {
+    "counts": [
+     0,
+     0,
+     0
+    ],
+    "initial": [
+     20,
+     40,
+     40,
+     40,
+     40,
+     40,
+     20,
+     20,
+     40,
+     40,
+     20,
+     20,
+     40,
+     40,
+     40,
+     40,
+     40,
+     20
+    ],
+    "post_AC": [
+     0,
+     40,
+     40,
+     40,
+     40,
+     40,
+     20,
+     20,
+     40,
+     40,
+     20,
+     20,
+     40,
+     40,
+     40,
+     40,
+     40,
+     20
+    ],
+    "nodes": 1,
+    "replayed": true,
+    "certificate": "eJyLjjaL1VFyVdIxiAUAEXICuA==",
+    "aperiodic_witness": null
+   },
+   "602": {
+    "counts": [
+     10,
+     10,
+     10
+    ],
+    "initial": [
+     48,
+     48,
+     48,
+     48,
+     48,
+     48,
+     48,
+     48,
+     48,
+     48,
+     48,
+     48,
+     48,
+     48,
+     48,
+     48,
+     48,
+     48
+    ],
+    "post_AC": [
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10
+    ],
+    "nodes": 11,
+    "replayed": true,
+    "certificate": "eJztljt23DAMRffiGgUB8Numzg7mzP63kftIyROnSIq4s+ccjShKxOfyAdLjEebTslurNsJWMS/TPLp5reY9uc3cmhbeLbJatLAYxWKyrvSnvf14s2KPh++/vxmLfxljbDmsNmvN8N2bjbTRbLqttIWRsszx5O4cA+M6mEvmqhxxXXFamWvMTWXAutk4cFBwVpwAlkXgHHeRBNQUTONgPLiP3xjMLcaL53AfqxGkAmWtWy6rxZYI/HwzpY+LNCVt3QhBZHGjEUE005BI1vP55HH/BFpTtIiaQEUoLiycoxwsQiEMDSwdy6P/gYRUClbxHKzZSELemK+kXOtB0rjufpBgI5bQ6MyGkW/iM71eTKJaDSN4NoddXOtsVeKvpaJ2dsHJ3Fu96bnp0kII8QXLIEwM2RDS4NSFcR568en0Nrq8kfnGFSUvJCwPKQUEqOwdR2cekcbkmZkbSZZyUCi80JaQNipCoFjGqNCXa4tSvrQt0gU2QIlwO7Dw7EMr0zJtMjPwD5zQ3VCKfrMTnCFp9Q2OHHi0gE3wlmRZBXYcdPn/6FSjJJJbcuWWXV6V6B8lt2U2D0vPl8TEc4ulXjzFsByW7xV384QfsYipZOF79wgB/jNuKZFhvBgLEwBDoRVCiLzx3djACh2VqpgpMimwb24QVDoq4n6w1U/Bpr62FUeGJPiCFx8B3i1MAJVJn1fdtgOSjEIZSZi7VsupV6CfFqb21a5azV2vB6LqtKlOWV3dAE+pdlYTFQ0qbjhVMipqXs4fTXirC8mrTiUoBa3KbAdP+1p4mlL3m4TqLiQVk2wuZtBTNzl4+nfRHXBbPaHiUscqV9fXhBoVdvZr0vNgG99t/tXmh5p43c3qsJPp0+BD2qv7NeBx0M3v74vfvy/Uw/rGA7j9slRr2OhUPnb1fvdDb33tb1ku98tRvdB2M1v7a3YXqOvTwsXOy1O/X2+4bJQ=",
+    "aperiodic_witness": null
+   },
+   "611": {
+    "counts": [
+     10,
+     10,
+     10
+    ],
+    "initial": [
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10
+    ],
+    "post_AC": [
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10
+    ],
+    "nodes": 27,
+    "replayed": true,
+    "certificate": "eJztl0tuHDEMRO/iNRci9WlpGyC73GAw979GXlE9YwfIym0HRuBFf0YfslgsUtO3291efrxYsdtNl0+rw3qzI2wV8zLNY5i3Zj7CfDK2poUPi9oselgcxWKyrwyr1ephbdlRzZ31cXBho8kG731hh2syP/nNPl/LAj/RqwU+Y+mJrbKs4udgmt28yQjoHHgOPpcTnPrB5gqQAYhumDncJk4KDhpr0gLGShe63oVuOfNrAxwC4xuIH9jqBKT1zDmAXPYJWD4bgCeBFwUODu8Q+OvFYC+M6K0bkG3aglPPscaIxtb9frebX2d5nSQq/inywBxgJtZoerJt4HtoG/OL+aV4HELhgBirYiJToK1G7DLJsBO6Q6BDUgVExxIMVFdOvTAR8FR57ywmUb3YBPgCOOxG9ZMNhwdWEbfuHT4wwR1beec92YjrbIye4vChzLAklCldRD3hv+AT5JKSoq5EEM1a2CiKX+pkyRgZrZNTUYtOCYaFy3AnlUpo7PMWW3DeJDZpLLqnoOOQcD2FywoBigBrx6kL8xuuHzw/0qfUKWWkS9lLCgi7zuQ/RttxsKNJqOweD6oJ5CQ3kvTGXQQfJ/GUQ1Jdr1MtwcNBFsSYu3PE2TmA23PFiqyaZ9mD3clDlDeVBAJVk8q9qvQrtn6+mD8k8R5jaSik1QkNbfcffmXJDvUako0QAuOBhEPiPhhbkT1nl4fKRi1C/YCMZT/o9aS6JskH9IpoiDWRL7JXjqP3pLpf5YMw2htKxnV7byhOiO26GrDKyliqqbLFkFYFlinwztc8lDMP47V9Zh7mmYeWeagSO2ujye1fdHHFrmqQ9OchwFlEmesQSCqpSFrBprOelHrS+jwUktp+Uus6IE5RtKw5CSBrjWvYrsktFK77M4kX8NNqs+bgo8reumiPE7Mrdh1qPNUyxZCYV8f5Uy790+RS/lEYuwF+ZAKOLyrIfsou+1FKcctSvWtLtWVO56cU6lPrn3TW1A/thbsRfmSvPr7u8bV70hZBSWlIFusUS/av+7OzfMxxfn9Q8v0n79KfvF2/PRPYsr5bJk5Ja7vOnzX9/39dzORAx20549/crDx2xYs/hfz9RfveL1pizi9XZInOHK4XPGus55duWMkC/w1ZAkHz",
+    "aperiodic_witness": null
+   },
+   "613": {
+    "counts": [
+     10,
+     10,
+     10
+    ],
+    "initial": [
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10
+    ],
+    "post_AC": [
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10
+    ],
+    "nodes": 11,
+    "replayed": true,
+    "certificate": "eJztljtyWzEMRffiGgUJ/sA2dXag0f63kXNBahynSiYuZQ9HFM0HAude0O/xeNrHjw8r9nho1LA2bXRbbrtYLWHVp9XerU63GqztMK/TvHXz4earmAfPlWlt2Rg2hy0iDItqu9veVmtlDKuD50cjFvNJ3GAexI5tXhZDsZk7MZ3YzhpBvTPvjfOG+eRvszJ0NmuL/ZzkW4O1vchlW6vOUJ5sNSWuhJf1k5eSWqwN6+RRlFdX5rVukPz8MHiQtHWjIFsWtk0rBM210Mrz+bRH/RZuOrqws0LElew+tIJ1VVbaoZNU5iVD5Z0ofRwas10i6xAJ0eA7xTYqbKhwqOhZ69VyowCETo5k0DMXCVMkGmmQXQV8JbRSkW7o27cpt6Wz2dD9YhMiSF5g7QI88BpzUCY2/39sfCWRPQ8x39dLZFTYDMmkJTqU6GN+UpqygoLNS4rvJOBbnwrulxRzEDRnD0UVW6HzOEp6/QGmR7Jp4jjFBy5ChHTC1NwQNJQtpQ126fQm/ZgX6ayuoJKlkqmkrMtUplv8lmQr8x1jLrhShQyaTNu3WBEHvDpkZIfUUU/byiavVs0WlZEUJ057qi2FNWQ6KsZBjcLUhhDX0+0FJqm44irWTiit2cRVojGThFMG63hcuJoszHRfjaVv6gKvOuOozsZUFSWl4NblwSY9tMrFKRvuhCmUMqkMKqQr11E6cfZvsSgOwQ4YFem3n7uQUqpUT7Bx78OXf4ETcTt+3vtQXd+/ApefKevcg3yP8unlmNfPcMKvEqClYKkpO0m5sthTmNv26nn1+7WzctSNRObArbpopABZoeC6NtW1UuJypRdhGXeQag5g3YF2yXW8uf4T1wG5T4p+yX6S3taT63y3/9+0PzkAFNZ8UihIG9+Dy8BznYwT53r/h/rr/1ArjelJdSTXyE8RXWlWT6bxfln6/WUpEhdb03gzkbWco1Tiq4ltv9/Nv7yb73z/PrT80hPLec3HylM/vwASAItG",
+    "aperiodic_witness": null
+   }
+  },
+  "dlx": {},
+  "catalog": {
+   "legal_rows": 820496,
+   "centered": 43184,
+   "centered_affine": 16,
+   "root_orbits_order_72": 614
+  },
+  "roots": [
+   [
+    "00020406080a0c0e101201030507090b0d0f11",
+    4
+   ],
+   [
+    "00020406080c0e101207030a110501090b0d0f",
+    72
+   ],
+   [
+    "00020406080d0b110f0105091203070c0a100e",
+    72
+   ],
+   [
+    "00020406090b0f010c11071203050a080e100d",
+    72
+   ],
+   [
+    "0002040609120a0d100811010305070b0e0c0f",
+    72
+   ],
+   [
+    "000204060a0c0e100501080f031207090b0d11",
+    72
+   ],
+   [
+    "000204060a0c0e101203050709110d01080f0b",
+    72
+   ],
+   [
+    "000204060a0d0b0e120103050811090c0f0710",
+    72
+   ],
+   [
+    "000204060b090f0d1203071001050a080e0c11",
+    72
+   ],
+   [
+    "000204060b0f0c011005070a110312080e090d",
+    72
+   ],
+   [
+    "000204060c090b110f01030712080d050a0e10",
+    72
+   ],
+   [
+    "000204060c0a110e030f08010507120b0d1009",
+    72
+   ],
+   [
+    "000204060c100b110703080f120109050d0a0e",
+    72
+   ],
+   [
+    "000204060d0f050b10071103091201080a0c0e",
+    72
+   ],
+   [
+    "000204060e0a11050c081012010307090b0d0f",
+    72
+   ],
+   [
+    "00020407090b0e101206110305080a0d0f010c",
+    72
+   ],
+   [
+    "00020407090c010d1012060a030511080e0b0f",
+    72
+   ],
+   [
+    "00020407090d120a0f0510010308060c0e0b11",
+    72
+   ],
+   [
+    "00020407090f0c0e03110601050a0d12080b10",
+    72
+   ],
+   [
+    "000204070b080f11010e06091205030c0a100d",
+    72
+   ],
+   [
+    "000204070b0f120a0d0306110105090c0e1008",
+    72
+   ],
+   [
+    "000204070b10050d120e0806010311090c0a0f",
+    72
+   ],
+   [
+    "000204070c0f050a0d1203110601090b080e10",
+    72
+   ],
+   [
+    "000204070d080c11030e12050901060b0f0a10",
+    72
+   ],
+   [
+    "000204070d0a030e120f0609010511080b100c",
+    72
+   ],
+   [
+    "000204070d0f0c06030e12050901110b080a10",
+    72
+   ],
+   [
+    "000204070e0c0905101203110b0806010a0d0f",
+    72
+   ],
+   [
+    "0002040710080b110f05120a0603010c0e090d",
+    72
+   ],
+   [
+    "00020407100a0c050f11010609030d12080b0e",
+    72
+   ],
+   [
+    "000204080a0c0e0312060d01100507090b0f11",
+    36
+   ],
+   [
+    "000204080a0c0e10010305070f0b12060d0911",
+    72
+   ],
+   [
+    "000204080a0d03110f0c06010507120e0b0910",
+    72
+   ],
+   [
+    "000204080b0d12050c0107110f0309060a100e",
+    72
+   ],
+   [
+    "000204080b100c11010507090f03120e0a060d",
+    72
+   ],
+   [
+    "000204080c090f0612010d1105070a030b0e10",
+    72
+   ],
+   [
+    "000204080c090f1107031012050a060d0b010e",
+    72
+   ],
+   [
+    "000204080d0b0e060103110f09050a12070c10",
+    72
+   ],
+   [
+    "000204080e0c010d07120603100a1109050f0b",
+    72
+   ],
+   [
+    "000204080e1209050c0f11060103070b0d100a",
+    72
+   ],
+   [
+    "00020408110c090d1207030110050a0e0b060f",
+    72
+   ],
+   [
+    "00020409030c0a110d120507011006080e0b0f",
+    72
+   ],
+   [
+    "00020409070d0b1001050e120308060c0a0f11",
+    36
+   ],
+   [
+    "00020409070d110e01080610030b12050a0c0f",
+    72
+   ],
+   [
+    "000204090b0d0f03050e010610070c12080a11",
+    72
+   ],
+   [
+    "000204090c100311070e08060f0112050a0d0b",
+    72
+   ],
+   [
+    "000204090c10120a0306080f11010d05070b0e",
+    72
+   ],
+   [
+    "000204090d0a120e0305080f0110060c070b11",
+    72
+   ],
+   [
+    "000204090e0a12030f0c07050111060d0b1008",
+    72
+   ],
+   [
+    "000204090e0c03100611050a0f071201080d0b",
+    72
+   ],
+   [
+    "00020409100a110b030812050f010c060d070e",
+    72
+   ],
+   [
+    "0002040a01100b0d0705120f060311080e0c09",
+    72
+   ],
+   [
+    "0002040a070b0f0112060e09110503080c100d",
+    72
+   ],
+   [
+    "0002040a070d0b0112050e11090306080f0c10",
+    72
+   ],
+   [
+    "0002040a07120e110d0508061003010c0f090b",
+    72
+   ],
+   [
+    "0002040a0c100b03010f050906110d12070e08",
+    72
+   ],
+   [
+    "0002040a0e090b0301110d051208060c0f0710",
+    72
+   ],
+   [
+    "0002040a0e090f0501060d101207030b080c11",
+    72
+   ],
+   [
+    "0002040a110d090501080e101203060b070c0f",
+    72
+   ],
+   [
+    "0002040b03080a0d0f120106110507090c0e10",
+    72
+   ],
+   [
+    "0002040b070c0f0612030e11080509010d0a10",
+    72
+   ],
+   [
+    "0002040b090f120e070108061003110c0a0d05",
+    72
+   ],
+   [
+    "0002040b0d03090e050f0107101206080a0c11",
+    72
+   ],
+   [
+    "0002040b0d0f09010307100a110512080c0e06",
+    72
+   ],
+   [
+    "0002040b0e0812030d071106100a01050f090c",
+    72
+   ],
+   [
+    "0002040b10080a03120e11060905010d0f070c",
+    72
+   ],
+   [
+    "0002040b100a01050f0c07110603120e080d09",
+    72
+   ],
+   [
+    "0002040b100c0901030f060a1105120d070e08",
+    72
+   ],
+   [
+    "0002040c01080a0d0f0312061105070b0e1009",
+    72
+   ],
+   [
+    "0002040c03080a0d10011107051209060e0b0f",
+    72
+   ],
+   [
+    "0002040c090d0a11010307120f08060b0e1005",
+    72
+   ],
+   [
+    "0002040c0910010a060f120508110d03070e0b",
+    72
+   ],
+   [
+    "0002040c0910010d060812050f110a03070e0b",
+    72
+   ],
+   [
+    "0002040c09120a11030810070f01060d050e0b",
+    72
+   ],
+   [
+    "0002040c0a0d12050308110f09100601070b0e",
+    72
+   ],
+   [
+    "0002040c0a0d12060f0107051008110b0e0309",
+    72
+   ],
+   [
+    "0002040c0a100e05120803070f1109010d0b06",
+    72
+   ],
+   [
+    "0002040c0e080b030107110f120a060905100d",
+    72
+   ],
+   [
+    "0002040c0e100b060307120f080111090d0a05",
+    72
+   ],
+   [
+    "0002040c0e120a06030f07100801110d05090b",
+    72
+   ],
+   [
+    "0002040c1008010b060f11050912030e070d0a",
+    72
+   ],
+   [
+    "0002040c100b05030d1108060f011209070e0a",
+    72
+   ],
+   [
+    "0002040d070a0c1001031106080b120e05090f",
+    72
+   ],
+   [
+    "0002040d070c0f0305110e09061201080b100a",
+    72
+   ],
+   [
+    "0002040d08100906010e1107120b03050a0c0f",
+    72
+   ],
+   [
+    "0002040d09100e010608050f120a11030c070b",
+    72
+   ],
+   [
+    "0002040d09100e050308110f060a01120c070b",
+    72
+   ],
+   [
+    "0002040d0a100901050e120608110c030f070b",
+    72
+   ],
+   [
+    "0002040d0a120b06100105090f1107030c0e08",
+    72
+   ],
+   [
+    "0002040d0b081201060e1007091103050f0c0a",
+    72
+   ],
+   [
+    "0002040d10080c01060e05120911030b0f070a",
+    72
+   ],
+   [
+    "0002040d10080f0b0703120611010a0c0e0905",
+    72
+   ],
+   [
+    "0002040d10090f0a0306110701120c0e080b05",
+    72
+   ],
+   [
+    "0002040e01090c060f071210030811050a0d0b",
+    72
+   ],
+   [
+    "0002040e07090c101206110501080a0d0f030b",
+    72
+   ],
+   [
+    "0002040e070a120b0f03061101080c050d1009",
+    72
+   ],
+   [
+    "0002040e070d0a10120503091108010c0f0b06",
+    72
+   ],
+   [
+    "0002040e0a0801100c061205110b07030f0d09",
+    72
+   ],
+   [
+    "0002040e0a0f0905011106100b0812030d070c",
+    72
+   ],
+   [
+    "0002040e0a0f1205070c0610011109030d0b08",
+    72
+   ],
+   [
+    "0002040e0b090f060111080512100a0c07030d",
+    72
+   ],
+   [
+    "0002040e100a050b0f03061101080c120d0709",
+    72
+   ],
+   [
+    "0002040e100d0905030f060a1101120c070b08",
+    72
+   ],
+   [
+    "0002040f07090b0e12030611010a0d05080c10",
+    72
+   ],
+   [
+    "0002040f070b0e050d011106030a12090c1008",
+    72
+   ],
+   [
+    "0002040f070c0a11060312100b0801050d090e",
+    72
+   ],
+   [
+    "0002040f070c0e050d010611030a12090b1008",
+    72
+   ],
+   [
+    "0002040f090b011006080e120307110c050d0a",
+    72
+   ],
+   [
+    "0002040f0910050a06110e120803010c070b0d",
+    72
+   ],
+   [
+    "0002040f09100a0512060d110801030e0b070c",
+    72
+   ],
+   [
+    "0002040f09120a05100c07110301060e0b0d08",
+    72
+   ],
+   [
+    "0002040f0a0c0911030106100b07120d050e08",
+    72
+   ],
+   [
+    "0002040f0c100b0503060d110801120e0a0709",
+    72
+   ],
+   [
+    "0002040f0d080a11070312100901060b0e0c05",
+    72
+   ],
+   [
+    "00020411090b0f0512060d071001030e080a0c",
+    72
+   ],
+   [
+    "000204110b080a10010f070306120c0e050d09",
+    72
+   ],
+   [
+    "000204110c080b030f060e011205070d0a1009",
+    72
+   ],
+   [
+    "000204110c090f0a0501100703120d080e0b06",
+    72
+   ],
+   [
+    "000204110c0a030e060810010f051209070d0b",
+    72
+   ],
+   [
+    "0002041207090c110f0805100103060d0a0e0b",
+    72
+   ],
+   [
+    "000204120c0f090b0503100611010d080e070a",
+    72
+   ],
+   [
+    "000204120d0a0e06030f08051001110c07090b",
+    72
+   ],
+   [
+    "00020507090c11010a0f120408030b060e100d",
+    72
+   ],
+   [
+    "00020507090d110e010b040612030a0c0f0810",
+    72
+   ],
+   [
+    "000205070a0d0f1201080610030b0911040e0c",
+    72
+   ],
+   [
+    "000205070a0f110e0308060d0112040c090b10",
+    72
+   ],
+   [
+    "000205070a120b0e10040801030f060c090d11",
+    72
+   ],
+   [
+    "000205070b0f0c011104060d091203080e100a",
+    72
+   ],
+   [
+    "000205070b0f0c120108041009030a110e060d",
+    72
+   ],
+   [
+    "000205070b100c061103120d080409010e0a0f",
+    72
+   ],
+   [
+    "000205070b100e061103080d120409010c0a0f",
+    72
+   ],
+   [
+    "000205070b120e06110f0803090410010c0a0d",
+    72
+   ],
+   [
+    "000205070c0a110d01120406090b10030f080e",
+    72
+   ],
+   [
+    "000205070c120b040a0f11010308060d09100e",
+    72
+   ],
+   [
+    "000205070d010c091004110a031206080e0b0f",
+    72
+   ],
+   [
+    "000205070d040e110a100603091201080b0f0c",
+    72
+   ],
+   [
+    "000205070d0a0c010f041203080b1006090e11",
+    72
+   ],
+   [
+    "000205070d100e060a031104120b09010c080f",
+    72
+   ],
+   [
+    "000205070e030b0d0f06120104080a1109100c",
+    72
+   ],
+   [
+    "000205070e0a11091012030608010b0d0f040c",
+    72
+   ],
+   [
+    "000205070e0b0f1206081104010a10090c030d",
+    72
+   ],
+   [
+    "000205070e0c0309110f040a011206080b0d10",
+    72
+   ],
+   [
+    "00020507100a0c120408110d010309060e0b0f",
+    72
+   ],
+   [
+    "00020508060d12100c0711030904010a0f0b0e",
+    72
+   ],
+   [
+    "000205080a0d0f03010b1106040c1209070e10",
+    72
+   ],
+   [
+    "000205080a0d121007031109040f0b06010c0e",
+    72
+   ],
+   [
+    "000205080a0f110904120e06010c07030d0b10",
+    72
+   ],
+   [
+    "000205080a120f0910041107030c060d010e0b",
+    72
+   ],
+   [
+    "000205080b0311090c0f12010604070a0d100e",
+    72
+   ],
+   [
+    "000205080b120f030a070e110104060c09100d",
+    72
+   ],
+   [
+    "000205080c0912100a01110603070b0d0f040e",
+    72
+   ],
+   [
+    "000205080d100a01060f1207030c0911040e0b",
+    72
+   ],
+   [
+    "000205080e070f120c0406110b0103090d0a10",
+    72
+   ],
+   [
+    "000205080e090f0d01030712040c0a110b0610",
+    72
+   ],
+   [
+    "0002050810090f110a030712040c010d0b060e",
+    72
+   ],
+   [
+    "00020509060a0e110f12030704080b0d01100c",
+    72
+   ],
+   [
+    "000205090b0d031106120f0a04071008010c0e",
+    72
+   ],
+   [
+    "000205090b0f12010d080603100a04110e0c07",
+    72
+   ],
+   [
+    "000205090b120a110d010306080f040c0e1007",
+    72
+   ],
+   [
+    "000205090c010f040a0e11060307120d08100b",
+    72
+   ],
+   [
+    "000205090c0f0b0111040803100a070e120d06",
+    72
+   ],
+   [
+    "000205090c10081103060f120b07040d010a0e",
+    72
+   ],
+   [
+    "000205090c120b0611010e070308100d040a0f",
+    72
+   ],
+   [
+    "000205090d010a11070e12030608100c040f0b",
+    72
+   ],
+   [
+    "000205090d030e0b01060f1204080a1107100c",
+    72
+   ],
+   [
+    "000205090d1003110a070f040801120e0b060c",
+    72
+   ],
+   [
+    "000205090d10080b01040f1203070a0c0e0611",
+    72
+   ],
+   [
+    "000205090e030b100c060412010f070a080d11",
+    72
+   ],
+   [
+    "000205090e0a04010c1012060b030711080d0f",
+    72
+   ],
+   [
+    "000205090e0c0f01030b0604110a120d081007",
+    72
+   ],
+   [
+    "0002050910030f0b070e120604010a110d080c",
+    72
+   ],
+   [
+    "00020509100a0f010608120d04110b03070c0e",
+    72
+   ],
+   [
+    "0002050910120f0b0704060d1101030c0e080a",
+    72
+   ],
+   [
+    "0002050911040e100a070f060301120c080d0b",
+    72
+   ],
+   [
+    "00020509110a0e120308060d1001040c070f0b",
+    72
+   ],
+   [
+    "00020509110f0b0406100e0701030d08120c0a",
+    72
+   ],
+   [
+    "00020509110f0b100306080d0401120e0c0a07",
+    72
+   ],
+   [
+    "0002050a010b0e1004080f030611070d120c09",
+    72
+   ],
+   [
+    "0002050a01100c0906120f040811030e070b0d",
+    72
+   ],
+   [
+    "0002050a080111090d0f12060307040c0e100b",
+    72
+   ],
+   [
+    "0002050a080d1203110e0709040f01060b100c",
+    72
+   ],
+   [
+    "0002050a0810120d110604070b0f03010e0c09",
+    72
+   ],
+   [
+    "0002050a0c030b10010f04070911060e12080d",
+    72
+   ],
+   [
+    "0002050a0c04110d06120f0703081009010e0b",
+    72
+   ],
+   [
+    "0002050a0c09110301080f0d120704060b0e10",
+    72
+   ],
+   [
+    "0002050a0c10080111060e071204090d0f030b",
+    72
+   ],
+   [
+    "0002050a0d040c0110070f0308110906120e0b",
+    72
+   ],
+   [
+    "0002050a0d0711030c0f120406080b010e1009",
+    72
+   ],
+   [
+    "0002050a0e0111090c0604101208030d0f070b",
+    72
+   ],
+   [
+    "0002050a0e091203110b07100408010d0f060c",
+    72
+   ],
+   [
+    "0002050a0e1003090c120406110b01080f0d07",
+    72
+   ],
+   [
+    "0002050a100d0812070f06011104090c0e0b03",
+    72
+   ],
+   [
+    "0002050a10120b0906010e110308040c0f0d07",
+    72
+   ],
+   [
+    "0002050a11090c03101207040b0f06010e080d",
+    72
+   ],
+   [
+    "0002050a110d0812030e06091004010c0f070b",
+    72
+   ],
+   [
+    "0002050a110d0812070f06011004090c0e030b",
+    72
+   ],
+   [
+    "0002050b060a0f010c1003071204090d080e11",
+    36
+   ],
+   [
+    "0002050b08010c100d040712030f06090e0a11",
+    72
+   ],
+   [
+    "0002050b080c12010a040f110903060e070d10",
+    72
+   ],
+   [
+    "0002050b08120c1107010f060903100d040a0e",
+    72
+   ],
+   [
+    "0002050b0d0a04010c100307120f0906080e11",
+    36
+   ],
+   [
+    "0002050b0d1204060c0f110703081001090e0a",
+    72
+   ],
+   [
+    "0002050b0e1004090f06031108120d0a01070c",
+    72
+   ],
+   [
+    "0002050b0e1204090d1003060811010c0f070a",
+    72
+   ],
+   [
+    "0002050b10030f060a0e0712041101090c080d",
+    72
+   ],
+   [
+    "0002050b10070c04110e061203080d09010f0a",
+    72
+   ],
+   [
+    "0002050b100c04010d060e07120309110f080a",
+    72
+   ],
+   [
+    "0002050b100c0a1203060801110f0d0907040e",
+    72
+   ],
+   [
+    "0002050c060b0e110310040709120d08010f0a",
+    72
+   ],
+   [
+    "0002050c060b0e120108041009110a03070f0d",
+    72
+   ],
+   [
+    "0002050c06100a0d010411070b1203090e080f",
+    72
+   ],
+   [
+    "0002050c080b12040d011109060f030a07100e",
+    72
+   ],
+   [
+    "0002050c081203090d0f11070104060a0e100b",
+    72
+   ],
+   [
+    "0002050c090d0a1201031106080b100e07040f",
+    72
+   ],
+   [
+    "0002050c0a04120b0f010610090703110e080d",
+    72
+   ],
+   [
+    "0002050c0a0d110601070f12080410090b0e03",
+    72
+   ],
+   [
+    "0002050c0e030a120d040711080110090f060b",
+    72
+   ],
+   [
+    "0002050c10070b01060f120a041109030d080e",
+    72
+   ],
+   [
+    "0002050c110d030904080e101201060a070f0b",
+    72
+   ],
+   [
+    "0002050d01090b100a0311041208060e0c0f07",
+    72
+   ],
+   [
+    "0002050d06090b12030f110a010704080c0e10",
+    72
+   ],
+   [
+    "0002050d060a110b011004091208030c0f070e",
+    72
+   ],
+   [
+    "0002050d090c03120a0f04010811070e0b0610",
+    72
+   ],
+   [
+    "0002050d0b030e06110f040709121008010c0a",
+    72
+   ],
+   [
+    "0002050d0b091203110e08060107100c0f040a",
+    72
+   ],
+   [
+    "0002050d110a0e0604100803120f090c01070b",
+    72
+   ],
+   [
+    "0002050e06090f0d0310080401120a0c070b11",
+    72
+   ],
+   [
+    "0002050e060a12100c07041101080b030f0d09",
+    72
+   ],
+   [
+    "0002050e080b12030d061109010f040a07100c",
+    72
+   ],
+   [
+    "0002050e080d0f04061003110b070a01120c09",
+    72
+   ],
+   [
+    "0002050e0c12040b0d0603110801100a0f0709",
+    72
+   ],
+   [
+    "0002050e100b0f040703080d1101120a0c0609",
+    72
+   ],
+   [
+    "0002050e100d0a0406030f120b0801110c0709",
+    72
+   ],
+   [
+    "0002050f060b0e100704110309120a0d01080c",
+    72
+   ],
+   [
+    "0002050f08030b0d1106120a04011009070c0e",
+    72
+   ],
+   [
+    "0002050f090c0a0111061203080b100e07040d",
+    72
+   ],
+   [
+    "0002050f090c0a1003010411080b0d06120e07",
+    72
+   ],
+   [
+    "0002050f0a040b0911030e120108060c070d10",
+    72
+   ],
+   [
+    "0002050f0a040b120c071101030810090d060e",
+    72
+   ],
+   [
+    "0002050f0a070e040d0111060b0312090c0810",
+    72
+   ],
+   [
+    "0002050f0a0c04100703120d091106010b080e",
+    72
+   ],
+   [
+    "0002050f0b07110d0604121009030a0e01080c",
+    72
+   ],
+   [
+    "0002050f0b090401100e070a120306110c080d",
+    72
+   ],
+   [
+    "0002050f0d100a03070b04110112090c0e0806",
+    72
+   ],
+   [
+    "0002050f110a080d03100701040b120e0c0609",
+    72
+   ],
+   [
+    "0002051106090b0e10120307040a010d0f080c",
+    72
+   ],
+   [
+    "00020511080a0c0e011206030b0410090d0f07",
+    8
+   ],
+   [
+    "00020511090b0f120406080d1001030e070a0c",
+    72
+   ],
+   [
+    "00020511090d08120f03060a1004010c0e070b",
+    72
+   ],
+   [
+    "000205110d070c0310060f0a040112080e0b09",
+    72
+   ],
+   [
+    "000205110d090c040f030610010b070e12080a",
+    72
+   ],
+   [
+    "00020512080a0c100307110d0104060e090b0f",
+    72
+   ],
+   [
+    "00020512080f0b100a06031104010d090e0c07",
+    72
+   ],
+   [
+    "0002051209070a0d10011106030c04080e0b0f",
+    72
+   ],
+   [
+    "000205120a0c110903060e100107040d0f080b",
+    72
+   ],
+   [
+    "000206010b070e110d0803051210040a0c090f",
+    72
+   ],
+   [
+    "000206010e0b09040d10120305070a110f0c08",
+    72
+   ],
+   [
+    "000206080a0d01120f0b03050904110e0c0710",
+    72
+   ],
+   [
+    "000206080b0f01100a071203050c11090d040e",
+    72
+   ],
+   [
+    "000206080d040e120a0f03050901110b070c10",
+    72
+   ],
+   [
+    "00020608100b110a1203050d0901040e0c0f07",
+    72
+   ],
+   [
+    "00020609010d0f0a12070503110c1008040b0e",
+    72
+   ],
+   [
+    "00020609030d0b10010c051204070a110e080f",
+    72
+   ],
+   [
+    "000206090b0f01030d07120e050a041108100c",
+    72
+   ],
+   [
+    "000206090c0f01100508040e110b0703120d0a",
+    72
+   ],
+   [
+    "000206090c120f110704080e0501100b0d030a",
+    72
+   ],
+   [
+    "000206090e0801120f0b070411030a0d05100c",
+    72
+   ],
+   [
+    "000206090e080f120107050d110a030b04100c",
+    72
+   ],
+   [
+    "000206090e10010a0705120d11030b08040f0c",
+    72
+   ],
+   [
+    "000206090e101204070b0d051101030a0c0f08",
+    72
+   ],
+   [
+    "00020609110d010a070e0312040b10050c080f",
+    72
+   ],
+   [
+    "00020609110f050a100e030704010b0d120c08",
+    72
+   ],
+   [
+    "00020609110f080a031012040b050c010d070e",
+    72
+   ],
+   [
+    "0002060a010d0b1012070503080f110e09040c",
+    72
+   ],
+   [
+    "0002060a070d0f03120b0411050c0901080e10",
+    72
+   ],
+   [
+    "0002060a070d0f05010e100308040b09120c11",
+    72
+   ],
+   [
+    "0002060a070d1109120f040105080b0e0c0310",
+    72
+   ],
+   [
+    "0002060a070f01100d050811040c0309120e0b",
+    72
+   ],
+   [
+    "0002060a0c0f09120103070d1108040b0e1005",
+    72
+   ],
+   [
+    "0002060a0c100103070b0d11051204090e080f",
+    72
+   ],
+   [
+    "0002060a0c100103070e080d12041105090b0f",
+    72
+   ],
+   [
+    "0002060a0c10050d0103080e1104090b12070f",
+    72
+   ],
+   [
+    "0002060a0c120b0411051009030f070e08010d",
+    72
+   ],
+   [
+    "0002060a0d0b011210050804090f110e07030c",
+    72
+   ],
+   [
+    "0002060a0e0b041207110d01050810090c030f",
+    72
+   ],
+   [
+    "0002060a0e120b0903011004080c110d05070f",
+    72
+   ],
+   [
+    "0002060a110d0b03010f0509040c1012070e08",
+    72
+   ],
+   [
+    "0002060b010a0f0512080d1104071003090c0e",
+    72
+   ],
+   [
+    "0002060b0310090d11040812050f0a01070e0c",
+    72
+   ],
+   [
+    "0002060b09010c1103080d12040f07050a0e10",
+    72
+   ],
+   [
+    "0002060b0e01110a070f03050912100d040c08",
+    72
+   ],
+   [
+    "0002060b0e10090301080f05120a0c1104070d",
+    72
+   ],
+   [
+    "0002060b10080109110e071203050a0d0f040c",
+    72
+   ],
+   [
+    "0002060b1108050d120e0701040f0a03090c10",
+    72
+   ],
+   [
+    "0002060b110f040a0710030d120509010c0e08",
+    72
+   ],
+   [
+    "0002060c0710030d0a110412050b09010f080e",
+    72
+   ],
+   [
+    "0002060c071012090f05081101040b0e0a030d",
+    72
+   ],
+   [
+    "0002060c07120e090105100a11040b03080f0d",
+    72
+   ],
+   [
+    "0002060c090b11050310120d0804070e0a010f",
+    72
+   ],
+   [
+    "0002060c090f0812011107050b100a030e040d",
+    72
+   ],
+   [
+    "0002060c0912010d1005070a040f11030e080b",
+    72
+   ],
+   [
+    "0002060c0e0812030d1107090401100a0f0b05",
+    72
+   ],
+   [
+    "0002060c1008010e0a07120311040b090f0d05",
+    72
+   ],
+   [
+    "0002060c110b050a100103070e12090d04080f",
+    72
+   ],
+   [
+    "0002060d0310080a0f041207110b0105090e0c",
+    72
+   ],
+   [
+    "0002060d07040b0e1103100901050a08120c0f",
+    72
+   ],
+   [
+    "0002060d090c0103110f08040b071012050e0a",
+    72
+   ],
+   [
+    "0002060d0910120a07110401080f0b030e0c05",
+    72
+   ],
+   [
+    "0002060d0a100e0407030f12050b09110c0108",
+    72
+   ],
+   [
+    "0002060d0b081103010f07090e12040a05100c",
+    72
+   ],
+   [
+    "0002060d0b120804010c10091105030a0f070e",
+    72
+   ],
+   [
+    "0002060d10080b1207110401090f0a030e0c05",
+    72
+   ],
+   [
+    "0002060e010b09050d110312080f040a07100c",
+    72
+   ],
+   [
+    "0002060e030a0c1104070d1201081005090b0f",
+    72
+   ],
+   [
+    "0002060e070d04110f0b03050912010a0c1008",
+    72
+   ],
+   [
+    "0002060e070d081012030511090c0a01040f0b",
+    72
+   ],
+   [
+    "0002060e07120c0905110f0103080a0d04100b",
+    72
+   ],
+   [
+    "0002060e09010c040f07120d030811050a100b",
+    72
+   ],
+   [
+    "0002060e0a040f0912100507010b11080d030c",
+    72
+   ],
+   [
+    "0002060e0a0412090d11050108100b03070f0c",
+    72
+   ],
+   [
+    "0002060e0a0d0311040c05120b071001090f08",
+    72
+   ],
+   [
+    "0002060e0c04081103100d07091201050a0f0b",
+    72
+   ],
+   [
+    "0002060e100804090d110501120c0a03070b0f",
+    72
+   ],
+   [
+    "0002060e100a040912050d1101080b030f070c",
+    72
+   ],
+   [
+    "0002060e110a030910040d0712010c050f080b",
+    72
+   ],
+   [
+    "0002060f09010811070c1012040a03050e0b0d",
+    72
+   ],
+   [
+    "0002060f09100411070b0d051201030a0c0e08",
+    72
+   ],
+   [
+    "0002060f0a010b100507120d0308110e04090c",
+    72
+   ],
+   [
+    "0002060f0a070b100501120e03080c09040d11",
+    36
+   ],
+   [
+    "0002060f0c0a04120308100d09011105070b0e",
+    72
+   ],
+   [
+    "0002060f0c120b030704100d090111050e080a",
+    72
+   ],
+   [
+    "0002060f0d0a010905101203080b110e07040c",
+    72
+   ],
+   [
+    "0002060f0d0b0105070c1203110a100904080e",
+    72
+   ],
+   [
+    "0002060f1107090d051012030b040a010e0c08",
+    72
+   ],
+   [
+    "00020611030b09100a050f120104070d080e0c",
+    72
+   ],
+   [
+    "00020611070d0b10040f030509010c0e12080a",
+    72
+   ],
+   [
+    "00020611090b0f0410030d0705010c0e12080a",
+    72
+   ],
+   [
+    "00020611090d030a0f051001040b070e12080c",
+    72
+   ],
+   [
+    "000206110a070f0410080d1203050c01090b0e",
+    72
+   ],
+   [
+    "000206110c0a0f050108040d12100b0307090e",
+    72
+   ],
+   [
+    "000206110e07050a0d0f041201030b080c0910",
+    72
+   ],
+   [
+    "00020612070c0e0905010f11030b04080a100d",
+    72
+   ],
+   [
+    "00020612070d0b11051004090e0301080f0c0a",
+    72
+   ],
+   [
+    "00020612090c050d100108040e03110a070b0f",
+    72
+   ],
+   [
+    "00020612090d010a0f070411030c1005080e0b",
+    72
+   ],
+   [
+    "000206120a080e100107050d11040b030f090c",
+    72
+   ],
+   [
+    "000206120b0805110a0e10010407030d090c0f",
+    72
+   ],
+   [
+    "000206120b080e040a010f1105030c0907100d",
+    72
+   ],
+   [
+    "000206120d0f0804070e1005010b1103090c0a",
+    72
+   ],
+   [
+    "000206120e0a0509110f070301100c08040b0d",
+    72
+   ],
+   [
+    "000206120e0a0810030f0705010c110d04090b",
+    72
+   ],
+   [
+    "00020701080f090e1104060d1205030c0a100b",
+    72
+   ],
+   [
+    "000207010a0d0f0603100e050804110c12090b",
+    72
+   ],
+   [
+    "000207010b080f030a110e051204060c09100d",
+    72
+   ],
+   [
+    "000207010b0f0a03100c040612050d11090e08",
+    72
+   ],
+   [
+    "000207010b0f0c04110806030e101209050a0d",
+    72
+   ],
+   [
+    "000207010c0f080a110310040905120e0b0d06",
+    72
+   ],
+   [
+    "0002070110080a0e1106040d1205030b0f0c09",
+    72
+   ],
+   [
+    "00020701110d080a05100e041203060b0f0c09",
+    72
+   ],
+   [
+    "000207050a120f110c08060401100b030e090d",
+    72
+   ],
+   [
+    "00020709010c0a100311040e08050d06120f0b",
+    72
+   ],
+   [
+    "00020709010f0a06110c04120e0503080b0d10",
+    72
+   ],
+   [
+    "00020709030f110a06100e050108040c120d0b",
+    72
+   ],
+   [
+    "000207090c01110e0306080d0f0412050a100b",
+    72
+   ],
+   [
+    "000207090c030f0a1201050d06110b0804100e",
+    72
+   ],
+   [
+    "000207090c12050e1104080d0310060b010a0f",
+    72
+   ],
+   [
+    "000207090d0f01030a06110e040b120805100c",
+    72
+   ],
+   [
+    "000207090d1005010a11060e030b1208040c0f",
+    72
+   ],
+   [
+    "000207090d12050b1001060e03080c11040a0f",
+    72
+   ],
+   [
+    "000207090e0105100c06110d040803120a0f0b",
+    72
+   ],
+   [
+    "000207090e120a041108030d0f01060b050c10",
+    72
+   ],
+   [
+    "0002070910030a110f0c040601050b0e120d08",
+    72
+   ],
+   [
+    "0002070910030f0b05110d0604010a0e12080c",
+    72
+   ],
+   [
+    "00020709110d120a0601050f0b03100c04080e",
+    72
+   ],
+   [
+    "00020709110f0a10050108040e0c03120b0d06",
+    72
+   ],
+   [
+    "0002070a080d1101030f060e09040c0512100b",
+    72
+   ],
+   [
+    "0002070a0c0109101203080d0511060e0b040f",
+    72
+   ],
+   [
+    "0002070a0c01110b030f040905100d06120e08",
+    72
+   ],
+   [
+    "0002070a0c0f11010608050d1210040b090e03",
+    72
+   ],
+   [
+    "0002070a0d0f08121003060409110c0e0b0105",
+    72
+   ],
+   [
+    "0002070a0d120109040f080e0311060c05100b",
+    72
+   ],
+   [
+    "0002070a0e10080104060d0f120b0305090c11",
+    36
+   ],
+   [
+    "0002070a10030f0904110e060b0501120d080c",
+    72
+   ],
+   [
+    "0002070a10120c09061105010f040b0e080d03",
+    72
+   ],
+   [
+    "0002070a110d0410030b060f050c0112080e09",
+    72
+   ],
+   [
+    "0002070a110d05090412100e030b0608010c0f",
+    72
+   ],
+   [
+    "0002070b030f0c0511060d1204081009010a0e",
+    72
+   ],
+   [
+    "0002070b03100a010f06080d12041105090c0e",
+    72
+   ],
+   [
+    "0002070b10030c060f010e050904110a120d08",
+    72
+   ],
+   [
+    "0002070b10031109050c0e120604010a0f0d08",
+    72
+   ],
+   [
+    "0002070c060d05110f03100904080b12010a0e",
+    72
+   ],
+   [
+    "0002070c060f110a1004080512010d0b090e03",
+    72
+   ],
+   [
+    "0002070c0a120e030508110f040b100609010d",
+    72
+   ],
+   [
+    "0002070c0e030a1205110d06080110090f040b",
+    72
+   ],
+   [
+    "0002070c0e0b0105100804120f0a0611090d03",
+    72
+   ],
+   [
+    "0002070c0e0b041205110d06080110090f0a03",
+    72
+   ],
+   [
+    "0002070c100d0801050f06120b04110a0e0903",
+    72
+   ],
+   [
+    "0002070c110f08051004060e120a0d0301090b",
+    72
+   ],
+   [
+    "0002070d01090f06040b110e120503080a0c10",
+    72
+   ],
+   [
+    "0002070d0609110e05121004080b030a0f010c",
+    72
+   ],
+   [
+    "0002070d0b120e04060810010f050a11090c03",
+    72
+   ],
+   [
+    "0002070e060b1210040c050901110d030a080f",
+    72
+   ],
+   [
+    "0002070e080109100a110305120b0d06040c0f",
+    72
+   ],
+   [
+    "0002070e080f09010610030d120a040b050c11",
+    36
+   ],
+   [
+    "0002070e0c01040b0f06030d120811050a1009",
+    72
+   ],
+   [
+    "0002070e0c090f0612031104080b100a0d0105",
+    72
+   ],
+   [
+    "0002070e1008040b1205110d0903010a0f060c",
+    72
+   ],
+   [
+    "0002070e100b0503060c110f010a040912080d",
+    72
+   ],
+   [
+    "0002070f080c0e011104060a030b10120d0905",
+    72
+   ],
+   [
+    "0002070f0a08010911030e120b04060c050d10",
+    72
+   ],
+   [
+    "0002070f0a1009051204110d08030b0e01060c",
+    72
+   ],
+   [
+    "0002070f0c08040e1103050d120a060b011009",
+    72
+   ],
+   [
+    "0002070f0d0804120c11060a030110090b0e05",
+    72
+   ],
+   [
+    "0002070f0d0811040c0306120e0b010a051009",
+    72
+   ],
+   [
+    "0002071106080a0e120f04010b05030c090d10",
+    72
+   ],
+   [
+    "00020711080c0f040a011005030b0d1209060e",
+    72
+   ],
+   [
+    "000207110d100509040f080e0301120c0a060b",
+    72
+   ],
+   [
+    "000207110e03080a0f061001040c1209050d0b",
+    72
+   ],
+   [
+    "00020712060b110a1004080f03010d05090e0c",
+    72
+   ],
+   [
+    "000207120d080a11031004090e05010c0f060b",
+    72
+   ],
+   [
+    "000207120d0b08051004110f030a060e09010c",
+    72
+   ],
+   [
+    "00020801070f0b0e0411050d0603120c09100a",
+    72
+   ],
+   [
+    "00020801090c0f11030b060410050d120a0e07",
+    72
+   ],
+   [
+    "00020801090d05110c1004060f03070b120e0a",
+    72
+   ],
+   [
+    "00020801090f120b071004060e03110c050d0a",
+    72
+   ],
+   [
+    "000208010c0f050a1106040d101207030b090e",
+    72
+   ],
+   [
+    "000208010d070e06120c051004110a03090b0f",
+    72
+   ],
+   [
+    "00020805070f0a120d1103060b0104090c0e10",
+    72
+   ],
+   [
+    "00020805090d0f1201070e06030a110b04100c",
+    72
+   ],
+   [
+    "00020805090d1210040c070f0301060a0e0b11",
+    36
+   ],
+   [
+    "000208050b010e110d070306100a04120f090c",
+    72
+   ],
+   [
+    "000208050b0f1206110c0407100a03010e090d",
+    72
+   ],
+   [
+    "000208050c010b110f06030a100704120e090d",
+    72
+   ],
+   [
+    "000208050c090f110104070e0b1206030a0d10",
+    72
+   ],
+   [
+    "000208050c090f11031007040b12060d0a010e",
+    72
+   ],
+   [
+    "0002080601100b090f110407030c12050e0a0d",
+    72
+   ],
+   [
+    "0002080610010b090f11040a0305120c0e070d",
+    72
+   ],
+   [
+    "0002080610030b0e0a110501040c1209070d0f",
+    72
+   ],
+   [
+    "0002080a030f0b0111070e04090510120c060d",
+    72
+   ],
+   [
+    "0002080a031009110c120407050f0b010e060d",
+    72
+   ],
+   [
+    "0002080a0d0301110c0e0604090510120f0b07",
+    72
+   ],
+   [
+    "0002080a0d03120b0411050e090f060107100c",
+    72
+   ],
+   [
+    "0002080a0e0901120d0307040f0b10050c0611",
+    72
+   ],
+   [
+    "0002080a10040f09120e0503060b110c010d07",
+    72
+   ],
+   [
+    "0002080b010409120c0e1107050310060a0f0d",
+    72
+   ],
+   [
+    "0002080b0d0f12050704110e060a10010c0903",
+    72
+   ],
+   [
+    "0002080c01100a06120e0409050f11030b0d07",
+    72
+   ],
+   [
+    "0002080c0701120b050e1109040f03060a100d",
+    72
+   ],
+   [
+    "0002080c070d11050110060a0e0412090b030f",
+    72
+   ],
+   [
+    "0002080c070f1209040e110601050b0d0a1003",
+    72
+   ],
+   [
+    "0002080c0712030b1005110a0e040601090f0d",
+    72
+   ],
+   [
+    "0002080c07120a0501110f0d090406030b100e",
+    72
+   ],
+   [
+    "0002080c07120e110a04061005010b0d0f0903",
+    72
+   ],
+   [
+    "0002080c090d0111041007050b0f06120e0a03",
+    72
+   ],
+   [
+    "0002080c100105090d04110f060b0312070e0a",
+    72
+   ],
+   [
+    "0002080c100105090d1104060f0b1203070e0a",
+    72
+   ],
+   [
+    "0002080c10010b061207040d0f110903050e0a",
+    72
+   ],
+   [
+    "0002080c10010b090311040a0f05120d070e06",
+    72
+   ],
+   [
+    "0002080c1004110a03070f0d0601120b050e09",
+    72
+   ],
+   [
+    "0002080c1007110b0305120e09040d010a0f06",
+    72
+   ],
+   [
+    "0002080d010c0f06030e04091005110b120a07",
+    72
+   ],
+   [
+    "0002080d03070f040c0e110601050a12090b10",
+    72
+   ],
+   [
+    "0002080d03100b0511060e07010f0912040a0c",
+    72
+   ],
+   [
+    "0002080d071003050c110f060b010409120a0e",
+    72
+   ],
+   [
+    "0002080d090105100c1104060f0b0703120e0a",
+    72
+   ],
+   [
+    "0002080d09040f12030b0e070501110c0a0610",
+    72
+   ],
+   [
+    "0002080d090c0510011104070f0b060a120e03",
+    72
+   ],
+   [
+    "0002080d09100e04110305070b0f0c12010a06",
+    72
+   ],
+   [
+    "0002080d10030b04110c05070e0112090f060a",
+    72
+   ],
+   [
+    "0002080e0b0105110c070310090f04120a060d",
+    72
+   ],
+   [
+    "0002080e100309040a110f050b0112060c070d",
+    72
+   ],
+   [
+    "0002080e100905110d0406010f0a0c03120b07",
+    72
+   ],
+   [
+    "0002080e1104090b0310060d01120c05070a0f",
+    72
+   ],
+   [
+    "0002080f01070b10060c120503110d0a04090e",
+    72
+   ],
+   [
+    "0002080f07040b120c05110d010309060a0e10",
+    72
+   ],
+   [
+    "0002080f070a110912100406010b0d050c0e03",
+    72
+   ],
+   [
+    "0002080f070c110912060401100b0d0a05030e",
+    72
+   ],
+   [
+    "0002080f090305100c11070e04010a06120b0d",
+    72
+   ],
+   [
+    "0002080f09040e12060c1105030a100b01070d",
+    72
+   ],
+   [
+    "0002080f0c0109040d0311060e0b120507100a",
+    72
+   ],
+   [
+    "0002080f0d070904120e1105010b060a0c1003",
+    72
+   ],
+   [
+    "00020811010c0f0b0705030e0412100d0a0609",
+    72
+   ],
+   [
+    "0002081107120b050a100e0401030d060c090f",
+    72
+   ],
+   [
+    "000208110c0109060d12040f050b1003070e0a",
+    72
+   ],
+   [
+    "00020812070a0e11061003050b0f040c01090d",
+    72
+   ],
+   [
+    "000208120e030b0905110d041001060a0f070c",
+    72
+   ],
+   [
+    "00020901030d080a110f0510040712060c0e0b",
+    72
+   ],
+   [
+    "00020901060d0b110703100e040812050c0a0f",
+    72
+   ],
+   [
+    "00020901100b08030d11050e0604120c0f070a",
+    72
+   ],
+   [
+    "0002090501100c0a06110f040803120e070b0d",
+    72
+   ],
+   [
+    "000209050c04120b110e0703081001060a0f0d",
+    72
+   ],
+   [
+    "000209050c10120d06040f07030a110e010b08",
+    72
+   ],
+   [
+    "00020907010f0c0a110406030e120d08050b10",
+    72
+   ],
+   [
+    "00020907030d1210060c0f05080401110b0e0a",
+    72
+   ],
+   [
+    "000209070c10080112060d11050b040a0f030e",
+    72
+   ],
+   [
+    "0002090710080f120a110406030b0d010c0e05",
+    72
+   ],
+   [
+    "00020907100b03110d0804010f050c0a12060e",
+    72
+   ],
+   [
+    "0002090711030c0a120e0604010f0b0508100d",
+    72
+   ],
+   [
+    "0002090b01120c030d07050e100406110f0a08",
+    72
+   ],
+   [
+    "0002090b03100a05010f0d061107040c12080e",
+    72
+   ],
+   [
+    "0002090c010d0b031207040e100806110f0a05",
+    72
+   ],
+   [
+    "0002090c010d0b1206041005080f110e070a03",
+    72
+   ],
+   [
+    "0002090c010f040a0d0306110e0512080b1007",
+    72
+   ],
+   [
+    "0002090c0110080b1204060e1107030d0f0a05",
+    72
+   ],
+   [
+    "0002090c01100e0b04070306110f0d120a0805",
+    72
+   ],
+   [
+    "0002090c060b0e0112040f07050a110d081003",
+    72
+   ],
+   [
+    "0002090c0610010b050f040e0812030d070a11",
+    36
+   ],
+   [
+    "0002090c080103110a0e100604070d12050f0b",
+    72
+   ],
+   [
+    "0002090c0803110d1204070e060f0a0105100b",
+    72
+   ],
+   [
+    "0002090c0e03081205110d0610070a010f040b",
+    72
+   ],
+   [
+    "0002090c100b08011204070e11050a0d0f0603",
+    72
+   ],
+   [
+    "0002090d0307120b110e04060810010c050f0a",
+    72
+   ],
+   [
+    "0002090d0a1003010c040f07050b110e120608",
+    72
+   ],
+   [
+    "0002090e010b08030d04120f060c1105070a10",
+    72
+   ],
+   [
+    "0002090e0112080b0d04061103100c050f0a07",
+    72
+   ],
+   [
+    "0002090e030d0a1106040f010810070c120b05",
+    72
+   ],
+   [
+    "0002090e060801100c0f040703120b0d050a11",
+    36
+   ],
+   [
+    "0002090e060812010c070f11030a040b05100d",
+    72
+   ],
+   [
+    "0002090e060b12010c040f07030a110d051008",
+    72
+   ],
+   [
+    "0002090e060b12010d04080f030a11050c1007",
+    72
+   ],
+   [
+    "0002090e06120a0d01040810030c110b05070f",
+    72
+   ],
+   [
+    "0002090e06120a0d01040f07030b110c051008",
+    72
+   ],
+   [
+    "0002090e080f01100a060305110b0d120c0407",
+    72
+   ],
+   [
+    "0002090e0c0301060d0f0407100a110512080b",
+    72
+   ],
+   [
+    "0002090e0c03081101060f070b1012050a040d",
+    72
+   ],
+   [
+    "0002090e0c080105110f0407100a0d0612030b",
+    72
+   ],
+   [
+    "0002090e0c08011106030f07100a0d0512040b",
+    72
+   ],
+   [
+    "0002090e10030811070c060f0112040a0d0b05",
+    72
+   ],
+   [
+    "0002090f01070a120d08041103100c050b060e",
+    72
+   ],
+   [
+    "0002090f030a080510120d1104070b06010c0e",
+    72
+   ],
+   [
+    "0002090f060a01100c030711040b0d1205080e",
+    72
+   ],
+   [
+    "0002090f060b11010c04070e03120a0d051008",
+    72
+   ],
+   [
+    "0002090f0804110a0612100d03070b01050c0e",
+    72
+   ],
+   [
+    "0002090f0d040a01050e1003080b1106120c07",
+    72
+   ],
+   [
+    "00020911080d120a070104100e030b060c0f05",
+    72
+   ],
+   [
+    "000209110d080a03010f04100b050c06120e07",
+    72
+   ],
+   [
+    "000209120e0a08010c11030604100b0d0f0705",
+    72
+   ],
+   [
+    "00020a010710080b12060f1105030d09040c0e",
+    72
+   ],
+   [
+    "00020a01090b03110c1004060f05070e120d08",
+    72
+   ],
+   [
+    "00020a0510010b060f070e11030804120d090c",
+    72
+   ],
+   [
+    "00020a060b1001030c0e080512040d1109070f",
+    72
+   ],
+   [
+    "00020a060d0b0111070e04120805100c090f03",
+    72
+   ],
+   [
+    "00020a06100b110107050f0d090412030e0c08",
+    72
+   ],
+   [
+    "00020a07090f030e11051006040b0d0812010c",
+    72
+   ],
+   [
+    "00020a070b080f120105100d0604090c0e0311",
+    72
+   ],
+   [
+    "00020a070e1208040d1003060f0b01050c0911",
+    36
+   ],
+   [
+    "00020a070e120b040610030d0f0801050c0911",
+    36
+   ],
+   [
+    "00020a080112090b11071003050f0d06040c0e",
+    72
+   ],
+   [
+    "00020a0c0901120b030811050e10060d07040f",
+    72
+   ],
+   [
+    "00020a0c09120811010710060f050b0e040d03",
+    72
+   ],
+   [
+    "00020a0c100804010d050e06120f0b03070911",
+    36
+   ],
+   [
+    "00020a0e0609121005070f1103080d0b04010c",
+    72
+   ],
+   [
+    "00020a0e100105090d0604110f0b1203070c08",
+    72
+   ],
+   [
+    "00020a0f06010b1005070e1103080d1204090c",
+    72
+   ],
+   [
+    "00020a11030b09100d010407050f120c0e0806",
+    72
+   ],
+   [
+    "00020a110310080b050e06120f04010d09070c",
+    72
+   ],
+   [
+    "00020a11090c0812010610050f0b040e070d03",
+    72
+   ],
+   [
+    "00020a110e0309060d051012040f0b0801070c",
+    72
+   ],
+   [
+    "00020a12030f080b050e11060410010d09070c",
+    72
+   ],
+   [
+    "00020a12030f0b090604110e100501080d070c",
+    72
+   ],
+   [
+    "00020a120d080109060f110410050b0e07030c",
+    72
+   ],
+   [
+    "00020b050a0f110e0308060410120c090d0107",
+    72
+   ],
+   [
+    "00020b050e10030a070f041208110c0109060d",
+    72
+   ],
+   [
+    "00020b0510120a04070f080e110103060c090d",
+    72
+   ],
+   [
+    "00020b0510120a040d0f08060301110e0c0907",
+    72
+   ],
+   [
+    "00020b060e030a120d110704080110090f0c05",
+    72
+   ],
+   [
+    "00020b071003050e0a110d06041201090c080f",
+    72
+   ],
+   [
+    "00020b080e0c120107051009040f110a0d0603",
+    72
+   ],
+   [
+    "00020b09060d110412080e050f01070a0c0310",
+    72
+   ],
+   [
+    "00020b0d03100c04060e0512080f1109010a07",
+    72
+   ],
+   [
+    "00020b0e100408050d0f06120311090c0a0107",
+    72
+   ],
+   [
+    "00020b0f060c0301070e100904110a1205080d",
+    72
+   ],
+   [
+    "00020b0f08030e1207050d11090410010a0c06",
+    72
+   ],
+   [
+    "00020c050b080e1201071006110a04090f0d03",
+    72
+   ],
+   [
+    "00020c050d040a120f061007010811090e030b",
+    72
+   ],
+   [
+    "00020c06110d04090310070f0b120105080a0e",
+    72
+   ],
+   [
+    "00020c090110050b0f04060e1107030d120a08",
+    72
+   ],
+   [
+    "00020c091003110a07040e12060f0b01050d08",
+    72
+   ],
+   [
+    "00020c0a070b041001110f0608050d09120e03",
+    72
+   ],
+   [
+    "00020c0e0312090b050f06011108100d040a07",
+    72
+   ],
+   [
+    "00020c0e060b05010d04120f080a1103090710",
+    72
+   ],
+   [
+    "00020c0e060b120107040f09100a1103050d08",
+    72
+   ],
+   [
+    "00020c0e0904010d0a0306120f110b08050710",
+    72
+   ],
+   [
+    "00020c0f030b040a050e110110080609120d07",
+    72
+   ],
+   [
+    "00020c0f0612090e0508100104110a0d0b0307",
+    72
+   ],
+   [
+    "00020c12070d110905030f06100b010e040a08",
+    72
+   ],
+   [
+    "00020c120d0b09050104110f060a100e080307",
+    72
+   ],
+   [
+    "00020d01070f080b110410050912030e0c0a06",
+    72
+   ],
+   [
+    "00020d051009040a120e061101080b030f070c",
+    72
+   ],
+   [
+    "00020d07030f0805100c1106120a0401090b0e",
+    72
+   ],
+   [
+    "00020d070c040810030f110905120b060a010e",
+    72
+   ],
+   [
+    "00020d071008010906120f110b040a03050e0c",
+    72
+   ],
+   [
+    "00020d09060f120e050704100b11030a0c0108",
+    72
+   ],
+   [
+    "00020e05090d0410120c07030811010a0f0b06",
+    72
+   ],
+   [
+    "00020e050910040b12060d110801030a0f070c",
+    72
+   ],
+   [
+    "00020e05091004110c060d071201030a0f0b08",
+    72
+   ],
+   [
+    "00020e07030f080a0d04110112050b090c0610",
+    72
+   ],
+   [
+    "00020e09030a0f1106040d120805100c010b07",
+    72
+   ],
+   [
+    "00020e0b06030f1105080d071012010a04090c",
+    72
+   ],
+   [
+    "00020e1206080b040c0f11010305090d0a1007",
+    72
+   ],
+   [
+    "000305090d0f0a1201040b071102080c0e1006",
+    72
+   ],
+   [
+    "0003050e10060a110d0408120209010c0f0b07",
+    72
+   ],
+   [
+    "00030604090b0e11010c07120205080a0f0d10",
+    36
+   ],
+   [
+    "000306090c0f120205080b0e110104070a0d10",
+    4
+   ],
+   [
+    "000307040c100911020d080612010b050f0a0e",
+    72
+   ],
+   [
+    "0003070e1008040b120f060109020d0a11050c",
+    72
+   ],
+   [
+    "0003080c010d0b021207040a0f11061009050e",
+    72
+   ],
+   [
+    "0003080c050d0a0112020f06090b110704100e",
+    72
+   ],
+   [
+    "0003080c070f0a1201110406090b0d1002050e",
+    72
+   ],
+   [
+    "0003090e05110a010d061002080b04120f0c07",
+    72
+   ],
+   [
+    "00030b070c0f12020608110e090501100a0d04",
+    8
+   ],
+   [
+    "0004080c03010e090d0211060a051210070b0f",
+    12
+   ],
+   [
+    "0004080c100105090d1102060a0e1203070b0f",
+    4
+   ],
+   [
+    "0007030e0611090b12040f01080a020d05100c",
+    12
+   ],
+   [
+    "00070e020910040b12060d01080f030a11050c",
+    4
+   ]
+  ],
+  "requested_interval": [
+   0,
+   614
+  ],
+  "certificate_format": "Each proof uses the listed order-72 representative, rows sorted by centered bytes then intercept 0..18. In layer y=1..18 local bits index increasing compatible row IDs. Inflate base64/zlib JSON. At each logged arc divmod(arc,18)=(i,j), delete all options of zero support in j, using zero-based layers. E records an empty domain, B partitions a domain over the listed bits, L specifies all singleton indices. Each transferred shard lists (swap,a,k,e) mapping the proof root h (inverted first if swap) to e*k*(h(a+x/k)-h(a)). Counts are ordered completions, planes, periodic.",
+  "current_row_proof": 613,
+  "row_interval_status": "COMPLETE",
+  "interval_centered_counts": [
+   168,
+   168,
+   168
+  ],
+  "F3": 3192,
+  "Per3_direct": 3192,
+  "aperiodic": 0,
+  "current_dlx_proof": 0,
+  "cutoff": true,
+  "summary": "Closed 614 order-72 shards. F3=3192, periodic=3192, aperiodic=0. DLX weighted centered count=pending. Status PARTIAL."
+ }
+}
