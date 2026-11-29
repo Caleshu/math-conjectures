@@ -229,3 +229,33 @@ title = "Equi-independence number α₌(Qₙ) of the hypercube (Sagols–Morales
 category = "proved"
 result = "Ben Barber’s Theorem 1 gives the exact maximum in every positive dimension. In particular Q₆ = 20 and Q₇ = 44."
 verification = "Published proof (Barber, Theorem 1)"
+
+[A0001881NumberSolutions]
+title = "A000188: Yanev’s square-multiple identity"
+category = "proved"
+result = "For every positive n, the number of roots of x² ≡ 0 mod n equals the number of squares among n, 2n, …, n²."
+verification = "Published proof (Fried, Theorem 1)"
+
+[A000247N2N]
+title = "A000247: Unit-primitive matrix identity"
+category = "notes"
+result = "Resolved by a short walk count; listed as a reference identity, not as a new research result."
+verification = "Direct walk count"
+
+[A000254UnsignedStirlingNumbers]
+title = "A000254: Detlefs’s four Stirling-number congruences"
+category = "proved"
+result = "Sela Fried proves all four congruences, with n=4 excluded from the first."
+verification = "Published proof (Fried, Theorem 1)"
+
+[A000332BinomialCoefficientBinomial]
+title = "A000332: Adamson’s generating-function product"
+category = "notes"
+result = "Resolved by telescoping the finite geometric sums; listed as a reference identity."
+verification = "Geometric telescoping"
+
+[A000364EulerOrSecant]
+title = "A000364: Bala’s pure periodicity conjecture for secant numbers"
+category = "disproved"
+result = "Modulo 27, a(1) ≡ 1 and a(19) ≡ 10, although φ(27)=18. Pure periodicity holds exactly when no odd prime cube divides the modulus."
+verification = "Prior formal refutation; checked independently"
