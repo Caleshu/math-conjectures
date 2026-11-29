@@ -33,3 +33,9 @@ Source: Zachary Halberstam, Mitchell Lee, Carl Schildkraut, *Modular $n$-queens 
 
 Verdict: **likely_open**. R8 concerns polynomial modular queens solutions, but its title gives no indication of a Fourier reformulation and no abstract is supplied. No returned record claims to recover the polynomial-sum obstructions from character identities. This absence of evidence does not establish openness.
 
+## AI research runs
+
+Reports from the six-agent research team. Everything in them is AI-generated and unverified unless the report lists it under *Established facts*.
+
+- [2026-11-29 run 175f01ea](research/2026-11-29-run-175f01ea.md): completed. runtime limit reached (5400s)
+
