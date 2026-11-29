@@ -11,7 +11,7 @@ See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and rep
 
 | ✅ Proved (true) | ❌ Disproved (false) | ⏳ Open |
 |:-:|:-:|:-:|
-| **14** | **9** | **33** |
+| **15** | **9** | **33** |
 
 *Verification* says how a result is known. **Lean-verified**: checked by the Lean kernel. **Computer-assisted / computer-checked**: an exact computation, reproducible from the folder. **AI research**: produced by MathResearchLab's AI agents and not yet checked by a human. Treat it as a lead, not a theorem. Problems marked 🤖 were found and researched by MathResearchLab (`platform/`). New folders are picked up automatically. To change a problem's category or summary, edit `problems.toml`.
 
@@ -27,6 +27,7 @@ See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and rep
 | [Gonality of Q_6](Conjectures/GonalityQ6/) | **gon(Q_6) = 32** (computer-assisted proof; computations re-run independently) | Computer-assisted; Lean formalization of the finite lemmas in progress |
 | [Kuca's conjecture, V(2,5)](Conjectures/KucaV25/) | **Proved** for n = 5: even terms are 2, 10, 52 (period 694 from 2131) | Computer-assisted; Lean formalization in progress |
 | [Mandal's modified totient: at most four distinct primes](Conjectures/MandalPhiPlusFourPrimeRange/) | 4 is the only composite solution within this prime-factor range. General existence remains open. | Proof and exhaustive exact finite reduction |
+| [Mansour’s length-four exactly-once classification (Research Direction 6.6)](Conjectures/MansourLengthFourExactlyOnce/) | Exactly two nontrivial 1-Wilf classes: {1121, 1211} and {1223, 1234}. The full length-four claim is proved; lengths five and higher are separate. | All-length proofs for the equivalent pairs and exact distinguishing counts for all other pairs |
 | [Modular queens: exact common line sums](Conjectures/ModularQueensLineSums/) | Classifies all common queen-line sums; constructs optimal uniform partitions. | Mathematical proof |
 | [Modular queens: exact packings on small sides](Conjectures/ModularQueensExactPackings/) | Exact packing and coloring for sides 4 and 6 in every dimension d ≥ 2, and for side 5 in even dimensions; exactly seven queens fit in the side-5 cube. | Proof and exhaustive check for the side-5 cube |
 | [Propp’s Aztec-diamond parity observations (square-free palettes)](Conjectures/ProppAztecSquareFreeParity/) | All 21 listed square-free parity patterns hold at every order; in fact every square-free palette closed under diagonal reflection has an even count. | Combinatorial proof by fixed-point-free diagonal reflection |

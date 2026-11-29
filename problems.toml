@@ -175,3 +175,9 @@ title = "Propp’s horizontal-tetromino parity conjecture (A356523)"
 category = "proved"
 result = "At every positive order n, the parity is Fibonacci F_(n−1) modulo 2, so the count is even exactly when n is 1 modulo 3."
 verification = "Combinatorial proof by quadrant reduction and a forced staircase"
+
+[MansourLengthFourExactlyOnce]
+title = "Mansour’s length-four exactly-once classification (Research Direction 6.6)"
+category = "proved"
+result = "Exactly two nontrivial 1-Wilf classes: {1121, 1211} and {1223, 1234}. The full length-four claim is proved; lengths five and higher are separate."
+verification = "All-length proofs for the equivalent pairs and exact distinguishing counts for all other pairs"
