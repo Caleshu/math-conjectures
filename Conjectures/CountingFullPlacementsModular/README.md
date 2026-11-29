@@ -92,6 +92,8 @@ For $d=2$ at $n=5,7,11,13,17,19,23,29,31$, respectively, the gaps $B_2(n)-\log F
   - [Computational Mathematician] At $(d,p)=(3,29)$, the run completed $100{,}000$ single-slot proposal steps on assignments of $60$ square orbits. It preserved exact vertical coverage and quadratic rank $6$, accepting $3{,}029$ moves, including $247$ uphill moves. No visited assignment improved on the seed. The score and rank of the returned assignment passed the sanity checks. The search was heuristic and gives no lower bound on the attainable score.
 - **Exact orbit cover with quadratic blockers and a replayable branch certificate** [succeeded, finite computation]: The resource limit left canonical slope pairs unresolved. ([code](computations/mrl_4951ba7b.py), [result](computations/mrl_4951ba7b.result.json))
   - [Computational Mathematician] The successful run passed its direct coverage, deficient-rank seed, blocker, and parity sanity checks. Its closed-root list reports $(2,2),(2,10),(2,14),(2,17),(2,26)$. The source appends a root only after its exhaustive search returns. The first four tapes are supplied in full, and the fifth is truncated. The run generated these certificates. No separate replay result is shown. Neither the exit code nor the runtime determines the final decision, since the program also exits normally after a resource limit.
+- **Proof-producing CDCL for the sixteen remaining roots** [succeeded, finite computation]: The run stopped at its resource limit with a checked proof prefix. The disjunction is unresolved. ([code](computations/mrl_5ca0aee3.py), [result](computations/mrl_5ca0aee3.result.json))
+  - [Computational Mathematician] The finite scope was square-scalar-invariant graphs through the origin in $\mathbb F_{29}^3$ with $(f(1,0),f(2,0))=(r,2s)$ for $(r,s)$ in $\{(3,3),(3,12),(3,19),(4,4),(4,22),(5,5),(5,6),(5,23),(5,24),(8,8),(8,21),(9,9),(9,13),(9,16),(9,20),(12,12)\}$. The sanity plane $z=4x+2y$ passed exact coverage in all $13$ directions, had the expected quadratic rank $3$, and violated a blocker. The solver exited normally after $26{,}406$ decisions. Its checker validated each proof record during generation. The displayed compressed log is truncated, and the output gives no separate replay or root-level closure verdict.
 
 ## AI research runs
 
@@ -112,5 +114,6 @@ Reports from the six-agent research team. Everything in them is AI-generated and
 - [2026-11-29 run d9830a40](research/2026-11-29-run-d9830a40.md): completed. focused round complete
 - [2026-11-29 run c90122c0](research/2026-11-29-run-c90122c0.md): completed. focused round complete
 - [2026-11-29 run 00fd9fac](research/2026-11-29-run-00fd9fac.md): completed. focused round complete
-- [2026-11-29 run ce7f627d](research/2026-11-29-run-ce7f627d.md): running. 
+- [2026-11-29 run ce7f627d](research/2026-11-29-run-ce7f627d.md): completed. focused round complete
+- [2026-11-29 run e167fc96](research/2026-11-29-run-e167fc96.md): running. 
 
