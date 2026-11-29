@@ -1,0 +1,1843 @@
+{
+ "status": "succeeded",
+ "runtime_seconds": 8.698,
+ "result": {
+  "summary": "Exhausted roots with zero rank-6 pairs: [3, 4, 5, 8, 9, 12]. Roots with a directly verified witness: []. Partial counts cover only visited branches.",
+  "free_partner_indices": [
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28
+  ],
+  "pivot_indices": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20
+  ],
+  "roots": [
+   {
+    "r": 3,
+    "status": "EXHAUSTED",
+    "counts": {
+     "first_nodes": 382665,
+     "surviving_first_rows": 20,
+     "completed_joins": 20,
+     "eight_height_tuples": 20,
+     "full_pairs": 20,
+     "deviating_full_pairs": 0,
+     "rank6_pairs": 0
+    },
+    "legal_A0": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24
+    ],
+    "shards": [
+     {
+      "A0": 5,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 13084,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 6,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 15094,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 7,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 18242,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 8,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 18393,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 9,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 18978,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 10,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 21308,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 11,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 20599,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 12,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 20643,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 13,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 22135,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 14,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 21867,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 15,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 22103,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 16,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 21796,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 17,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 20461,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 18,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 20225,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 19,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 21977,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 20,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 19722,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 21,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 19863,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 22,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 18095,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 23,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 14657,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 24,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 13423,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     }
+    ],
+    "first_row_stream_sha256": "41c768cee900c7fbb51c5a345028820317fbcfc73cbad9e1418ee7ab80c124d9",
+    "witness": null,
+    "sanity_plane_intercept": 5
+   },
+   {
+    "r": 4,
+    "status": "EXHAUSTED",
+    "counts": {
+     "first_nodes": 345522,
+     "surviving_first_rows": 20,
+     "completed_joins": 20,
+     "eight_height_tuples": 20,
+     "full_pairs": 20,
+     "deviating_full_pairs": 0,
+     "rank6_pairs": 0
+    },
+    "legal_A0": [
+     2,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     27
+    ],
+    "shards": [
+     {
+      "A0": 2,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 28050,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 6,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 13365,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 7,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 13047,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 8,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 17549,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 9,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 16885,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 10,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 13591,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 11,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 15220,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 12,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 19912,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 13,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 14283,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 14,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 20378,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 15,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 22103,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 16,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 13710,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 17,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 20270,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 18,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 15427,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 19,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 13162,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 20,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 16999,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 21,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 17514,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 22,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 13305,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 23,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 13022,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 27,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 27730,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     }
+    ],
+    "first_row_stream_sha256": "35a2b8f6bbda96d67fd30a4575d8eaf29e35e58369fc907661123538c7a353d4",
+    "witness": null,
+    "sanity_plane_intercept": 2
+   },
+   {
+    "r": 5,
+    "status": "EXHAUSTED",
+    "counts": {
+     "first_nodes": 264934,
+     "surviving_first_rows": 20,
+     "completed_joins": 20,
+     "eight_height_tuples": 20,
+     "full_pairs": 20,
+     "deviating_full_pairs": 0,
+     "rank6_pairs": 0
+    },
+    "legal_A0": [
+     2,
+     3,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     26,
+     27
+    ],
+    "shards": [
+     {
+      "A0": 2,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 20423,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 3,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 9872,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 7,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 9982,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 8,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 12601,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 9,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 13760,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 10,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 10265,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 11,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 12520,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 12,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 12355,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 13,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 10172,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 14,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 21558,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 15,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 22056,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 16,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 9957,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 17,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 12259,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 18,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 11831,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 19,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 10457,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 20,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 13248,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 21,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 12198,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 22,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 9948,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 26,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 9875,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 27,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 19597,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     }
+    ],
+    "first_row_stream_sha256": "a42e633129c22c6f23d9741724ac13d966afd7d76cbadbc2fa2b2da380919866",
+    "witness": null,
+    "sanity_plane_intercept": 2
+   },
+   {
+    "r": 8,
+    "status": "EXHAUSTED",
+    "counts": {
+     "first_nodes": 388444,
+     "surviving_first_rows": 20,
+     "completed_joins": 20,
+     "eight_height_tuples": 530,
+     "full_pairs": 22,
+     "deviating_full_pairs": 0,
+     "rank6_pairs": 0
+    },
+    "legal_A0": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     23,
+     24,
+     25,
+     26,
+     27
+    ],
+    "shards": [
+     {
+      "A0": 2,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 27460,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 3,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 19936,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 4,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 19827,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 5,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 15485,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 6,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 12062,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 256,
+       "full_pairs": 2,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 10,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 18195,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 11,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 18319,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 12,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 23327,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 13,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 18479,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 14,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 21678,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 15,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 21133,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 16,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 16501,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 17,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 23139,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 18,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 19049,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 19,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 18175,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 23,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 12517,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 256,
+       "full_pairs": 2,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 24,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 15346,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 25,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 19695,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 26,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 19718,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 27,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 28403,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     }
+    ],
+    "first_row_stream_sha256": "7b97b147d2a20bf60d99f7725d91bee6d8b3f2c8e5bfce6f8f025e4fb1b0dad4",
+    "witness": null,
+    "sanity_plane_intercept": 2
+   },
+   {
+    "r": 9,
+    "status": "EXHAUSTED",
+    "counts": {
+     "first_nodes": 380406,
+     "surviving_first_rows": 20,
+     "completed_joins": 20,
+     "eight_height_tuples": 530,
+     "full_pairs": 22,
+     "deviating_full_pairs": 0,
+     "rank6_pairs": 0
+    },
+    "legal_A0": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27
+    ],
+    "shards": [
+     {
+      "A0": 2,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 32115,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 3,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 18417,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 4,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 16419,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 5,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 15914,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 6,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 16733,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 256,
+       "full_pairs": 2,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 7,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 13684,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 11,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 19139,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 12,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 21569,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 13,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 14705,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 14,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 22840,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 15,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 23391,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 16,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 14021,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 17,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 21724,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 18,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 18597,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 22,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 13932,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 23,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 16650,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 256,
+       "full_pairs": 2,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 24,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 15677,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 25,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 15150,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 26,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 17799,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 27,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 31930,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     }
+    ],
+    "first_row_stream_sha256": "200ffcb834346f4bbdecb99e623418a2d01f5a28647a5e927d93197d3497f4da",
+    "witness": null,
+    "sanity_plane_intercept": 2
+   },
+   {
+    "r": 12,
+    "status": "EXHAUSTED",
+    "counts": {
+     "first_nodes": 368136,
+     "surviving_first_rows": 20,
+     "completed_joins": 20,
+     "eight_height_tuples": 20,
+     "full_pairs": 20,
+     "deviating_full_pairs": 0,
+     "rank6_pairs": 0
+    },
+    "legal_A0": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     14,
+     15,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27
+    ],
+    "shards": [
+     {
+      "A0": 2,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 28794,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 3,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 19139,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 4,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 16540,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 5,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 13687,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 6,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 13545,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 7,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 14584,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 8,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 19113,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 9,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 16241,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 10,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 19731,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 14,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 22352,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 15,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 21989,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 19,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 19960,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 20,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 16054,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 21,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 19647,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 22,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 14731,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 23,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 13661,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 24,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 13793,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 25,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 16854,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 26,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 19176,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     },
+     {
+      "A0": 27,
+      "status": "EXHAUSTED",
+      "counts": {
+       "first_nodes": 28545,
+       "surviving_first_rows": 1,
+       "completed_joins": 1,
+       "eight_height_tuples": 1,
+       "full_pairs": 1,
+       "deviating_full_pairs": 0,
+       "rank6_pairs": 0
+      }
+     }
+    ],
+    "first_row_stream_sha256": "d8b86b571872ebd92f3a21b68e3ee2e01fc774df7d31d4c0dd8c5e72c22f5d30",
+    "witness": null,
+    "sanity_plane_intercept": 2
+   }
+  ],
+  "elapsed_seconds": 8.606012125004781
+ }
+}
