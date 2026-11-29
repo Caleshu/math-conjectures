@@ -168,6 +168,10 @@ For E4, the internal checker reread each emitted CNF and LRAT file, verified the
   - [Computational Mathematician] The quotient search completed at both primes. It exhausts the legal quotient graphs by choosing a height at each abscissa and deleting exactly the heights that make a forbidden secant with an assigned point. It checks the forbidden-slope permutations again at every leaf. At $19$ the full line sum and correction are visible. At $23$ the output excerpt ends before the aggregate, but it contains the histogram, $\sum_uR_u=0$, and the counts for every orbit of size parameter $|S_u|\leq11$. The moment argument below settles every orbit with $|S_u|\geq12$, so the order-$23$ conclusion also follows from the visible records. The finite scope is labeled periodic placements in dimension $3$ at these two primes.
 - **Unrestricted order-19 row cliques with replay certificates and independent cell DLX** [succeeded, finite computation]: Closed 614 order-72 shards. F3=3192, periodic=3192, aperiodic=0. DLX weighted centered count=pending. Status PARTIAL. ([code](computations/mrl_658965f0.py), [result](computations/mrl_658965f0.result.json))
   - [Computational Mathematician] The unrestricted search reports PARTIAL after $110.186$ seconds. The program catches its deadline and exits normally, so exit code zero does not certify completion. The excerpt supplies neither a complete weighted shard count nor a completed independent DLX total. The total legal-row count, centered-row count, number of root orbits, complete per-shard counts, $F_3(19)$, and aperiodic count cannot be credited to this run. The proposed values $820496$ and $43184$ remain controls in this record.  (marked UNTRUSTWORTHY by the agent)
+- **E1–E3. Root manifest and unrestricted row-clique counts** [succeeded, finite computation] ([code](computations/mrl_c9401980.py), [result](computations/mrl_c9401980.result.json))
+  - [Computational Mathematician] The final `with open('result.json','w')` block contains only `pass`. It creates an empty file and exits with status zero. The JSON parse error is therefore consistent with the source. `main()` never ran, so the orbit census, catalogue assertions, affine controls, and row-clique counts supply no finite verification.  (marked UNTRUSTWORTHY by the agent)
+- **E4. Independent cell-level dancing links, with per-root count comparison** [failed, finite computation] ([code](computations/mrl_0632215a.py), [result](computations/mrl_0632215a.result.json))
+  - [Computational Mathematician] The program reached `main()` and raised `FileNotFoundError` while loading `rows.json`. The preliminary incidence-matrix assertions had been reached before this point, but no root was forced in a counting shard. There is no DLX count or comparison with E-c94019.  (marked UNTRUSTWORTHY by the agent)
 
 ## AI research runs
 
@@ -197,5 +201,6 @@ Reports from the six-agent research team. Everything in them is AI-generated and
 - [2026-11-29 run 0db8f17b](research/2026-11-29-run-0db8f17b.md): completed. focused round complete
 - [2026-11-29 run b3bfd9b2](research/2026-11-29-run-b3bfd9b2.md): completed. focused round complete
 - [2026-11-29 run 1d6ec869](research/2026-11-29-run-1d6ec869.md): completed. focused round complete
-- [2026-11-29 run 9f75b634](research/2026-11-29-run-9f75b634.md): running. 
+- [2026-11-29 run 9f75b634](research/2026-11-29-run-9f75b634.md): completed. focused round complete
+- [2026-11-29 run b22e2b66](research/2026-11-29-run-b22e2b66.md): running. 
 
