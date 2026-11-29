@@ -135,6 +135,31 @@ The table specifies $T_u$ and the exhaustion flag for each of the $858$ individu
 | $(0,1,5)$ | 12 | 10 | 0 | $\varnothing$ | 20 | 580 | true |
 | $(0,1,8)$ | 12 | 10 | 1 | $(6,23)$ | 78 | 2262 | true |
 | $(0,1,9)$ | 12 | 10 | 1 | $(6,23)$ | 78 | 226
+- **Independent exhaustive count of full placements F_3(p), p<=13 (Claude Code verifier)** [succeeded, finite computation]: {"F3": {"5": 0, "7": 0, "11": 264, "13": 624}, "all_counted_affine": true, "planes_match_formula": true, "p29_witness_valid_nonaffine": true, "nature": "finite exhaustive computation for the listed p; independent of the agents' code"} ([code](computations/mrl_a6046856.py), [result](computations/mrl_a6046856.result.json))
+- **E1–E2. Enumerate toroidal rows and count unrestricted completions of every centered root** [succeeded, finite computation]: All centered roots exhausted. Every solution passed all 2197 line checks. ([code](computations/mrl_1b8ac042.py), [result](computations/mrl_1b8ac042.result.json))
+  - [Computational Mathematician] E1–E2 exhausts all $348$ centered roots individually. There are $4524$ legal rows, of which $130$ are affine. Among centered rows, $10$ are affine and $338$ are non-affine. The per-root results, in the form (completions, recursive calls), are $(6,77)$ for $g(t)=at$ with $a\in\{2,6,7,11\}$, $(4,49)$ for $a\in\{3,4,5,8,9,10\}$, and $(0,1)$ for each non-affine root. This gives $940$ recursive calls after fixing row zero. The displayed E2 output is truncated. The node counts outside the excerpt are deductions from the visible records and branching rules, justified below. The success summary records that every solution passed all $2197$ line checks. This is an exhaustive finite count with no periodicity or equivariance hypothesis.
+- **E3–E4. Independent cell exact cover with replayable proofs for excluded roots** [succeeded, finite computation]: Cell exact-cover count complete. Each certificate entry records its file hashes, LRAT replay and named-checker disposition. ([code](computations/mrl_9f14ed56.py), [result](computations/mrl_9f14ed56.result.json))
+  - [Computational Mathematician] E3 independently enumerates exact covers using $2197$ cell options and $2197$ primary line columns. It exhausts $16$ centered root orbits. The three affine representatives have slopes $2,3,5$, orbit sizes $4,4,2$, completion counts $6,4,4$, and cell-search node counts $1503,682,634$, respectively. The other $13$ representatives have zero completions. The weighted total is $4\cdot6+4\cdot4+2\cdot4=48$, with zero non-affine solutions.
+
+The non-affine $G_{48}$ orbit representatives follow. Each tuple gives $(g(0),\ldots,g(12))$. The ID is the suffix in the certificate filename `root_ID`.
+
+| ID | Orbit size | Representative |
+|---:|---:|---|
+| 1 | 48 | $(0,2,4,6,11,9,12,5,3,1,7,10,8)$ |
+| 2 | 48 | $(0,2,4,9,7,12,3,11,6,1,5,10,8)$ |
+| 3 | 48 | $(0,2,5,8,10,1,4,11,7,3,12,6,9)$ |
+| 4 | 48 | $(0,2,5,12,6,9,11,4,1,3,8,10,7)$ |
+| 5 | 12 | $(0,2,7,5,10,1,9,4,12,3,8,6,11)$ |
+| 6 | 24 | $(0,2,7,5,10,12,4,11,3,6,9,1,8)$ |
+| 7 | 24 | $(0,2,7,11,6,1,5,10,12,3,8,4,9)$ |
+| 8 | 24 | $(0,2,7,11,6,1,9,4,12,3,8,10,5)$ |
+| 9 | 24 | $(0,2,7,12,6,9,1,4,11,3,8,10,5)$ |
+| 10 | 4 | $(0,2,9,6,8,3,1,12,10,5,7,4,11)$ |
+| 11 | 24 | $(0,2,10,5,7,12,4,11,1,6,9,3,8)$ |
+| 12 | 4 | $(0,3,5,9,12,6,2,11,7,1,4,8,10)$ |
+| 14 | 6 | $(0,5,3,11,6,12,9,4,1,7,2,10,8)$ |
+
+For E4, the internal checker reread each emitted CNF and LRAT file, verified the ordered reverse-unit-propagation hints, and reached the empty clause. The manifest below gives its full returned fields and the reported SHA-25
 
 ## AI research runs
 

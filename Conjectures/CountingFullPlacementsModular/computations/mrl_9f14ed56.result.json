@@ -1,0 +1,844 @@
+{
+ "status": "succeeded",
+ "runtime_seconds": 1.819,
+ "result": {
+  "summary": "Cell exact-cover count complete. Each certificate entry records its file hashes, LRAT replay and named-checker disposition.",
+  "scope": [
+   3,
+   13
+  ],
+  "orbits": [
+   {
+    "g": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     10,
+     12,
+     1,
+     3,
+     5,
+     7,
+     9,
+     11
+    ],
+    "weight": 4,
+    "nodes": 1503,
+    "count": 6,
+    "nonaffine": 0,
+    "aperiodic": 0,
+    "status": "OPTIMAL"
+   },
+   {
+    "g": [
+     0,
+     2,
+     4,
+     6,
+     11,
+     9,
+     12,
+     5,
+     3,
+     1,
+     7,
+     10,
+     8
+    ],
+    "weight": 48,
+    "nodes": 51,
+    "count": 0,
+    "nonaffine": 0,
+    "aperiodic": 0,
+    "status": "INFEASIBLE"
+   },
+   {
+    "g": [
+     0,
+     2,
+     4,
+     9,
+     7,
+     12,
+     3,
+     11,
+     6,
+     1,
+     5,
+     10,
+     8
+    ],
+    "weight": 48,
+    "nodes": 34,
+    "count": 0,
+    "nonaffine": 0,
+    "aperiodic": 0,
+    "status": "INFEASIBLE"
+   },
+   {
+    "g": [
+     0,
+     2,
+     5,
+     8,
+     10,
+     1,
+     4,
+     11,
+     7,
+     3,
+     12,
+     6,
+     9
+    ],
+    "weight": 48,
+    "nodes": 19,
+    "count": 0,
+    "nonaffine": 0,
+    "aperiodic": 0,
+    "status": "INFEASIBLE"
+   },
+   {
+    "g": [
+     0,
+     2,
+     5,
+     12,
+     6,
+     9,
+     11,
+     4,
+     1,
+     3,
+     8,
+     10,
+     7
+    ],
+    "weight": 48,
+    "nodes": 76,
+    "count": 0,
+    "nonaffine": 0,
+    "aperiodic": 0,
+    "status": "INFEASIBLE"
+   },
+   {
+    "g": [
+     0,
+     2,
+     7,
+     5,
+     10,
+     1,
+     9,
+     4,
+     12,
+     3,
+     8,
+     6,
+     11
+    ],
+    "weight": 12,
+    "nodes": 32,
+    "count": 0,
+    "nonaffine": 0,
+    "aperiodic": 0,
+    "status": "INFEASIBLE"
+   },
+   {
+    "g": [
+     0,
+     2,
+     7,
+     5,
+     10,
+     12,
+     4,
+     11,
+     3,
+     6,
+     9,
+     1,
+     8
+    ],
+    "weight": 24,
+    "nodes": 71,
+    "count": 0,
+    "nonaffine": 0,
+    "aperiodic": 0,
+    "status": "INFEASIBLE"
+   },
+   {
+    "g": [
+     0,
+     2,
+     7,
+     11,
+     6,
+     1,
+     5,
+     10,
+     12,
+     3,
+     8,
+     4,
+     9
+    ],
+    "weight": 24,
+    "nodes": 37,
+    "count": 0,
+    "nonaffine": 0,
+    "aperiodic": 0,
+    "status": "INFEASIBLE"
+   },
+   {
+    "g": [
+     0,
+     2,
+     7,
+     11,
+     6,
+     1,
+     9,
+     4,
+     12,
+     3,
+     8,
+     10,
+     5
+    ],
+    "weight": 24,
+    "nodes": 29,
+    "count": 0,
+    "nonaffine": 0,
+    "aperiodic": 0,
+    "status": "INFEASIBLE"
+   },
+   {
+    "g": [
+     0,
+     2,
+     7,
+     12,
+     6,
+     9,
+     1,
+     4,
+     11,
+     3,
+     8,
+     10,
+     5
+    ],
+    "weight": 24,
+    "nodes": 66,
+    "count": 0,
+    "nonaffine": 0,
+    "aperiodic": 0,
+    "status": "INFEASIBLE"
+   },
+   {
+    "g": [
+     0,
+     2,
+     9,
+     6,
+     8,
+     3,
+     1,
+     12,
+     10,
+     5,
+     7,
+     4,
+     11
+    ],
+    "weight": 4,
+    "nodes": 54,
+    "count": 0,
+    "nonaffine": 0,
+    "aperiodic": 0,
+    "status": "INFEASIBLE"
+   },
+   {
+    "g": [
+     0,
+     2,
+     10,
+     5,
+     7,
+     12,
+     4,
+     11,
+     1,
+     6,
+     9,
+     3,
+     8
+    ],
+    "weight": 24,
+    "nodes": 72,
+    "count": 0,
+    "nonaffine": 0,
+    "aperiodic": 0,
+    "status": "INFEASIBLE"
+   },
+   {
+    "g": [
+     0,
+     3,
+     5,
+     9,
+     12,
+     6,
+     2,
+     11,
+     7,
+     1,
+     4,
+     8,
+     10
+    ],
+    "weight": 4,
+    "nodes": 19,
+    "count": 0,
+    "nonaffine": 0,
+    "aperiodic": 0,
+    "status": "INFEASIBLE"
+   },
+   {
+    "g": [
+     0,
+     3,
+     6,
+     9,
+     12,
+     2,
+     5,
+     8,
+     11,
+     1,
+     4,
+     7,
+     10
+    ],
+    "weight": 4,
+    "nodes": 682,
+    "count": 4,
+    "nonaffine": 0,
+    "aperiodic": 0,
+    "status": "OPTIMAL"
+   },
+   {
+    "g": [
+     0,
+     5,
+     3,
+     11,
+     6,
+     12,
+     9,
+     4,
+     1,
+     7,
+     2,
+     10,
+     8
+    ],
+    "weight": 6,
+    "nodes": 73,
+    "count": 0,
+    "nonaffine": 0,
+    "aperiodic": 0,
+    "status": "INFEASIBLE"
+   },
+   {
+    "g": [
+     0,
+     5,
+     10,
+     2,
+     7,
+     12,
+     4,
+     9,
+     1,
+     6,
+     11,
+     3,
+     8
+    ],
+    "weight": 2,
+    "nodes": 634,
+    "count": 4,
+    "nonaffine": 0,
+    "aperiodic": 0,
+    "status": "OPTIMAL"
+   }
+  ],
+  "certificates": [
+   {
+    "cnf": "root_1.cnf",
+    "lrat": "root_1.lrat",
+    "drat": "root_1.drat",
+    "g": [
+     0,
+     2,
+     4,
+     6,
+     11,
+     9,
+     12,
+     5,
+     3,
+     1,
+     7,
+     10,
+     8
+    ],
+    "weight": 48,
+    "internal_replay": {
+     "status": "VERIFIED",
+     "rup_additions": 51,
+     "final_empty_clause_id": 173627
+    },
+    "named_checker": {
+     "status": "UNAVAILABLE",
+     "detail": "Neither cake_lpr nor drat-trim is an executable in the working directory."
+    },
+    "sha256": {
+     "cnf": "f632ca91be9dc941ade72d49fd8368e0048a25a470661eb021c463b934d824c8",
+     "lrat": "4e3e71b0aee8b43d03f7eafe4f59066d95e3d777618502cbcd3be63e9d5204d3",
+     "drat": "46da7f1b4b9885bb9088b488a33d3083b19578cb6397af025898ada16c028233"
+    }
+   },
+   {
+    "cnf": "root_2.cnf",
+    "lrat": "root_2.lrat",
+    "drat": "root_2.drat",
+    "g": [
+     0,
+     2,
+     4,
+     9,
+     7,
+     12,
+     3,
+     11,
+     6,
+     1,
+     5,
+     10,
+     8
+    ],
+    "weight": 48,
+    "internal_replay": {
+     "status": "VERIFIED",
+     "rup_additions": 34,
+     "final_empty_clause_id": 173610
+    },
+    "named_checker": {
+     "status": "UNAVAILABLE",
+     "detail": "Neither cake_lpr nor drat-trim is an executable in the working directory."
+    },
+    "sha256": {
+     "cnf": "1abeb9125a4ace18bb00ca69afe7bb21ed8eb4d58839cc7aeec647ba67af7a98",
+     "lrat": "ce92b66db091d34b0256cd23c6337e2454850297a351f4b368e924ded4d90c58",
+     "drat": "e3f5b90e6059c46fcf5d8857c89d7d9f9bb9d3c157d864cfaea9bb80b82a2c64"
+    }
+   },
+   {
+    "cnf": "root_3.cnf",
+    "lrat": "root_3.lrat",
+    "drat": "root_3.drat",
+    "g": [
+     0,
+     2,
+     5,
+     8,
+     10,
+     1,
+     4,
+     11,
+     7,
+     3,
+     12,
+     6,
+     9
+    ],
+    "weight": 48,
+    "internal_replay": {
+     "status": "VERIFIED",
+     "rup_additions": 19,
+     "final_empty_clause_id": 173595
+    },
+    "named_checker": {
+     "status": "UNAVAILABLE",
+     "detail": "Neither cake_lpr nor drat-trim is an executable in the working directory."
+    },
+    "sha256": {
+     "cnf": "3e7312403f1408fcb746e179a46010639d585b8422a4ca652c95c66c57954f4f",
+     "lrat": "3e9f7296c943db4c6d0681433e0db7379ddca89a29bd27a93bd00412b7ff0328",
+     "drat": "0408c3d77c9f18f5a605d66763fd70ef6d2b8c5e51c996f4bc80e97b8825da6e"
+    }
+   },
+   {
+    "cnf": "root_4.cnf",
+    "lrat": "root_4.lrat",
+    "drat": "root_4.drat",
+    "g": [
+     0,
+     2,
+     5,
+     12,
+     6,
+     9,
+     11,
+     4,
+     1,
+     3,
+     8,
+     10,
+     7
+    ],
+    "weight": 48,
+    "internal_replay": {
+     "status": "VERIFIED",
+     "rup_additions": 76,
+     "final_empty_clause_id": 173652
+    },
+    "named_checker": {
+     "status": "UNAVAILABLE",
+     "detail": "Neither cake_lpr nor drat-trim is an executable in the working directory."
+    },
+    "sha256": {
+     "cnf": "a0088c591be9296afd6f28c8b296e65d68346d141f9bd6f49112bf090a88c0f4",
+     "lrat": "162459c355166957d64569ebcaf0d537dec87624b9361e8282527724e487e1be",
+     "drat": "e0ad62663e28c540188f691d7dcb12da12e18e98246256fff416e9b05f67cc7b"
+    }
+   },
+   {
+    "cnf": "root_5.cnf",
+    "lrat": "root_5.lrat",
+    "drat": "root_5.drat",
+    "g": [
+     0,
+     2,
+     7,
+     5,
+     10,
+     1,
+     9,
+     4,
+     12,
+     3,
+     8,
+     6,
+     11
+    ],
+    "weight": 12,
+    "internal_replay": {
+     "status": "VERIFIED",
+     "rup_additions": 32,
+     "final_empty_clause_id": 173608
+    },
+    "named_checker": {
+     "status": "UNAVAILABLE",
+     "detail": "Neither cake_lpr nor drat-trim is an executable in the working directory."
+    },
+    "sha256": {
+     "cnf": "5e48076ae0ee2764731866f476b6638c279bfc84b8e2328a31cc82f8c61495a0",
+     "lrat": "e625ad362750de7d7aa745842a5821f148b7e4076bb19732206eff6a1a769565",
+     "drat": "52fd2d8e5c9e04cac1a1b31b7a3c3eed5f49461c2e465aea893e5ba89c62cc16"
+    }
+   },
+   {
+    "cnf": "root_6.cnf",
+    "lrat": "root_6.lrat",
+    "drat": "root_6.drat",
+    "g": [
+     0,
+     2,
+     7,
+     5,
+     10,
+     12,
+     4,
+     11,
+     3,
+     6,
+     9,
+     1,
+     8
+    ],
+    "weight": 24,
+    "internal_replay": {
+     "status": "VERIFIED",
+     "rup_additions": 71,
+     "final_empty_clause_id": 173647
+    },
+    "named_checker": {
+     "status": "UNAVAILABLE",
+     "detail": "Neither cake_lpr nor drat-trim is an executable in the working directory."
+    },
+    "sha256": {
+     "cnf": "6f0ace1ee51926a6d2c9e2aed4bb832bd6e8f16148fdd3972628449e9a27d84c",
+     "lrat": "bfa15d6d8793f7bd7ed5ec772174bddf976b70fb7e657d0a88891345f0340008",
+     "drat": "3aa02982f845077398c5996cf280edaff0c0b63c31aaab8f622bf00d0b562d94"
+    }
+   },
+   {
+    "cnf": "root_7.cnf",
+    "lrat": "root_7.lrat",
+    "drat": "root_7.drat",
+    "g": [
+     0,
+     2,
+     7,
+     11,
+     6,
+     1,
+     5,
+     10,
+     12,
+     3,
+     8,
+     4,
+     9
+    ],
+    "weight": 24,
+    "internal_replay": {
+     "status": "VERIFIED",
+     "rup_additions": 37,
+     "final_empty_clause_id": 173613
+    },
+    "named_checker": {
+     "status": "UNAVAILABLE",
+     "detail": "Neither cake_lpr nor drat-trim is an executable in the working directory."
+    },
+    "sha256": {
+     "cnf": "804534a820d2a3bd052dd67e47c80bf9d32411f27dbc153a07a3fe08a4692b7e",
+     "lrat": "ad2d7bd4244d1a7b70afd63bcdb587d7045da7fbab6c485546cbb3b38f18ac1a",
+     "drat": "3981eb0fbad40d5f58b64049d121ac15f43a5298a47bf96e7bd610c03f11778e"
+    }
+   },
+   {
+    "cnf": "root_8.cnf",
+    "lrat": "root_8.lrat",
+    "drat": "root_8.drat",
+    "g": [
+     0,
+     2,
+     7,
+     11,
+     6,
+     1,
+     9,
+     4,
+     12,
+     3,
+     8,
+     10,
+     5
+    ],
+    "weight": 24,
+    "internal_replay": {
+     "status": "VERIFIED",
+     "rup_additions": 29,
+     "final_empty_clause_id": 173605
+    },
+    "named_checker": {
+     "status": "UNAVAILABLE",
+     "detail": "Neither cake_lpr nor drat-trim is an executable in the working directory."
+    },
+    "sha256": {
+     "cnf": "478b9a74e6eef048fb35ac9ad83464464128bb02920c09a1546ce9b4106adfd3",
+     "lrat": "b04a07ec97635076b48c1a917278fc216ad08ceae211344b8c8262d43da95776",
+     "drat": "c78d6a6ffbc300518e8ed12c72e369fb6dc353f3a1bd62b8a44963488dd66a43"
+    }
+   },
+   {
+    "cnf": "root_9.cnf",
+    "lrat": "root_9.lrat",
+    "drat": "root_9.drat",
+    "g": [
+     0,
+     2,
+     7,
+     12,
+     6,
+     9,
+     1,
+     4,
+     11,
+     3,
+     8,
+     10,
+     5
+    ],
+    "weight": 24,
+    "internal_replay": {
+     "status": "VERIFIED",
+     "rup_additions": 66,
+     "final_empty_clause_id": 173642
+    },
+    "named_checker": {
+     "status": "UNAVAILABLE",
+     "detail": "Neither cake_lpr nor drat-trim is an executable in the working directory."
+    },
+    "sha256": {
+     "cnf": "07dc03457f6d1c1825276d50a492378e1c607c566a3e5f43db586b6a8adc0ec6",
+     "lrat": "1b2b52ee0f28437e1f4abadad9050c408e8e2d8ebdfd9d986bc4cf80e6583304",
+     "drat": "4c027c6fcec69b75711a4c853a98f5f7ce0dfc242ba04ae548df8a4abcba16ac"
+    }
+   },
+   {
+    "cnf": "root_10.cnf",
+    "lrat": "root_10.lrat",
+    "drat": "root_10.drat",
+    "g": [
+     0,
+     2,
+     9,
+     6,
+     8,
+     3,
+     1,
+     12,
+     10,
+     5,
+     7,
+     4,
+     11
+    ],
+    "weight": 4,
+    "internal_replay": {
+     "status": "VERIFIED",
+     "rup_additions": 54,
+     "final_empty_clause_id": 173630
+    },
+    "named_checker": {
+     "status": "UNAVAILABLE",
+     "detail": "Neither cake_lpr nor drat-trim is an executable in the working directory."
+    },
+    "sha256": {
+     "cnf": "5060f35f0c2b53d04bb647712b07dc3341995d850f4354391121eabc4ab10931",
+     "lrat": "d78328b66f00d4ecd0ba07b72dcc2ac2ef9ac980b95107c2ca4ce0a132965a45",
+     "drat": "db9d1ce097d01f6cfcc487bfa6075bb838b09504dfcd53367e166bff0e93cd9c"
+    }
+   },
+   {
+    "cnf": "root_11.cnf",
+    "lrat": "root_11.lrat",
+    "drat": "root_11.drat",
+    "g": [
+     0,
+     2,
+     10,
+     5,
+     7,
+     12,
+     4,
+     11,
+     1,
+     6,
+     9,
+     3,
+     8
+    ],
+    "weight": 24,
+    "internal_replay": {
+     "status": "VERIFIED",
+     "rup_additions": 72,
+     "final_empty_clause_id": 173648
+    },
+    "named_checker": {
+     "status": "UNAVAILABLE",
+     "detail": "Neither cake_lpr nor drat-trim is an executable in the working directory."
+    },
+    "sha256": {
+     "cnf": "83de1521257a6b0db871f991fc2f3c4490b876cb26a82e6e137ad6a373f96883",
+     "lrat": "28ecca38853cd8bebd7ad1ee1be450965ec1ee60504314d4d3bb74a1e1f1628a",
+     "drat": "23ef77f248b4cb0f725c9775edc3a40a125aa2bac07de63e62fb52b68a844654"
+    }
+   },
+   {
+    "cnf": "root_12.cnf",
+    "lrat": "root_12.lrat",
+    "drat": "root_12.drat",
+    "g": [
+     0,
+     3,
+     5,
+     9,
+     12,
+     6,
+     2,
+     11,
+     7,
+     1,
+     4,
+     8,
+     10
+    ],
+    "weight": 4,
+    "internal_replay": {
+     "status": "VERIFIED",
+     "rup_additions": 19,
+     "final_empty_clause_id": 173595
+    },
+    "named_checker": {
+     "status": "UNAVAILABLE",
+     "detail": "Neither cake_lpr nor drat-trim is an executable in the working directory."
+    },
+    "sha256": {
+     "cnf": "3b6d028c27c1a6fdd0c1d8a1e6039bf6748e79be53d907259745bbaab076b14a",
+     "lrat": "920e8aec20fb59df61e8f5d608bfd7a8372fb7183b548a8ee162a34d5fc3a393",
+     "drat": "4489a16f62a749154531bea0e939868e51a8e7af849f830ae68a35ac7897efb0"
+    }
+   },
+   {
+    "cnf": "root_14.cnf",
+    "lrat": "root_14.lrat",
+    "drat": "root_14.drat",
+    "g": [
+     0,
+     5,
+     3,
+     11,
+     6,
+     12,
+     9,
+     4,
+     1,
+     7,
+     2,
+     10,
+     8
+    ],
+    "weight": 6,
+    "internal_replay": {
+     "status": "VERIFIED",
+     "rup_additions": 73,
+     "final_empty_clause_id": 173649
+    },
+    "named_checker": {
+     "status": "UNAVAILABLE",
+     "detail": "Neither cake_lpr nor drat-trim is an executable in the working directory."
+    },
+    "sha256": {
+     "cnf": "52c9540075679794170744b4c81fe111bacb357d5785520afa4673f6c0933faa",
+     "lrat": "07d57279321e60161f7e039ba43452cd0ee7e5e754610044215697bbf176a657",
+     "drat": "dc7f6161021f1bfefe4572ceabf639f6947c1749b93cec0934726452d3ebb71f"
+    }
+   }
+  ],
+  "search_status": "OPTIMAL",
+  "centered_roots": 348,
+  "C0": 48,
+  "F3": 624,
+  "nonaffine_centered": 0,
+  "aperiodic_centered": 0
+ }
+}

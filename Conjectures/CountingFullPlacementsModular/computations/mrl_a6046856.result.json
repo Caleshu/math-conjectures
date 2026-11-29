@@ -1,0 +1,96 @@
+{
+ "status": "succeeded",
+ "runtime_seconds": 59.252,
+ "result": {
+  "counts": [
+   {
+    "p": 5,
+    "toroidal_perms": 10,
+    "F3": 0,
+    "affine": 0,
+    "formula": 0,
+    "seconds": 0.0
+   },
+   {
+    "p": 7,
+    "toroidal_perms": 28,
+    "F3": 0,
+    "affine": 0,
+    "formula": 0,
+    "seconds": 0.0
+   },
+   {
+    "p": 11,
+    "toroidal_perms": 88,
+    "F3": 264,
+    "affine": 264,
+    "formula": 264,
+    "seconds": 0.25
+   },
+   {
+    "p": 13,
+    "toroidal_perms": 4524,
+    "F3": 624,
+    "affine": 624,
+    "formula": 624,
+    "seconds": 58.76
+   }
+  ],
+  "planes": [
+   {
+    "p": 11,
+    "slope_pairs": 24,
+    "planes": 264,
+    "formula": 264
+   },
+   {
+    "p": 13,
+    "slope_pairs": 48,
+    "planes": 624,
+    "formula": 624
+   },
+   {
+    "p": 17,
+    "slope_pairs": 120,
+    "planes": 2040,
+    "formula": 2040
+   },
+   {
+    "p": 19,
+    "slope_pairs": 168,
+    "planes": 3192,
+    "formula": 3192
+   },
+   {
+    "p": 23,
+    "slope_pairs": 288,
+    "planes": 6624,
+    "formula": 6624
+   },
+   {
+    "p": 29,
+    "slope_pairs": 528,
+    "planes": 15312,
+    "formula": 15312
+   }
+  ],
+  "witness_p29": {
+   "size": 841,
+   "non_attacking": true,
+   "non_affine": true,
+   "control_z_eq_x_rejected": true
+  },
+  "summary": {
+   "F3": {
+    "5": 0,
+    "7": 0,
+    "11": 264,
+    "13": 624
+   },
+   "all_counted_affine": true,
+   "planes_match_formula": true,
+   "p29_witness_valid_nonaffine": true,
+   "nature": "finite exhaustive computation for the listed p; independent of the agents' code"
+  }
+ }
+}
