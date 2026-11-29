@@ -31,3 +31,7 @@ Source: Oleg Evnin, *Schwinger-Dyson recursion, Gröbner elimination and graph c
 
 - For finite-dimensional polynomial actions satisfying the sufficient conditions of Section 2.3, the paper reduces the moment equations to a finite first-order differential system. *(Oleg Evnin, Schwinger-Dyson recursion, Gröbner elimination and graph combinatorics, arXiv:2611.34114 (Section 2, equation (10) and Sections 2.2–2.3, pages 5–9))*
 
+## Novelty pre-check
+
+Verdict: **likely_open**. R3 and R5 derive differential equations and reductions from representations of individual Feynman integrals. R8 connects graph equations to Yangian symmetry in fishnet theories, making it the closest lead. Its abstract places the symmetry at the graph level and leaves open whether a holonomic identity of the generating functional implies those equations. The supplied records give no evidence that this step has been achieved. That absence does not prove openness.
+
