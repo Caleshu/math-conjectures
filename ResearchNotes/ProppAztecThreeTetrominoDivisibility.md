@@ -33,3 +33,5 @@ The [standalone checker](./check-propp-three-tetromino-divisibility.cjs), run wi
 - Propp, §6 and Figure 13: https://math.colgate.edu/~integers/x30/x30.pdf#page=12
 - OEIS A356514: https://oeis.org/A356514
 - Barkley and Liu, Theorem 3.5: https://www.combinatorics.org/ojs/index.php/eljc/article/view/v28i2p51
+
+The separate [proof of Propp’s Conjecture 3](./ProppAztecConjecture3.md) now determines the exact valuation for the square-and-horizontal-skew palette.

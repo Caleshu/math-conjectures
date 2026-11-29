@@ -199,3 +199,9 @@ title = "Propp’s three-tetromino divisibility conjecture (A356514)"
 category = "proved"
 result = "For every order n, the count with square, horizontal straight, and horizontal skew tetrominoes is divisible by 2^⌊n/2⌋."
 verification = "Exact binary nullity and planar matching divisibility"
+
+[ProppAztecConjecture3]
+title = "Propp’s Conjecture 3: exact 2-adic valuation of Aztec-diamond tilings (A356513)"
+category = "proved"
+result = "With square and horizontal skew tetrominoes, the exact exponent of 2 is n−1 for even n and (n−1)/2 for odd n, at every positive order."
+verification = "Signed planar matching determinant and exact Gram matrix congruences"
