@@ -1,0 +1,27 @@
+{
+ "status": "succeeded",
+ "runtime_seconds": 80.126,
+ "result": {
+  "scope": "Centered H-invariant placements in F_29^3, H the nonzero squares",
+  "sign_key": "+ denotes square multiples and - denotes nonsquare multiples of the listed representative",
+  "sanity": {
+   "known_plane_verified": true,
+   "root_signed_pairs_checked_by_expansion": 36
+  },
+  "ray_pairs": 858,
+  "projective_line_domains": 343,
+  "root_profile_options": 62,
+  "root_symmetry_representatives": 21,
+  "status": "UNKNOWN",
+  "summary": "Search budget reached. Only the listed root branches are certified closed by this run.",
+  "exhaustion_statistics": {
+   "nodes": 121171,
+   "empty_domain": 33390,
+   "inconsistent_cycle": 58947,
+   "consistent_profiles": 1,
+   "periodic_orientations_mod_global_flip": 1
+  },
+  "closed_root_options": [],
+  "elapsed_seconds": 80.001
+ }
+}
