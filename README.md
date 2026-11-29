@@ -11,7 +11,7 @@ See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and rep
 
 | ✅ Proved (true) | ❌ Disproved (false) | ⏳ Open |
 |:-:|:-:|:-:|
-| **20** | **11** | **33** |
+| **21** | **11** | **32** |
 
 *Verification* says how a result is known. **Lean-verified**: checked by the Lean kernel. **Computer-assisted / computer-checked**: an exact computation, reproducible from the folder. **AI research**: produced by MathResearchLab's AI agents and not yet checked by a human. Treat it as a lead, not a theorem. Problems marked 🤖 were found and researched by MathResearchLab (`platform/`). New folders are picked up automatically. To change a problem's category or summary, edit `problems.toml`.
 
@@ -22,6 +22,7 @@ See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and rep
 | [Calkin–Wilf CW7: digit sets below 4b](Conjectures/CalkinWilfSmallDigitMonotonicity/) | Exact monotonicity criterion for nontrivial digit sets containing zero and with all digits below 4b in base b. Arbitrary sets are not classified. | Mathematical proof |
 | [Dorward’s Conjecture 4.1: unimodality for exactly one 112 pattern](Conjectures/Dorward112Unimodality/) | The coefficient sequence is unimodal at every length, proving Conjecture 4.1 as stated. The stronger Sperner claim is separate. | Mathematical proof via the isotropic Grassmannian and hard Lefschetz |
 | [Dorward’s Question 5.2: all-multiplicity Wilf equivalence](Conjectures/DorwardAllKWilf/) | Yes: the distinct patterns 1121 and 1211 have matching occurrence-count distributions at every length. More generally, reversing the two positive runs of 1 around a singleton 2 preserves all multiplicities. | Combinatorial proof by a length-preserving involution |
+| [Equi-independence number α₌(Qₙ) of the hypercube (Sagols–Morales-Luna)](Conjectures/EquiIndependenceNumberHypercube/) | Ben Barber’s Theorem 1 gives the exact maximum in every positive dimension. In particular Q₆ = 20 and Q₇ = 44. | Published proof (Barber, Theorem 1) |
 | [Erdős #614: exact ERSS range](Conjectures/Erdos614ERSSBand/) | Exact extremal value and equality cases for k+2 ≤ n ≤ 2k. The all-n problem remains open. | Proof with exact finite checks; extension not Lean-formalized |
 | [Exactly sixteen positive fourth powers: eventual threshold](Conjectures/FourthPowersExactSixteen/) | Every sufficiently large integer is a sum of exactly 16 positive fourth powers, but not every sufficiently large integer is a sum of 15. Complete small-exception lists are not claimed. | Corollary of Wang–Zhao; exact bounded checks |
 | [Gonality of Q_6](Conjectures/GonalityQ6/) | **gon(Q_6) = 32** (computer-assisted proof; computations re-run independently) | Computer-assisted; Lean formalization of the finite lemmas in progress |
@@ -83,7 +84,6 @@ See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and rep
 | [Chromatic-segment vectors δᵢ(h) of Hamiltonian cycles of Qₙ (Sagols–Morales-Luna)](Conjectures/ChromaticSegmentsVectors/) 🤖 | First AI research run stopped at its runtime limit before review (31 unreviewed claims); being re-run | AI research (not human-reviewed) |
 | [Counting full placements of modular queens](Conjectures/CountingFullPlacementsModular/) 🤖 | AI research run in progress. | AI research (not human-reviewed) |
 | [Critical exponents of morphic images (Currie Conj. 1)](Conjectures/CurrieExponent/) | 4 of 10 morphisms proved, the rest reduce to two words; numerics consistent | Partial proof |
-| [Equi-independence number α₌(Qₙ) of the hypercube (Sagols–Morales-Luna)](Conjectures/EquiIndependenceNumberHypercube/) 🤖 | Exact values for $m\le 7$: 0, 0, 2, 4, 10, 20, 44 (CP-SAT; $m\le 4$ also brute force). Open in general | Computational (solver-dependent for m ≥ 5) |
 | [Erdős Problem 151 — cliqueFree four](Conjectures/ErdS151CliqueFree/) 🤖 | AI research run finished; see the folder's report. | AI research (not human-reviewed) |
 | [Erdős Problem 366 — weaker](Conjectures/ErdS366Weaker/) 🤖 | AI research run finished; see the folder's report. | AI research (not human-reviewed) |
 | [Erdős Problem 614](Conjectures/Erdos614/) | Exact in the full ERSS band k+2 ≤ n ≤ 2k; exact beyond 2k through the five-halves transition for k ≥ 660. The all-n problem is still open in this work. [Proofs](ResearchNotes/Erdos614/). | Earlier range Lean-verified; extended proof with exact finite checks |

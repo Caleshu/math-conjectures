@@ -223,3 +223,9 @@ title = "Propp’s exact 2-adic valuation of triangular matchings (A071093)"
 category = "proved"
 result = "For every admissible triangular side length n, the matching count has exact exponent ⌊(n+1)/4⌋ of 2. Odd-part periodicity is separate."
 verification = "Planar Pfaffian and nonsingular binary form; exact cross-checks"
+
+[EquiIndependenceNumberHypercube]
+title = "Equi-independence number α₌(Qₙ) of the hypercube (Sagols–Morales-Luna)"
+category = "proved"
+result = "Ben Barber’s Theorem 1 gives the exact maximum in every positive dimension. In particular Q₆ = 20 and Q₇ = 44."
+verification = "Published proof (Barber, Theorem 1)"
