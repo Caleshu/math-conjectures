@@ -1,8 +1,8 @@
 # Counterexample to Mansour’s proposed length-five 1-Wilf list
 
-These proofs are follow-ups to the [length-four classification](./MansourLengthFourExactlyOnce.md). The arguments below prove two further equivalences on restricted growth functions (RGFs), for every ambient length. They do not complete the length-five classification.
+These proofs are follow-ups to the [length-four classification](./MansourLengthFourExactlyOnce.md). The arguments below prove two further equivalences on restricted growth functions (RGFs), for every ambient length. The [complete length-five classification](./MansourLengthFiveComplete.md) now proves there are exactly five nonsingleton classes.
 
-[Mansour’s Research Direction 6.6 and Table 6.11](https://www.oreilly.com/library/view/combinatorics-of-set/9781439863343/chapter-71.html) propose an exhaustive list of four nonsingleton classes for exactly-once occurrences at pattern length five. **The stated list is false:** 12232 and 12322 form another nonsingleton class, missing from it. Their common exactly-once count at ambient length seven is 45, whereas the four named groups in the proposed list have counts 43, 55, 53, and 65 at that length, respectively. The literal checker verifies these counts. This refutes the proposed list, not necessarily the number four taken on its own.
+[Mansour’s Research Direction 6.6 and Table 6.11](https://www.oreilly.com/library/view/combinatorics-of-set/9781439863343/chapter-71.html) propose an exhaustive list of four nonsingleton classes for exactly-once occurrences at pattern length five. **The stated list is false:** 12232 and 12322 form another nonsingleton class, missing from it. Their common exactly-once count at ambient length seven is 45, whereas the four named groups in the proposed list have counts 43, 55, 53, and 65 at that length, respectively. The literal checker verifies these counts. The [completed classification](./MansourLengthFiveComplete.md) also refutes the number four taken on its own.
 
 
 ## 12232 and 12322
@@ -37,7 +37,7 @@ $$
 
 ## Scope
 
-The prefix bijection and generating function apply at every ambient length, not just through the finite comparison. A literal subsequence check on all 52 length-five patterns through ambient length ten leaves five nonsingleton candidate classes. Four are proved here or in the [length-four note](./MansourLengthFourExactlyOnce.md): {12232,12322}, {11121,11211,12111}, {12334,12345}, and {12342,12343}. The remaining candidate {12123,12323} is not settled here. See the [standalone checker](./check-mansour-1-wilf.cjs). No priority claim is made.
+The prefix bijection and generating function apply at every ambient length, not just through the finite comparison. A literal subsequence check on all 52 length-five patterns through ambient length ten leaves five nonsingleton candidate classes. Four are proved here or in the [length-four note](./MansourLengthFourExactlyOnce.md): {12232,12322}, {11121,11211,12111}, {12334,12345}, and {12342,12343}. The [all-length insertion proof](./MansourLengthFiveComplete.md) settles {12123,12323}, completing the classification. See the [standalone checker](./check-mansour-1-wilf.cjs). No priority claim is made.
 
 ## Exact enumeration for 12323
 
@@ -56,4 +56,4 @@ $$
 $$
 where each $N$ is an independent noncrossing partition of its interval, and the starred group is repeated any nonnegative number of times. Conversely any choice of these intervals gives exactly the desired crossing when the resulting blocks are canonically labeled by their first appearances. The generating function is $x^4 C(x)^4/(1-xC(x))=x^4 C(x)^5$. Giving each position of $H$ a following run of 1s in $w$ applies the substitution $u=x/(1-x)$, and one initial 1 supplies the prefactor $x$.
 
-A [second checker](./check-mansour-final-pair.c) scans literal index tuples on every RGF through length twelve. It matches the formula and finds the same exactly-once counts for 12123 through that range (149,665 each at length twelve). Compile with `cc -O3 ResearchNotes/check-mansour-final-pair.c -o /tmp/mansour-check` and run the executable. This finite agreement gives no all-length proof for 12123.
+A [second checker](./check-mansour-final-pair.c) scans literal index tuples on every RGF through length thirteen. It matches the formula and finds the same exactly-once counts for 12123 through that range (696,130 each at length thirteen). Compile with `cc -O3 ResearchNotes/check-mansour-final-pair.c -o /tmp/mansour-check` and run the executable. The [all-length proof for 12123](./MansourLengthFiveComplete.md) gives the same formula.

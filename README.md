@@ -11,7 +11,7 @@ See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and rep
 
 | ✅ Proved (true) | ❌ Disproved (false) | ⏳ Open |
 |:-:|:-:|:-:|
-| **15** | **10** | **33** |
+| **16** | **10** | **33** |
 
 *Verification* says how a result is known. **Lean-verified**: checked by the Lean kernel. **Computer-assisted / computer-checked**: an exact computation, reproducible from the folder. **AI research**: produced by MathResearchLab's AI agents and not yet checked by a human. Treat it as a lead, not a theorem. Problems marked 🤖 were found and researched by MathResearchLab (`platform/`). New folders are picked up automatically. To change a problem's category or summary, edit `problems.toml`.
 
@@ -27,6 +27,7 @@ See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and rep
 | [Gonality of Q_6](Conjectures/GonalityQ6/) | **gon(Q_6) = 32** (computer-assisted proof; computations re-run independently) | Computer-assisted; Lean formalization of the finite lemmas in progress |
 | [Kuca's conjecture, V(2,5)](Conjectures/KucaV25/) | **Proved** for n = 5: even terms are 2, 10, 52 (period 694 from 2131) | Computer-assisted; Lean formalization in progress |
 | [Mandal's modified totient: at most four distinct primes](Conjectures/MandalPhiPlusFourPrimeRange/) | 4 is the only composite solution within this prime-factor range. General existence remains open. | Proof and exhaustive exact finite reduction |
+| [Mansour’s corrected length-five exactly-once classification](Conjectures/MansourLengthFiveComplete/) | All 52 patterns are classified: five nonsingleton 1-Wilf classes and 41 singleton classes. This is the corrected classification, not the original four-class claim. | All-length equivalences and exact distinguishing counts |
 | [Mansour’s length-four exactly-once classification (Research Direction 6.6)](Conjectures/MansourLengthFourExactlyOnce/) | Exactly two nontrivial 1-Wilf classes: {1121, 1211} and {1223, 1234}. The full length-four claim is proved; lengths five and higher are separate. | All-length proofs for the equivalent pairs and exact distinguishing counts for all other pairs |
 | [Modular queens: exact common line sums](Conjectures/ModularQueensLineSums/) | Classifies all common queen-line sums; constructs optimal uniform partitions. | Mathematical proof |
 | [Modular queens: exact packings on small sides](Conjectures/ModularQueensExactPackings/) | Exact packing and coloring for sides 4 and 6 in every dimension d ≥ 2, and for side 5 in even dimensions; exactly seven queens fit in the side-5 cube. | Proof and exhaustive check for the side-5 cube |
@@ -45,7 +46,7 @@ See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and rep
 | [Evnin: polynomial recurrence for a nonlocal quartic model](Conjectures/EvninNonlocalQuarticRecurrence/) | No fixed-width polynomial-coefficient linear recurrence for the specified Gaussian-field perturbation. The broader question for local interactions remains open. | Mathematical proof |
 | [Hypercube path extension: local degree test](Conjectures/HypercubePathLocalDegreeCriterion/) | The local degree test is insufficient; counterexamples exist in every dimension at least four. | Explicit construction and proof |
 | [Inscribed squares in hypercube Hamiltonian cycles (Sagols–Morales-Luna)](Conjectures/HypercubeSquares/) | **False**; square-free Hamiltonian cycle of Q_8 (also Q_9, Q_10); true for n ≤ 6 | Lean-verified |
-| [Mansour’s proposed length-five exactly-once list (Research Direction 6.6)](Conjectures/MansourLengthFiveProposedList/) | The proposed exhaustive list misses the class {12232, 12322}, proved equivalent at every ambient length. The entire classification is separate. | Counterexample by a bijection; exact counts distinguish it from the listed classes |
+| [Mansour’s proposed length-five exactly-once list (Research Direction 6.6)](Conjectures/MansourLengthFiveProposedList/) | The list misses {12232, 12322}. The corrected classification has five nonsingleton classes, not four. | Counterexample by a bijection; exact counts distinguish it from the listed classes |
 | [Order sequences of equal-order simple groups (Cameron–Dey Q8.5)](Conjectures/OrderSequenceSimple/) | **Answered: no**; PSp(6,5) and Ω(7,5) (also PSp(8,3), Ω(9,3)) have incomparable order sequences | Computer-assisted (GAP, cross-checked) |
 | [Parity vectors of Hamiltonian cycles of Qₙ are the balanced vectors (Sagols–Morales-Luna)](Conjectures/ParityVectors/) 🤖 | The 'if' direction is false: in $Q_3$ with $k=4$ the balanced vector 0011 is never a parity vector (for $k=2^{n-1}$ every parity vector alternates) | Elementary proof + exhaustive computer check (n ≤ 4) |
 | [Tightness of the bound α₌(Qₙ) ≥ 2ⁿ⁻² for even n (Sagols–Morales-Luna)](Conjectures/AlphaEqLowerBoundTightness/) 🤖 | False at $n=6$: an explicit balanced independent set of size 20 in $Q_6$ gives $\alpha_=(Q_6)\ge 20>16$ | Explicit witness, computer-checked |

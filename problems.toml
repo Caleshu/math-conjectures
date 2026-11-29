@@ -185,5 +185,11 @@ verification = "All-length proofs for the equivalent pairs and exact distinguish
 [MansourLengthFiveProposedList]
 title = "Mansour’s proposed length-five exactly-once list (Research Direction 6.6)"
 category = "disproved"
-result = "The proposed exhaustive list misses the class {12232, 12322}, proved equivalent at every ambient length. The entire classification is separate."
+result = "The list misses {12232, 12322}. The corrected classification has five nonsingleton classes, not four."
 verification = "Counterexample by a bijection; exact counts distinguish it from the listed classes"
+
+[MansourLengthFiveComplete]
+title = "Mansour’s corrected length-five exactly-once classification"
+category = "proved"
+result = "All 52 patterns are classified: five nonsingleton 1-Wilf classes and 41 singleton classes. This is the corrected classification, not the original four-class claim."
+verification = "All-length equivalences and exact distinguishing counts"

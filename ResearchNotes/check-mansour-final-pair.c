@@ -3,12 +3,12 @@
 #include <stdint.h>
 
 /* Literal generation of RGFs and scans of increasing position tuples.
- * A scan stops once there are two occurrences. */
+ * A scan stops once there are three occurrences. */
 static unsigned char word[13];
 static int n;
-static uint64_t total, first, second;
+static uint64_t total, first, second, first_two, second_two;
 
-static int exactly_one(int which) {
+static int occurrences_capped(int which) {
     int k = 0;
     for (int a=0; a<n-4; ++a)
     for (int b=a+1; b<n-3; ++b) {
@@ -18,19 +18,20 @@ static int exactly_one(int which) {
             for (int d=c+1; d<n-1; ++d) {
                 if (word[d]!=word[b]) continue;
                 for (int e=d+1; e<n; ++e)
-                    if ((which ? word[e]==word[c] : word[e]>word[d]) && ++k==2)
-                        return 0;
+                    if ((which ? word[e]==word[c] : word[e]>word[d]) && ++k==3)
+                        return 3;
             }
         }
     }
-    return k==1;
+    return k;
 }
 
 static void enumerate(int j, int largest) {
     if (j==n) {
         ++total;
-        first+=exactly_one(0);
-        second+=exactly_one(1);
+        const int a=occurrences_capped(0), b=occurrences_capped(1);
+        first+=(a==1); second+=(b==1);
+        first_two+=(a==2); second_two+=(b==2);
         return;
     }
     for (int r=1; r<=largest+1; ++r) {
@@ -56,14 +57,15 @@ static uint64_t expected(int length) {
 }
 
 int main(void) {
-    const unsigned bell[13]={1,1,2,5,15,52,203,877,4140,21147,115975,678570,4213597};
-    for (n=5; n<=12; ++n) {
-        total=first=second=0;
+    const unsigned bell[14]={1,1,2,5,15,52,203,877,4140,21147,115975,678570,4213597,27644437};
+    for (n=5; n<=13; ++n) {
+        total=first=second=first_two=second_two=0;
         enumerate(0,0);
         assert(total==bell[n]);
         assert(second==expected(n));
         printf("n=%d %llu %llu\n",n,(unsigned long long)first,(unsigned long long)second);
         assert(first==second);
+        if (n==8) assert(first_two==436 && second_two==435);
     }
     return 0;
 }
