@@ -11,7 +11,7 @@ See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and rep
 
 | ✅ Proved (true) | ❌ Disproved (false) | ⏳ Open |
 |:-:|:-:|:-:|
-| **10** | **9** | **34** |
+| **10** | **9** | **33** |
 
 *Verification* says how a result is known. **Lean-verified**: checked by the Lean kernel. **Computer-assisted / computer-checked**: an exact computation, reproducible from the folder. **AI research**: produced by MathResearchLab's AI agents and not yet checked by a human. Treat it as a lead, not a theorem. Problems marked 🤖 were found and researched by MathResearchLab (`platform/`). New folders are picked up automatically. To change a problem's category or summary, edit `problems.toml`.
 
@@ -67,7 +67,6 @@ See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and rep
 | [A000364: Euler (or secant or "Zig") numbers: e.g.f. (even powers only) sec(x) = 1/cos(x).](Conjectures/A000364EulerOrSecant/) 🤖 | AI research run finished; see the folder's report. | AI research (not human-reviewed) |
 | [Additive colouring of bipartite graphs](Conjectures/AdditiveColouring/) | η ≤ 2 for all connected bipartite graphs on ≤ 15 vertices (exhaustive) | Computational evidence |
 | [Can holonomic equations for Feynman diagrams be derived from the underlying functional integral?](Conjectures/CanHolonomicEquationsFeynman/) 🤖 | AI research run finished; see the folder's report. | AI research (not human-reviewed) |
-| [Can the polynomial-sum arguments for modular queens be expressed in Fourier terms?](Conjectures/CanPolynomialSumArguments/) 🤖 | AI research run finished; see the folder's report. | AI research (not human-reviewed) |
 | [Chromatic vectors of Hamiltonian cycles of Qₙ (Sagols–Morales-Luna)](Conjectures/ChromaticVectors/) 🤖 | New necessary condition $\sum_{i\in S}c_i\ge 2^{\lvert S\rvert}$; with evenness it characterises chromatic vectors for $n\le 4$ (exhaustive) and $n=5$ (CP-SAT). Open for $n\ge 6$ | AI research + computation (not human-reviewed) |
 | [Chromatic-segment vectors δᵢ(h) of Hamiltonian cycles of Qₙ (Sagols–Morales-Luna)](Conjectures/ChromaticSegmentsVectors/) 🤖 | First AI research run stopped at its runtime limit before review (31 unreviewed claims); being re-run | AI research (not human-reviewed) |
 | [Counting full placements of modular queens](Conjectures/CountingFullPlacementsModular/) 🤖 | AI research run in progress. | AI research (not human-reviewed) |
