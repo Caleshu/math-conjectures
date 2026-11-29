@@ -211,3 +211,9 @@ title = "Propp’s Aztec-diamond parity observations (four square-containing pal
 category = "proved"
 result = "The tiling count is 1 at order 1 and even at every higher order for all four patterns listed in §5."
 verification = "Combinatorial proof; exact cross-checks"
+
+[ProppAztec110001ModuloFour]
+title = "Propp’s 110001 tiling pattern modulo four (all-order extension)"
+category = "disproved"
+result = "Orders 1–8 are 2 modulo 4 as observed in §5, but order 9 is 0 modulo 4."
+verification = "Symmetry reduction and independently cross-checked exact enumeration"

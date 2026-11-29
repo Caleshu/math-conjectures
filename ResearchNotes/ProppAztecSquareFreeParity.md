@@ -20,3 +20,5 @@ The horizontal-only claim has a [separate all-orders proof](./ProppAztecHorizont
 
 For the four square-containing patterns listed separately in §5, see the
 [square-containing parity proof](ProppAztecSquareContainingParity.md).
+
+For palette 110001, evenness holds, but the stronger [2 modulo 4 pattern fails at order 9](ProppAztec110001ModuloFour.md).
