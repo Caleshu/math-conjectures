@@ -103,7 +103,9 @@ For $d=2$ at $n=5,7,11,13,17,19,23,29,31$, respectively, the gaps $B_2(n)-\log F
 - **Exhaustive complementary-row join on the fourteen requested roots** [succeeded, finite computation]: Exhausted 14 of 14 requested root shards. Verified 66 full ordered pairs across all visited branches. ([code](computations/mrl_c372d06f.py), [result](computations/mrl_c372d06f.result.json))
   - [Computational Mathematician] Exact finite enumeration of all equivariant extensions on the $14$ specified roots. The completion summary reports $14$ exhausted shards and $66$ distinct joins. Each finished shard asserted recovery of every periodic control. Those controls already total $66$, so the aggregate output determines every per-root count even where the detailed JSON is truncated. Every join passed all $13$ board projections and a comparison of reduced rank with direct six-monomial rank.
 - **Direct ordered-root joins and exact images under the three board maps** [failed, finite computation] ([code](computations/mrl_7c3cd3e4.py), [result](computations/mrl_7c3cd3e4.result.json))
+  - [Computational Mathematician] Python rejected the malformed loop at line $331$ before executing any part of the program. The result is null. No shard, sanity check, rank histogram, control comparison, or board-map image comparison can be credited to this run. The supplied source also ends inside the sanity-check section, so fixing the syntax alone would leave the search driver and image checks missing.  (marked UNTRUSTWORTHY by the agent)
 - **Periodic counts by quotient direction and unrestricted centered count at order eleven** [succeeded, finite computation]: Quotient counts are exact for EXHAUSTED orbits. Unfinished orbits have T=null. The separate origin-centered slice test determines whether the unrestricted order-eleven classification closed. ([code](computations/mrl_bae84341.py), [result](computations/mrl_bae84341.result.json))
+  - [Computational Mathematician] The quotient searches report EXHAUSTED at all three primes. The source checks centered counts $24$ and $2$ on two order-five sanity problems. At $p=11,13$ the excerpt includes all quotient orbits and the corrected totals. At $p=29$ it includes the prime-level completion flag, the entire slope-size distribution, and complete records through representative $(1,1,11)$. It cuts off during $(1,1,12)$, before the corrected total. The separate unrestricted order-eleven slice result is also outside the excerpt. The unrestricted count stated here follows from the argument below independently of that missing field.
 
 ## AI research runs
 
@@ -128,5 +130,6 @@ Reports from the six-agent research team. Everything in them is AI-generated and
 - [2026-11-29 run e167fc96](research/2026-11-29-run-e167fc96.md): completed. focused round complete
 - [2026-11-29 run bf661d9b](research/2026-11-29-run-bf661d9b.md): completed. focused round complete
 - [2026-11-29 run 7d4a4294](research/2026-11-29-run-7d4a4294.md): completed. focused round complete
-- [2026-11-29 run 12ef5b6b](research/2026-11-29-run-12ef5b6b.md): running. 
+- [2026-11-29 run 12ef5b6b](research/2026-11-29-run-12ef5b6b.md): completed. focused round complete
+- [2026-11-29 run 03249628](research/2026-11-29-run-03249628.md): running. 
 
