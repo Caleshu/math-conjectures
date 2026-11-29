@@ -47,8 +47,8 @@ verification = "Statement formalized in Lean"
 [Erdos614]
 title = "Erdős Problem 614"
 category = "open"
-result = "Formula proved for k+2 ≤ n ≤ (3k+2)/2, extending Erdős–Reid–Schelp–Staton / Pikhurko–Thomason; fails for all n ≥ 2k+1"
-verification = "Partial result Lean-verified"
+result = "Exact in the full ERSS band k+2 ≤ n ≤ 2k; exact beyond 2k through the five-halves transition for k ≥ 660. The all-n problem is still open in this work. [Proofs](ResearchNotes/Erdos614/)."
+verification = "Earlier range Lean-verified; extended proof with exact finite checks"
 
 [PCFColouring]
 title = "Proper conflict-free colouring, Δ = 4"
@@ -85,3 +85,69 @@ title = "Handoff from a parallel session"
 category = "notes"
 result = "Kuca/Finch V(a,b), U(a,b) cases, Litt's game, knight sequence; unverified here"
 verification = ""
+
+[Erdos614ERSSBand]
+title = "Erdős #614: exact ERSS range"
+category = "proved"
+result = "Exact extremal value and equality cases for k+2 ≤ n ≤ 2k. The all-n problem remains open."
+verification = "Proof with exact finite checks; extension not Lean-formalized"
+
+[ModularQueensLineSums]
+title = "Modular queens: exact common line sums"
+category = "proved"
+result = "Classifies all common queen-line sums; constructs optimal uniform partitions."
+verification = "Mathematical proof"
+
+[ModularQueensExactPackings]
+title = "Modular queens: exact packings on small sides"
+category = "proved"
+result = "Exact packing and coloring for sides 4 and 6 in every dimension d ≥ 2, and for side 5 in even dimensions; exactly seven queens fit in the side-5 cube."
+verification = "Proof and exhaustive check for the side-5 cube"
+
+[ModularQueensAffine54And6]
+title = "Side-five modular queens: affine packings in dimensions 4 and 6"
+category = "proved"
+result = "Exactly 2,700 and 9,975,000 affine maximum subsets, respectively; does not classify nonlinear packings."
+verification = "Proof in dimension 4; exact enumeration in dimension 6"
+
+[FourthPowersExactSixteen]
+title = "Exactly sixteen positive fourth powers: eventual threshold"
+category = "proved"
+result = "Every sufficiently large integer is a sum of exactly 16 positive fourth powers, but not every sufficiently large integer is a sum of 15. Complete small-exception lists are not claimed."
+verification = "Corollary of Wang–Zhao; exact bounded checks"
+
+[MandalPhiPlusFourPrimeRange]
+title = "Mandal's modified totient: at most four distinct primes"
+category = "proved"
+result = "4 is the only composite solution within this prime-factor range. General existence remains open."
+verification = "Proof and exhaustive exact finite reduction"
+
+[RaneyZeroRunFamilies]
+title = "Raney numbers: exact families of zero-run lengths"
+category = "proved"
+result = "The lengths modulo each prime form computable exponential families plus finitely many individual lengths."
+verification = "Mathematical proof"
+
+[CalkinWilfSmallDigitMonotonicity]
+title = "Calkin–Wilf CW7: digit sets below 4b"
+category = "proved"
+result = "Exact monotonicity criterion for nontrivial digit sets containing zero and with all digits below 4b in base b. Arbitrary sets are not classified."
+verification = "Mathematical proof"
+
+[CalkinWilfUnrestrictedCoordinateRule]
+title = "Calkin–Wilf: unrestricted coordinate criterion"
+category = "disproved"
+result = "False as an unrestricted extension; binary digits {0,1,2,3,4,5,7,10} are monotone although the coordinate test rejects them."
+verification = "Proof; exact check of binary minimality"
+
+[EvninNonlocalQuarticRecurrence]
+title = "Evnin: polynomial recurrence for a nonlocal quartic model"
+category = "disproved"
+result = "No fixed-width polynomial-coefficient linear recurrence for the specified Gaussian-field perturbation. The broader question for local interactions remains open."
+verification = "Mathematical proof"
+
+[HypercubePathLocalDegreeCriterion]
+title = "Hypercube path extension: local degree test"
+category = "disproved"
+result = "The local degree test is insufficient; counterexamples exist in every dimension at least four."
+verification = "Explicit construction and proof"
