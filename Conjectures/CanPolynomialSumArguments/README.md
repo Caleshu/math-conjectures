@@ -29,3 +29,7 @@ Source: Zachary Halberstam, Mitchell Lee, Carl Schildkraut, *Modular $n$-queens 
 - For $d=3$, Williams's polynomial argument shows that a placement of $n^2$ mutually non-attacking modular queens implies $5\nmid n$ or $25\mid n$. *(Zachary Halberstam, Mitchell Lee, Carl Schildkraut, Modular $n$-queens in higher dimensions, arXiv:2611.14754 (Section 1.1, p. 1, citing [Wil26, Theorem 4]))*
 - For a full placement $S$, the paper proves $\widehat{\mathbf 1_S}(\xi)=0$ for every nonzero frequency $\xi$ orthogonal modulo $n$ to an attacking direction. *(Zachary Halberstam, Mitchell Lee, Carl Schildkraut, Modular $n$-queens in higher dimensions, arXiv:2611.14754 (Section 3, Lemma 3.1 and its application, p. 3))*
 
+## Novelty pre-check
+
+Verdict: **likely_open**. R8 concerns polynomial modular queens solutions, but its title gives no indication of a Fourier reformulation and no abstract is supplied. No returned record claims to recover the polynomial-sum obstructions from character identities. This absence of evidence does not establish openness.
+
