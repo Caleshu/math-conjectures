@@ -193,3 +193,9 @@ title = "Mansour’s corrected length-five exactly-once classification"
 category = "proved"
 result = "All 52 patterns are classified: five nonsingleton 1-Wilf classes and 41 singleton classes. This is the corrected classification, not the original four-class claim."
 verification = "All-length equivalences and exact distinguishing counts"
+
+[ProppAztecThreeTetrominoDivisibility]
+title = "Propp’s three-tetromino divisibility conjecture (A356514)"
+category = "proved"
+result = "For every order n, the count with square, horizontal straight, and horizontal skew tetrominoes is divisible by 2^⌊n/2⌋."
+verification = "Exact binary nullity and planar matching divisibility"
