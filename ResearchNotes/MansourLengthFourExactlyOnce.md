@@ -38,3 +38,5 @@ For the patterns 1^p 2 1^q with p,q≥1 and fixed s=p+q, every choice of p,q has
 - [Exact checker](./check-mansour-1-wilf.cjs), run with `node ResearchNotes/check-mansour-1-wilf.cjs`.
 
 Literature priority for the new exactly-once proof is unverified. Both published length-four candidates are also avoidance-equivalent, so this is consistent with Dorward's Question 5.1 in that case and does not resolve it in general.
+
+See the [length-five follow-up](./MansourLengthFiveExactlyOnce.md) for a counterexample to the proposed exhaustive list and another all-length equivalence.

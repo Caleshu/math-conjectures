@@ -181,3 +181,9 @@ title = "Mansour’s length-four exactly-once classification (Research Direction
 category = "proved"
 result = "Exactly two nontrivial 1-Wilf classes: {1121, 1211} and {1223, 1234}. The full length-four claim is proved; lengths five and higher are separate."
 verification = "All-length proofs for the equivalent pairs and exact distinguishing counts for all other pairs"
+
+[MansourLengthFiveProposedList]
+title = "Mansour’s proposed length-five exactly-once list (Research Direction 6.6)"
+category = "disproved"
+result = "The proposed exhaustive list misses the class {12232, 12322}, proved equivalent at every ambient length. The entire classification is separate."
+verification = "Counterexample by a bijection; exact counts distinguish it from the listed classes"

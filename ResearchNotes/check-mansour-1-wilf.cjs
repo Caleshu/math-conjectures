@@ -100,3 +100,39 @@ for (let a = 2; a <= 6; a++) {
 const rows = histograms(4, 7, ["1223", "1234"]);
 assert.deepEqual(rows.map(row => row[2]), [122, 123]);
 console.log(JSON.stringify({checks, exactlyTwoAtLength7: rows.map(row => row[2])}));
+
+const patterns5 = [];
+forEachRgf(5, word => patterns5.push(word.join("")));
+let five = [patterns5];
+function expectedFive(n) {
+  let v = [1, ...Array(n-5).fill(0)];
+  for (const m of [1, 2, 2, 4])
+    for (let j=1;j<v.length;j++) v[j] += m*v[j-1];
+  return v.at(-1);
+}
+for (let n=6;n<=10;n++) {
+  const ps=five.flat();
+  const rows=histograms(5,n,ps);
+  const count=new Map(ps.map((p,i)=>[p,rows[i][1]]));
+  for (const p of ["12342","12343"]) assert.equal(count.get(p),expectedFive(n));
+  five=five.flatMap(group=>{
+    const by=new Map();
+    for (const p of group) {
+      const k=count.get(p);
+      if (!by.has(k)) by.set(k,[]);
+      by.get(k).push(p);
+    }
+    return [...by.values()].filter(group=>group.length>1);
+  });
+}
+assert.deepEqual(five,[
+  ["12232","12322"],
+  ["11121","11211","12111"],
+  ["12334","12345"],
+  ["12123","12323"],
+  ["12342","12343"]
+]);
+console.log(JSON.stringify({lengthFiveCandidates:five}));
+
+const witnesses = ["12232","12322","11121","12123","12342","12334"];
+assert.deepEqual(histograms(5,7,witnesses).map(row=>row[1]),[45,45,43,55,53,65]);
