@@ -1,0 +1,28 @@
+{
+ "status": "succeeded",
+ "runtime_seconds": 23.629,
+ "result": {
+  "floating_dual_lp_status": "INFEASIBLE",
+  "joint_event_status": "UNKNOWN",
+  "summary": "Full shared-column conditional line test for one joint witness event. Only an exactly replayed identity excludes it.",
+  "root": [
+   3,
+   7
+  ],
+  "s": 3,
+  "pair": [
+   [
+    0,
+    532,
+    1065
+   ],
+   [
+    28,
+    1092,
+    561
+   ]
+  ],
+  "line_count": 6877,
+  "control": "INFEASIBLE"
+ }
+}
