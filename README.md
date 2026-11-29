@@ -11,7 +11,7 @@ See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and rep
 
 | ✅ Proved (true) | ❌ Disproved (false) | ⏳ Open |
 |:-:|:-:|:-:|
-| **19** | **11** | **33** |
+| **20** | **11** | **33** |
 
 *Verification* says how a result is known. **Lean-verified**: checked by the Lean kernel. **Computer-assisted / computer-checked**: an exact computation, reproducible from the folder. **AI research**: produced by MathResearchLab's AI agents and not yet checked by a human. Treat it as a lead, not a theorem. Problems marked 🤖 were found and researched by MathResearchLab (`platform/`). New folders are picked up automatically. To change a problem's category or summary, edit `problems.toml`.
 
@@ -34,6 +34,7 @@ See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and rep
 | [Propp’s Aztec-diamond parity observations (four square-containing palettes)](Conjectures/ProppAztecSquareContainingParity/) | The tiling count is 1 at order 1 and even at every higher order for all four patterns listed in §5. | Combinatorial proof; exact cross-checks |
 | [Propp’s Aztec-diamond parity observations (square-free palettes)](Conjectures/ProppAztecSquareFreeParity/) | All 21 listed square-free parity patterns hold at every order; in fact every square-free palette closed under diagonal reflection has an even count. | Combinatorial proof by fixed-point-free diagonal reflection |
 | [Propp’s Conjecture 3: exact 2-adic valuation of Aztec-diamond tilings (A356513)](Conjectures/ProppAztecConjecture3/) | With square and horizontal skew tetrominoes, the exact exponent of 2 is n−1 for even n and (n−1)/2 for odd n, at every positive order. | Signed planar matching determinant and exact Gram matrix congruences |
+| [Propp’s exact 2-adic valuation of triangular matchings (A071093)](Conjectures/ProppTriangularMatchingValuation/) | For every admissible triangular side length n, the matching count has exact exponent ⌊(n+1)/4⌋ of 2. Odd-part periodicity is separate. | Planar Pfaffian and nonsingular binary form; exact cross-checks |
 | [Propp’s horizontal-tetromino parity conjecture (A356523)](Conjectures/ProppAztecHorizontalTetrominoParity/) | At every positive order n, the parity is Fibonacci F_(n−1) modulo 2, so the count is even exactly when n is 1 modulo 3. | Combinatorial proof by quadrant reduction and a forced staircase |
 | [Propp’s three-tetromino divisibility conjecture (A356514)](Conjectures/ProppAztecThreeTetrominoDivisibility/) | For every order n, the count with square, horizontal straight, and horizontal skew tetrominoes is divisible by 2^⌊n/2⌋. | Exact binary nullity and planar matching divisibility |
 | [Raney numbers: exact families of zero-run lengths](Conjectures/RaneyZeroRunFamilies/) | The lengths modulo each prime form computable exponential families plus finitely many individual lengths. | Mathematical proof |

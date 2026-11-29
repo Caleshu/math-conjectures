@@ -217,3 +217,9 @@ title = "Propp’s 110001 tiling pattern modulo four (all-order extension)"
 category = "disproved"
 result = "Orders 1–8 are 2 modulo 4 as observed in §5, but order 9 is 0 modulo 4."
 verification = "Symmetry reduction and independently cross-checked exact enumeration"
+
+[ProppTriangularMatchingValuation]
+title = "Propp’s exact 2-adic valuation of triangular matchings (A071093)"
+category = "proved"
+result = "For every admissible triangular side length n, the matching count has exact exponent ⌊(n+1)/4⌋ of 2. Odd-part periodicity is separate."
+verification = "Planar Pfaffian and nonsingular binary form; exact cross-checks"
