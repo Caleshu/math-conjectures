@@ -10,3 +10,4 @@ These write-ups record scoped results and obstructions separately from the repos
 | [Evnin's continuum question](EvninContinuum.md) | A nonlocal quartic obstruction and a Gaussian finite-rank criterion. |
 | [Raney zero runs](RaneyZeroRuns.md) | Exact eventual families of possible and record run lengths; closed form for prime-power parameters. |
 | [Hypercube prescribed paths](HypercubePrescribedPath.md) | A nonextendable path despite all vertices passing the local degree test. |
+| [Modular queens](ModularQueensLineSums.md) | Exact common line sums and optimal uniform partitions, with a polynomial-in-translations proof. |
