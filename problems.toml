@@ -169,3 +169,9 @@ title = "Propp’s Aztec-diamond parity observations (square-free palettes)"
 category = "proved"
 result = "All 21 listed square-free parity patterns hold at every order; in fact every square-free palette closed under diagonal reflection has an even count."
 verification = "Combinatorial proof by fixed-point-free diagonal reflection"
+
+[ProppAztecHorizontalTetrominoParity]
+title = "Propp’s horizontal-tetromino parity conjecture (A356523)"
+category = "proved"
+result = "At every positive order n, the parity is Fibonacci F_(n−1) modulo 2, so the count is even exactly when n is 1 modulo 3."
+verification = "Combinatorial proof by quadrant reduction and a forced staircase"
