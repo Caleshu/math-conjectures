@@ -107,7 +107,34 @@ For $d=2$ at $n=5,7,11,13,17,19,23,29,31$, respectively, the gaps $B_2(n)-\log F
 - **Periodic counts by quotient direction and unrestricted centered count at order eleven** [succeeded, finite computation]: Quotient counts are exact for EXHAUSTED orbits. Unfinished orbits have T=null. The separate origin-centered slice test determines whether the unrestricted order-eleven classification closed. ([code](computations/mrl_bae84341.py), [result](computations/mrl_bae84341.result.json))
   - [Computational Mathematician] The quotient searches report EXHAUSTED at all three primes. The source checks centered counts $24$ and $2$ on two order-five sanity problems. At $p=11,13$ the excerpt includes all quotient orbits and the corrected totals. At $p=29$ it includes the prime-level completion flag, the entire slope-size distribution, and complete records through representative $(1,1,11)$. It cuts off during $(1,1,12)$, before the corrected total. The separate unrestricted order-eleven slice result is also outside the excerpt. The unrestricted count stated here follows from the argument below independently of that missing field.
 - **Sign-vector collisions on every quotient pencil** [succeeded, finite computation]: Exact collision counts. Pencil coordinates delete the first nonzero coordinate k of normalized u after subtracting v[k]u. The two remaining coordinates in increasing order are x,y, and slope is y/x. The comparison term is reported with its sign. ([code](computations/mrl_799b8071.py), [result](computations/mrl_799b8071.result.json))
+  - [Computational Mathematician] This is an exact finite enumeration of sign-vector collisions on every non-attack pencil for $p\in\{17,19,23,29,31,37,41\}$. The source checks each orbit member and independently checks the representative's pairs using images of the nonzero squares. At $p=29$ the eight predicted nonzero orbits and every predicted zero agree. The weighted sum is $12(1+1+1+2+1+1+1+1)=108$, giving $216$ nonlinear quotient graphs with square-scalar center at the origin across the period lines.
+
+The following distributions count individual period lines. The five entries are in the order $|S_u|=8,10,11,12,13$. The final column is the proposed comparison term for $\sum_u R_u$.
+
+| $p$ | Distribution | $\sum_u R_u$ | $2p^2\sum_u R_u$ | Comparison term |
+|---:|---|---:|---:|---:|
+| $17$ | $(36,114,48,72,24)$ | $0$ | $0$ | $-1082325/1024$ |
+| $19$ | $(36,132,56,96,48)$ | $0$ | $0$ | $-841143/512$ |
+| $23$ | $(36,168,72,144,120)$ | $0$ | $0$ | $-3456069/1024$ |
+| $29$ | $(36,222,96,216,288)$ | $108$ | $181656$ | $-1976589/256$ |
+| $31$ | $(36,240,104,240,360)$ | $0$ | $0$ | $-9961335/1024$ |
+| $37$ | $(36,294,128,312,624)$ | $204$ | $558552$ | $-9084765/512$ |
+| $41$ | $(36,330,144,360,840)$ | $312$ | $1048944$ | $-25578015/1024$ |
+
+The comparison term is negative at all seven primes. The collision check alone leaves other quotient graphs possible, including at $17$ and $19$. These seven finite values do not decide the proposed asymptotic.
 - **Exhaustive quotient exact cover with a marked secant** [succeeded, finite computation]: All quotient pencils exhausted. ([code](computations/mrl_58a080a9.py), [result](computations/mrl_58a080a9.result.json))
+  - [Computational Mathematician] The marked-secant exact-cover search exhausted all $25$ orbits with $|S_u|\le11$ and all $21$ orbits with $|S_u|\ge12$. The number $21$ in the initial target would therefore miss part of the required scope if used as the total orbit count. The direct permutation control at $p=7$, with finite forbidden slopes $0,1$, gave $19$ centered graphs by both methods.
+
+The table specifies $T_u$ and the exhaustion flag for each of the $858$ individual lines by orbit. To look up a line, take the lexicographically least signed coordinate permutation after normalizing each triple's first nonzero entry to $1$. Here $k=|S_u|$, $c_u$ counts graphs through $(0,0)$, and the pairs use the quotient coordinates of E-799b80. The column $\kappa_u$ is identically zero. The displayed output cuts off near the end of the orbit table. The final two rows' counts follow from the visible global exhaustion flag, weighted $K=0$, nonnegativity of every $\kappa_u$, and the complete pencil data in E-799b80.
+
+| Representative $u$ | Orbit size | $k$ | $R_u$ | Unordered pairs | $c_u$ | $T_u$ | EXHAUSTED |
+|---|---:|---:|---:|---|---:|---:|---|
+| $(0,1,2)$ | 12 | 8 | 1 | $(11,18)$ | 80 | 2320 | true |
+| $(0,1,3)$ | 12 | 10 | 0 | $\varnothing$ | 20 | 580 | true |
+| $(0,1,4)$ | 12 | 10 | 0 | $\varnothing$ | 20 | 580 | true |
+| $(0,1,5)$ | 12 | 10 | 0 | $\varnothing$ | 20 | 580 | true |
+| $(0,1,8)$ | 12 | 10 | 1 | $(6,23)$ | 78 | 2262 | true |
+| $(0,1,9)$ | 12 | 10 | 1 | $(6,23)$ | 78 | 226
 
 ## AI research runs
 
