@@ -57,7 +57,9 @@ Run in the MathResearchLab sandbox. Code and results are in `computations/`.
 - **Minimum distance from each linear base, with a projective cone search** [succeeded, finite computation]: Certified minima for 32 of 436 slopes. Remaining distances have certified lower and upper bounds. Cone feasibility denotes an explicit non-affine witness. ([code](computations/mrl_0217c9d8.py), [result](computations/mrl_0217c9d8.result.json))
   - [Computational Mathematician] The run succeeded and passed its fixed-distance and affine-cone sanity checks. It reported $32$ certified minima among $436$ admissible pairs $(p,\beta)$ for primes $17\le p\le67$. Its imposed distance lower bound requires the small-support rigidity proof below. A feasible incumbent gives an upper bound, and an individual UNKNOWN status gives no infeasibility conclusion. The cone search targeted the admissible primes $11\le p\le59$, but the excerpt ends before its cone statuses and witnesses. The affine-cone sanity check alone gives no conclusion about non-affine cones.
 - **X-ray lattice, projective stabilizers, and minimum signed support** [succeeded, finite computation]: Exact lattice and projective computations. Each signed optimization reports its own CP-SAT status and any verified witness. ([code](computations/mrl_6263d568.py), [result](computations/mrl_6263d568.result.json))
-- **Exact counts and normalized ratios for two, three, and four slopes** [running, finite computation] ([code](computations/mrl_8a54891a.py), [result](computations/mrl_8a54891a.result.json))
+  - [Computational Mathematician] The rank and incidence checks passed at $p=11,13,17$. The projective search exhausted all candidate maps over $\mathbb Q$ and at all $1225$ primes $11\le p\le10^4$. The signed-support solver proved optimality in all four jobs at $p=11,13$. At $p=17$ both jobs returned FEASIBLE, with verified witnesses and lower bounds. The resulting even-support intervals are $[18,32]$ for a ghost and $[28,116]$ for the prescribed defect. Each defect result concerns the particular integer lift supplied to that job.
+- **Exact counts and normalized ratios for two, three, and four slopes** [succeeded, finite computation]: Counts include output translations. Exact ratios identify their input source. TIME_LIMIT rows contain only the independently enumerated lower bound and any separate literature benchmark. ([code](computations/mrl_8a54891a.py), [result](computations/mrl_8a54891a.result.json))
+  - [Computational Mathematician] Direct permutation checks passed for all three slope sets at $p=5,7$. The independent enumeration exhausted every prime through $13$ for $r=2$, every prime through $19$ for $r=3$, and $p=17,19$ in the requested four-slope range. It independently verified three of the four requested toroidal benchmarks, $4524,140692,820496$. The value $128850048$ at $p=23$ is an attributed benchmark, and the independent search timed out. No exact four-slope total is visible for $p=23,29,31,37$. The excerpt ends during the $p=31$ row, before the $p=37$ result.
 
 ## AI research runs
 
@@ -68,5 +70,6 @@ Reports from the six-agent research team. Everything in them is AI-generated and
 - [2026-11-29 run 7298ded3](research/2026-11-29-run-7298ded3.md): completed. focused round complete
 - [2026-11-29 run 208c1ee3](research/2026-11-29-run-208c1ee3.md): completed. focused round complete
 - [2026-11-29 run d672beb9](research/2026-11-29-run-d672beb9.md): completed. focused round complete
-- [2026-11-29 run 7683fb22](research/2026-11-29-run-7683fb22.md): running. 
+- [2026-11-29 run 7683fb22](research/2026-11-29-run-7683fb22.md): completed. focused round complete
+- [2026-11-29 run 6e705709](research/2026-11-29-run-6e705709.md): running. 
 
