@@ -1,0 +1,390 @@
+{
+ "status": "succeeded",
+ "runtime_seconds": 0.034,
+ "result": {
+  "summary": "Exhausted nonzero displacements for 21 boards, checking line sizes and total incidences.",
+  "boards": [
+   {
+    "d": 2,
+    "n": 3,
+    "max_shared_lines": 1,
+    "displacement_histogram": {
+     "0": 0,
+     "1": 8
+    }
+   },
+   {
+    "d": 2,
+    "n": 5,
+    "max_shared_lines": 1,
+    "displacement_histogram": {
+     "0": 8,
+     "1": 16
+    }
+   },
+   {
+    "d": 2,
+    "n": 7,
+    "max_shared_lines": 1,
+    "displacement_histogram": {
+     "0": 24,
+     "1": 24
+    }
+   },
+   {
+    "d": 2,
+    "n": 9,
+    "max_shared_lines": 1,
+    "displacement_histogram": {
+     "0": 48,
+     "1": 32
+    }
+   },
+   {
+    "d": 2,
+    "n": 15,
+    "max_shared_lines": 1,
+    "displacement_histogram": {
+     "0": 168,
+     "1": 56
+    }
+   },
+   {
+    "d": 2,
+    "n": 4,
+    "max_shared_lines": 2,
+    "displacement_histogram": {
+     "0": 4,
+     "1": 10,
+     "2": 1
+    },
+    "witness": {
+     "cells": [
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     "directions": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       -1
+      ]
+     ],
+     "steps": [
+      2,
+      2
+     ]
+    }
+   },
+   {
+    "d": 2,
+    "n": 6,
+    "max_shared_lines": 2,
+    "displacement_histogram": {
+     "0": 16,
+     "1": 18,
+     "2": 1
+    },
+    "witness": {
+     "cells": [
+      [
+       0,
+       0
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     "directions": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       -1
+      ]
+     ],
+     "steps": [
+      3,
+      3
+     ]
+    }
+   },
+   {
+    "d": 3,
+    "n": 3,
+    "max_shared_lines": 1,
+    "displacement_histogram": {
+     "0": 0,
+     "1": 26
+    }
+   },
+   {
+    "d": 3,
+    "n": 5,
+    "max_shared_lines": 1,
+    "displacement_histogram": {
+     "0": 72,
+     "1": 52
+    }
+   },
+   {
+    "d": 3,
+    "n": 7,
+    "max_shared_lines": 1,
+    "displacement_histogram": {
+     "0": 264,
+     "1": 78
+    }
+   },
+   {
+    "d": 3,
+    "n": 9,
+    "max_shared_lines": 1,
+    "displacement_histogram": {
+     "0": 624,
+     "1": 104
+    }
+   },
+   {
+    "d": 3,
+    "n": 15,
+    "max_shared_lines": 1,
+    "displacement_histogram": {
+     "0": 3192,
+     "1": 182
+    }
+   },
+   {
+    "d": 3,
+    "n": 4,
+    "max_shared_lines": 4,
+    "displacement_histogram": {
+     "0": 30,
+     "1": 29,
+     "2": 3,
+     "4": 1
+    },
+    "witness": {
+     "cells": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       2,
+       2,
+       0
+      ]
+     ],
+     "directions": [
+      [
+       1,
+       1,
+       0
+      ],
+      [
+       1,
+       -1,
+       0
+      ]
+     ],
+     "steps": [
+      2,
+      2
+     ]
+    }
+   },
+   {
+    "d": 3,
+    "n": 6,
+    "max_shared_lines": 4,
+    "displacement_histogram": {
+     "0": 156,
+     "1": 55,
+     "2": 3,
+     "4": 1
+    },
+    "witness": {
+     "cells": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       3,
+       3,
+       0
+      ]
+     ],
+     "directions": [
+      [
+       1,
+       1,
+       0
+      ],
+      [
+       1,
+       -1,
+       0
+      ]
+     ],
+     "steps": [
+      3,
+      3
+     ]
+    }
+   },
+   {
+    "d": 4,
+    "n": 3,
+    "max_shared_lines": 1,
+    "displacement_histogram": {
+     "0": 0,
+     "1": 80
+    }
+   },
+   {
+    "d": 4,
+    "n": 5,
+    "max_shared_lines": 1,
+    "displacement_histogram": {
+     "0": 464,
+     "1": 160
+    }
+   },
+   {
+    "d": 4,
+    "n": 7,
+    "max_shared_lines": 1,
+    "displacement_histogram": {
+     "0": 2160,
+     "1": 240
+    }
+   },
+   {
+    "d": 4,
+    "n": 9,
+    "max_shared_lines": 1,
+    "displacement_histogram": {
+     "0": 6240,
+     "1": 320
+    }
+   },
+   {
+    "d": 4,
+    "n": 15,
+    "max_shared_lines": 1,
+    "displacement_histogram": {
+     "0": 50064,
+     "1": 560
+    }
+   },
+   {
+    "d": 4,
+    "n": 4,
+    "max_shared_lines": 8,
+    "displacement_histogram": {
+     "0": 160,
+     "1": 84,
+     "2": 6,
+     "4": 4,
+     "8": 1
+    },
+    "witness": {
+     "cells": [
+      [
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       2,
+       2,
+       0,
+       0
+      ]
+     ],
+     "directions": [
+      [
+       1,
+       1,
+       0,
+       0
+      ],
+      [
+       1,
+       -1,
+       0,
+       0
+      ]
+     ],
+     "steps": [
+      2,
+      2
+     ]
+    }
+   },
+   {
+    "d": 4,
+    "n": 6,
+    "max_shared_lines": 8,
+    "displacement_histogram": {
+     "0": 1120,
+     "1": 164,
+     "2": 6,
+     "4": 4,
+     "8": 1
+    },
+    "witness": {
+     "cells": [
+      [
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       3,
+       3,
+       0,
+       0
+      ]
+     ],
+     "directions": [
+      [
+       1,
+       1,
+       0,
+       0
+      ],
+      [
+       1,
+       -1,
+       0,
+       0
+      ]
+     ],
+     "steps": [
+      3,
+      3
+     ]
+    }
+   }
+  ]
+ }
+}
