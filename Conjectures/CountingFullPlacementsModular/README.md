@@ -32,3 +32,18 @@ Source: Zachary Halberstam, Mitchell Lee, Carl Schildkraut, *Modular $n$-queens 
 
 Verdict: **likely_open**. R1 determines exactly when the count is positive. R3 addresses counting in dimension two. Neither returned abstract gives the exact count for all admissible d and n, and the recorded Fourier condition supplies a necessary constraint on each placement. The absence of a general count in these records does not prove openness.
 
+## Computations
+
+Run in the MathResearchLab sandbox. Code and results are in `computations/`.
+
+- **Exhaust the toroidal row permutations and count the affine slope pairs** [succeeded, finite computation]: Complete row searches count every permutation using its unique translate with s(0)=0. Partial counts are lower bounds. Plane slope lists are exhaustive. ([code](computations/mrl_79691827.py), [result](computations/mrl_79691827.result.json))
+  - [Computational Mathematician] The row searches completed for $p\in\{11,13\}$. With $s(0)=0$, they found $8$ and $348$ rows, respectively. At position $j$, the recursion tries every value $z$ for which $z$, $z+j$, and $z-j$ are unused in their respective residue sets. Thus every valid normalized row occurs exactly once. The independent comparison against all $5!$ permutations at $p=5$ passed. The separate slope loop tested every ordered pair in $\mathbb F_p^2$ for $p\in\{11,13,17,19,23,29\}$ and counted the affine graphs for those six primes.
+- **Enumerate normalized full graphs by exact compatibility between rows** [succeeded, finite computation]: Every completed search exhausts all normalized graphs. Each leaf passed independent projection checks in all 13 directions. Counts from any partial search are lower bounds. ([code](computations/mrl_5fb69c72.py), [result](computations/mrl_5fb69c72.result.json))
+  - [Computational Mathematician] The full graph searches completed for $p\in\{11,13\}$, exhausting all $8$ and $348$ eligible first rows, respectively. The program generated its own row lists and imposed affinity only as a classification test at a completed leaf. Every leaf passed a separate check that its $p^2$ cells had distinct line labels in each of the $13$ directions. The $p=5$ row check, the valid plane with slopes $(2,4)$, and the rejection of a duplicated row all passed. The output gives exact counts for both boards.
+
+## AI research runs
+
+Reports from the six-agent research team. Everything in them is AI-generated and unverified unless the report lists it under *Established facts*.
+
+- [2026-11-29 run d0992fc7](research/2026-11-29-run-d0992fc7.md): running. 
+
