@@ -163,3 +163,9 @@ title = "Dorward’s Question 5.2: all-multiplicity Wilf equivalence"
 category = "proved"
 result = "Yes: the distinct patterns 1121 and 1211 have matching occurrence-count distributions at every length. More generally, reversing the two positive runs of 1 around a singleton 2 preserves all multiplicities."
 verification = "Combinatorial proof by a length-preserving involution"
+
+[ProppAztecSquareFreeParity]
+title = "Propp’s Aztec-diamond parity observations (square-free palettes)"
+category = "proved"
+result = "All 21 listed square-free parity patterns hold at every order; in fact every square-free palette closed under diagonal reflection has an even count."
+verification = "Combinatorial proof by fixed-point-free diagonal reflection"

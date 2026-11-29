@@ -11,7 +11,7 @@ See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and rep
 
 | ✅ Proved (true) | ❌ Disproved (false) | ⏳ Open |
 |:-:|:-:|:-:|
-| **12** | **9** | **33** |
+| **13** | **9** | **33** |
 
 *Verification* says how a result is known. **Lean-verified**: checked by the Lean kernel. **Computer-assisted / computer-checked**: an exact computation, reproducible from the folder. **AI research**: produced by MathResearchLab's AI agents and not yet checked by a human. Treat it as a lead, not a theorem. Problems marked 🤖 were found and researched by MathResearchLab (`platform/`). New folders are picked up automatically. To change a problem's category or summary, edit `problems.toml`.
 
@@ -29,6 +29,7 @@ See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and rep
 | [Mandal's modified totient: at most four distinct primes](Conjectures/MandalPhiPlusFourPrimeRange/) | 4 is the only composite solution within this prime-factor range. General existence remains open. | Proof and exhaustive exact finite reduction |
 | [Modular queens: exact common line sums](Conjectures/ModularQueensLineSums/) | Classifies all common queen-line sums; constructs optimal uniform partitions. | Mathematical proof |
 | [Modular queens: exact packings on small sides](Conjectures/ModularQueensExactPackings/) | Exact packing and coloring for sides 4 and 6 in every dimension d ≥ 2, and for side 5 in even dimensions; exactly seven queens fit in the side-5 cube. | Proof and exhaustive check for the side-5 cube |
+| [Propp’s Aztec-diamond parity observations (square-free palettes)](Conjectures/ProppAztecSquareFreeParity/) | All 21 listed square-free parity patterns hold at every order; in fact every square-free palette closed under diagonal reflection has an even count. | Combinatorial proof by fixed-point-free diagonal reflection |
 | [Raney numbers: exact families of zero-run lengths](Conjectures/RaneyZeroRunFamilies/) | The lengths modulo each prime form computable exponential families plus finitely many individual lengths. | Mathematical proof |
 | [Side-five modular queens: affine packings in dimensions 4 and 6](Conjectures/ModularQueensAffine54And6/) | Exactly 2,700 and 9,975,000 affine maximum subsets, respectively; does not classify nonlinear packings. | Proof in dimension 4; exact enumeration in dimension 6 |
 
