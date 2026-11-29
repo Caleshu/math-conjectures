@@ -157,3 +157,9 @@ title = "Dorward’s Conjecture 4.1: unimodality for exactly one 112 pattern"
 category = "proved"
 result = "The coefficient sequence is unimodal at every length, proving Conjecture 4.1 as stated. The stronger Sperner claim is separate."
 verification = "Mathematical proof via the isotropic Grassmannian and hard Lefschetz"
+
+[DorwardAllKWilf]
+title = "Dorward’s Question 5.2: all-multiplicity Wilf equivalence"
+category = "proved"
+result = "Yes: the distinct patterns 1121 and 1211 have matching occurrence-count distributions at every length. More generally, reversing the two positive runs of 1 around a singleton 2 preserves all multiplicities."
+verification = "Combinatorial proof by a length-preserving involution"
