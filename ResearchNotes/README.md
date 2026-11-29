@@ -12,3 +12,4 @@ These write-ups record scoped results and obstructions separately from the repos
 | [Hypercube prescribed paths](HypercubePrescribedPath.md) | A nonextendable path despite all vertices passing the local degree test. |
 | [Modular queens](ModularQueensLineSums.md) | Exact common line sums and optimal uniform partitions, with a polynomial-in-translations proof. |
 | [Small modular queens boards](ModularQueensSmallBoards.md) | Exact packings and colorings for side lengths 4 and 6, and an exact count of maximum packings on the side-5 cube. |
+| [Side-five modular queens](ModularQueensSideFiveEven.md) | Exact packing and coloring in every even dimension, with a uniform-marginal criterion for equality. |
