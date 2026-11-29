@@ -1,0 +1,5073 @@
+{
+ "status": "succeeded",
+ "runtime_seconds": 7.25,
+ "result": {
+  "summary": "Exhausted 14 of 14 requested root shards. Verified 66 full ordered pairs across all visited branches.",
+  "status": "EXHAUSTED",
+  "shards": [
+   {
+    "root": [
+     2,
+     2
+    ],
+    "status": "EXHAUSTED",
+    "parameter_order": "b,c",
+    "controls": [
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      5
+     ],
+     [
+      6,
+      6
+     ],
+     [
+      7,
+      7
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      9,
+      9
+     ],
+     [
+      10,
+      10
+     ],
+     [
+      11,
+      11
+     ],
+     [
+      11,
+      18
+     ],
+     [
+      12,
+      12
+     ],
+     [
+      13,
+      13
+     ],
+     [
+      14,
+      14
+     ],
+     [
+      15,
+      15
+     ],
+     [
+      16,
+      16
+     ],
+     [
+      17,
+      17
+     ],
+     [
+      18,
+      11
+     ],
+     [
+      18,
+      18
+     ],
+     [
+      19,
+      19
+     ],
+     [
+      20,
+      20
+     ],
+     [
+      21,
+      21
+     ],
+     [
+      22,
+      22
+     ],
+     [
+      23,
+      23
+     ],
+     [
+      24,
+      24
+     ],
+     [
+      25,
+      25
+     ]
+    ],
+    "full_count": 24,
+    "rank6_count": 0,
+    "rank_histogram": {
+     "3": 22,
+     "5": 2
+    },
+    "verified_pairs": [
+     {
+      "rank": 3,
+      "parameters": [
+       4,
+       4
+      ]
+     },
+     {
+      "rank": 3,
+      "parameters": [
+       25,
+       25
+      ]
+     },
+     {
+      "rank": 3,
+      "parameters": [
+       5,
+       5
+      ]
+     },
+     {
+      "rank": 3,
+      "parameters": [
+       24,
+       24
+      ]
+     },
+     {
+      "rank": 3,
+      "parameters": [
+       6,
+       6
+      ]
+     },
+     {
+      "rank": 3,
+      "parameters": [
+       23,
+       23
+      ]
+     },
+     {
+      "rank": 3,
+      "parameters": [
+       7,
+       7
+      ]
+     },
+     {
+      "rank": 3,
+      "parameters": [
+       22,
+       22
+      ]
+     },
+     {
+      "rank": 3,
+      "parameters": [
+       8,
+       8
+      ]
+     },
+     {
+      "rank": 3,
+      "parameters": [
+       21,
+       21
+      ]
+     },
+     {
+      "rank": 3,
+      "parameters": [
+       9,
+       9
+      ]
+     },
+     {
+      "rank": 3,
+      "parameters": [
+       20,
+       20
+      ]
+     },
+     {
+      "rank": 3,
+      "parameters": [
+       10,
+       10
+      ]
+     },
+     {
+      "rank": 3,
+      "parameters": [
+       19,
+       19
+      ]
+     },
+     {
+      "rank": 3,
+      "parameters": [
+       11,
+       11
+      ]
+     },
+     {
+      "rank": 5,
+      "parameters": [
+       18,
+       11
+      ]
+     },
+     {
+      "rank": 5,
+      "parameters": [
+       11,
+       18
+      ]
+     },
+     {
+      "rank": 3,
+      "parameters": [
+       18,
+       18
+      ]
+     },
+     {
+      "rank": 3,
+      "parameters": [
+       12,
+       12
+      ]
+     },
+     {
+      "rank": 3,
+      "parameters": [
+       17,
+       17
+      ]
+     },
+     {
+      "rank": 3,
+      "parameters": [
+       13,
+       13
+      ]
+     },
+     {
+      "rank": 3,
+      "parameters": [
+       16,
+       16
+      ]
+     },
+     {
+      "rank": 3,
+      "parameters": [
+       14,
+       14
+      ]
+     },
+     {
+      "rank": 3,
+      "parameters": [
+       15,
+       15
+      ]
+     }
+    ],
+    "branches": [
+     {
+      "j": 1,
+      "initial_heights": [
+       4,
+       25
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 20341,
+      "dead_leaves": 6917,
+      "completed_leaves_before_reflection": 1,
+      "declared_edges": 20340,
+      "tree_sha256": "d9592abf84261b9d227edf9af0c4c7710d6557cd2d572c906d577107fd991f55",
+      "emitted_rows_sha256": "ccf04188f6fd631c0efa027ea16c3094189a3a8ff9aa81897acadcf67a972acd"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       5,
+       24
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 15961,
+      "dead_leaves": 5489,
+      "completed_leaves_before_reflection": 1,
+      "declared_edges": 15960,
+      "tree_sha256": "00f08cc98f69d231b03017884356451cc94acbc706964739bde694b66130e5e4",
+      "emitted_rows_sha256": "cdbbd451eda5db778f826ead8bb420750526b667e9432f025c2f8678732f0752"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       6,
+       23
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 16237,
+      "dead_leaves": 5516,
+      "completed_leaves_before_reflection": 1,
+      "declared_edges": 16236,
+      "tree_sha256": "b91f64e1bc544f64f8921982ec8201919dd751256e82374af105c69a3c9875b4",
+      "emitted_rows_sha256": "2cd9c9a54721c4c9e45892e4ffa94c8308d13f6f4dd29ee28408f1b86f7e76f8"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       7,
+       22
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 20167,
+      "dead_leaves": 6910,
+      "completed_leaves_before_reflection": 1,
+      "declared_edges": 20166,
+      "tree_sha256": "3e29e44e5461d7a596825287ea5d7c42e9d553a32538eb6041466b8fede3630a",
+      "emitted_rows_sha256": "f42967cd501f15e97d8c9176290614dc260f04b556d383f64ce63ad8c813705e"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       8,
+       21
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 24304,
+      "dead_leaves": 8322,
+      "completed_leaves_before_reflection": 1,
+      "declared_edges": 24303,
+      "tree_sha256": "ce97b1aa02070867b1654b065c20a109ed119197ffd63ed38062518079e7002a",
+      "emitted_rows_sha256": "c377eb5d00ed2b6e17680289bb46b9af01ecb0a413edfa59d49dcb9e09c24540"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       9,
+       20
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 22408,
+      "dead_leaves": 7695,
+      "completed_leaves_before_reflection": 1,
+      "declared_edges": 22407,
+      "tree_sha256": "cf59ce3474e324932f818a5502b0ecb6a33977db4249153c5a48412842a9a79e",
+      "emitted_rows_sha256": "c8f3bb80c6b7c9e46272a44f997d9e2baed5b6c38dab62e16df53190bbfb197b"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       10,
+       19
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 23566,
+      "dead_leaves": 8097,
+      "completed_leaves_before_reflection": 1,
+      "declared_edges": 23565,
+      "tree_sha256": "df8371a05acf2f6f9430007cc5d21594c579d24b70c3b3bf317494b21d79d029",
+      "emitted_rows_sha256": "1d51eb11b0cc43869ef830745d8f6e947f9671b5ab026e91be148b0a3dd9c877"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       11,
+       18
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 24270,
+      "dead_leaves": 8341,
+      "completed_leaves_before_reflection": 1,
+      "declared_edges": 24269,
+      "tree_sha256": "15aeba517e374d458d7a19d2b701454f848a593ef3d9b08d070b9ba1a5c65bf7",
+      "emitted_rows_sha256": "95eed11fb2c8240908f3b89e79cafed78ac1d667dbc2014e2055ea9f89e35f2a"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       12,
+       17
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 23495,
+      "dead_leaves": 8097,
+      "completed_leaves_before_reflection": 1,
+      "declared_edges": 23494,
+      "tree_sha256": "f154f63d4ceda620d8b9d012297a2fdd6ff7c67385ac8cc9f885acca6e9aeebd",
+      "emitted_rows_sha256": "f073c37aecf4b5dc663b4dbe5a654d82ef6971575ba0d9be1875194c6b163601"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       13,
+       16
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 21112,
+      "dead_leaves": 7240,
+      "completed_leaves_before_reflection": 1,
+      "declared_edges": 21111,
+      "tree_sha256": "46b150482d614a9cba8bf4ecb3a47194611e99e3e70aea327ec38bf0338e8b88",
+      "emitted_rows_sha256": "6515267385518fdd89d8edf4994de3ffcfb1c91c372d126ea1265dce1cfe24cb"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       14,
+       15
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 28424,
+      "dead_leaves": 9884,
+      "completed_leaves_before_reflection": 1,
+      "declared_edges": 28423,
+      "tree_sha256": "435d676264317f11d6f1979053fae106bfae20ab6b99eca68d9311bfe820a09b",
+      "emitted_rows_sha256": "45f4741a741fed16e1331695b8a731b568ed43819f53cc52611c893ebc5572a3"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       4,
+       25
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 20341,
+      "dead_leaves": 6917,
+      "completed_leaves_before_reflection": 1,
+      "declared_edges": 20340,
+      "tree_sha256": "d9592abf84261b9d227edf9af0c4c7710d6557cd2d572c906d577107fd991f55",
+      "emitted_rows_sha256": "ccf04188f6fd631c0efa027ea16c3094189a3a8ff9aa81897acadcf67a972acd"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       5,
+       24
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 15961,
+      "dead_leaves": 5489,
+      "completed_leaves_before_reflection": 1,
+      "declared_edges": 15960,
+      "tree_sha256": "00f08cc98f69d231b03017884356451cc94acbc706964739bde694b66130e5e4",
+      "emitted_rows_sha256": "cdbbd451eda5db778f826ead8bb420750526b667e9432f025c2f8678732f0752"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       6,
+       23
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 16237,
+      "dead_leaves": 5516,
+      "completed_leaves_before_reflection": 1,
+      "declared_edges": 16236,
+      "tree_sha256": "b91f64e1bc544f64f8921982ec8201919dd751256e82374af105c69a3c9875b4",
+      "emitted_rows_sha256": "2cd9c9a54721c4c9e45892e4ffa94c8308d13f6f4dd29ee28408f1b86f7e76f8"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       7,
+       22
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 20167,
+      "dead_leaves": 6910,
+      "completed_leaves_before_reflection": 1,
+      "declared_edges": 20166,
+      "tree_sha256": "3e29e44e5461d7a596825287ea5d7c42e9d553a32538eb6041466b8fede3630a",
+      "emitted_rows_sha256": "f42967cd501f15e97d8c9176290614dc260f04b556d383f64ce63ad8c813705e"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       8,
+       21
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 24304,
+      "dead_leaves": 8322,
+      "completed_leaves_before_reflection": 1,
+      "declared_edges": 24303,
+      "tree_sha256": "ce97b1aa02070867b1654b065c20a109ed119197ffd63ed38062518079e7002a",
+      "emitted_rows_sha256": "c377eb5d00ed2b6e17680289bb46b9af01ecb0a413edfa59d49dcb9e09c24540"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       9,
+       20
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 22408,
+      "dead_leaves": 7695,
+      "completed_leaves_before_reflection": 1,
+      "declared_edges": 22407,
+      "tree_sha256": "cf59ce3474e324932f818a5502b0ecb6a33977db4249153c5a48412842a9a79e",
+      "emitted_rows_sha256": "c8f3bb80c6b7c9e46272a44f997d9e2baed5b6c38dab62e16df53190bbfb197b"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       10,
+       19
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 23566,
+      "dead_leaves": 8097,
+      "completed_leaves_before_reflection": 1,
+      "declared_edges": 23565,
+      "tree_sha256": "df8371a05acf2f6f9430007cc5d21594c579d24b70c3b3bf317494b21d79d029",
+      "emitted_rows_sha256": "1d51eb11b0cc43869ef830745d8f6e947f9671b5ab026e91be148b0a3dd9c877"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       11,
+       18
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 24270,
+      "dead_leaves": 8341,
+      "completed_leaves_before_reflection": 1,
+      "declared_edges": 24269,
+      "tree_sha256": "15aeba517e374d458d7a19d2b701454f848a593ef3d9b08d070b9ba1a5c65bf7",
+      "emitted_rows_sha256": "95eed11fb2c8240908f3b89e79cafed78ac1d667dbc2014e2055ea9f89e35f2a"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       12,
+       17
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 23495,
+      "dead_leaves": 8097,
+      "completed_leaves_before_reflection": 1,
+      "declared_edges": 23494,
+      "tree_sha256": "f154f63d4ceda620d8b9d012297a2fdd6ff7c67385ac8cc9f885acca6e9aeebd",
+      "emitted_rows_sha256": "f073c37aecf4b5dc663b4dbe5a654d82ef6971575ba0d9be1875194c6b163601"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       13,
+       16
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 21112,
+      "dead_leaves": 7240,
+      "completed_leaves_before_reflection": 1,
+      "declared_edges": 21111,
+      "tree_sha256": "46b150482d614a9cba8bf4ecb3a47194611e99e3e70aea327ec38bf0338e8b88",
+      "emitted_rows_sha256": "6515267385518fdd89d8edf4994de3ffcfb1c91c372d126ea1265dce1cfe24cb"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       14,
+       15
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 28424,
+      "dead_leaves": 9884,
+      "completed_leaves_before_reflection": 1,
+      "declared_edges": 28423,
+      "tree_sha256": "435d676264317f11d6f1979053fae106bfae20ab6b99eca68d9311bfe820a09b",
+      "emitted_rows_sha256": "45f4741a741fed16e1331695b8a731b568ed43819f53cc52611c893ebc5572a3"
+     }
+    ],
+    "nodes": 480570,
+    "tree_sha256": "c80972ef3ee5c83f57298a908ac7486963ad8fc5f7c27a4f4451fba31ef5da99",
+    "first_rows_indexed": 22,
+    "verified_pair_count_so_far": 24
+   },
+   {
+    "root": [
+     2,
+     10
+    ],
+    "status": "EXHAUSTED",
+    "parameter_order": "m,b",
+    "controls": [
+     [
+      1,
+      12
+     ],
+     [
+      28,
+      17
+     ]
+    ],
+    "full_count": 2,
+    "rank6_count": 0,
+    "rank_histogram": {
+     "5": 2
+    },
+    "verified_pairs": [
+     {
+      "rank": 5,
+      "parameters": [
+       1,
+       12
+      ]
+     },
+     {
+      "rank": 5,
+      "parameters": [
+       28,
+       17
+      ]
+     }
+    ],
+    "branches": [
+     {
+      "j": 1,
+      "initial_heights": [
+       4,
+       25
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 9462,
+      "dead_leaves": 3250,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 9461,
+      "tree_sha256": "666a6bcab5854bd95a42b1f54b116c34e69ec49386ca5c125eda5c0e1615f8f5",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       5,
+       24
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 11323,
+      "dead_leaves": 3859,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 11322,
+      "tree_sha256": "016fa22243f624f65c26be57dd6cab33861505d6a4ac4b7b3f02bd7a97acb5d8",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       6,
+       23
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 9750,
+      "dead_leaves": 3368,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 9749,
+      "tree_sha256": "99cc1a74610324a432a804a7c221b231426313e479d5084224cf222110a8d0ee",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       7,
+       22
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 11463,
+      "dead_leaves": 3974,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 11462,
+      "tree_sha256": "e5974dff7cd2e4b559af7e7b6c1bad68cde4f4b746ba154b838cea8c713dc68d",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       8,
+       21
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 13811,
+      "dead_leaves": 4725,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 13810,
+      "tree_sha256": "b8fba2e5fe7b8950c2889f8b02de1867d51c9ceb9ea7667409d843a38f4cb12d",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       9,
+       20
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 11395,
+      "dead_leaves": 3946,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 11394,
+      "tree_sha256": "ec3b2ef0db0c6b86d4db65d346802c030c2da09539df436cb1a1ab90207f03b4",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       10,
+       19
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 12216,
+      "dead_leaves": 4264,
+      "completed_leaves_before_reflection": 1,
+      "declared_edges": 12215,
+      "tree_sha256": "cb7505ba96017979e2e62c6b27a5d4a9f715154475d1498fa8e5025920397038",
+      "emitted_rows_sha256": "6b5f51cd3ad062109fcbe90834200d11a0051e93cbd31758cdc610cefbaf6766"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       11,
+       18
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 13301,
+      "dead_leaves": 4596,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 13300,
+      "tree_sha256": "e3bcc91fe4bef19f916b9a87c1a257735756940ab0db634bede503fc52bb2e9a",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       12,
+       17
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 12538,
+      "dead_leaves": 4317,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 12537,
+      "tree_sha256": "03f99894e2b57561644c34079d7d365d6c8f293a43122716626a23aeae10b0bd",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       13,
+       16
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 9053,
+      "dead_leaves": 3115,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 9052,
+      "tree_sha256": "1e284d5e05dec688ab33326daf59218f9dae61e4ab2cc5e809cee776126d0b6e",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       14,
+       15
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 12720,
+      "dead_leaves": 4408,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 12719,
+      "tree_sha256": "eb6aef213d86fa32331a50c55f7fcdaf3d0985ffc4e7855808114510ef3ce9e4",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       2,
+       27
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 16848,
+      "dead_leaves": 5873,
+      "completed_leaves_before_reflection": 1,
+      "declared_edges": 16847,
+      "tree_sha256": "005f0b55aa192728a18c58fea6a85480b94b697e46c6e3ae9b057fc98d143c96",
+      "emitted_rows_sha256": "acf74784a7e8f51b9c93b37ae86e4e3eeafd2d7045c15270ad86c44859e0245f"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       3,
+       26
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 11046,
+      "dead_leaves": 3804,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 11045,
+      "tree_sha256": "7a0a068c6142418fdfe7b3aeb06ef4ae414475523a1acbcd42037c110a382ac6",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       4,
+       25
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 8203,
+      "dead_leaves": 2827,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 8202,
+      "tree_sha256": "4aeecfa2dd6bbb480c47e2cee4e1c788ac697b48b05a263e3fc418c292f8828c",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       5,
+       24
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 5911,
+      "dead_leaves": 2025,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 5910,
+      "tree_sha256": "e2dcad19fea828b0d2f8a0e478c5a061fa1337fa47d7d9dcdf70dd76c9217ddd",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       6,
+       23
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 6741,
+      "dead_leaves": 2326,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 6740,
+      "tree_sha256": "8fb9a95ccea898e28b31e56df6cabdfd342fe22004e9894ed036e892b5ca2fe6",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       7,
+       22
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 9879,
+      "dead_leaves": 3418,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 9878,
+      "tree_sha256": "7b783313f933af88f930e912f7e6794c37cedd8b9ec55ba89e642b2c0b2d6551",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       8,
+       21
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 9998,
+      "dead_leaves": 3437,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 9997,
+      "tree_sha256": "44168d7cd87249ee384c2c414e4de3765635a4ddf4d1dd90309c21a67598c307",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       12,
+       17
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 9366,
+      "dead_leaves": 3246,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 9365,
+      "tree_sha256": "3118d3876e0853f6354adb0e2bb1569a9e6094086ad8211de0443e26131154ea",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       13,
+       16
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 10547,
+      "dead_leaves": 3627,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 10546,
+      "tree_sha256": "6b19e37ce029c1f99dc8f0c442984b0369cdb7c4b3210ef312796656085199c8",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       14,
+       15
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 15203,
+      "dead_leaves": 5284,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 15202,
+      "tree_sha256": "0a2b0ef3a18b689c7797cf6d7883db70c468d0f06964feb105d751c088c31cc3",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     }
+    ],
+    "nodes": 230774,
+    "tree_sha256": "1a2e217584f09a23c694404051e47b1ae7c25f50c88998a570903079e37fbfdd",
+    "first_rows_indexed": 2,
+    "verified_pair_count_so_far": 2
+   },
+   {
+    "root": [
+     2,
+     14
+    ],
+    "status": "EXHAUSTED",
+    "parameter_order": "m,b",
+    "controls": [],
+    "full_count": 0,
+    "rank6_count": 0,
+    "rank_histogram": {},
+    "verified_pairs": [],
+    "branches": [
+     {
+      "j": 1,
+      "initial_heights": [
+       4,
+       25
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 13617,
+      "dead_leaves": 4649,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 13616,
+      "tree_sha256": "1699f9b3ca993a3da63fa8d2009d03ffc76f25fcca924faed2c23cc86f1f5e39",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       5,
+       24
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 12271,
+      "dead_leaves": 4241,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 12270,
+      "tree_sha256": "f8abf68544096855bc922c9ebed47fea3d880b71e3af84c02a24efa84c553828",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       6,
+       23
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 12228,
+      "dead_leaves": 4231,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 12227,
+      "tree_sha256": "fc0df7196c6de68f5a64e915c5e9595384c9659b5d2ebd316b93c154d1158277",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       7,
+       22
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 11001,
+      "dead_leaves": 3787,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 11000,
+      "tree_sha256": "7b9efc984b0753277ba140ec1e314925a4a5a2982e271a46156b8dc5d20e39cf",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       8,
+       21
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 10167,
+      "dead_leaves": 3504,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 10166,
+      "tree_sha256": "0cb3167328af1dffa2a14afa094cc5339e666d80031c8bdb2caf706a29901433",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       9,
+       20
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 10699,
+      "dead_leaves": 3611,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 10698,
+      "tree_sha256": "e90af2c5b6f4f03cf3306200bc5e7896524e631a617eff3cbeae5619ab2c7a45",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       10,
+       19
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 10759,
+      "dead_leaves": 3674,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 10758,
+      "tree_sha256": "cb8f0623456dbc1e5bad58f5cbed9f39616e42fb5781b9571373439cb9e0ad73",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       11,
+       18
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 13444,
+      "dead_leaves": 4612,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 13443,
+      "tree_sha256": "f597c47a85dc0df7feab75ab334f72663df9845a9eacb22e08b3565a6ee28d9a",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       12,
+       17
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 10083,
+      "dead_leaves": 3488,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 10082,
+      "tree_sha256": "27fc1736e5fe396c9432d7e3a82697919382517265b6021068b02d29288250ac",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       13,
+       16
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 12147,
+      "dead_leaves": 4182,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 12146,
+      "tree_sha256": "f86ed9e636a9eaa5576aaf872097ae44ca7757cfac8953927155c0407b81fa43",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       14,
+       15
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 21469,
+      "dead_leaves": 7460,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 21468,
+      "tree_sha256": "2afae9d949d703ef44a196cf9a16e27124b99afe39b3cb73802e18554893daa2",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       2,
+       27
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 17752,
+      "dead_leaves": 6200,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 17751,
+      "tree_sha256": "52b66b5dd2d75a87163f27c72a053498a0347388389a555a577be34b4e36db0f",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       3,
+       26
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 9928,
+      "dead_leaves": 3437,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 9927,
+      "tree_sha256": "5f0279b2f901472a2df5926b2fd0a8fc897352febc36209c38e5f67453659afe",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       4,
+       25
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 11122,
+      "dead_leaves": 3857,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 11121,
+      "tree_sha256": "9781f33392dc235569ca7750b575764387abeada4ddaecc01a60a43f2108f634",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       5,
+       24
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 9314,
+      "dead_leaves": 3222,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 9313,
+      "tree_sha256": "927ffbca332ebca9f97ec6186a2368b051f94a04b8c194fc0da615749376572a",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       6,
+       23
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 11602,
+      "dead_leaves": 4041,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 11601,
+      "tree_sha256": "14adb1ccb391f62ce54f51c6ab69cd41c3a8177f77901080db0a5a15b991d365",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       7,
+       22
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 11067,
+      "dead_leaves": 3829,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 11066,
+      "tree_sha256": "e9233869e30d5002b212e45911c7263499d2ac6f24ad3905644fc0dfa10fb799",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       8,
+       21
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 12966,
+      "dead_leaves": 4444,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 12965,
+      "tree_sha256": "6bfe63560f5dad04c96b4c2295147237cdae34bd563377b79d11fe72fce54d85",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       9,
+       20
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 12740,
+      "dead_leaves": 4444,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 12739,
+      "tree_sha256": "30a38dd272e68013175d63c9029ecba2214ebaf2af55c2ae23dd62b39335ea62",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       10,
+       19
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 9898,
+      "dead_leaves": 3406,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 9897,
+      "tree_sha256": "e60c0902293deb83ac3c3017133c43b804d4327b09b4c6de05345cef50320ba7",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       11,
+       18
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 11643,
+      "dead_leaves": 4037,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 11642,
+      "tree_sha256": "f40090a9cafe8e2ef63be671840cc0578ca3d304f3e1316b422a75fcc16ed5d8",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       12,
+       17
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 10535,
+      "dead_leaves": 3706,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 10534,
+      "tree_sha256": "97562b36eb055013175e0100326ddb6d4b4f43d63f10b16b8e3bbe32dba21605",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     }
+    ],
+    "nodes": 266452,
+    "tree_sha256": "d7b2c5640f2604c975d2b97208f24220b89a8f3c74c2b4bc4a54253b4715092f",
+    "first_rows_indexed": 0,
+    "verified_pair_count_so_far": 0
+   },
+   {
+    "root": [
+     2,
+     17
+    ],
+    "status": "EXHAUSTED",
+    "parameter_order": "m,b",
+    "controls": [],
+    "full_count": 0,
+    "rank6_count": 0,
+    "rank_histogram": {},
+    "verified_pairs": [],
+    "branches": [
+     {
+      "j": 1,
+      "initial_heights": [
+       4,
+       25
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 11416,
+      "dead_leaves": 3958,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 11415,
+      "tree_sha256": "981549ff51f9bee79ebbfe390cc638abdf99d96cf1c943dd55e21197e007ef3c",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       5,
+       24
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 10046,
+      "dead_leaves": 3473,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 10045,
+      "tree_sha256": "2f65c562a0129cb3c5352f94cc6f42f39ff0054babbbf433eec47291eee2881d",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       6,
+       23
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 11080,
+      "dead_leaves": 3829,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 11079,
+      "tree_sha256": "1be95d105cda3c02674740e8017b2d69d485bff59daa81e1ef9226710cbbce16",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       7,
+       22
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 12490,
+      "dead_leaves": 4278,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 12489,
+      "tree_sha256": "61e8801b5da56371376eb65c7d29a9632e8c95e99370e6da31e8717ef52267a4",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       8,
+       21
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 12286,
+      "dead_leaves": 4212,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 12285,
+      "tree_sha256": "4bde495a94c6fc99d923912254d871bc46fbba7bf7725b8c80a6a916d686406c",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       9,
+       20
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 9174,
+      "dead_leaves": 3177,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 9173,
+      "tree_sha256": "027dbb6e34a0afddcd19477016f717a4b0c179b3e9a723610b3ddfdf53600944",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       10,
+       19
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 11155,
+      "dead_leaves": 3881,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 11154,
+      "tree_sha256": "f6b7c20c490efa66fafe5c5700760644345ec2f29f833a4525ed3f1b7368fdf3",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       11,
+       18
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 12144,
+      "dead_leaves": 4171,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 12143,
+      "tree_sha256": "c7d2f0a3830ff9dda80a01f5e6fc6be0a482a98ba69874b91d28bb4c3eb81888",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       12,
+       17
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 12362,
+      "dead_leaves": 4262,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 12361,
+      "tree_sha256": "498f68bbf03ce1cd38e9a0aa2aaa55b1700010b0aa3c871779e84ee2f7f7eba6",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       13,
+       16
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 11488,
+      "dead_leaves": 3925,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 11487,
+      "tree_sha256": "d57f8bc6b633ae2c320f194a79f2dc5e769137ceb5a3f8d7b699a9a18a92b694",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       14,
+       15
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 13818,
+      "dead_leaves": 4759,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 13817,
+      "tree_sha256": "9cac469280c33ce086f34739494b6824830e4b352cf57342d748968c543efd81",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       2,
+       27
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 17106,
+      "dead_leaves": 6002,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 17105,
+      "tree_sha256": "fceb643461dd93b870335cd5459da1efab7cc5b681bb9be4ea05c4b9a6962ff7",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       3,
+       26
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 10693,
+      "dead_leaves": 3684,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 10692,
+      "tree_sha256": "37298f455373332ba4dddeb93a8192d72fea25dfb94288af1144eadc705667f7",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       4,
+       25
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 10913,
+      "dead_leaves": 3770,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 10912,
+      "tree_sha256": "b8f73172b507dbf9fa010ea9135aadf6d8e3ace3cd93fd9827facc6fd65ae22a",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       5,
+       24
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 7826,
+      "dead_leaves": 2653,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 7825,
+      "tree_sha256": "420ab5040acd8a02ea82f5ab5ebbbd6547af06c336a2c6e2e0600ac5a8cf89a4",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       6,
+       23
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 7747,
+      "dead_leaves": 2669,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 7746,
+      "tree_sha256": "e119b99b31b41b95160776ba9908539429395f420f6a8d29538b9947153f48ac",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       7,
+       22
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 9042,
+      "dead_leaves": 3123,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 9041,
+      "tree_sha256": "c8049e7da1829a4f2477a2b290559288d5d0a812ba337a3d4a6dc9c971302a9a",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       8,
+       21
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 10443,
+      "dead_leaves": 3608,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 10442,
+      "tree_sha256": "a947658f6405aedaae3ac3ac9c307218e29875ec47cf77aee1fd86bf99b0ad24",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       9,
+       20
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 8567,
+      "dead_leaves": 2965,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 8566,
+      "tree_sha256": "ac44edd23bbf9c92743b9df9a698b0a89b073761eb9427ff791dd57834987914",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       10,
+       19
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 12386,
+      "dead_leaves": 4280,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 12385,
+      "tree_sha256": "39e04a5cc5363ca717df208baee234ae93fe1c5f766fa417e6f1b5ba2ed650b4",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       14,
+       15
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 10352,
+      "dead_leaves": 3588,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 10351,
+      "tree_sha256": "96c6961c0b106d6df9448e9b3fc59396a47a96b98aa55beebba43dd02661d8c4",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     }
+    ],
+    "nodes": 232534,
+    "tree_sha256": "2f2ec8f247eb014c840c6f7b310487c7b292412bf9f6dc013e3a8c3f0b599596",
+    "first_rows_indexed": 0,
+    "verified_pair_count_so_far": 0
+   },
+   {
+    "root": [
+     2,
+     26
+    ],
+    "status": "EXHAUSTED",
+    "parameter_order": "m,b",
+    "controls": [],
+    "full_count": 0,
+    "rank6_count": 0,
+    "rank_histogram": {},
+    "verified_pairs": [],
+    "branches": [
+     {
+      "j": 1,
+      "initial_heights": [
+       4,
+       25
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 11146,
+      "dead_leaves": 3870,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 11145,
+      "tree_sha256": "500771569b4ea1b0aceae9b9951b709c1c3c4032ef1303611c341a9088962706",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       5,
+       24
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 10983,
+      "dead_leaves": 3817,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 10982,
+      "tree_sha256": "5ca4b87e59c475e4f6f949dbca27ebf8fb4f8aed61845ba61f59626d380f4526",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       6,
+       23
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 10203,
+      "dead_leaves": 3497,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 10202,
+      "tree_sha256": "27634097e63de1d68c10d87572f52ea3349284f5254a46d57eecbf639201d338",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       7,
+       22
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 12157,
+      "dead_leaves": 4164,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 12156,
+      "tree_sha256": "4be5b482fdbe8c5ed22ddb884f6543bf5caa7fbe94fd38955292f46b0a9dc331",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       8,
+       21
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 11774,
+      "dead_leaves": 4048,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 11773,
+      "tree_sha256": "e492fa5a7d6e8ec3c1c35498791accbcabcfdc5a2d45bfc9af2edc771f9a904b",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       9,
+       20
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 13957,
+      "dead_leaves": 4834,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 13956,
+      "tree_sha256": "e3dffbe2ac2ede3c1f01d4744225816c29dec9b7f95668459d687fab0c01993e",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       10,
+       19
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 15022,
+      "dead_leaves": 5185,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 15021,
+      "tree_sha256": "836beedc5172adc43a9758ef81fac1e62460971566755dfade7cfd54373ca1d8",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       11,
+       18
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 10869,
+      "dead_leaves": 3763,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 10868,
+      "tree_sha256": "a26b635aa5633c77ac7e51eb0e2a2bb4ffbbdf1bbbf0144efc4f6e75e5bf7906",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       12,
+       17
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 12252,
+      "dead_leaves": 4222,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 12251,
+      "tree_sha256": "765734b14ed732e5ab1f7f9cb58a5865fe071bd9c2a313b4b77713cd5cb3e56d",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       13,
+       16
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 10215,
+      "dead_leaves": 3532,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 10214,
+      "tree_sha256": "8b9f952d0c296137653ef56f44e3fe4ef0df706431eeb1a44baf3ef0add26b18",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       14,
+       15
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 13095,
+      "dead_leaves": 4541,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 13094,
+      "tree_sha256": "fc047e0b878b2340b4bf6bb415b49e1fc79137ab825e08d3c6285ef3c99c3658",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       5,
+       24
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 6427,
+      "dead_leaves": 2199,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 6426,
+      "tree_sha256": "1399bfb7cdf5658a362a1d06c5a408f330adf328751b6f893d21481dbe0994de",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       6,
+       23
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 8183,
+      "dead_leaves": 2820,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 8182,
+      "tree_sha256": "dfd8730448ae7d71cd7e14ef317e1c4a66cf7a0c7daa32c36d0e0320a4c9a2c1",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       7,
+       22
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 9790,
+      "dead_leaves": 3367,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 9789,
+      "tree_sha256": "ea77ca84b7f2d0932098eadf57a869ceed8d441de195cac7e906ba055bafcabb",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       8,
+       21
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 10398,
+      "dead_leaves": 3545,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 10397,
+      "tree_sha256": "31eecb5efab92d24d9315b79049f14944c106668ad395d0a206eb5d04cafbed5",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       9,
+       20
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 9298,
+      "dead_leaves": 3196,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 9297,
+      "tree_sha256": "8aa51a6658dd52d813ab43c8e06bc2cb329ed475dc16f397ead3238239c09d6c",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       10,
+       19
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 9851,
+      "dead_leaves": 3395,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 9850,
+      "tree_sha256": "c6db2a3ef303b817db083f26e237d76d9838889360d590190bcc949fb4d4e097",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       11,
+       18
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 10538,
+      "dead_leaves": 3653,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 10537,
+      "tree_sha256": "b00230ca28644d540429a81a2d065ddb7e97e73415921ee5e132eb5aed675b70",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       12,
+       17
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 11601,
+      "dead_leaves": 4005,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 11600,
+      "tree_sha256": "f54582a634bde620a0ae2bc59906346653ca0cb1f65cf05db10850eb79fec0b7",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       13,
+       16
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 11363,
+      "dead_leaves": 3986,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 11362,
+      "tree_sha256": "f90dfdcf657104efb25220a2b3e5c419d2c976fde029839f2c453ead69b9c64b",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       14,
+       15
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 15087,
+      "dead_leaves": 5258,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 15086,
+      "tree_sha256": "a16ba46541fea4f29ea635b3e7902c75dccabcea4512edfd57da0ff12e024efa",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     }
+    ],
+    "nodes": 234209,
+    "tree_sha256": "a59e047ce42e44f51d8277d5dbf41ebc2cadf0020b24eff982b0b572694d6965",
+    "first_rows_indexed": 0,
+    "verified_pair_count_so_far": 0
+   },
+   {
+    "root": [
+     3,
+     19
+    ],
+    "status": "EXHAUSTED",
+    "parameter_order": "m,b",
+    "controls": [
+     [
+      1,
+      22
+     ],
+     [
+      7,
+      1
+     ],
+     [
+      22,
+      28
+     ],
+     [
+      28,
+      7
+     ]
+    ],
+    "full_count": 4,
+    "rank6_count": 0,
+    "rank_histogram": {
+     "5": 4
+    },
+    "verified_pairs": [
+     {
+      "rank": 5,
+      "parameters": [
+       1,
+       22
+      ]
+     },
+     {
+      "rank": 5,
+      "parameters": [
+       28,
+       7
+      ]
+     },
+     {
+      "rank": 5,
+      "parameters": [
+       7,
+       1
+      ]
+     },
+     {
+      "rank": 5,
+      "parameters": [
+       22,
+       28
+      ]
+     }
+    ],
+    "branches": [
+     {
+      "j": 1,
+      "initial_heights": [
+       5,
+       24
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 5973,
+      "dead_leaves": 2047,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 5972,
+      "tree_sha256": "fe74eae9779a256b4648ef89753afdb48caa9c8532859642770181122171a5ba",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       6,
+       23
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 6702,
+      "dead_leaves": 2306,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 6701,
+      "tree_sha256": "4aa0245059845f595460034718cc3884d890ebf0ecb7b83e7ce8b833653af904",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       7,
+       22
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 7831,
+      "dead_leaves": 2703,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 7830,
+      "tree_sha256": "f889d8999f90ca89c552b7f857a1475e43c78f3ebbfa3b7516c04deb07514b01",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       8,
+       21
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 9626,
+      "dead_leaves": 3331,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 9625,
+      "tree_sha256": "6c75268a6b9b8fe6302627a59e18200a1ecc6756de9be4042f30a7adbb1e7920",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       9,
+       20
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 6657,
+      "dead_leaves": 2278,
+      "completed_leaves_before_reflection": 1,
+      "declared_edges": 6656,
+      "tree_sha256": "afa490280328512d7b3b31d7c4282cabb727116e5ecd6bd1de4e5120bd31366f",
+      "emitted_rows_sha256": "5a297b888061ec2dee3def6caaca2b0ecdcb60d7dfd3b90517f69bea0f7d55ac"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       10,
+       19
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 7161,
+      "dead_leaves": 2491,
+      "completed_leaves_before_reflection": 1,
+      "declared_edges": 7160,
+      "tree_sha256": "9d645769ce1116944397af794d16e28e6b79c36ecb1eb3da8c151e23d85ea213",
+      "emitted_rows_sha256": "27657c4dfdd325f4b79c66d1c5fb5627e7f7dba76df65a428c69e3ba11cf1704"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       11,
+       18
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 7454,
+      "dead_leaves": 2530,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 7453,
+      "tree_sha256": "8a12d45ab9c666be10a1fe62df2a00cf6f6b21fba752ec6347bc11b1c8f4728b",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       12,
+       17
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 10156,
+      "dead_leaves": 3540,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 10155,
+      "tree_sha256": "9f96895f7da0a2f78c207c8972588f9f9a7243348299a95e5543e839f9ed5a89",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       13,
+       16
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 9435,
+      "dead_leaves": 3276,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 9434,
+      "tree_sha256": "2ede102d0b31f56e5d7362872651a8f193aa979cd81dad9de6ceb78ec3137238",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       14,
+       15
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 11876,
+      "dead_leaves": 4144,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 11875,
+      "tree_sha256": "6e4a31a6f61c1fc2c4b85f9282f195f61092414b84604fd803a1a5fb9f70abad",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       2,
+       27
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 19826,
+      "dead_leaves": 6889,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 19825,
+      "tree_sha256": "35c862cd62d244d51fefd91da35d3cccbc8396e863fb0159959236376e4bc59e",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       3,
+       26
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 14115,
+      "dead_leaves": 4840,
+      "completed_leaves_before_reflection": 1,
+      "declared_edges": 14114,
+      "tree_sha256": "08f858c607421c23591907489ff3223f9516ed9d52f52fcd0160f0fdf5bb02ad",
+      "emitted_rows_sha256": "183ad8e6985473afb1bc3a9d262edace4c2a2f0dfea1bab996b4f7496b79914a"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       4,
+       25
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 7906,
+      "dead_leaves": 2703,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 7905,
+      "tree_sha256": "12796c62ab392f65e059bce32fae39da364651d90f18b03e76d841f544d86074",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       5,
+       24
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 8002,
+      "dead_leaves": 2712,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 8001,
+      "tree_sha256": "d2a66d7232871ecc51df215b7de97da8ad723e52bee09b7aa19e4f4d9e34d323",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       6,
+       23
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 8099,
+      "dead_leaves": 2759,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 8098,
+      "tree_sha256": "e2c400fa12e5ddf32a49a9d9b85545a90715057a7a3305d4a86ceb6c488c33ed",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       7,
+       22
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 10606,
+      "dead_leaves": 3615,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 10605,
+      "tree_sha256": "95c911eb25ac630c775c1dae38843a14fe3d7adf81adc6d6ace47ad327150779",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       8,
+       21
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 13337,
+      "dead_leaves": 4590,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 13336,
+      "tree_sha256": "24ce8f50d4830b606d76ff88f363768e94d07479464db3cb20be00b904f2ee69",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       12,
+       17
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 12040,
+      "dead_leaves": 4171,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 12039,
+      "tree_sha256": "b3683d45a1388416fefea73a7e53033f93da0228759e218faf0ea7b05e3da3ec",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       13,
+       16
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 11285,
+      "dead_leaves": 3840,
+      "completed_leaves_before_reflection": 1,
+      "declared_edges": 11284,
+      "tree_sha256": "90339580e955700493c6dadf6b476c811be5f6d3c8050cb768ea0f6db99fd9e5",
+      "emitted_rows_sha256": "27f23300f12b90d4283874d04710f580c2d21bdc8244d77b6d94a3127baba615"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       14,
+       15
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 18794,
+      "dead_leaves": 6554,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 18793,
+      "tree_sha256": "6785d77d5d16255e1b1eeb4f12769ed381c062bd778fafc90345318c8fdc1414",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     }
+    ],
+    "nodes": 206881,
+    "tree_sha256": "2f47dc1d5cafc3d93f53e57971a9adda0907fa88474db2b0bb06c0b1b9b8a3cf",
+    "first_rows_indexed": 4,
+    "verified_pair_count_so_far": 4
+   },
+   {
+    "root": [
+     4,
+     22
+    ],
+    "status": "EXHAUSTED",
+    "parameter_order": "m,b",
+    "controls": [
+     [
+      1,
+      26
+     ],
+     [
+      1,
+      27
+     ],
+     [
+      2,
+      27
+     ],
+     [
+      2,
+      28
+     ],
+     [
+      3,
+      28
+     ],
+     [
+      26,
+      1
+     ],
+     [
+      27,
+      1
+     ],
+     [
+      27,
+      2
+     ],
+     [
+      28,
+      2
+     ],
+     [
+      28,
+      3
+     ]
+    ],
+    "full_count": 10,
+    "rank6_count": 0,
+    "rank_histogram": {
+     "5": 10
+    },
+    "verified_pairs": [
+     {
+      "rank": 5,
+      "parameters": [
+       1,
+       26
+      ]
+     },
+     {
+      "rank": 5,
+      "parameters": [
+       28,
+       3
+      ]
+     },
+     {
+      "rank": 5,
+      "parameters": [
+       1,
+       27
+      ]
+     },
+     {
+      "rank": 5,
+      "parameters": [
+       28,
+       2
+      ]
+     },
+     {
+      "rank": 5,
+      "parameters": [
+       27,
+       1
+      ]
+     },
+     {
+      "rank": 5,
+      "parameters": [
+       2,
+       28
+      ]
+     },
+     {
+      "rank": 5,
+      "parameters": [
+       27,
+       2
+      ]
+     },
+     {
+      "rank": 5,
+      "parameters": [
+       2,
+       27
+      ]
+     },
+     {
+      "rank": 5,
+      "parameters": [
+       26,
+       1
+      ]
+     },
+     {
+      "rank": 5,
+      "parameters": [
+       3,
+       28
+      ]
+     }
+    ],
+    "branches": [
+     {
+      "j": 1,
+      "initial_heights": [
+       2,
+       27
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 15364,
+      "dead_leaves": 5341,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 15363,
+      "tree_sha256": "17d64f3d62fb910084cb6987491ec2b5fda66485e9d1814c3c8d83939d0292f6",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       6,
+       23
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 6699,
+      "dead_leaves": 2251,
+      "completed_leaves_before_reflection": 1,
+      "declared_edges": 6698,
+      "tree_sha256": "d502c61b6f677964cc9667f3dfa53db517c98fbe40eb801379c64ba7035a3b88",
+      "emitted_rows_sha256": "fc72fce87d7872c6d558321c2fcd3663ac84ae5bff3f0866161a6c02520ffc25"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       7,
+       22
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 7634,
+      "dead_leaves": 2583,
+      "completed_leaves_before_reflection": 1,
+      "declared_edges": 7633,
+      "tree_sha256": "95f2615bd48fe8cb235d8ee39cce44242dac2902a4e254c2a2aa40b0131f1976",
+      "emitted_rows_sha256": "8d705130418e7f055ada8cc921cfed802e347e6bb0fd3dcfb275a9e51edb7329"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       8,
+       21
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 10316,
+      "dead_leaves": 3593,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 10315,
+      "tree_sha256": "e904af344ba0e796a12495672e93cbb60ee725f27a274278d6199b47770dcdee",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       9,
+       20
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 7257,
+      "dead_leaves": 2501,
+      "completed_leaves_before_reflection": 1,
+      "declared_edges": 7256,
+      "tree_sha256": "381ee0679b04cc3fef5f9df893d53d32a29b9d57bdadd77dfd9248ca8f8babd6",
+      "emitted_rows_sha256": "b7ec88c082904126583abc45e1982f0d50c48b2ac98cf15d183e25c34566bb6d"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       10,
+       19
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 5759,
+      "dead_leaves": 1965,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 5758,
+      "tree_sha256": "8cee89252daa288fea239980fb0c3705ac7ababd90789e0de16f501a657812d8",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       11,
+       18
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 7635,
+      "dead_leaves": 2628,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 7634,
+      "tree_sha256": "df1c5c7dbe3123bcf83887c5ece9f396a59190fc8c7d35fd8ac7dcd458d7cdaa",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       12,
+       17
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 10489,
+      "dead_leaves": 3642,
+      "completed_leaves_before_reflection": 1,
+      "declared_edges": 10488,
+      "tree_sha256": "bdacee4f4478858be692296374db09f336159cdcfb809a5317ee6dd26e99d6bb",
+      "emitted_rows_sha256": "00c26367de19f0bb96aa9d6b1cfb9924951bc774501e8997aa9035dc18f2e60b"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       13,
+       16
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 7027,
+      "dead_leaves": 2416,
+      "completed_leaves_before_reflection": 1,
+      "declared_edges": 7026,
+      "tree_sha256": "22f664ddd69436b9fbdc9e14bab9fb06a9101424d42b4bd78ea8b4d94b48b574",
+      "emitted_rows_sha256": "b8cee58b3a6864ce7d0dce17eec5378367dc428cb18dcc69674af0c63f079799"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       14,
+       15
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 12309,
+      "dead_leaves": 4282,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 12308,
+      "tree_sha256": "07cbea0bffaac976308f80fab581cc01d3510f82558124a40ee727064975c334",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       2,
+       27
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 14725,
+      "dead_leaves": 5105,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 14724,
+      "tree_sha256": "8d3928d807afd2c22db243c10f2016b0481b5ecb8c9a2ed7dc908f5c6e4052c2",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       3,
+       26
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 8055,
+      "dead_leaves": 2754,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 8054,
+      "tree_sha256": "e44c9f1fdcbbc0fc050e011df0c249e39615984aa24869c884802f394243c0fa",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       4,
+       25
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 7233,
+      "dead_leaves": 2467,
+      "completed_leaves_before_reflection": 1,
+      "declared_edges": 7232,
+      "tree_sha256": "3f92e53af382488e901117059ddecb14588166374ff12c6d675233df6f4ed3cc",
+      "emitted_rows_sha256": "661d39686843c5723eea46385b9cfbb9d1547ffcc15a0e77e136f581363400d3"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       5,
+       24
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 7281,
+      "dead_leaves": 2481,
+      "completed_leaves_before_reflection": 1,
+      "declared_edges": 7280,
+      "tree_sha256": "b10080aa4907b583eaf9c561dce75e4b612b21d2a75d9de12965976ca644788e",
+      "emitted_rows_sha256": "f952bba2c36d3380a84bb43153e11cff45b788674545c206d6ee9833d194a053"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       9,
+       20
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 8157,
+      "dead_leaves": 2810,
+      "completed_leaves_before_reflection": 1,
+      "declared_edges": 8156,
+      "tree_sha256": "125ee2096edb6edfc915f25922a0c7e2b38c2f44121c0ebb1ad5b2d9a621a915",
+      "emitted_rows_sha256": "fd026a93356cb9368a872c78d698b0916329ee6b0bb6239168b099bf41f29ec4"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       10,
+       19
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 8896,
+      "dead_leaves": 3080,
+      "completed_leaves_before_reflection": 1,
+      "declared_edges": 8895,
+      "tree_sha256": "c3601d85f924d485ad845e10b969a132f5d4bdc8a56fdc52e2a0f170c42d4a90",
+      "emitted_rows_sha256": "b34255b61dc85ef8ce655f09400f1e53a068be927b3982e7d93cfebc042e2932"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       11,
+       18
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 8102,
+      "dead_leaves": 2768,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 8101,
+      "tree_sha256": "b82afb3409f97a0a16a10d4fb8bf9a94f7c4e0716ea68e56caee88463a08e553",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       12,
+       17
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 8016,
+      "dead_leaves": 2739,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 8015,
+      "tree_sha256": "6df06a62fb6adb4aea87b0cb6fd01ab2ac82165a34a4a34572d85badf42c9db2",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       13,
+       16
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 7544,
+      "dead_leaves": 2579,
+      "completed_leaves_before_reflection": 1,
+      "declared_edges": 7543,
+      "tree_sha256": "89b08de18c8c9efad507afd9dced84832e28c1f9216a64f9638badb227a4a8cc",
+      "emitted_rows_sha256": "fd41c934aaf0e1eb8d1a979a81d4bcc69fb2f64570e69c717a5f42940b797614"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       14,
+       15
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 11264,
+      "dead_leaves": 3909,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 11263,
+      "tree_sha256": "e584b1660fb3be959e0699751673382c38ccb237e9072fe7608d7c854144f024",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     }
+    ],
+    "nodes": 179762,
+    "tree_sha256": "200081cd20a052d062b7222d83e1a71413422f6aae3c155659332dc9fbc87bc7",
+    "first_rows_indexed": 10,
+    "verified_pair_count_so_far": 10
+   },
+   {
+    "root": [
+     5,
+     6
+    ],
+    "status": "EXHAUSTED",
+    "parameter_order": "m,b",
+    "controls": [
+     [
+      12,
+      17
+     ],
+     [
+      17,
+      12
+     ]
+    ],
+    "full_count": 2,
+    "rank6_count": 0,
+    "rank_histogram": {
+     "5": 2
+    },
+    "verified_pairs": [
+     {
+      "rank": 5,
+      "parameters": [
+       17,
+       12
+      ]
+     },
+     {
+      "rank": 5,
+      "parameters": [
+       12,
+       17
+      ]
+     }
+    ],
+    "branches": [
+     {
+      "j": 1,
+      "initial_heights": [
+       2,
+       27
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 11447,
+      "dead_leaves": 3999,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 11446,
+      "tree_sha256": "57b993f0c48c1da33bc0aacff142040b1ff26e38abfb1df4219b3852286adc26",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       3,
+       26
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 5613,
+      "dead_leaves": 1907,
+      "completed_leaves_before_reflection": 1,
+      "declared_edges": 5612,
+      "tree_sha256": "61eb8d4599a297be2e5d13ca4e953364123557d1ef119247b059899d802bc2cd",
+      "emitted_rows_sha256": "fd0d430dc6aab936d02e979065aa3225a90da49080159367d22dc016942544c2"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       7,
+       22
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 5708,
+      "dead_leaves": 1936,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 5707,
+      "tree_sha256": "74566905253c1d64088b787beb34052ae6ceacbb905385c06a14ff1d09518aa2",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       8,
+       21
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 6549,
+      "dead_leaves": 2231,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 6548,
+      "tree_sha256": "1a57251383917961e0ffcb58bd4b5a8a986da439d2a6326bdb0b93939d22c17f",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       9,
+       20
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 7468,
+      "dead_leaves": 2580,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 7467,
+      "tree_sha256": "dfc60690d350cace914873b62b14ad978e06f2cd1aa1ca1242b3682e4ff041f5",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       10,
+       19
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 5974,
+      "dead_leaves": 2023,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 5973,
+      "tree_sha256": "e274186030e78e71cd61a48aedfe5a164f010089c197a70fbd0fe9f228127fff",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       11,
+       18
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 8527,
+      "dead_leaves": 2954,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 8526,
+      "tree_sha256": "5f40bd0180238d669a2fa7d1d72e44cff22e549f1110546dfe03540794bd8ff8",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       12,
+       17
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 8315,
+      "dead_leaves": 2862,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 8314,
+      "tree_sha256": "91c8ee1c2d51e72d35b562fa434afd187ba09f087e879ec6f0ee4ef4c3bac04c",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       13,
+       16
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 5978,
+      "dead_leaves": 2044,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 5977,
+      "tree_sha256": "232d12804891de3750933429fea801b343eceed902bee6c219a26216be2e9bd5",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       14,
+       15
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 8850,
+      "dead_leaves": 3062,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 8849,
+      "tree_sha256": "0ecb16b0d6599916192ebbea791f05bb15705e9e7baa83bab1f59e8963e7cafe",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       2,
+       27
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 11628,
+      "dead_leaves": 4067,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 11627,
+      "tree_sha256": "3dc528bddd6ae08442e54a246b4d3a56d432834dc4d84c334a176c7de9ddc845",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       3,
+       26
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 7336,
+      "dead_leaves": 2534,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 7335,
+      "tree_sha256": "e21b3668cce486ca81ccc7a6d19746e54a443846e50b88e538bb0d65f34f30e7",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       4,
+       25
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 6424,
+      "dead_leaves": 2217,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 6423,
+      "tree_sha256": "790eb8c99c7f14b038926275395e24122ea32a085fb30815a8efaa49d6e97ead",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       8,
+       21
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 4899,
+      "dead_leaves": 1667,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 4898,
+      "tree_sha256": "bb6abc9117eeb0928883515d001f2870dc5a84a0f3d58e4613a9ae1aaa5b8b1b",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       9,
+       20
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 6735,
+      "dead_leaves": 2304,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 6734,
+      "tree_sha256": "3cb9392fae0cfc3e63f7b4891d674163e60008ab7f97a0b9b874868b01f961be",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       10,
+       19
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 6352,
+      "dead_leaves": 2166,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 6351,
+      "tree_sha256": "8772738d885c549cdcfbb7fbac0e04dcace6c2e9a1c543ae32e06b2c70a616d8",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       11,
+       18
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 6218,
+      "dead_leaves": 2107,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 6217,
+      "tree_sha256": "d8a9a12d466afec60a1f097ed0d77902ed0a69a0138c5f0f50c831b179d7dc9c",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       12,
+       17
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 6606,
+      "dead_leaves": 2241,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 6605,
+      "tree_sha256": "37186310874ab55016e2c84999106a3467a6bef11ac13c95e9a1e8f5cc9b543c",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       13,
+       16
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 6182,
+      "dead_leaves": 2084,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 6181,
+      "tree_sha256": "f433fe4151e583986a071ee5cc8c7335dfd04a19fd738c18b4f425d6cb44e9cf",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       14,
+       15
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 10901,
+      "dead_leaves": 3797,
+      "completed_leaves_before_reflection": 1,
+      "declared_edges": 10900,
+      "tree_sha256": "9505f3b1fb4f3b0a4439e0cbdeac4e6785c30338ee4efeb495a9de30ab010f30",
+      "emitted_rows_sha256": "071464ebb6d6cc65b2c919b25a54c718e7571448b8d9035ba1376e970800be92"
+     }
+    ],
+    "nodes": 147710,
+    "tree_sha256": "1dde0efb77253d496eb9a783354519c9fdcf21ae7f462682957c968d6179452b",
+    "first_rows_indexed": 2,
+    "verified_pair_count_so_far": 2
+   },
+   {
+    "root": [
+     5,
+     23
+    ],
+    "status": "EXHAUSTED",
+    "parameter_order": "m,b",
+    "controls": [
+     [
+      1,
+      27
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      27,
+      28
+     ],
+     [
+      28,
+      2
+     ]
+    ],
+    "full_count": 4,
+    "rank6_count": 0,
+    "rank_histogram": {
+     "5": 4
+    },
+    "verified_pairs": [
+     {
+      "rank": 5,
+      "parameters": [
+       1,
+       27
+      ]
+     },
+     {
+      "rank": 5,
+      "parameters": [
+       28,
+       2
+      ]
+     },
+     {
+      "rank": 5,
+      "parameters": [
+       27,
+       28
+      ]
+     },
+     {
+      "rank": 5,
+      "parameters": [
+       2,
+       1
+      ]
+     }
+    ],
+    "branches": [
+     {
+      "j": 1,
+      "initial_heights": [
+       2,
+       27
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 11163,
+      "dead_leaves": 3905,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 11162,
+      "tree_sha256": "45fe3e2dc8a1f5844ffeaa99fc8e60d551f8a1366582342a650d5d42d3cff98d",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       3,
+       26
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 5468,
+      "dead_leaves": 1893,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 5467,
+      "tree_sha256": "921f53319fa8a23c932dd4d9581cd9a22fce824ec41a960ed669d0479757adcc",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       7,
+       22
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 7437,
+      "dead_leaves": 2536,
+      "completed_leaves_before_reflection": 1,
+      "declared_edges": 7436,
+      "tree_sha256": "317b0c83cb93840da10397e136338168ea797c92e54808afbfcd79276c3502c3",
+      "emitted_rows_sha256": "c664b4b6006e1956947575d6771f21d4f0e4d7a0f87cfeb1a3c2a0d0e67e17d6"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       8,
+       21
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 6265,
+      "dead_leaves": 2162,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 6264,
+      "tree_sha256": "1fcc811159d049612e100013d462286dddafcf36022e48b62adc5386f5b4e9a8",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       9,
+       20
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 7624,
+      "dead_leaves": 2672,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 7623,
+      "tree_sha256": "93124a7adc56ae97a70260455917e883d4b1cbe9cdc087350cea385e111461f9",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       10,
+       19
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 5827,
+      "dead_leaves": 1953,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 5826,
+      "tree_sha256": "96a5b6720f4f48097f2b516bc7a29c5d029901c3cdddb76794fead25615207a6",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       11,
+       18
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 7630,
+      "dead_leaves": 2667,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 7629,
+      "tree_sha256": "799d33754811fa150549f446e818352dbe4df169a7060c3992cd6203d58a42ae",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       12,
+       17
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 7277,
+      "dead_leaves": 2515,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 7276,
+      "tree_sha256": "f91068cdf2fc7bace6477870769d9bc3bc4af393bfe6847e8386dd9428ae40fb",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       13,
+       16
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 5914,
+      "dead_leaves": 2016,
+      "completed_leaves_before_reflection": 1,
+      "declared_edges": 5913,
+      "tree_sha256": "80a66e244f6bf4c7c5422e21ebc924dd97e59fa49f45f2424ef6ed60c8c583d4",
+      "emitted_rows_sha256": "b62b67fd7517286d7a4d0c427dc3090ff6649986555709045a4ba375b89b4822"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       14,
+       15
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 8804,
+      "dead_leaves": 3064,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 8803,
+      "tree_sha256": "0de2212cd55f4ca8433480cd9240e070b24ac6e060ca8acb0bdda6be5c046f02",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       2,
+       27
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 10732,
+      "dead_leaves": 3724,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 10731,
+      "tree_sha256": "c2359a1c75ddde4750e67140e186ce3e81d89b7a3adb82af5eb5c9b4b2bfd0be",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       3,
+       26
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 9030,
+      "dead_leaves": 3126,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 9029,
+      "tree_sha256": "223e1f491c0195147a80666ba757d987321771eebeffd9e5a9bd803c5e2bc738",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       4,
+       25
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 6283,
+      "dead_leaves": 2171,
+      "completed_leaves_before_reflection": 1,
+      "declared_edges": 6282,
+      "tree_sha256": "69c3d96bc3a81fda980dd4cfa0c9b77e9e29a9b2691599c9952722cd30ff8930",
+      "emitted_rows_sha256": "1c77e2e041dc88fdca1e04db2a9643dc59840da5280a540836e7c087cdb5a195"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       8,
+       21
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 4948,
+      "dead_leaves": 1679,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 4947,
+      "tree_sha256": "49d9a6de7927f0accf82bdd176404c53a7b506daeb77539ff9ac057716b41579",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       9,
+       20
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 6181,
+      "dead_leaves": 2121,
+      "completed_leaves_before_reflection": 1,
+      "declared_edges": 6180,
+      "tree_sha256": "01e66aa8cfbb1fc12b9d6c8f247f8cbe4bfb6845dfa7a075de4bd768948ec3fe",
+      "emitted_rows_sha256": "ff8ce5f13381e48423d19daf50795e73b5b931e407f648d2c35e0208d9d1cfbc"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       10,
+       19
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 6082,
+      "dead_leaves": 2089,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 6081,
+      "tree_sha256": "83cd73a441b3fbffea3413f5a27208a16b9f369bff33d2e12d2d2715323541b5",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       11,
+       18
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 5482,
+      "dead_leaves": 1859,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 5481,
+      "tree_sha256": "e220d796b722856e8af32927accc646d27332b291e4a05bda0df3d952bb64f0d",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       12,
+       17
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 6401,
+      "dead_leaves": 2200,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 6400,
+      "tree_sha256": "c3269e9d99c8771852560c9731e1f16db1d7fda1ebe32f86e8d8d6cdf966310b",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       13,
+       16
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 5822,
+      "dead_leaves": 1981,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 5821,
+      "tree_sha256": "d2ec0e5ea7f7ac6cda85bd17b54642662ad7af72589906e25d0bdd0e0c0ef0ac",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       14,
+       15
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 8968,
+      "dead_leaves": 3131,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 8967,
+      "tree_sha256": "484edc372e76ba9d4a91e5b8e48d9c377a23eacb7231fdf6b723ed7b840fda0d",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     }
+    ],
+    "nodes": 143338,
+    "tree_sha256": "12b9c064201b03feaad8fec1895e244331480280a50e7a8e58d444ed2dc98d28",
+    "first_rows_indexed": 4,
+    "verified_pair_count_so_far": 4
+   },
+   {
+    "root": [
+     5,
+     24
+    ],
+    "status": "EXHAUSTED",
+    "parameter_order": "m,b",
+    "controls": [
+     [
+      8,
+      0
+     ],
+     [
+      9,
+      0
+     ],
+     [
+      20,
+      0
+     ],
+     [
+      21,
+      0
+     ]
+    ],
+    "full_count": 4,
+    "rank6_count": 0,
+    "rank_histogram": {
+     "5": 4
+    },
+    "verified_pairs": [
+     {
+      "rank": 5,
+      "parameters": [
+       21,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "parameters": [
+       8,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "parameters": [
+       20,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "parameters": [
+       9,
+       0
+      ]
+     }
+    ],
+    "branches": [
+     {
+      "j": 1,
+      "initial_heights": [
+       2,
+       27
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 11872,
+      "dead_leaves": 4136,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 11871,
+      "tree_sha256": "a5c1e4a6fd36b3664a4c03cda4d1c48bb1edbeeb6483b29ef1006bb7a8628beb",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       3,
+       26
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 6065,
+      "dead_leaves": 2068,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 6064,
+      "tree_sha256": "309af9175ee65f441d2e8804e66a2347b5cf63d47488971bc6e8615610495700",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       7,
+       22
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 5731,
+      "dead_leaves": 1939,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 5730,
+      "tree_sha256": "72128429b133e8656f712df706c362aed023cad1124d38f1226dfb81373facee",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       8,
+       21
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 7317,
+      "dead_leaves": 2519,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 7316,
+      "tree_sha256": "e27bd01fe7ad7d7c89ba68c1e4a31d6612edfe739aedec3aabf27170994b3850",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       9,
+       20
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 7230,
+      "dead_leaves": 2486,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 7229,
+      "tree_sha256": "3dc2be4669167564dd6724f68757190bf664e01923ed5fa9aaa62cd7dbc20785",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       10,
+       19
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 6308,
+      "dead_leaves": 2191,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 6307,
+      "tree_sha256": "6efcc09173f02e0679746c923fbc7dcfe87f345421345514966f156c384edbd4",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       11,
+       18
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 7435,
+      "dead_leaves": 2533,
+      "completed_leaves_before_reflection": 1,
+      "declared_edges": 7434,
+      "tree_sha256": "37240e19a91ec01623ca97fdc08d8b26e0e76bfd19f580037f5db137605f7f94",
+      "emitted_rows_sha256": "a37350822ce6c3b52c4183eae7d52ff605d993d90aeb1bf59ff28682976266ec"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       12,
+       17
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 6500,
+      "dead_leaves": 2225,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 6499,
+      "tree_sha256": "983e848a21f0c3e6ae972c70d8e40eb99a6627cd489c005dd82d94728c57866c",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       13,
+       16
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 5559,
+      "dead_leaves": 1854,
+      "completed_leaves_before_reflection": 1,
+      "declared_edges": 5558,
+      "tree_sha256": "6735ae7924154182729127096ddcfeb791bd09c18d888874069632ab6e09aaca",
+      "emitted_rows_sha256": "8619cb83864dbc10357c58d6a164a45c326c824fd5d673bf7d521776534fd532"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       14,
+       15
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 9250,
+      "dead_leaves": 3204,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 9249,
+      "tree_sha256": "924d9b43db322966775e8933b41d6f05fec77adacbb9e68f2a56e7d9c09966a7",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       2,
+       27
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 11879,
+      "dead_leaves": 4150,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 11878,
+      "tree_sha256": "63f84a5dc8d21dc798b9354e8c0089ffdfd50c2fbe76fbc9737208de518c6553",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       3,
+       26
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 6019,
+      "dead_leaves": 2058,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 6018,
+      "tree_sha256": "5f61711efd7db9e8c5870e7c1e0b0ddf05b0bc4aa5a4ff4d7b8e9221f386b115",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       7,
+       22
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 5724,
+      "dead_leaves": 1924,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 5723,
+      "tree_sha256": "dd6f233645237b748b0f2d23873d2e1ef4662688e9b464ca6eaee56d53f4e107",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       8,
+       21
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 6867,
+      "dead_leaves": 2334,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 6866,
+      "tree_sha256": "10b7fb4664e2c1fb073801d448e5f242efe8b3d3cd92808ecf00183d8fdde7d7",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       9,
+       20
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 7038,
+      "dead_leaves": 2416,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 7037,
+      "tree_sha256": "db89aa19a81df45324ae026ef02a667fc8e4879c692279c7482b3fa413e655fa",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       10,
+       19
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 6417,
+      "dead_leaves": 2235,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 6416,
+      "tree_sha256": "bc3f402834640c460e168ce495ec88e6345642a7f2857767dd62c478b55a7dcd",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       11,
+       18
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 7156,
+      "dead_leaves": 2449,
+      "completed_leaves_before_reflection": 1,
+      "declared_edges": 7155,
+      "tree_sha256": "40a92ede86dd264ab1f25760b308ed739282eea9d3501fedd68837539014a1a7",
+      "emitted_rows_sha256": "92b7702351c1cb243b45b5b7c32f8b1f094ae91cea3eed9c3420fd1116f3e0bd"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       12,
+       17
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 8286,
+      "dead_leaves": 2860,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 8285,
+      "tree_sha256": "2252bf2b94de96e34185c349d91dfcad5255e7ba592649a286c3d2559e7f56f4",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       13,
+       16
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 5590,
+      "dead_leaves": 1877,
+      "completed_leaves_before_reflection": 1,
+      "declared_edges": 5589,
+      "tree_sha256": "1cc6ea0a1862093cd97ce5f976f0e3cb88197861194556c924071b1a9654b85d",
+      "emitted_rows_sha256": "afbd75cdeb7cc53c69846c1b3a9b291b7003fc14c5161f703fb427e69643e6a4"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       14,
+       15
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 9902,
+      "dead_leaves": 3424,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 9901,
+      "tree_sha256": "1e83d05b08b86ac58d583da48e209f685e10e0b6429f2184e45c7ebd3876a06b",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     }
+    ],
+    "nodes": 148145,
+    "tree_sha256": "d0defc8871886e865abfb6acc367e0a7f29f73218363ff3a7d7176356eeaa3ad",
+    "first_rows_indexed": 4,
+    "verified_pair_count_so_far": 4
+   },
+   {
+    "root": [
+     8,
+     21
+    ],
+    "status": "EXHAUSTED",
+    "parameter_order": "m,b",
+    "controls": [
+     [
+      0,
+      11
+     ],
+     [
+      0,
+      18
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      27,
+      0
+     ]
+    ],
+    "full_count": 4,
+    "rank6_count": 0,
+    "rank_histogram": {
+     "5": 4
+    },
+    "verified_pairs": [
+     {
+      "rank": 5,
+      "parameters": [
+       0,
+       11
+      ]
+     },
+     {
+      "rank": 5,
+      "parameters": [
+       0,
+       18
+      ]
+     },
+     {
+      "rank": 5,
+      "parameters": [
+       2,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "parameters": [
+       27,
+       0
+      ]
+     }
+    ],
+    "branches": [
+     {
+      "j": 1,
+      "initial_heights": [
+       2,
+       27
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 14153,
+      "dead_leaves": 4988,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 14152,
+      "tree_sha256": "ecec72faa6435cd660ffddd12ec543b3a9677ca16e1c74416c2c21f3bc3b2128",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       3,
+       26
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 10700,
+      "dead_leaves": 3725,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 10699,
+      "tree_sha256": "79ae94e89db7a9af51c67c6251528a1e78e922e5335171d45fcfec1cd94d5fd3",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       4,
+       25
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 10085,
+      "dead_leaves": 3491,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 10084,
+      "tree_sha256": "ca5f64fcd4688b2bba9f35454e851f0641b73ad7b4f1c4bb1dd9af32e81e22dc",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       5,
+       24
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 8319,
+      "dead_leaves": 2890,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 8318,
+      "tree_sha256": "909312a268a62abf0d18a1e94058553b6c346e44b0b6506195b3c2d65c792883",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       6,
+       23
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 5966,
+      "dead_leaves": 2029,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 5965,
+      "tree_sha256": "073bae7fb9a38929aa3943f7307356f9a09988d60a42282e8c5e3ec88cc31742",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       10,
+       19
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 10339,
+      "dead_leaves": 3571,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 10338,
+      "tree_sha256": "ed5573e0aac126919a43bd3d2a43e0eb14b4158aa1744170ebc578ac088500f3",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       11,
+       18
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 10269,
+      "dead_leaves": 3536,
+      "completed_leaves_before_reflection": 1,
+      "declared_edges": 10268,
+      "tree_sha256": "c723b2eded52919b4474d065f3524df62700a910a329ef734655db04339ffb39",
+      "emitted_rows_sha256": "88ce88db6c70442b5bb953b3f9c1d5412cea03473a49f727dd991c1b190502b0"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       12,
+       17
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 11803,
+      "dead_leaves": 4086,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 11802,
+      "tree_sha256": "1fa9ab28cc791b31f0790834d02fbcbf504d1d8d3c9dcb66570ce69088f0a2d5",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       13,
+       16
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 10341,
+      "dead_leaves": 3585,
+      "completed_leaves_before_reflection": 1,
+      "declared_edges": 10340,
+      "tree_sha256": "7305d6171f49508874247be004e2ec3d516b5b4de2014600cbbeccc78792a5ae",
+      "emitted_rows_sha256": "ac2c479d7c399907140cb48c797d650f28f398210293b35b8ee9c9fa682b8c21"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       14,
+       15
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 11219,
+      "dead_leaves": 3842,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 11218,
+      "tree_sha256": "17d66eb025abd113ccf6d062745fba80c0708da34906fd5e53f7a77a5234b5cb",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       2,
+       27
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 14458,
+      "dead_leaves": 5077,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 14457,
+      "tree_sha256": "4126b925eeba70686daf72452db7522a3561bb3fbfe7ebdac6b342fa42eef1f1",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       3,
+       26
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 10688,
+      "dead_leaves": 3696,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 10687,
+      "tree_sha256": "c94665a335b1ccf8e9d31b778d1202c8907b1ad49ff41f11446d21e7c312811c",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       4,
+       25
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 10470,
+      "dead_leaves": 3609,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 10469,
+      "tree_sha256": "605ec3c5f12bb6545066ddafb1fb9742927441661085173829eaa357ac2d8476",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       5,
+       24
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 8320,
+      "dead_leaves": 2881,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 8319,
+      "tree_sha256": "39fda616037761aa4e29aef876f464b57d0f866b1a5852cc400025f9e5865b79",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       6,
+       23
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 6069,
+      "dead_leaves": 2058,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 6068,
+      "tree_sha256": "1294f63208b68693c08878b28fac01fdf2c176086569cd636d611d33c40cb3c7",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       10,
+       19
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 10612,
+      "dead_leaves": 3657,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 10611,
+      "tree_sha256": "11e2ef083fe26787a2a783369a47a71a53f880c2533119800830c07e29582964",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       11,
+       18
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 10274,
+      "dead_leaves": 3505,
+      "completed_leaves_before_reflection": 1,
+      "declared_edges": 10273,
+      "tree_sha256": "7fa1ec572dd1b41e1a6c486a5541a6ad086f8cd3abdaa37a9602d9a1572642f6",
+      "emitted_rows_sha256": "95ac12624a089ae7e4f19d4887c29df90bf8ed696066eddb2567c6c07c1ff4ad"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       12,
+       17
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 11786,
+      "dead_leaves": 4101,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 11785,
+      "tree_sha256": "0c0e5ac0dac3a95db67be3c6c4c94efb86815808a6c87e8b55bd0b24a0f490d4",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       13,
+       16
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 9064,
+      "dead_leaves": 3084,
+      "completed_leaves_before_reflection": 1,
+      "declared_edges": 9063,
+      "tree_sha256": "f08c1d446cc57b65358d0488a57409b6e3ac362e20290db5be536449d5003d9d",
+      "emitted_rows_sha256": "4e42b526d627c47aa639564af1ac4d6c28c78b83b898e5ac21ec7b316331bcc3"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       14,
+       15
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 11544,
+      "dead_leaves": 4023,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 11543,
+      "tree_sha256": "f0256f82771090a47e85a7af6112a4f72032f95550ee07c5b2ba9562a83ea897",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     }
+    ],
+    "nodes": 206479,
+    "tree_sha256": "5aa29b95d19406e4a79bcbaae0bb67f551953d0c9fa69ea40c2632401253fd7b",
+    "first_rows_indexed": 4,
+    "verified_pair_count_so_far": 4
+   },
+   {
+    "root": [
+     9,
+     13
+    ],
+    "status": "EXHAUSTED",
+    "parameter_order": "m,b",
+    "controls": [
+     [
+      4,
+      4
+     ],
+     [
+      10,
+      10
+     ],
+     [
+      19,
+      19
+     ],
+     [
+      25,
+      25
+     ]
+    ],
+    "full_count": 4,
+    "rank6_count": 0,
+    "rank_histogram": {
+     "5": 4
+    },
+    "verified_pairs": [
+     {
+      "rank": 5,
+      "parameters": [
+       10,
+       10
+      ]
+     },
+     {
+      "rank": 5,
+      "parameters": [
+       19,
+       19
+      ]
+     },
+     {
+      "rank": 5,
+      "parameters": [
+       4,
+       4
+      ]
+     },
+     {
+      "rank": 5,
+      "parameters": [
+       25,
+       25
+      ]
+     }
+    ],
+    "branches": [
+     {
+      "j": 1,
+      "initial_heights": [
+       2,
+       27
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 17072,
+      "dead_leaves": 5923,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 17071,
+      "tree_sha256": "858ba7ae056afc9d815dc2a7518d1ddf59cd8199deb66f9a9ab7d19949e1244a",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       3,
+       26
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 9144,
+      "dead_leaves": 3108,
+      "completed_leaves_before_reflection": 1,
+      "declared_edges": 9143,
+      "tree_sha256": "c405348e1e70764216675728d45a9d960e8d361fb177e890141fa90c0b713796",
+      "emitted_rows_sha256": "9282103354861fad44829758cd902c2993bb4146a7b4a825da395e4b5e95dc2e"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       4,
+       25
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 8318,
+      "dead_leaves": 2819,
+      "completed_leaves_before_reflection": 1,
+      "declared_edges": 8317,
+      "tree_sha256": "f2de3a8e02cda2b519affa864cc5dd8f35d72435eef0193a568b1aa3bf30add8",
+      "emitted_rows_sha256": "d39e4f2f508293e9bce490944e57e8ff72684c9023f6551c5e70889cf919b521"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       5,
+       24
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 9384,
+      "dead_leaves": 3236,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 9383,
+      "tree_sha256": "17e5600161f093fc761a76e373ccded9207e6d22ab19f11e96196493a12d2b18",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       6,
+       23
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 7538,
+      "dead_leaves": 2600,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 7537,
+      "tree_sha256": "ac007ecd90d78bcc3b78760e9e314f6bc58e3c7f2f5768f6c2753194e35adeb9",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       7,
+       22
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 6578,
+      "dead_leaves": 2218,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 6577,
+      "tree_sha256": "05b4271f0530ed9131a9d85095a47907f4488b2d633e7c640e4db79223f21959",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       11,
+       18
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 11860,
+      "dead_leaves": 4117,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 11859,
+      "tree_sha256": "b0b31883012917f74b1eefd76f715ae23c3db6b90bea3c6f98c0e94f1c4da165",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       12,
+       17
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 9174,
+      "dead_leaves": 3166,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 9173,
+      "tree_sha256": "239734eb3a88d81d9998ceb0aa7ee7829fee112486eaf5bdb72973590168c111",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       13,
+       16
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 7876,
+      "dead_leaves": 2677,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 7875,
+      "tree_sha256": "8df2a92a777a4f7d22574b4d6d3efacfdaadd8717e4e35b7ed99e37d214627c1",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       14,
+       15
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 14274,
+      "dead_leaves": 4953,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 14273,
+      "tree_sha256": "e91366a42ebbd48ea751877aa4820d1be35ca231fce2bf31ca70f08128ef1180",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       2,
+       27
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 14013,
+      "dead_leaves": 4861,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 14012,
+      "tree_sha256": "2907390815b46efe9bf1f71e8ead72473c3fedfb1b933bda226b368f31ab7ee7",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       3,
+       26
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 10144,
+      "dead_leaves": 3487,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 10143,
+      "tree_sha256": "307cd75f1e7aecc0b48bb16d217756cb98fe3abdaac9ff8b86095a1f2c384880",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       4,
+       25
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 7961,
+      "dead_leaves": 2691,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 7960,
+      "tree_sha256": "2063994aea6ed660c2cd512e4807f04ff6c2a8b2560d03d7c8aa3aa9563ec7ad",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       5,
+       24
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 5720,
+      "dead_leaves": 1927,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 5719,
+      "tree_sha256": "8dd50cbd3f50e8322d10d33b856212c0248979d863ead5b259cb404ae4edb643",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       6,
+       23
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 7620,
+      "dead_leaves": 2616,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 7619,
+      "tree_sha256": "38a2abbd318bce9f574052adf21a1644811cf1c71901b0b88c17234d0cff501a",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       7,
+       22
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 7633,
+      "dead_leaves": 2579,
+      "completed_leaves_before_reflection": 1,
+      "declared_edges": 7632,
+      "tree_sha256": "f08708aa6d0ad5ebf5fddbd77dc9d2e04e2224ab4dd98a332755ece84dc069fa",
+      "emitted_rows_sha256": "794644a6ba7a5187be51508328caac07496d02453bc48ad9dd080a44c5665ab5"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       8,
+       21
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 8663,
+      "dead_leaves": 2997,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 8662,
+      "tree_sha256": "325335608a4041c092f2ce144206d69faaa8e24165560c10cdadc66975f61541",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       9,
+       20
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 7957,
+      "dead_leaves": 2717,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 7956,
+      "tree_sha256": "27055f9fd55617087d0322c3919cda384cd886c489f71a47d66b7467273935f4",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       10,
+       19
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 7708,
+      "dead_leaves": 2661,
+      "completed_leaves_before_reflection": 1,
+      "declared_edges": 7707,
+      "tree_sha256": "671a9d3abd3c5a4130c025ca4687395580d7cff33c39542410bcff63ad6812af",
+      "emitted_rows_sha256": "a711d3bdf53552e211eafc9d298f671720fca06b1dbdb14fb6a86ec4461c7acd"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       11,
+       18
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 9810,
+      "dead_leaves": 3405,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 9809,
+      "tree_sha256": "412e8faa0dd01f65912a004bd5200e8ebf78b682a42ac4f89fbe23044761b5e3",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     }
+    ],
+    "nodes": 188447,
+    "tree_sha256": "8e4a3e540c8490af149396327ab855c3b8c9f93b963ead4938c8f82e1218d8e1",
+    "first_rows_indexed": 4,
+    "verified_pair_count_so_far": 4
+   },
+   {
+    "root": [
+     9,
+     16
+    ],
+    "status": "EXHAUSTED",
+    "parameter_order": "m,b",
+    "controls": [
+     [
+      14,
+      14
+     ],
+     [
+      14,
+      15
+     ],
+     [
+      15,
+      14
+     ],
+     [
+      15,
+      15
+     ]
+    ],
+    "full_count": 4,
+    "rank6_count": 0,
+    "rank_histogram": {
+     "5": 4
+    },
+    "verified_pairs": [
+     {
+      "rank": 5,
+      "parameters": [
+       14,
+       14
+      ]
+     },
+     {
+      "rank": 5,
+      "parameters": [
+       15,
+       15
+      ]
+     },
+     {
+      "rank": 5,
+      "parameters": [
+       14,
+       15
+      ]
+     },
+     {
+      "rank": 5,
+      "parameters": [
+       15,
+       14
+      ]
+     }
+    ],
+    "branches": [
+     {
+      "j": 1,
+      "initial_heights": [
+       2,
+       27
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 17097,
+      "dead_leaves": 5955,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 17096,
+      "tree_sha256": "7d422cea94aa0b172051069f1ed04ab30d0336648ea37bb1878e0d7294004f4d",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       3,
+       26
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 9752,
+      "dead_leaves": 3313,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 9751,
+      "tree_sha256": "e717975eff495bcfcec7895914c1d5b67104df27b011fd9366b07e8d71c23092",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       4,
+       25
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 8537,
+      "dead_leaves": 2857,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 8536,
+      "tree_sha256": "078440c33dbf5aeef4dd45d149756ca7d8541a86a1049d925c23c56432aa9026",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       5,
+       24
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 10073,
+      "dead_leaves": 3479,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 10072,
+      "tree_sha256": "ee8bef45d59c4e0817fdaa6b05c865afba7f5c96c8454e8fc8aedd6c5ffb7a72",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       6,
+       23
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 7787,
+      "dead_leaves": 2652,
+      "completed_leaves_before_reflection": 1,
+      "declared_edges": 7786,
+      "tree_sha256": "0f73d9937d9f8a04934e21870bae9e5bc4818d5b5320b850414d487a6fbdfef8",
+      "emitted_rows_sha256": "361431584df124a7f51c1ea9c7373c1fe41f9d8c00632cc92bd753cafb21a66b"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       7,
+       22
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 6722,
+      "dead_leaves": 2250,
+      "completed_leaves_before_reflection": 1,
+      "declared_edges": 6721,
+      "tree_sha256": "fa93bbadd7a893a8438d8daac2ea7d98f9935af531dde8f315219263f86258a6",
+      "emitted_rows_sha256": "701d463511861c393e1e869513b58489025c051497853f5bdb9c7211b9848ea1"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       11,
+       18
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 10957,
+      "dead_leaves": 3746,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 10956,
+      "tree_sha256": "6832ca026f098f1144efb0f538750edaae1aa494c3442c4c5f9ab3fb983f6ae0",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       12,
+       17
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 9726,
+      "dead_leaves": 3321,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 9725,
+      "tree_sha256": "6e8a987476608189bf9fc66114c333d944e9c14b4b0ceeb83279c2bf399dce3d",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       13,
+       16
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 8104,
+      "dead_leaves": 2792,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 8103,
+      "tree_sha256": "c275880bafc8eda260be23eb74d80f7266ae5cd1adaf2f9e08150c9084a3bac8",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       14,
+       15
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 15585,
+      "dead_leaves": 5402,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 15584,
+      "tree_sha256": "ec97f9dd910c70dcc7faaacfb20da4671da138473c6ac9611a97bec318690760",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       2,
+       27
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 16495,
+      "dead_leaves": 5757,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 16494,
+      "tree_sha256": "5a7a0453d09e4573e40fe4c9bd210a0f7e8275b6696a56c4af2d83b0dc4c3f8e",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       3,
+       26
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 11609,
+      "dead_leaves": 4039,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 11608,
+      "tree_sha256": "3b25636a65caf7f30cbec50fb1adcca36598a19829570627ab2d08c609f0b766",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       4,
+       25
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 7966,
+      "dead_leaves": 2700,
+      "completed_leaves_before_reflection": 1,
+      "declared_edges": 7965,
+      "tree_sha256": "6b5904f4d7b31e32063b10a9d8a08ab7688d47c1b8dcd3c181bb32d0419b7e13",
+      "emitted_rows_sha256": "a407918452e034205f8eb2f986ee433a5e7a4751dc60731d2bb4b48ad4b8b377"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       5,
+       24
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 5916,
+      "dead_leaves": 1972,
+      "completed_leaves_before_reflection": 1,
+      "declared_edges": 5915,
+      "tree_sha256": "d1eefe51b66b08bcbab726e810aec9a63e00625f9eab987895f913f56a53e3dc",
+      "emitted_rows_sha256": "ed6da5b410d08fb75ae3f947633b7f3112448208841ff25dc7442a740377b49d"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       6,
+       23
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 7134,
+      "dead_leaves": 2429,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 7133,
+      "tree_sha256": "a091791a7730329a08aa26e3c3c6842efbe26370373615cb5f03e9d16ebf535e",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       7,
+       22
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 7951,
+      "dead_leaves": 2719,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 7950,
+      "tree_sha256": "3f18d21c8c452d4ce13ef97ebf0f2a8f242524e4eccfe561ddafd6aade0620e5",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       8,
+       21
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 8752,
+      "dead_leaves": 2978,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 8751,
+      "tree_sha256": "cba9c4780c1f820646289c44fb36d9422e06918d82eab3865bedd2dd4afb884e",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       9,
+       20
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 8001,
+      "dead_leaves": 2772,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 8000,
+      "tree_sha256": "2db8a2ff162b5a39b8c89f30cf05723b92af3b141797ad728fa6e46318114127",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       10,
+       19
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 7868,
+      "dead_leaves": 2719,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 7867,
+      "tree_sha256": "2e7d378e6137ffcbae17f6a0f2fb79c12df08b0e997dacd09d6560ee3b9c0ad0",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       11,
+       18
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 10482,
+      "dead_leaves": 3592,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 10481,
+      "tree_sha256": "f967f21145b6e65392bb9e4eaad7b75a6a2b7fbbf6f0d1302b343f798bdf963a",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     }
+    ],
+    "nodes": 196514,
+    "tree_sha256": "a3a5d8f85cc5850cb2069924efbf0b298d4ae64a595dfeaeb90aff8bc2e52ace",
+    "first_rows_indexed": 4,
+    "verified_pair_count_so_far": 4
+   },
+   {
+    "root": [
+     9,
+     20
+    ],
+    "status": "EXHAUSTED",
+    "parameter_order": "m,b",
+    "controls": [
+     [
+      0,
+      13
+     ],
+     [
+      0,
+      14
+     ],
+     [
+      0,
+      15
+     ],
+     [
+      0,
+      16
+     ]
+    ],
+    "full_count": 4,
+    "rank6_count": 0,
+    "rank_histogram": {
+     "5": 4
+    },
+    "verified_pairs": [
+     {
+      "rank": 5,
+      "parameters": [
+       0,
+       13
+      ]
+     },
+     {
+      "rank": 5,
+      "parameters": [
+       0,
+       16
+      ]
+     },
+     {
+      "rank": 5,
+      "parameters": [
+       0,
+       14
+      ]
+     },
+     {
+      "rank": 5,
+      "parameters": [
+       0,
+       15
+      ]
+     }
+    ],
+    "branches": [
+     {
+      "j": 1,
+      "initial_heights": [
+       2,
+       27
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 14289,
+      "dead_leaves": 4984,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 14288,
+      "tree_sha256": "ee39afc53c2af1958644827333debd084e273c0ce3aae78722d5b58e882e8ba7",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       3,
+       26
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 9764,
+      "dead_leaves": 3369,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 9763,
+      "tree_sha256": "bbe5f44bc3263f4fd078a2d62493a9b5ea5b56817ccfd256119878bb61e4b3fb",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       4,
+       25
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 8150,
+      "dead_leaves": 2749,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 8149,
+      "tree_sha256": "42ba818336d05bf946171880412938dc855d5abf3be3461d807df7245c03df0a",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       5,
+       24
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 7496,
+      "dead_leaves": 2562,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 7495,
+      "tree_sha256": "967e278b94513500eae6d504c576f1c395bab64991ffc5da21fa40fc1affb408",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       6,
+       23
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 8665,
+      "dead_leaves": 2983,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 8664,
+      "tree_sha256": "75abeaf1a633842729ee1f5d2fdbcae26d0aa7d6b0011363f02d1bc0f0432865",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       7,
+       22
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 6726,
+      "dead_leaves": 2257,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 6725,
+      "tree_sha256": "e6bddcbafa14d40def440d601843868d78ea75486cba2b84d13510e32ebc8634",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       11,
+       18
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 9287,
+      "dead_leaves": 3174,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 9286,
+      "tree_sha256": "9e574c271d00a1adec7f936ee9a6982b1c67abfb64dcbc4c906d72dfbaefc187",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       12,
+       17
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 11286,
+      "dead_leaves": 3881,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 11285,
+      "tree_sha256": "390392d37d6d0817361ae4b600cdf35d8a41544c13c36b8955e5b564eff5cc3d",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       13,
+       16
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 7807,
+      "dead_leaves": 2652,
+      "completed_leaves_before_reflection": 1,
+      "declared_edges": 7806,
+      "tree_sha256": "0a198806ecb78bc08d677e931aab4167d6908658a59af85d1d5ab1135e14d801",
+      "emitted_rows_sha256": "ad1383cd19928221b37e97deef2d5c3e59da5f880d9389d9b7f09c60aa09a8b5"
+     },
+     {
+      "j": 1,
+      "initial_heights": [
+       14,
+       15
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 12153,
+      "dead_leaves": 4206,
+      "completed_leaves_before_reflection": 1,
+      "declared_edges": 12152,
+      "tree_sha256": "0249fc2a8e6e49a0c61f4c449c690c42798ddfbf78a2b5312d0bd3b741f7c8a6",
+      "emitted_rows_sha256": "7f1a57b7ece664ee7da2f53759951e8bbf6b87e0e9efd7e3aa20aae01034c690"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       2,
+       27
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 14141,
+      "dead_leaves": 4958,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 14140,
+      "tree_sha256": "0be7f8beea264e7b26b68360f085a9d019edf334d88662d37c40860bc8219853",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       3,
+       26
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 9849,
+      "dead_leaves": 3391,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 9848,
+      "tree_sha256": "a1f0d8d0be3eb3d955b859884bc8be77a0da02b54632d1cb628b52edbe712129",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       4,
+       25
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 7773,
+      "dead_leaves": 2639,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 7772,
+      "tree_sha256": "283def7e04e1571122156e1ad716a7a248e03020ae6a7f61a4cb5d5961856ad5",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       5,
+       24
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 7818,
+      "dead_leaves": 2644,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 7817,
+      "tree_sha256": "1cc5639ad4502667bcef77fc5ebbfbcca5416b95ec2dca32db6e601a7a28ee71",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       6,
+       23
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 8658,
+      "dead_leaves": 2989,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 8657,
+      "tree_sha256": "890dd31e68389540ed88a579ab899b524f6f1591eb214eb3d264b7f1acc93225",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       7,
+       22
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 7061,
+      "dead_leaves": 2378,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 7060,
+      "tree_sha256": "633aef8b132034f62663f94b96e161696034db62e468e65d0e510b2fc3e14059",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       11,
+       18
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 9279,
+      "dead_leaves": 3184,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 9278,
+      "tree_sha256": "c7e95cd478ab9f13ce3fa213acd955bb84f4557f8fc9c6b8817c1ae09a0e308a",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       12,
+       17
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 11173,
+      "dead_leaves": 3858,
+      "completed_leaves_before_reflection": 0,
+      "declared_edges": 11172,
+      "tree_sha256": "da9f9d0edcc45601765b87069c505f13b044ea22962ef7acd396481885525546",
+      "emitted_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       13,
+       16
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 7636,
+      "dead_leaves": 2613,
+      "completed_leaves_before_reflection": 1,
+      "declared_edges": 7635,
+      "tree_sha256": "35625a164ec37f81a882bb7eccb5b5433f4344b0c478effad5dd397e9ff84d6e",
+      "emitted_rows_sha256": "184b53eec04aac4399b5c0858f976e945e94aaba4113f794751b2e5d5e07f848"
+     },
+     {
+      "j": 2,
+      "initial_heights": [
+       14,
+       15
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 12184,
+      "dead_leaves": 4224,
+      "completed_leaves_before_reflection": 1,
+      "declared_edges": 12183,
+      "tree_sha256": "7d5af3b59a24d26722446de2ce7323fc9caa0bb0ac3671f02cbd454b1785a25e",
+      "emitted_rows_sha256": "318ead75787752f5c6d56a1560172512bf15e9f6bd68ac76baf6b2dfe0ed6afa"
+     }
+    ],
+    "nodes": 191195,
+    "tree_sha256": "8e47f6dfd9bfcd000bdd0daba88e4f16ee1a246ca236e7bc38d22f04700c27be",
+    "first_rows_indexed": 4,
+    "verified_pair_count_so_far": 4
+   }
+  ],
+  "forms": {
+   "m,b": "f(x,y)=b*y+g(x-m*y)",
+   "b,c": "f(x,y)=r*x+psi(y), with psi(y)=b*y on H, c*y on 2H and psi(0)=0",
+   "raw": "f(x,y)=y*U(x/y) for nonzero y, using A on H and B on 2H, with f(x,0)=g(x)"
+  },
+  "tree_encoding": "Preorder bytes 0..115 indicate the chosen primary column, including at dead ends. Byte 116 denotes a completed representative row. Choose the least minimum-size required column. Children follow ascending (t,w). Force the smaller initial height before the first node. The root digest hashes bytes(r,s) followed for each visited branch by bytes(j,b,exhausted_flag) and its 32-byte tree digest. Partial digests describe prefixes only.",
+  "sanity": "Verified board projections, signature complement, ranks and forced DFS paths for one plane and one unequal-slope periodic graph.",
+  "elapsed_seconds": 7.201037999999244
+ }
+}
