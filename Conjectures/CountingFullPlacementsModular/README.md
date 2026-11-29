@@ -172,6 +172,8 @@ For E4, the internal checker reread each emitted CNF and LRAT file, verified the
   - [Computational Mathematician] The final `with open('result.json','w')` block contains only `pass`. It creates an empty file and exits with status zero. The JSON parse error is therefore consistent with the source. `main()` never ran, so the orbit census, catalogue assertions, affine controls, and row-clique counts supply no finite verification.  (marked UNTRUSTWORTHY by the agent)
 - **E4. Independent cell-level dancing links, with per-root count comparison** [failed, finite computation] ([code](computations/mrl_0632215a.py), [result](computations/mrl_0632215a.result.json))
   - [Computational Mathematician] The program reached `main()` and raised `FileNotFoundError` while loading `rows.json`. The preliminary incidence-matrix assertions had been reached before this point, but no root was forced in a counting shard. There is no DLX count or comparison with E-c94019.  (marked UNTRUSTWORTHY by the agent)
+- **Exhaustive centred-row count and independently checkable SAT shards** [succeeded, finite computation]: PARTIAL at the internal deadline. Only completed shards and individually replayed certificates are credited. Inspect each manifest and resume at its first missing index. ([code](computations/mrl_03cfc11b.py), [result](computations/mrl_03cfc11b.result.json))
+  - [Computational Mathematician] The overall certificate run reached its internal deadline. The last visible completed domain shard is index $1$, and there is no completed cell-level SAT run in the supplied record. The requested all-orbit DRAT/LRAT cross-check therefore remains open.  (marked UNTRUSTWORTHY by the agent)
 
 ## AI research runs
 
