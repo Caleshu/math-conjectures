@@ -205,3 +205,9 @@ title = "Propp’s Conjecture 3: exact 2-adic valuation of Aztec-diamond tilings
 category = "proved"
 result = "With square and horizontal skew tetrominoes, the exact exponent of 2 is n−1 for even n and (n−1)/2 for odd n, at every positive order."
 verification = "Signed planar matching determinant and exact Gram matrix congruences"
+
+[ProppAztecSquareContainingParity]
+title = "Propp’s Aztec-diamond parity observations (four square-containing palettes)"
+category = "proved"
+result = "The tiling count is 1 at order 1 and even at every higher order for all four patterns listed in §5."
+verification = "Combinatorial proof; exact cross-checks"

@@ -17,3 +17,6 @@ The pairing preserves each tile-shape count, so the stronger result holds separa
 The four parity observations in §5 with square tetrominoes allowed do not follow from this proof. Neither do the stronger modulo-four or modulo-eight observations, the horizontal-only tetromino observation (A356523), or Propp's numbered 2-adic conjectures. The proof carries out the paper's suggested symmetry route; no priority claim is made.
 
 The horizontal-only claim has a [separate all-orders proof](./ProppAztecHorizontalTetrominoParity.md).
+
+For the four square-containing patterns listed separately in §5, see the
+[square-containing parity proof](ProppAztecSquareContainingParity.md).
