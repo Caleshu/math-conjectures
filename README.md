@@ -11,7 +11,7 @@ See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and rep
 
 | ✅ Proved (true) | ❌ Disproved (false) | ⏳ Open |
 |:-:|:-:|:-:|
-| **10** | **9** | **33** |
+| **11** | **9** | **33** |
 
 *Verification* says how a result is known. **Lean-verified**: checked by the Lean kernel. **Computer-assisted / computer-checked**: an exact computation, reproducible from the folder. **AI research**: produced by MathResearchLab's AI agents and not yet checked by a human. Treat it as a lead, not a theorem. Problems marked 🤖 were found and researched by MathResearchLab (`platform/`). New folders are picked up automatically. To change a problem's category or summary, edit `problems.toml`.
 
@@ -20,6 +20,7 @@ See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and rep
 | Problem | Result | Verification |
 |---|---|---|
 | [Calkin–Wilf CW7: digit sets below 4b](Conjectures/CalkinWilfSmallDigitMonotonicity/) | Exact monotonicity criterion for nontrivial digit sets containing zero and with all digits below 4b in base b. Arbitrary sets are not classified. | Mathematical proof |
+| [Dorward’s Conjecture 4.1: unimodality for exactly one 112 pattern](Conjectures/Dorward112Unimodality/) | The coefficient sequence is unimodal at every length, proving Conjecture 4.1 as stated. The stronger Sperner claim is separate. | Mathematical proof via the isotropic Grassmannian and hard Lefschetz |
 | [Erdős #614: exact ERSS range](Conjectures/Erdos614ERSSBand/) | Exact extremal value and equality cases for k+2 ≤ n ≤ 2k. The all-n problem remains open. | Proof with exact finite checks; extension not Lean-formalized |
 | [Exactly sixteen positive fourth powers: eventual threshold](Conjectures/FourthPowersExactSixteen/) | Every sufficiently large integer is a sum of exactly 16 positive fourth powers, but not every sufficiently large integer is a sum of 15. Complete small-exception lists are not claimed. | Corollary of Wang–Zhao; exact bounded checks |
 | [Gonality of Q_6](Conjectures/GonalityQ6/) | **gon(Q_6) = 32** (computer-assisted proof; computations re-run independently) | Computer-assisted; Lean formalization of the finite lemmas in progress |

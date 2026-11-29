@@ -15,3 +15,4 @@ These write-ups record scoped results and obstructions separately from the repos
 | [Side-five modular queens](ModularQueensSideFiveEven.md) | Exact packing and coloring in every even dimension, with a uniform-marginal criterion for equality. |
 | [Side-five affine queens](ModularQueensSideFiveAffine.md) | Exact affine classification in dimensions 4 and 6 and odd-cycle constructions in every even dimension at least six. |
 | [Exact-length fourth powers](FourthPowerExactLength.md) | Eventual threshold of sixteen positive terms, with a certified bounded check of exceptions. |
+| [Dorward’s Conjecture 4.1](Dorward112Unimodality.md) | Full proof of unimodality for the statistic on words containing 112 exactly once. |
