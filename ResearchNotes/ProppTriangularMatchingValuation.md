@@ -46,6 +46,12 @@ Lift a binary basis consisting of a complement and the kernel to integral column
 
 Run `node ResearchNotes/check-propp-a071093-valuation.cjs` from the repository root. The checker evaluates B directly using the signed edges, tests its rank and the interval recurrence through side 40, and independently compares exact signed determinants with the squared OEIS counts through side 16.
 
+### Odd-part periodicity: a clarification
+
+Write O(k) = a(k)/2^ceil(k/2) in the zero-based indexing of A071093. The stronger rule that O(k) modulo 4 depends only on k modulo 4 is false, even without the empty graph: a(2)=6 and a(6)=216893681800 give O(2)=3 and O(6)=27111710225, with residues 3 and 1. Both counts are reproduced by the signed-determinant checker. This does not refute 2-adic continuity, which allows a larger input modulus, or Propp’s specific example modulo 16.
+
+Using the [OEIS table through k=44](https://oeis.org/A071093/b071093.txt), every pair in range separated by 8, 16, or 32 gives equal odd-part residues modulo 8, 16, or 32 respectively. These are finite checks only.
+
 - Propp's observation in §6: https://math.colgate.edu/~integers/x30/x30.pdf#page=11
 - OEIS A071093: https://oeis.org/A071093
 - Clockwise-odd planar Pfaffian rule: https://www.kurims.kyoto-u.ac.jp/EMIS/journals/EJC/Volume_6/PDF/v6i1r6.pdf
