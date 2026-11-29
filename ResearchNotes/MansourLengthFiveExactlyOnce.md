@@ -38,3 +38,22 @@ $$
 ## Scope
 
 The prefix bijection and generating function apply at every ambient length, not just through the finite comparison. A literal subsequence check on all 52 length-five patterns through ambient length ten leaves five nonsingleton candidate classes. Four are proved here or in the [length-four note](./MansourLengthFourExactlyOnce.md): {12232,12322}, {11121,11211,12111}, {12334,12345}, and {12342,12343}. The remaining candidate {12123,12323} is not settled here. See the [standalone checker](./check-mansour-1-wilf.cjs). No priority claim is made.
+
+## Exact enumeration for 12323
+
+Let $C(x)=1+xC(x)^2$ be the Catalan generating function. The number of length-$n$ RGFs with exactly one 12323 has ordinary generating function
+$$
+x\,u^4 C(u)^5,\qquad u=\frac{x}{1-x}.
+$$
+
+Erase all 1s from an RGF $w$ and shift the remaining labels down by one to obtain an RGF $H$. Every order-preserving 1212 in $H$ extends in $w$ to at least one 12323, by prepending the initial 1. For its extension to be unique it must be the only 1212 in $H$, and its lower label must be 1 in $H$ (label 2 in $w$). Otherwise two different smaller labels are available by their first appearances. The first selected copy of that lower label must be the first letter of $H$, since substituting it would otherwise make a second 1212. The prefix of $w$ before that position must have exactly one 1. These requirements are also sufficient: $w$ starts 12 and is recovered by inserting arbitrary runs of 1 after the letters of the shifted $H$.
+
+It remains to count $H$. Write A for its block labeled 1 and B for the higher block in the unique crossing A B A B. Uniqueness forces the selected As to be the first two As, and the selected Bs to be the only two Bs. Additional As can occur only after the second B. Indeed substituting any extra A earlier, or any extra B anywhere, would yield a second crossing in that numerical order. Every other block is noncrossing with A and B and with every other such block: a crossing in the opposite numerical order, $b a b a$ with $a<b$, would also give an increasing-order crossing by prepending the first occurrence of $a$ to its initial $b a b$.
+
+Each unmarked block therefore lives in a single gap after an A, including the final gap after the last A. A block meeting two such gaps would cross A. In either of the two gaps containing a B, no block can straddle the B; it would cross B by using B’s copy in the other gap. Thus $H$ consists of the skeleton
+$$
+\mathrm{A}\,N\,\mathrm{B}\,N\,\mathrm{A}\,N\,\mathrm{B}\,N\,(\mathrm{A}\,N)^* ,
+$$
+where each $N$ is an independent noncrossing partition of its interval, and the starred group is repeated any nonnegative number of times. Conversely any choice of these intervals gives exactly the desired crossing when the resulting blocks are canonically labeled by their first appearances. The generating function is $x^4 C(x)^4/(1-xC(x))=x^4 C(x)^5$. Giving each position of $H$ a following run of 1s in $w$ applies the substitution $u=x/(1-x)$, and one initial 1 supplies the prefactor $x$.
+
+A [second checker](./check-mansour-final-pair.c) scans literal index tuples on every RGF through length twelve. It matches the formula and finds the same exactly-once counts for 12123 through that range (149,665 each at length twelve). Compile with `cc -O3 ResearchNotes/check-mansour-final-pair.c -o /tmp/mansour-check` and run the executable. This finite agreement gives no all-length proof for 12123.
