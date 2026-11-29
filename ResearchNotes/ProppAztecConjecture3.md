@@ -60,3 +60,5 @@ The [standalone checker](./check-propp-conjecture-3.cjs), run with `node Researc
 - Propp's journal paper, Conjecture 3 and Figure 11: https://math.colgate.edu/~integers/x30/x30.pdf
 - OEIS A356513: https://oeis.org/A356513
 - Bipartite determinant face criterion, Kuperberg, *Kasteleyn cokernels*, Theorem 2: https://www.kurims.kyoto-u.ac.jp/EMIS/journals/EJC/Volume_9/PDF/v9i1r29.pdf
+
+A separate [modulo-four proof for Conjecture 4](./ProppAztecConjecture4ModuloFour.md) gives exact period-four formulas for both normalized sequences. Higher powers beyond four are not settled by this follow-up.
