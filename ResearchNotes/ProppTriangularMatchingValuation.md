@@ -55,3 +55,5 @@ Using the [OEIS table through k=44](https://oeis.org/A071093/b071093.txt), every
 - Propp's observation in §6: https://math.colgate.edu/~integers/x30/x30.pdf#page=11
 - OEIS A071093: https://oeis.org/A071093
 - Clockwise-odd planar Pfaffian rule: https://www.kurims.kyoto-u.ac.jp/EMIS/journals/EJC/Volume_6/PDF/v6i1r6.pdf
+
+See [modular checks through triangular side 96](ProppTriangularMatchingOddPart.md) for bounded evidence on the separate odd-part question.
