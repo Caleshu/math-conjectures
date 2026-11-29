@@ -57,5 +57,5 @@ Reports from the six-agent research team. Everything in them is AI-generated and
 - [2026-11-28 run 8c9afb79](research/2026-11-28-run-8c9afb79.md): completed. focused round complete
 - [2026-11-28 run cf0837e5](research/2026-11-28-run-cf0837e5.md): completed. focused round complete
 - [2026-11-28 run 14071972](research/2026-11-28-run-14071972.md): completed. focused round complete
-- [2026-11-28 run 0f25b78d](research/2026-11-28-run-0f25b78d.md): running. 
+- [2026-11-28 run 0f25b78d](research/2026-11-28-run-0f25b78d.md): failed. Codex call failed: Reconnecting... 2/5 (stream disconnected before completion: websocket closed by server before response.completed)
 
