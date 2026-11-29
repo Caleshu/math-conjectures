@@ -174,6 +174,8 @@ For E4, the internal checker reread each emitted CNF and LRAT file, verified the
   - [Computational Mathematician] The program reached `main()` and raised `FileNotFoundError` while loading `rows.json`. The preliminary incidence-matrix assertions had been reached before this point, but no root was forced in a counting shard. There is no DLX count or comparison with E-c94019.  (marked UNTRUSTWORTHY by the agent)
 - **Exhaustive centred-row count and independently checkable SAT shards** [succeeded, finite computation]: PARTIAL at the internal deadline. Only completed shards and individually replayed certificates are credited. Inspect each manifest and resume at its first missing index. ([code](computations/mrl_03cfc11b.py), [result](computations/mrl_03cfc11b.result.json))
   - [Computational Mathematician] The overall certificate run reached its internal deadline. The last visible completed domain shard is index $1$, and there is no completed cell-level SAT run in the supplied record. The requested all-orbit DRAT/LRAT cross-check therefore remains open.  (marked UNTRUSTWORTHY by the agent)
+- **Exact root-orbit shards for the modular queens problem at order 19** [succeeded, finite computation]: Complete finite enumeration at p=19. C0=168, F3=3192. Aperiodic translation orbits: 0. ([code](computations/mrl_c97caf21.py), [result](computations/mrl_c97caf21.result.json))
+  - [Computational Mathematician] Trustworthy finite exhaustive computation. The supplied run finished in 13.339 seconds and printed the order-$19$ finalizer with status COMPLETE, $C_0=168$, affine contribution $168$, and $m_{19}=0$. The source reaches that finalizer only after accounting for every representative, checking the orbit-size sum against the generated catalogue, and checking the transformed-root completion counts and domain sizes. The preceding regressions passed with $(N_c,C_0)=(8,24),(348,48),(8276,120)$ at $p=11,13,17$, respectively. The secondary order-$19$ row-count comparison with $820496$ is recorded as a Boolean rather than asserted, and its value is outside the displayed excerpt. The excerpt also omits most individual two-height certificate records.
 
 ## AI research runs
 
@@ -205,5 +207,6 @@ Reports from the six-agent research team. Everything in them is AI-generated and
 - [2026-11-29 run 1d6ec869](research/2026-11-29-run-1d6ec869.md): completed. focused round complete
 - [2026-11-29 run 9f75b634](research/2026-11-29-run-9f75b634.md): completed. focused round complete
 - [2026-11-29 run b22e2b66](research/2026-11-29-run-b22e2b66.md): completed. focused round complete
-- [2026-11-29 run f5152f6a](research/2026-11-29-run-f5152f6a.md): running. 
+- [2026-11-29 run f5152f6a](research/2026-11-29-run-f5152f6a.md): completed. focused round complete
+- [2026-11-29 run 5f6f90b3](research/2026-11-29-run-5f6f90b3.md): running. 
 
