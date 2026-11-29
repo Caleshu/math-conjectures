@@ -5,6 +5,26 @@ Conjectures I'm working on, each with an informal write-up and a formal statemen
 
 See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and reproducible checks.
 
+<!-- checked-results:begin -->
+## Proved and disproved research results
+
+These statements are settled **as scoped below**. The separate conjecture counts still refer to full parent problems. The individual write-ups say which results use exact computation and which are not Lean-formalized.
+
+| Status | Settled claim |
+|---|---|
+| Proved | [Erdős #614: the ERSS range](ResearchNotes/Erdos614/) has the exact extremal value and equality cases for every $k+2\le n\le 2k$. The all-$n$ problem is still open in this work. |
+| Proved | [Modular queens: common line sums](ResearchNotes/ModularQueensLineSums.md) are exactly the multiples of the stated gcd; optimal uniform partitions attain the bound. |
+| Proved | [Modular queens: exact packings](ResearchNotes/ModularQueensSmallBoards.md) on side lengths 4 and 6 in all dimensions, and on the side-5 cube (exact computation). [Side 5 in even dimensions](ResearchNotes/ModularQueensSideFiveEven.md) is also settled. |
+| Proved | [Side-five affine maximum packings](ResearchNotes/ModularQueensSideFiveAffine.md) are classified in dimensions 4 and 6; the dimension-six enumeration is computer-checked. |
+| Proved | [Exactly sixteen positive fourth powers](ResearchNotes/FourthPowerExactLength.md) suffice for all sufficiently large integers, and fifteen do not. This is a corollary of a literature theorem; the complete small-exception lists are not established here. |
+| Proved | [Mandal's modified totient](ResearchNotes/MandalPhiPlus.md): any composite solution other than 4 must have at least five distinct prime factors (computer-assisted). Existence of a second solution is not settled. |
+| Proved | [Raney zero-run lengths](ResearchNotes/RaneyZeroRuns.md) have an exact computable description by exponential families and finitely many exceptions. |
+| Disproved | [The coordinate rule extended to arbitrary digit sets](ResearchNotes/CalkinWilf.md): a binary counterexample is nondecreasing even though the rule rejects it. |
+| Disproved | [A fixed-width polynomial recurrence for the specified nonlocal quartic model](ResearchNotes/EvninContinuum.md) cannot exist. This does not rule out local interactions. |
+| Disproved | [The local degree test for extending a prescribed hypercube path](ResearchNotes/HypercubePrescribedPath.md) is not sufficient; explicit counterexamples exist in every dimension at least four. |
+
+<!-- checked-results:end -->
+
 <!-- problems:begin (generated from problems.toml and MathResearchLab; edit problems.toml, not this block) -->
 
 ## Status at a glance
