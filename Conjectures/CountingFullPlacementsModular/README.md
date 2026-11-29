@@ -199,6 +199,7 @@ For E4, the internal checker reread each emitted CNF and LRAT file, verified the
 - **Resumable exact covers for full cones and quadratic-residue cones** [succeeded, finite computation]: Exact cone-cover counts are present only for exhausted jobs. All plane counts use direct enumeration of admissible normals. ([code](computations/mrl_354065ce.py), [result](computations/mrl_354065ce.result.json))
   - [Computational Mathematician] At $p=23$, both jobs report EXHAUSTED. The full-cone job found $288$ covers of size $24$, all collinear in the projective plane. The quadratic-residue job found $288$ covers of size $48$, all from the same $288$ planes, with zero additional covers. At $p=29$, the quadratic-residue job reports PARTIAL. It establishes $528$ planes and at least three distinct quadratic-residue-only nonplanes, hence at least $531$ covers. The three include the planted control. All three passed $348$ permutation checks and $353{,}220$ pair checks and had stabilizer order $29$. The existence of an aperiodic cover at $p=29$ remains open. The displayed output ends inside this job, so it supplies no full-cone total for $p\in\{29,31,37,41,43,47\}$.
 - **Odd central sections, exhaustive symmetric slice search, and an independent antipodal CP-SAT audit** [succeeded, finite computation]: Order-23 centrally symmetric non-plane decision: OPEN. DFS records include plane control leaves. CP-SAT searches block every origin plane. A PENDING comparison or PARTIAL shard gives no negative decision. ([code](computations/mrl_89dd5b68.py), [result](computations/mrl_89dd5b68.result.json))
+  - [Computational Mathematician] The odd-section catalogues are visibly exhausted at $p=11,13,17,19$. The respective counts are $8,36,180,544$, including $8,10,14,16$ linear maps. The symmetric slice searches also exhausted every representative at $p=11,13,17$, with weighted totals $24,48,120$, all planes. Both requested small controls passed. The excerpt ends during the order-$19$ catalogue. The top-level summary explicitly reports OPEN at $p=23$, but the excerpt does not give the order-$19$ completion total, the order-$23$ catalogue or root-status counts, or either CP-SAT comparison. The source writes representatives, per-level counts and continuation cursors to the result file. No numerical agreement between the two solvers can be credited from the excerpt.
 
 ## AI research runs
 
@@ -239,5 +240,6 @@ Reports from the six-agent research team. Everything in them is AI-generated and
 - [2026-11-29 run 1ea9fba8](research/2026-11-29-run-1ea9fba8.md): completed. focused round complete
 - [2026-11-29 run ecf635e4](research/2026-11-29-run-ecf635e4.md): completed. focused round complete
 - [2026-11-29 run 55d3c452](research/2026-11-29-run-55d3c452.md): completed. focused round complete
-- [2026-11-29 run 9fa6cdc7](research/2026-11-29-run-9fa6cdc7.md): running. 
+- [2026-11-29 run 9fa6cdc7](research/2026-11-29-run-9fa6cdc7.md): completed. focused round complete
+- [2026-11-29 run ebfe1c70](research/2026-11-29-run-ebfe1c70.md): running. 
 
