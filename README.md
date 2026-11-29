@@ -3,6 +3,8 @@
 Conjectures I'm working on, each with an informal write-up and a formal statement in
 [Lean 4](https://lean-lang.org) using [Mathlib](https://github.com/leanprover-community/mathlib4).
 
+See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and reproducible checks.
+
 <!-- problems:begin (generated from problems.toml and MathResearchLab; edit problems.toml, not this block) -->
 
 ## Status at a glance

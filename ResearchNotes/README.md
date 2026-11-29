@@ -1,0 +1,12 @@
+# Research notes
+
+These write-ups record scoped results and obstructions separately from the repository's conjecture status tables. Partial answers do not mark their parent problems solved. Proofs are not Lean-formalized or human-refereed unless stated, and no claim of literary priority is made.
+
+| Topic | Result |
+|---|---|
+| [Erdős #614](Erdos614/) | Exact extremal number and equality cases throughout the ERSS band; a further range for large $k$. |
+| [Calkin–Wilf](CalkinWilf.md) | Small-digit monotonicity, the first binary exception, eventual monotonicity for product-form digit sets, and exact lower growth below the first linear cap. |
+| [Mandal's modified totient](MandalPhiPlus.md) | No second solution with at most four distinct primes; finiteness for each fixed prime count. |
+| [Evnin's continuum question](EvninContinuum.md) | A nonlocal quartic obstruction and a Gaussian finite-rank criterion. |
+| [Raney zero runs](RaneyZeroRuns.md) | Exact eventual families of possible and record run lengths; closed form for prime-power parameters. |
+| [Hypercube prescribed paths](HypercubePrescribedPath.md) | A nonextendable path despite all vertices passing the local degree test. |
