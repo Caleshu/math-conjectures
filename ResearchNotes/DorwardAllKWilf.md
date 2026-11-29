@@ -25,3 +25,5 @@ Occurrences with $a>1$ are precisely the occurrences in $u$ after decreasing eac
 Mansour’s book contains small exact-occurrence tables including the pair $1121,1211$. [Burstein and Mansour](https://citeseerx.ist.psu.edu/document?doi=f0cde56387bf8299c7ffe4c9cd433b3a445ab1e6&repid=rep1&type=pdf) prove a related strong Wilf equivalence for unrestricted words, in which plain reversal is available for this pair. The proposition here concerns all RGFs and uses a different involution that preserves that restriction. No priority claim is made.
 
 The proof holds for all lengths; a separate literal subsequence enumeration tested the involution on every nonempty RGF through length nine and all nine $(r,s)$ pairs with $1\le r,s\le3$ (26,442 words and 237,978 comparisons).
+
+See the [classification follow-up](./DorwardAllKWilfClassification.md) for all patterns of length at most six, an exact classification of the entire two-run family, and a conditioned counting formula.
