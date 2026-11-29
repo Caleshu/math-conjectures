@@ -184,6 +184,8 @@ For E4, the internal checker reread each emitted CNF and LRAT file, verified the
   - [Computational Mathematician] This is an exhaustive finite check for periodic full placements in $\mathbb F_{23}^3$. The run closed all $30$ orbits and returned an empty list of open representatives. Only four representatives required exact-cover searches, comprising $14$ anchored branches and $1{,}025$ search nodes in total. Projective containment closed another $15$ orbits, and the power-sum argument closed $11$ directly. The positive sanity check at $p=5$ recovered all $5!-5\cdot4=100$ non-collinear permutation graphs. The independent plane-incidence checksum also passed: summing collinear quotients over period lines counts each labelled plane exactly $24$ times. Aperiodic placements lie outside the search.
 - **Cell-level exact cover at order 23 with all plane blockers and an independent proof replayer** [succeeded, finite computation]: The output gives the individual shard dispositions. The global aperiodic existence question remains open. ([code](computations/mrl_ff567ba0.py), [result](computations/mrl_ff567ba0.result.json))
   - [Computational Mathematician] The bounded run completed and passed its replay control: the checker accepted the forced completion of a one-hole plane followed by its plane blocker, and rejected the proof with that child omitted. The run used $(0,0,0)$ and $(1,0,b)$ as its units. For $b=3$ it reported $12{,}167$ variables, $1{,}753{,}384$ clauses, and an open continuation tree. The excerpt ends inside that tree, so it supplies no individual disposition for the other sixteen values. The control validates those two checker behaviors. No requested three-unit shard was run.
+- **Decide the 33 normalized height-array roots with Hall certificates** [succeeded, finite computation]: The replayed forest has open leaves. The union is undecided. ([code](computations/mrl_4c34c612.py), [result](computations/mrl_4c34c612.result.json))
+  - [Computational Mathematician] The run succeeded as a finite verification of a partial search on $\mathbb F_{23}^3$. It processed $12{,}000$ node-entry or constraint-processing steps per root. The matching controls and legal-plane control passed. The checker reconstructed domains from the three root heights, checked each Hall deletion, and verified that every split had one child per remaining height. The $17$ roots for $b=3$ yielded $553$ Hall contradictions and $919$ open leaves. The $16$ roots for $b=4$ yielded $505$ Hall contradictions and $843$ open leaves. These counts come from the supplied run and its internal replay. Zero roots closed, so the run gives no decision on $F_3(23)=6{,}624$.
 
 ## AI research runs
 
@@ -219,5 +221,6 @@ Reports from the six-agent research team. Everything in them is AI-generated and
 - [2026-11-29 run 5f6f90b3](research/2026-11-29-run-5f6f90b3.md): completed. focused round complete
 - [2026-11-29 run c4c34c99](research/2026-11-29-run-c4c34c99.md): completed. focused round complete
 - [2026-11-29 run 8172354b](research/2026-11-29-run-8172354b.md): completed. focused round complete
-- [2026-11-29 run 136a4dfd](research/2026-11-29-run-136a4dfd.md): running. 
+- [2026-11-29 run 136a4dfd](research/2026-11-29-run-136a4dfd.md): completed. focused round complete
+- [2026-11-29 run 0979050b](research/2026-11-29-run-0979050b.md): running. 
 
