@@ -195,7 +195,9 @@ For E4, the internal checker reread each emitted CNF and LRAT file, verified the
 - **Shared-line rational dual search for a specified joint witness moment** [succeeded, heuristic search]: Full shared-column conditional line test for one joint witness event. Only an exactly replayed identity excludes it. ([code](computations/mrl_eb3f6479.py), [result](computations/mrl_eb3f6479.result.json))
   - [Computational Mathematician] The finite scope was the single case $(b,t,s)=(3,7,3)$ and the single witness pair with cell IDs $(0,532,1065)$ and $(28,1092,561)$. All $6{,}877$ conditional line rows were supplied, and the two-row control passed exact replay. The floating solver reported INFEASIBLE for the search for normalized dual coefficients. No exact rank calculation, rational primal solution, or replayed dual identity was returned for the diagnostic pair. Its joint-event status is UNKNOWN.
 - **Direct witness search and centrally symmetric CP-SAT shards** [failed, heuristic search] ([code](computations/mrl_c6764218.py), [result](computations/mrl_c6764218.result.json))
+  - [Computational Mathematician] The run exited with an assertion failure and returned null. Its assertion incorrectly required every unrestricted representative root to be compatible with odd symmetry about the origin. For example, $(b,t)=(3,20)$ is a retained root, but oddness forces $f(-1,0)=-3=20=f(2,0)$, an attack. The assertion precedes the first CP-SAT call and the write of the annealing results. There is no recorded stochastic coverage, minimum conflict count, candidate, or completed central shard to credit.  (marked UNTRUSTWORTHY by the agent)
 - **Resumable exact covers for full cones and quadratic-residue cones** [succeeded, finite computation]: Exact cone-cover counts are present only for exhausted jobs. All plane counts use direct enumeration of admissible normals. ([code](computations/mrl_354065ce.py), [result](computations/mrl_354065ce.result.json))
+  - [Computational Mathematician] At $p=23$, both jobs report EXHAUSTED. The full-cone job found $288$ covers of size $24$, all collinear in the projective plane. The quadratic-residue job found $288$ covers of size $48$, all from the same $288$ planes, with zero additional covers. At $p=29$, the quadratic-residue job reports PARTIAL. It establishes $528$ planes and at least three distinct quadratic-residue-only nonplanes, hence at least $531$ covers. The three include the planted control. All three passed $348$ permutation checks and $353{,}220$ pair checks and had stabilizer order $29$. The existence of an aperiodic cover at $p=29$ remains open. The displayed output ends inside this job, so it supplies no full-cone total for $p\in\{29,31,37,41,43,47\}$.
 
 ## AI research runs
 
@@ -235,5 +237,6 @@ Reports from the six-agent research team. Everything in them is AI-generated and
 - [2026-11-29 run 0979050b](research/2026-11-29-run-0979050b.md): completed. focused round complete
 - [2026-11-29 run 1ea9fba8](research/2026-11-29-run-1ea9fba8.md): completed. focused round complete
 - [2026-11-29 run ecf635e4](research/2026-11-29-run-ecf635e4.md): completed. focused round complete
-- [2026-11-29 run 55d3c452](research/2026-11-29-run-55d3c452.md): running. 
+- [2026-11-29 run 55d3c452](research/2026-11-29-run-55d3c452.md): completed. focused round complete
+- [2026-11-29 run 9fa6cdc7](research/2026-11-29-run-9fa6cdc7.md): running. 
 
