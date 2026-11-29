@@ -28,3 +28,7 @@ Source: Zachary Halberstam, Mitchell Lee, Carl Schildkraut, *Modular $n$-queens 
 - Under the given prime-divisor condition, at least one full placement exists. Section 2 constructs one by taking all $x$ with $\langle(1,2,4,\ldots,2^{d-1}),x\rangle=0$ modulo $n$. *(Zachary Halberstam, Mitchell Lee, Carl Schildkraut, Modular $n$-queens in higher dimensions, arXiv:2611.14754 (Theorem 1.1, p. 1, and Section 2, p. 2))*
 - For $d=2$, Bowtell and Keevash determined the count up to a multiplicative factor of $(1+o(1))^n$. *(Zachary Halberstam, Mitchell Lee, Carl Schildkraut, Modular $n$-queens in higher dimensions, arXiv:2611.14754 (Section 4, p. 5, citing [BK21]))*
 
+## Novelty pre-check
+
+Verdict: **likely_open**. R1 determines exactly when the count is positive. R3 addresses counting in dimension two. Neither returned abstract gives the exact count for all admissible d and n, and the recorded Fourier condition supplies a necessary constraint on each placement. The absence of a general count in these records does not prove openness.
+
