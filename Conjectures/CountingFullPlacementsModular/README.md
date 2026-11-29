@@ -82,6 +82,8 @@ For $d=2$ at $n=5,7,11,13,17,19,23,29,31$, respectively, the gaps $B_2(n)-\log F
   - [Computational Mathematician] The exhaustive part succeeded. It identified all $10$ order-$5$ graphs by checking all $5!$ permutations, tested $f$, $f+x$, and $f-x$ modulo $25$ for each of the $10^6$ lifted tuples, and recovered each tuple's index from its board. This certifies validity and distinctness throughout that family. The unrestricted search reached its internal cutoff before finishing even the first normalized first-value branch. Its $1018$ exterior leaves support a lower bound only.
 - **Check all directions on lifted boards and enumerate the two three-dimensional bases** [succeeded, finite computation]: Each accepted sample was checked on every line direction. Exact base totals are populated only for exhausted searches. ([code](computations/mrl_d74bf3ae.py), [result](computations/mrl_d74bf3ae.result.json))
   - [Computational Mathematician] For each ordered pair $(m,h)=(11,11),(13,11),(11,13)$, all $1000$ sampled lifts passed all $13$ directions, and all $8$ single-fiber corruptions were rejected. For each order of the factors of $143$, none of the $8$ inspected ordinary samples descended modulo the other factor, while all $8$ CRT controls passed both membership tests. These are exact checks of sampled boards. Separately, the unrestricted base searches exhausted all $8$ normalized root rows at $11$ and all $348$ at $13$, so their base totals are exact.
+- **Exact row search for a seventeenth-order board outside the 120 planes** [succeeded, finite computation]: Exhausted every nonlinear root orbit. ([code](computations/mrl_8d421180.py), [result](computations/mrl_8d421180.result.json))
+  - [Computational Mathematician] This was an exhaustive finite check at $d=3$, $p=17$. The run generated $8276$ valid rows with $R(0)=0$ and $140692$ rows allowing every intercept. It exhausted all $27$ nonlinear root orbits in $196$ search nodes. Every branch closed before reaching a complete board, so imposing cylinder exclusions or translation lexicographic constraints also gives an empty instance. The affine control met exactly $289$ distinct lines in each of the $13$ direction classes. The certificate and replay rules below use the supplied output. I inspected the reduction and source without independently executing a replay.
 
 ## AI research runs
 
@@ -97,4 +99,6 @@ Reports from the six-agent research team. Everything in them is AI-generated and
 - [2026-11-29 run d69dd0a3](research/2026-11-29-run-d69dd0a3.md): completed. focused round complete
 - [2026-11-29 run 5fa7bfed](research/2026-11-29-run-5fa7bfed.md): completed. focused round complete
 - [2026-11-29 run 686fb856](research/2026-11-29-run-686fb856.md): completed. focused round complete
+- [2026-11-29 run 3a83490f](research/2026-11-29-run-3a83490f.md): completed. focused round complete
+- [2026-11-29 run 72f6923a](research/2026-11-29-run-72f6923a.md): running. 
 
