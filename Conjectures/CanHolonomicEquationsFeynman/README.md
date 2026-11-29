@@ -35,3 +35,9 @@ Source: Oleg Evnin, *Schwinger-Dyson recursion, Gröbner elimination and graph c
 
 Verdict: **likely_open**. R3 and R5 derive differential equations and reductions from representations of individual Feynman integrals. R8 connects graph equations to Yangian symmetry in fishnet theories, making it the closest lead. Its abstract places the symmetry at the graph level and leaves open whether a holonomic identity of the generating functional implies those equations. The supplied records give no evidence that this step has been achieved. That absence does not prove openness.
 
+## AI research runs
+
+Reports from the six-agent research team. Everything in them is AI-generated and unverified unless the report lists it under *Established facts*.
+
+- [2026-11-29 run 356494b5](research/2026-11-29-run-356494b5.md): running. 
+
