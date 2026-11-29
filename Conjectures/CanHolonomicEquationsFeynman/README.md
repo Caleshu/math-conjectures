@@ -39,5 +39,5 @@ Verdict: **likely_open**. R3 and R5 derive differential equations and reductions
 
 Reports from the six-agent research team. Everything in them is AI-generated and unverified unless the report lists it under *Established facts*.
 
-- [2026-11-29 run 356494b5](research/2026-11-29-run-356494b5.md): running. 
+- [2026-11-29 run 356494b5](research/2026-11-29-run-356494b5.md): failed. all agents failed: strategist: Codex call failed: Reconnecting... 2/5 (stream disconnected before completion: IO error: Connection reset by peer (os error 54))
 
