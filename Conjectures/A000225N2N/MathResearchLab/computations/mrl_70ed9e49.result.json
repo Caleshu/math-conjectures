@@ -1,0 +1,50 @@
+{
+ "status": "succeeded",
+ "runtime_seconds": 0.159,
+ "result": {
+  "summary": "Enumerated all eight Boolean assignments on the three realizable rows.",
+  "row_fields": [
+   "m_equals_one",
+   "R_m"
+  ],
+  "rows": [
+   [
+    false,
+    false
+   ],
+   [
+    false,
+    true
+   ],
+   [
+    true,
+    true
+   ]
+  ],
+  "representative_indices": [
+   3,
+   0,
+   1
+  ],
+  "tables_without_reverse_at_one": [
+   [
+    false,
+    true,
+    false
+   ],
+   [
+    false,
+    true,
+    true
+   ]
+  ],
+  "tables_with_reverse_at_one": [
+   [
+    false,
+    true,
+    true
+   ]
+  ],
+  "sanity_checks_passed": true
+ }
+}

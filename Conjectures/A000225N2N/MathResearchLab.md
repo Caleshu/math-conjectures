@@ -45,6 +45,8 @@ Run in the MathResearchLab sandbox. Code and results are in `computations/`.
   - [Computational Mathematician] The run passed its sanity checks. With $B=16$, it evaluated the inner polynomials at every integer $0\le x\le17$. Both equal $17!$ through $x=16$. At $x=17$ their values are $17!$ and $0$, and the full generators at $(a,b,u)=(0,0,1)$ give $4(17!)^2$ and $0$. Agreement for every $a,b,u\in\mathbb N$ through $x=16$ follows by substitution into the common generator formula. The run evaluated no Lean proposition.
 - **Search for an independent exported lemma at the specialized Lean goal** [succeeded, heuristic search]: Matching environment unavailable or ambiguous. No goal checked. ([code](MathResearchLab/computations/mrl_68decdd1.py), [result](MathResearchLab/computations/mrl_68decdd1.result.json))
   - [Computational Mathematician] The run returned `missing_input`. The configured Lean executable was unavailable and the configured library roots yielded no matching module artifact. The search examined zero declarations in each direction. Neither target goal nor any sanity fixture reached the kernel. The limit of 64 declarations per direction was never exercised.  (marked UNTRUSTWORTHY by the agent)
+- **Eliminate the off-index assumptions symbolically** [succeeded, finite computation]: Enumerated all eight Boolean assignments on the three realizable rows. ([code](MathResearchLab/computations/mrl_70ed9e49.py), [result](MathResearchLab/computations/mrl_70ed9e49.result.json))
+  - [Computational Mathematician] The run exhaustively tested all $2^3=8$ Boolean output tables on the three realizable rows $(m=1,R(m))$, represented in order by $m=3,0,1$. The forward implication everywhere and equivalence away from $1$ admitted exactly $(0,1,0)$ and $(0,1,1)$. Adding the reverse implication at $1$ admitted only $(0,1,1)$. The sanity checks passed. This finite enumeration concerns predicates specified by the three rows. It supplies no evaluation of the named Lean predicate.
 
 ## AI research runs
 
@@ -63,5 +65,6 @@ Reports from the six-agent research team. Everything in them is AI-generated and
 - [2026-11-30 run a239c841](MathResearchLab/research/2026-11-30-run-a239c841.md): failed. all agents failed: strategist: Codex call failed: Reconnecting... 2/5 (stream disconnected before completion: idle timeout waiting for websocket)
 - [2026-11-30 run 8459c076](MathResearchLab/research/2026-11-30-run-8459c076.md): completed. focused round complete
 - [2026-11-30 run 0cf00182](MathResearchLab/research/2026-11-30-run-0cf00182.md): completed. focused round complete
-- [2026-11-30 run 080658da](MathResearchLab/research/2026-11-30-run-080658da.md): running. 
+- [2026-11-30 run 080658da](MathResearchLab/research/2026-11-30-run-080658da.md): completed. focused round complete
+- [2026-11-30 run 2cf03c43](MathResearchLab/research/2026-11-30-run-2cf03c43.md): running. 
 
