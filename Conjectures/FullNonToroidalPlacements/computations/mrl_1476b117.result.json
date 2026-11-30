@@ -1,0 +1,581 @@
+{
+ "status": "succeeded",
+ "runtime_seconds": 51.927,
+ "result": {
+  "summary": "Implementation I. Only arrays marked complete are full enumerations.",
+  "orders": {
+   "5": {
+    "status": "complete",
+    "R": 10,
+    "exact_prefix": [
+     10,
+     0
+    ],
+    "orbit_count": 2,
+    "A": [
+     10,
+     0,
+     0,
+     0,
+     0
+    ],
+    "F": 0,
+    "affine": 0,
+    "representatives_verified": 0,
+    "seconds": 0.001
+   },
+   "7": {
+    "status": "complete",
+    "R": 32,
+    "exact_prefix": [
+     32,
+     0
+    ],
+    "orbit_count": 5,
+    "A": [
+     32,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "F": 0,
+    "affine": 0,
+    "representatives_verified": 0,
+    "seconds": 0.0
+   },
+   "8": {
+    "status": "complete",
+    "R": 48,
+    "exact_prefix": [
+     48,
+     0
+    ],
+    "orbit_count": 6,
+    "A": [
+     48,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "F": 0,
+    "affine": 0,
+    "representatives_verified": 0,
+    "seconds": 0.001
+   },
+   "9": {
+    "status": "complete",
+    "R": 232,
+    "exact_prefix": [
+     232,
+     0
+    ],
+    "orbit_count": 31,
+    "A": [
+     232,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "F": 0,
+    "affine": 0,
+    "representatives_verified": 0,
+    "seconds": 0.005
+   },
+   "10": {
+    "status": "complete",
+    "R": 544,
+    "exact_prefix": [
+     544,
+     0
+    ],
+    "orbit_count": 68,
+    "A": [
+     544,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "F": 0,
+    "affine": 0,
+    "representatives_verified": 0,
+    "seconds": 0.017
+   },
+   "11": {
+    "status": "complete",
+    "R": 1744,
+    "exact_prefix": [
+     1744,
+     288
+    ],
+    "orbit_count": 224,
+    "witness": {
+     "slices": [
+      [
+       0,
+       2,
+       4,
+       6,
+       8,
+       10,
+       1,
+       3,
+       5,
+       7,
+       9
+      ],
+      [
+       4,
+       6,
+       8,
+       10,
+       1,
+       3,
+       5,
+       7,
+       9,
+       0,
+       2
+      ],
+      [
+       8,
+       10,
+       1,
+       3,
+       5,
+       7,
+       9,
+       0,
+       2,
+       4,
+       6
+      ],
+      [
+       1,
+       3,
+       5,
+       7,
+       9,
+       0,
+       2,
+       4,
+       6,
+       8,
+       10
+      ],
+      [
+       5,
+       7,
+       9,
+       0,
+       2,
+       4,
+       6,
+       8,
+       10,
+       1,
+       3
+      ],
+      [
+       9,
+       0,
+       2,
+       4,
+       6,
+       8,
+       10,
+       1,
+       3,
+       5,
+       7
+      ],
+      [
+       2,
+       4,
+       6,
+       8,
+       10,
+       1,
+       3,
+       5,
+       7,
+       9,
+       0
+      ],
+      [
+       6,
+       8,
+       10,
+       1,
+       3,
+       5,
+       7,
+       9,
+       0,
+       2,
+       4
+      ],
+      [
+       10,
+       1,
+       3,
+       5,
+       7,
+       9,
+       0,
+       2,
+       4,
+       6,
+       8
+      ],
+      [
+       3,
+       5,
+       7,
+       9,
+       0,
+       2,
+       4,
+       6,
+       8,
+       10,
+       1
+      ],
+      [
+       7,
+       9,
+       0,
+       2,
+       4,
+       6,
+       8,
+       10,
+       1,
+       3,
+       5
+      ]
+     ],
+     "pairs_verified": 7260,
+     "affine": true
+    },
+    "A": [
+     1744,
+     288,
+     440,
+     264,
+     264,
+     264,
+     264,
+     264,
+     264,
+     264,
+     264
+    ],
+    "F": 264,
+    "affine": 264,
+    "representatives_verified": 36,
+    "seconds": 0.681
+   },
+   "14": {
+    "status": "complete",
+    "R": 238088,
+    "exact_prefix": [
+     238088,
+     1529232
+    ],
+    "orbit_count": 29761,
+    "A": [
+     238088,
+     1529232,
+     1072,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "F": 0,
+    "affine": 0,
+    "representatives_verified": 0,
+    "seconds": 42.137
+   },
+   "13": {
+    "status": "complete",
+    "R": 52008,
+    "exact_prefix": [
+     52008,
+     75176
+    ],
+    "orbit_count": 6520,
+    "witness": {
+     "slices": [
+      [
+       0,
+       2,
+       4,
+       6,
+       8,
+       10,
+       12,
+       1,
+       3,
+       5,
+       7,
+       9,
+       11
+      ],
+      [
+       4,
+       6,
+       8,
+       10,
+       12,
+       1,
+       3,
+       5,
+       7,
+       9,
+       11,
+       0,
+       2
+      ],
+      [
+       8,
+       10,
+       12,
+       1,
+       3,
+       5,
+       7,
+       9,
+       11,
+       0,
+       2,
+       4,
+       6
+      ],
+      [
+       12,
+       1,
+       3,
+       5,
+       7,
+       9,
+       11,
+       0,
+       2,
+       4,
+       6,
+       8,
+       10
+      ],
+      [
+       3,
+       5,
+       7,
+       9,
+       11,
+       0,
+       2,
+       4,
+       6,
+       8,
+       10,
+       12,
+       1
+      ],
+      [
+       7,
+       9,
+       11,
+       0,
+       2,
+       4,
+       6,
+       8,
+       10,
+       12,
+       1,
+       3,
+       5
+      ],
+      [
+       11,
+       0,
+       2,
+       4,
+       6,
+       8,
+       10,
+       12,
+       1,
+       3,
+       5,
+       7,
+       9
+      ],
+      [
+       2,
+       4,
+       6,
+       8,
+       10,
+       12,
+       1,
+       3,
+       5,
+       7,
+       9,
+       11,
+       0
+      ],
+      [
+       6,
+       8,
+       10,
+       12,
+       1,
+       3,
+       5,
+       7,
+       9,
+       11,
+       0,
+       2,
+       4
+      ],
+      [
+       10,
+       12,
+       1,
+       3,
+       5,
+       7,
+       9,
+       11,
+       0,
+       2,
+       4,
+       6,
+       8
+      ],
+      [
+       1,
+       3,
+       5,
+       7,
+       9,
+       11,
+       0,
+       2,
+       4,
+       6,
+       8,
+       10,
+       12
+      ],
+      [
+       5,
+       7,
+       9,
+       11,
+       0,
+       2,
+       4,
+       6,
+       8,
+       10,
+       12,
+       1,
+       3
+      ],
+      [
+       9,
+       11,
+       0,
+       2,
+       4,
+       6,
+       8,
+       10,
+       12,
+       1,
+       3,
+       5,
+       7
+      ]
+     ],
+     "pairs_verified": 14196,
+     "affine": true
+    },
+    "A": [
+     52008,
+     75176,
+     2152,
+     1640,
+     976,
+     624,
+     624,
+     624,
+     624,
+     624,
+     624,
+     624,
+     624
+    ],
+    "F": 624,
+    "affine": 624,
+    "representatives_verified": 86,
+    "seconds": 6.123
+   }
+  },
+  "sat": {
+   "9": {
+    "status": "INFEASIBLE",
+    "checker_output": "VERIFIED EMPTY CLAUSE (positive-hint LRAT replay)",
+    "variables": 729,
+    "input_clauses": 25029,
+    "proof_steps": 5944,
+    "cnf": "cube9.cnf",
+    "lrat": "cube9.lrat",
+    "lrat_sha256": "75903dddeb4e0b411698449efdaad4a11517f3cbc4d7495d773e2bfe42ecf3ef",
+    "seconds": 0.71
+   },
+   "10": {
+    "status": "INFEASIBLE",
+    "checker_output": "VERIFIED EMPTY CLAUSE (positive-hint LRAT replay)",
+    "variables": 1000,
+    "input_clauses": 38800,
+    "proof_steps": 24037,
+    "cnf": "cube10.cnf",
+    "lrat": "cube10.lrat",
+    "lrat_sha256": "f81beac83f6585497283436598adcb807958db0157072f000f1a4f38de812c4e",
+    "seconds": 1.942
+   }
+  },
+  "sanity_pairs_at_11": 7260
+ }
+}
