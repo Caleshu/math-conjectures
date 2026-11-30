@@ -1,4 +1,4 @@
-# Wu’s A000225 prime-pair criterion through m=1010
+# Wu’s A000225 prime-pair criterion through m=1599
 
 Set L=m+1 and define N(L,j,k)=2^L−2^j−2^k−1 for 0≤j<k<L. The formal question asks when every candidate fails to be prime.
 
@@ -8,7 +8,7 @@ MathResearchLab currently records that the sandbox could not access the declarat
 
 ## An exact finite verification of the converse
 
-The checker supplies a prime witness for every m≤1010 for which m+1 is not a power of two, and also for the exceptional m=3. That covers 1,002 indices. It replaces the probable-prime status in the existing Lab scan with replayable, deterministic primality certificates. The witnesses can use different j,k pairs from the Lab’s minimum-gap search, so this table makes no minimum-gap claim.
+The checker supplies a prime witness for every m≤1599 for which m+1 is not a power of two, and also for the exceptional m=3. That covers 1,590 indices. It replaces the probable-prime status in the existing Lab scan through m=1010 and adds 588 certified witnesses beyond that range. The witnesses can use different j,k pairs from the Lab’s minimum-gap search, so this table makes no minimum-gap claim.
 
 The positive cases m=0 and m=1 are immediate. For L=2^a with a≥3, let t be the valuation v₂(k−j). The Fermat number F_t=2^(2^t)+1 divides 2^L−1 and divides 2^j+2^k. It is a proper divisor of N because F_t≤2^(L/2)+1<2^(L−2)−1≤N. This proves the full formal equivalence over the bounded range.
 

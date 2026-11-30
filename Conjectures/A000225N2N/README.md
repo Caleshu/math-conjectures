@@ -1,6 +1,6 @@
 # A000225: Wu’s Mersenne prime-pair criterion
 
-**Status:** Open generally. The power-of-two direction is proved, and exact certificates verify the full intended equivalence through m=1010.
+**Status:** Open generally. The power-of-two direction is proved, and exact certificates verify the full intended equivalence through m=1599.
 
 [Verified range, prime certificates, and exact source](../../ResearchNotes/WuA000225VerifiedRange.md)
 

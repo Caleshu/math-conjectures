@@ -293,5 +293,5 @@ verification = "Mathematical proofs of the stated ranges and construction obstru
 [A000225N2N]
 title = "A000225: Wu’s Mersenne prime-pair criterion"
 category = "open"
-result = "Power-of-two direction proved; 1,002 prime certificates verify the converse through m=1010. The unrestricted converse remains open."
+result = "Power-of-two direction proved; 1,590 prime certificates verify the converse through m=1599. The unrestricted converse remains open."
 verification = "Attributed Lean direction and exact finite certificates"
