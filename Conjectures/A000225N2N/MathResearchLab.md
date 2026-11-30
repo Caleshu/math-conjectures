@@ -43,6 +43,7 @@ Run in the MathResearchLab sandbox. Code and results are in `computations/`.
   - [Computational Mathematician] The run passed its strict-sign sanity check and checked the single numerical witness $(0,2,0)$. It also checked three symbolic cases, $q=0$, $q=1$, and $q=2+y$, with $d=2+x$ and $x,y\in\mathbb N$. The sign certificates cover every admissible $d,q$ because these cases exhaust $q\in\mathbb N$. The run did not inspect the Lean predicate.
 - **Certify the first distinguishing witness coordinate** [succeeded, finite computation]: Exact inner-polynomial evaluations certify agreement through the bound and a zero witness at the next coordinate. ([code](MathResearchLab/computations/mrl_5100871f.py), [result](MathResearchLab/computations/mrl_5100871f.result.json))
   - [Computational Mathematician] The run passed its sanity checks. With $B=16$, it evaluated the inner polynomials at every integer $0\le x\le17$. Both equal $17!$ through $x=16$. At $x=17$ their values are $17!$ and $0$, and the full generators at $(a,b,u)=(0,0,1)$ give $4(17!)^2$ and $0$. Agreement for every $a,b,u\in\mathbb N$ through $x=16$ follows by substitution into the common generator formula. The run evaluated no Lean proposition.
+- **Search for an independent exported lemma at the specialized Lean goal** [succeeded, heuristic search]: Matching environment unavailable or ambiguous. No goal checked. ([code](MathResearchLab/computations/mrl_68decdd1.py), [result](MathResearchLab/computations/mrl_68decdd1.result.json))
 
 ## AI research runs
 
