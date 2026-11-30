@@ -31,11 +31,14 @@ Run in the MathResearchLab sandbox. Code and results are in `computations/`.
   - [Computational Mathematician] The run exhaustively checked the sole pair at $m=1$. It also verified $1<F_{v_2(k-j)}<N$ and $F_{v_2(k-j)}\mid N$ for all $698{,}020$ admissible pairs over $3\le n\le10$, with $m=2^n-1$. The Lean audit found no target source and produced no compiler transcript. Its `decide_value` was `null`.
 - **Search in increasing gap for a prime witness at each eligible index** [succeeded, heuristic search]: Witnesses at 57 certified-prime and 944 probable-prime indices; 0 exhausted, 1 interrupted, 1987 unstarted. ([code](computations/mrl_fda31b4c.py), [result](computations/mrl_fda31b4c.result.json))
   - [Computational Mathematician] Of the $2{,}989$ eligible indices in $0\le m\le3000$, the search completed all $1{,}001$ through $m=1010$. It found certified prime witnesses at all $57$ eligible indices through $m=62$ and probable-prime witnesses at all $944$ eligible indices from $64$ through $1010$. It interrupted $m=1011$ at its time budget and left $1{,}987$ later eligible indices unstarted. The search tested gaps in increasing order and rejected every candidate at each smaller gap. Thus each reported gap is minimal for a certified prime row. For a probable-prime row, it is a lower bound on any prime-witness gap, attained if the reported candidate is prime.
+- **Recover the declaration from Git and check the signed proposition in Lean** [succeeded, finite computation]: No formal verdict obtained. ([code](computations/mrl_3defcdaa.py), [result](computations/mrl_3defcdaa.result.json))
+  - [Computational Mathematician] The program reported `UNKNOWN` because it found no Git object database at the specified path. It inspected zero revisions and attempted zero Lean proofs. Exit code 0 records that the program handled the error.  (marked UNTRUSTWORTHY by the agent)
 
 ## AI research runs
 
 Reports from the six-agent research team. Everything in them is AI-generated and unverified unless the report lists it under *Established facts*.
 
 - [2026-11-30 run 2c14ed36](research/2026-11-30-run-2c14ed36.md): completed. focused round complete
-- [2026-11-30 run 98ca4bbd](research/2026-11-30-run-98ca4bbd.md): running. 
+- [2026-11-30 run 98ca4bbd](research/2026-11-30-run-98ca4bbd.md): completed. focused round complete
+- [2026-11-30 run d36bf168](research/2026-11-30-run-d36bf168.md): running. 
 
