@@ -1,0 +1,14 @@
+{
+ "status": "succeeded",
+ "runtime_seconds": 0.67,
+ "result": {
+  "summary": "Both identities and equality verified.",
+  "polynomial_residuals": {
+   "d_less_than_h": "0",
+   "d_equals_h": "0",
+   "attaining_pair": "0"
+  },
+  "excess_at_attaining_pair_for_bound_one_larger": "-2*a - 1",
+  "all_checks_passed": true
+ }
+}

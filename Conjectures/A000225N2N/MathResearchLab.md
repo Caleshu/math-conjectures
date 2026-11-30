@@ -47,6 +47,8 @@ Run in the MathResearchLab sandbox. Code and results are in `computations/`.
   - [Computational Mathematician] The run returned `missing_input`. The configured Lean executable was unavailable and the configured library roots yielded no matching module artifact. The search examined zero declarations in each direction. Neither target goal nor any sanity fixture reached the kernel. The limit of 64 declarations per direction was never exercised.  (marked UNTRUSTWORTHY by the agent)
 - **Eliminate the off-index assumptions symbolically** [succeeded, finite computation]: Enumerated all eight Boolean assignments on the three realizable rows. ([code](MathResearchLab/computations/mrl_70ed9e49.py), [result](MathResearchLab/computations/mrl_70ed9e49.result.json))
   - [Computational Mathematician] The run exhaustively tested all $2^3=8$ Boolean output tables on the three realizable rows $(m=1,R(m))$, represented in order by $m=3,0,1$. The forward implication everywhere and equivalence away from $1$ admitted exactly $(0,1,0)$ and $(0,1,1)$. Adding the reverse implication at $1$ admitted only $(0,1,1)$. The sanity checks passed. This finite enumeration concerns predicates specified by the three rows. It supplies no evaluation of the named Lean predicate.
+- **Check the identities certifying the sharp cofactor minimum** [succeeded, finite computation]: Both identities and equality verified. ([code](MathResearchLab/computations/mrl_eb269470.py), [result](MathResearchLab/computations/mrl_eb269470.result.json))
+  - [Computational Mathematician] The run checked exactly three symbolic residuals: one for each of the two decompositions and one for the proposed equality case. All three expanded to zero. Raising the proposed cofactor bound by one gave the residual $-2a-1$ at the equality case, as expected. The check used exact polynomial arithmetic and enumerated no integer indices. Divisibility and the inequalities on admissible exponents require the argument below.
 
 ## AI research runs
 
@@ -68,5 +70,6 @@ Reports from the six-agent research team. Everything in them is AI-generated and
 - [2026-11-30 run 080658da](MathResearchLab/research/2026-11-30-run-080658da.md): completed. focused round complete
 - [2026-11-30 run 2cf03c43](MathResearchLab/research/2026-11-30-run-2cf03c43.md): completed. focused round complete
 - [2026-11-30 run 645a3473](MathResearchLab/research/2026-11-30-run-645a3473.md): completed. focused round complete
-- [2026-11-30 run 8a0785f1](MathResearchLab/research/2026-11-30-run-8a0785f1.md): running. 
+- [2026-11-30 run 8a0785f1](MathResearchLab/research/2026-11-30-run-8a0785f1.md): completed. focused round complete
+- [2026-11-30 run b947d4c3](MathResearchLab/research/2026-11-30-run-b947d4c3.md): running. 
 
