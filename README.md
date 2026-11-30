@@ -91,7 +91,7 @@ See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and rep
 | [Lollipop graphs maximize the hitting time index among connected n-vertex graphs](Conjectures/LollipopGraphsMaximizeHitting/) 🤖 | AI research run finished; see the folder's report. | AI research (not human-reviewed) |
 | [Proper conflict-free colouring, Δ = 4](Conjectures/PCFColouring/) | No counterexample on ≤ 12 vertices (exhaustive) | Computational evidence |
 | [Schur positivity of monomial immanants of Jacobi–Trudi matrices](Conjectures/SchurPositivityMonomialImmanants/) 🤖 | AI research run finished; see the folder's report. | AI research (not human-reviewed) |
-| [Van Rees's obstruction for full queen placements on a non-toroidal cube](Conjectures/VanReesSObstruction/) 🤖 | Recorded from the literature; not yet researched. | AI research (not human-reviewed) |
+| [Van Rees's obstruction for full queen placements on a non-toroidal cube](Conjectures/VanReesSObstruction/) 🤖 | Novelty pre-check: likely open. | AI research (not human-reviewed) |
 
 ## 📝 Notes and handoffs
 

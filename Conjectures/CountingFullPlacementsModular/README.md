@@ -258,5 +258,5 @@ Reports from the six-agent research team. Everything in them is AI-generated and
 - [2026-11-29 run 5c65d033](research/2026-11-29-run-5c65d033.md): completed. focused round complete
 - [2026-11-29 run 5bd49f5f](research/2026-11-29-run-5bd49f5f.md): completed. focused round complete
 - [2026-11-29 run 1135dede](research/2026-11-29-run-1135dede.md): completed. focused round complete
-- [2026-11-29 run 80b178eb](research/2026-11-29-run-80b178eb.md): failed. Codex call failed: workspace routing discovery failed
+- [2026-11-29 run 80b178eb](research/2026-11-29-run-80b178eb.md): completed. runtime limit reached (5400s)
 

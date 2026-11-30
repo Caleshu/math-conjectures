@@ -27,3 +27,7 @@ Source: Zachary Halberstam, Mitchell Lee, Carl Schildkraut, *Modular $n$-queens 
 - The coordinate-line upper bound on the non-toroidal cube is $n^2$. *(Zachary Halberstam, Mitchell Lee, Carl Schildkraut, Modular $n$-queens in higher dimensions, arXiv:2611.14754 (Section 4, p. 5))*
 - The authors report that their computational search found no counterexample. They give no exhaustive search range. *(Zachary Halberstam, Mitchell Lee, Carl Schildkraut, Modular $n$-queens in higher dimensions, arXiv:2611.14754 (Section 4, p. 6); computational; reproduced: None)*
 
+## Novelty pre-check
+
+Verdict: **likely_open**. On the ordinary cube, a diagonal stops at the boundary. Two queens that attack by wraparound can therefore be compatible here, so the repository’s modular obstructions and counts do not settle this conjecture. None of the supplied records reports a resolution for the ordinary cube. That absence is not proof of openness.
+
