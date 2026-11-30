@@ -14,7 +14,7 @@ See also the [complete classification of two-digit anomaly fractions](ResearchNo
 
 | ✅ Proved (true) | ❌ Disproved (false) | ⏳ Open |
 |:-:|:-:|:-:|
-| **23** | **12** | **30** |
+| **25** | **12** | **28** |
 
 *Verification* says how a result is known. **Lean-verified**: checked by the Lean kernel. **Computer-assisted / computer-checked**: an exact computation, reproducible from the folder. **AI research**: produced by MathResearchLab's AI agents and not yet checked by a human. Treat it as a lead, not a theorem. Problems marked 🤖 were found and researched by MathResearchLab (`platform/`). New folders are picked up automatically. To change a problem's category or summary, edit `problems.toml`.
 
@@ -22,6 +22,8 @@ See also the [complete classification of two-digit anomaly fractions](ResearchNo
 
 | Problem | Result | Verification |
 |---|---|---|
+| [A000032: Forberg’s and Purath’s Lucas divisibility observations](Conjectures/A000032LucasNumbersBeginning/) | All four normalized clauses hold. Purath’s second observation is a forward implication; its converse fails at p=401. | Lengyel and Vinson; finite-field proof of the forward implication |
+| [A000122: Plouffe’s Jacobi theta special value](Conjectures/A000122ExpansionJacobiTheta/) | The exact sum equals π^(1/4)/Γ(3/4), a classical theta value cited in Romik’s paper. | Classical evaluation (Romik, equations (1) and (3)); Euler reflection |
 | [A000188: Yanev’s square-multiple identity](Conjectures/A0001881NumberSolutions/) | For every positive n, the number of roots of x² ≡ 0 mod n equals the number of squares among n, 2n, …, n². | Published proof (Fried, Theorem 1) |
 | [A000254: Detlefs’s four Stirling-number congruences](Conjectures/A000254UnsignedStirlingNumbers/) | Sela Fried proves all four congruences, with n=4 excluded from the first. | Published proof (Fried, Theorem 1) |
 | [Calkin–Wilf CW7: digit sets below 4b](Conjectures/CalkinWilfSmallDigitMonotonicity/) | Exact monotonicity criterion for nontrivial digit sets containing zero and with all digits below 4b in base b. Arbitrary sets are not classified. | Mathematical proof |
@@ -73,9 +75,7 @@ See also the [complete classification of two-digit anomaly fractions](ResearchNo
 | [A combinatorial interpretation of symmetric-group character-table row sums](Conjectures/CombinatorialInterpretationSymmetricGrou/) 🤖 | AI research run finished; see the folder's report. | AI research (not human-reviewed) |
 | [A common right descent decreases the length-thirteen Kazhdan–Lusztig coefficient by at most four](Conjectures/CommonRightDescentDecreases/) 🤖 | AI research run finished; see the folder's report. | AI research (not human-reviewed) |
 | [A zero–one bound for the top permitted Kazhdan–Lusztig coefficient when $G=0$](Conjectures/ZeroOneBoundTop/) 🤖 | AI research run finished; see the folder's report. | AI research (not human-reviewed) |
-| [A000032: Lucas numbers beginning at 2: L(n) = L(n-1) + L(n-2), L(0) = 2, L(1) = 1.](Conjectures/A000032LucasNumbersBeginning/) 🤖 | AI research run finished; see the folder's report. | AI research (not human-reviewed) |
 | [A000041: a(n) is the number of partitions of n (the partition numbers).](Conjectures/A000041NNumberPartitions/) 🤖 | AI research run finished; see the folder's report. | AI research (not human-reviewed) |
-| [A000122: Expansion of Jacobi theta function theta3(x) = Sum{m =-oo..oo} x^(m^2) (number of integer solutions to k^2 = n).](Conjectures/A000122ExpansionJacobiTheta/) 🤖 | Novelty pre-check: likely resolved. | AI research (not human-reviewed) |
 | [A000166: Subfactorial or rencontres numbers, or derangements: number of permutations of n elements with no fixed points.](Conjectures/A000166SubfactorialOrRencontres/) 🤖 | AI research run finished; see the folder's report. | AI research (not human-reviewed) |
 | [A000215: Fermat numbers: a(n) = 2^(2^n) + 1.](Conjectures/A000215FermatNumbersN/) 🤖 | AI research run finished; see the folder's report. | AI research (not human-reviewed) |
 | [A000330: Square pyramidal numbers: a(n) = 0^2 + 1^2 + 2^2 + ... + n^2 = n*(n+1)*(2*n+1)/6.](Conjectures/A000330SquarePyramidalNumbers/) 🤖 | AI research run finished; see the folder's report. | AI research (not human-reviewed) |

@@ -259,3 +259,15 @@ title = "A000364: Bala’s pure periodicity conjecture for secant numbers"
 category = "disproved"
 result = "Modulo 27, a(1) ≡ 1 and a(19) ≡ 10, although φ(27)=18. Pure periodicity holds exactly when no odd prime cube divides the modulus."
 verification = "Prior formal refutation; checked independently"
+
+[A000032LucasNumbersBeginning]
+title = "A000032: Forberg’s and Purath’s Lucas divisibility observations"
+category = "proved"
+result = "All four normalized clauses hold. Purath’s second observation is a forward implication; its converse fails at p=401."
+verification = "Lengyel and Vinson; finite-field proof of the forward implication"
+
+[A000122ExpansionJacobiTheta]
+title = "A000122: Plouffe’s Jacobi theta special value"
+category = "proved"
+result = "The exact sum equals π^(1/4)/Γ(3/4), a classical theta value cited in Romik’s paper."
+verification = "Classical evaluation (Romik, equations (1) and (3)); Euler reflection"
