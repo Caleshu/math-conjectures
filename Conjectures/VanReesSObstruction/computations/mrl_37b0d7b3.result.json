@@ -1,0 +1,71 @@
+{
+ "status": "succeeded",
+ "runtime_seconds": 64.1,
+ "result": {
+  "solver": "cell-CNF DPLL with RUP proof logging",
+  "sanity": "side 1 SAT, side 2 UNSAT with independent RUP replay, side 4 attack pairs checked, side 11 witness checked",
+  "variable_numbering": "1+(x*n+y)*n+z for zero-based x,y,z",
+  "instances": {
+   "7": {
+    "solver_status": "INFEASIBLE",
+    "sat_status": "UNSAT",
+    "nodes": 92,
+    "proof_format": "ASCII DRAT (RUP additions only), gzip then base64",
+    "proof_bytes": 984,
+    "proof_sha256": "880bf81feef6d4c378fb77a44590e6a44f17854de899f6930eb36f311f05f42d",
+    "drat_gzip_base64": "H4sIAAAAAAAA/1VTSRLCMAy78wo+0JmmpSz//xja7KQHYikWXkTYxnMbOz6/5/7YQo59JWOSSCC7rroleU8SyYGSfQtydJWjtOcqIfnOTKq8VglJS0h65Je/iINtMdB5I+fMRKIZqO0U6l03opqUBIBhxm/NYGyjgtVT2HG0ByH2wCRALXnTmxbpKuovHTToaeeDZbGw469sMXZHYUcsvI0qIPKZmUhohfainqSK2Aod12KFsa0QdlRLRL0utQxpJTK5ZaeWtBXU949uIj2Ot62Qj8GySNhR/RHdhaAfRpH6CjKS4Ph4MbkSrILGHl3YkX4vuPNqjvxcPqQVHou3/APdiKZxJoAvSXvztp9VkRrWz4psf/wB5BwAH9gDAAA=",
+    "variables": 343,
+    "coordinate_alo": 147,
+    "pairwise_amo_clauses": 8673,
+    "nontrivial_diagonal_lines": 826,
+    "dimacs_sha256": "471a41b21ac5a1465ff58b58cdb209961a3152653e8c6a4a7e59dc1649666d8a",
+    "elapsed_seconds": 0.01
+   },
+   "12": {
+    "solver_status": "UNKNOWN",
+    "reason": "proof byte limit",
+    "nodes": 164899,
+    "variables": 1728,
+    "coordinate_alo": 432,
+    "pairwise_amo_clauses": 82368,
+    "nontrivial_diagonal_lines": 2836,
+    "dimacs_sha256": "5bb8f0d3e142cd7e1dc75e597bc6a2d44cd7ee9fa510cac5fe1aa3382bc004a8",
+    "elapsed_seconds": 13.433
+   },
+   "14": {
+    "solver_status": "UNKNOWN",
+    "reason": "proof byte limit",
+    "nodes": 119782,
+    "variables": 2744,
+    "coordinate_alo": 588,
+    "pairwise_amo_clauses": 155428,
+    "nontrivial_diagonal_lines": 3976,
+    "dimacs_sha256": "43e38f6788f49349b782d190c642ee79d0b4c8999283a58c2646c4cca566e5c0",
+    "elapsed_seconds": 16.34
+   },
+   "15": {
+    "solver_status": "UNKNOWN",
+    "reason": "proof byte limit",
+    "nodes": 96023,
+    "variables": 3375,
+    "coordinate_alo": 675,
+    "pairwise_amo_clauses": 206325,
+    "nontrivial_diagonal_lines": 4618,
+    "dimacs_sha256": "c4b0c06872057fbe0ca6b098d7ec0709273b2c5cb4f306c13243de7861fe0c0a",
+    "elapsed_seconds": 15.984
+   },
+   "16": {
+    "solver_status": "UNKNOWN",
+    "reason": "proof byte limit",
+    "nodes": 79935,
+    "variables": 4096,
+    "coordinate_alo": 768,
+    "pairwise_amo_clauses": 268800,
+    "nontrivial_diagonal_lines": 5308,
+    "dimacs_sha256": "501cdfd1ded3ea70901f0b11fc3d8b6ed378140ca159b7b4242a7e3ab62df7b1",
+    "elapsed_seconds": 18.186
+   }
+  },
+  "summary": "n=7 UNSAT, n=12 UNKNOWN, n=14 UNKNOWN, n=15 UNKNOWN, n=16 UNKNOWN"
+ }
+}

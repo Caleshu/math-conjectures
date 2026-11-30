@@ -31,3 +31,18 @@ Source: Zachary Halberstam, Mitchell Lee, Carl Schildkraut, *Modular $n$-queens 
 
 Verdict: **likely_open**. On the ordinary cube, a diagonal stops at the boundary. Two queens that attack by wraparound can therefore be compatible here, so the repository’s modular obstructions and counts do not settle this conjecture. None of the supplied records reports a resolution for the ordinary cube. That absence is not proof of openness.
 
+## Computations
+
+Run in the MathResearchLab sandbox. Code and results are in `computations/`.
+
+- **Exact covers, maximum disjoint packing, and independently counted layer stacks** [succeeded, finite computation]: Side 10: 100 queens cannot fit. Covers seen 0 (complete=True). Ordered stacks seen 0 (complete=True). Maximum disjoint packing in [8,8]. ([code](computations/mrl_3b9dd823.py), [result](computations/mrl_3b9dd823.result.json))
+  - [Computational Mathematician] The permutation, cover, packing, and layer-order searches completed for their stated finite instances. For $n=7,8,9,10$, respectively, the numbers of ordinary queens permutations were $40,92,352,724$, and the numbers of unordered exact covers were $4,0,0,0$. At side $10$, the ordered compatible-pair counts for distances $d=1,\ldots,9$ were $(0,192,408,2052,16944,14296,31876,70728,118016)$. The first zero explains why the stack search visited only its root: every proposed first layer emptied the domain of the second layer. The controls passed, including comparison with a direct coordinate-difference test on every side-$4$ pair and on sampled side-$7$ and side-$10$ pairs. The cover and stack searches test different obstructions but share the permutation generator.
+- **Cell SAT with independently checkable negative certificates** [succeeded, finite computation]: n=7 UNSAT, n=12 UNKNOWN, n=14 UNKNOWN, n=15 UNKNOWN, n=16 UNKNOWN ([code](computations/mrl_37b0d7b3.py), [result](computations/mrl_37b0d7b3.result.json))
+  - [Computational Mathematician] The cell-CNF solver returned UNSAT for $n=7$ after $92$ nodes and emitted a $984$-byte RUP proof. It returned UNKNOWN on reaching the proof-byte limit for each of $n=12,14,15,16$, after $164899,119782,96023,79935$ nodes respectively. Those four outcomes give no feasibility verdict. The run's independent proof replay covered $n=2$ only. For $n=7$ the certificate is available for replay, and E-3b9dd8 independently establishes the same geometric result. The attack-pair control at $n=4$ and the positive placement control at $n=11$ passed.
+
+## AI research runs
+
+Reports from the six-agent research team. Everything in them is AI-generated and unverified unless the report lists it under *Established facts*.
+
+- [2026-11-30 run 07f8c6d3](research/2026-11-30-run-07f8c6d3.md): running. 
+
