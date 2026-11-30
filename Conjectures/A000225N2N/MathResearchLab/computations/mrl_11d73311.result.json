@@ -1,0 +1,8 @@
+{
+ "status": "succeeded",
+ "runtime_seconds": 0.161,
+ "result": {
+  "summary": "Missing provider revision record. No target source or formal verdict obtained.",
+  "module_path": "OMAStatements/S_oeis_a000225.lean"
+ }
+}

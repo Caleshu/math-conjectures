@@ -1,0 +1,11 @@
+{
+ "status": "succeeded",
+ "runtime_seconds": 0.15,
+ "result": {
+  "summary": "No formal verdict obtained.",
+  "status": "UNKNOWN",
+  "revisions_inspected": [],
+  "proof_attempts": {},
+  "blocker": "No ordinary or bare Git object database at the specified repository path"
+ }
+}
