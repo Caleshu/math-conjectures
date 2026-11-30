@@ -49,6 +49,8 @@ Run in the MathResearchLab sandbox. Code and results are in `computations/`.
   - [Computational Mathematician] The run exhaustively tested all $2^3=8$ Boolean output tables on the three realizable rows $(m=1,R(m))$, represented in order by $m=3,0,1$. The forward implication everywhere and equivalence away from $1$ admitted exactly $(0,1,0)$ and $(0,1,1)$. Adding the reverse implication at $1$ admitted only $(0,1,1)$. The sanity checks passed. This finite enumeration concerns predicates specified by the three rows. It supplies no evaluation of the named Lean predicate.
 - **Check the identities certifying the sharp cofactor minimum** [succeeded, finite computation]: Both identities and equality verified. ([code](MathResearchLab/computations/mrl_eb269470.py), [result](MathResearchLab/computations/mrl_eb269470.result.json))
   - [Computational Mathematician] The run checked exactly three symbolic residuals: one for each of the two decompositions and one for the proposed equality case. All three expanded to zero. Raising the proposed cofactor bound by one gave the residual $-2a-1$ at the equality case, as expected. The check used exact polynomial arithmetic and enumerated no integer indices. Divisibility and the inequalities on admissible exponents require the argument below.
+- **Search four positive indices with independently checkable factor and primality certificates** [succeeded, finite computation]: Each prime_witness rules out its index. Each all_composite_counterexample includes certificates for both remaining gaps. An unresolved index has no verdict. ([code](MathResearchLab/computations/mrl_213a2190.py), [result](MathResearchLab/computations/mrl_213a2190.result.json))
+  - [Computational Mathematician] The run tested $m=3\cdot2^s-1$ for $s\in\{7,8,9,10\}$ with an 18-second limit per index. It reached a prime witness after visiting $61,28,38,110$ pairs, respectively. One prime suffices to disprove the all-composite condition at its index, so early termination leaves all four verdicts exact. Each witness passed the direct polynomial congruence check, and the sanity checks passed. The run gives no verdict at any other index.
 
 ## AI research runs
 
@@ -75,5 +77,6 @@ Reports from the six-agent research team. Everything in them is AI-generated and
 - [2026-11-30 run 46c1b731](MathResearchLab/research/2026-11-30-run-46c1b731.md): completed. focused round complete
 - [2026-11-30 run 209edcff](MathResearchLab/research/2026-11-30-run-209edcff.md): failed. all agents failed: strategist: Codex call failed: Reconnecting... 5/5 (stream disconnected before completion: idle timeout waiting for websocket)
 - [2026-11-30 run 6575c23a](MathResearchLab/research/2026-11-30-run-6575c23a.md): failed. Codex call failed: Reconnecting... 2/5 (stream disconnected before completion: idle timeout waiting for websocket)
-- [2026-11-30 run e0745ccf](MathResearchLab/research/2026-11-30-run-e0745ccf.md): running. 
+- [2026-11-30 run e0745ccf](MathResearchLab/research/2026-11-30-run-e0745ccf.md): completed. focused round complete
+- [2026-11-30 run 7e5d4a4f](MathResearchLab/research/2026-11-30-run-7e5d4a4f.md): running. 
 
