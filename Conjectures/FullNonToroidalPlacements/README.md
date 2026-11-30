@@ -35,11 +35,14 @@ Verdict: **likely_open**. The planar case holds for every n ≥ 4. In higher dim
 Run in the MathResearchLab sandbox. Code and results are in `computations/`.
 
 - **Exact order-12 decision with witness and proof checking** [succeeded, finite computation]: Ordinary order-12 cube: UNKNOWN. INFEASIBLE requires a checked full-branch proof. Coordinates and heights are zero-based. ([code](computations/mrl_50c06dee.py), [result](computations/mrl_50c06dee.result.json))
+  - [Computational Mathematician] At $n=12$, the central branch produced a checked LRAT refutation after $4{,}416$ search nodes. The unrestricted branch, with height-reflection symmetry breaking, returned UNKNOWN after $65{,}010$ nodes on a formula with $1{,}722$ variables and $82{,}425$ clauses. The output records the portable solver. It reports no Kissat or CaDiCaL result. The $n=1,2$ sanity checks passed. For each $n\in\{7,8,9,10\}$ the run checked an LRAT refutation. For $n\in\{11,13\}$ it verified full placements directly. Those two SAT calibrations fixed the affine witness by unit clauses, so they establish feasibility and test witness acceptance. The permutation enumeration and modular line checks were exhaustive over their stated finite inputs.
 - **Witness-preserving local search from the order-13 restriction** [succeeded, heuristic search]: Verified 133 queens in the ordinary order-12 cube. Search upper bound from vertical lines is 144. ([code](computations/mrl_e9427f24.py), [result](computations/mrl_e9427f24.result.json))
+  - [Computational Mathematician] On $\{0,\ldots,11\}^3$, the run checked every pair in the $133$-queen witness. Across all $13$ affine offsets, the restricted construction gave $132$ queens for $c=5$ and $133$ for every other offset. The local search made $33{,}804$ iterations and $187$ restarts without improving the witness. That search supplies no upper bound below $144$.
 
 ## AI research runs
 
 Reports from the six-agent research team. Everything in them is AI-generated and unverified unless the report lists it under *Established facts*.
 
-- [2026-11-30 run fbb7046f](research/2026-11-30-run-fbb7046f.md): running. 
+- [2026-11-30 run fbb7046f](research/2026-11-30-run-fbb7046f.md): completed. focused round complete
+- [2026-11-30 run 0a374f24](research/2026-11-30-run-0a374f24.md): running. 
 
