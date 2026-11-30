@@ -11,7 +11,7 @@ See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and rep
 
 | ✅ Proved (true) | ❌ Disproved (false) | ⏳ Open |
 |:-:|:-:|:-:|
-| **23** | **12** | **27** |
+| **23** | **12** | **28** |
 
 *Verification* says how a result is known. **Lean-verified**: checked by the Lean kernel. **Computer-assisted / computer-checked**: an exact computation, reproducible from the folder. **AI research**: produced by MathResearchLab's AI agents and not yet checked by a human. Treat it as a lead, not a theorem. Problems marked 🤖 were found and researched by MathResearchLab (`platform/`). New folders are picked up automatically. To change a problem's category or summary, edit `problems.toml`.
 
@@ -80,7 +80,7 @@ See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and rep
 | [Can holonomic equations for Feynman diagrams be derived from the underlying functional integral?](Conjectures/CanHolonomicEquationsFeynman/) 🤖 | AI research run finished; see the folder's report. | AI research (not human-reviewed) |
 | [Chromatic vectors of Hamiltonian cycles of Qₙ (Sagols–Morales-Luna)](Conjectures/ChromaticVectors/) 🤖 | New necessary condition $\sum_{i\in S}c_i\ge 2^{\lvert S\rvert}$; with evenness it characterises chromatic vectors for $n\le 4$ (exhaustive) and $n=5$ (CP-SAT). Open for $n\ge 6$ | AI research + computation (not human-reviewed) |
 | [Chromatic-segment vectors δᵢ(h) of Hamiltonian cycles of Qₙ (Sagols–Morales-Luna)](Conjectures/ChromaticSegmentsVectors/) 🤖 | First AI research run stopped at its runtime limit before review (31 unreviewed claims); being re-run | AI research (not human-reviewed) |
-| [Counting full placements of modular queens](Conjectures/CountingFullPlacementsModular/) 🤖 | AI research run in progress. | AI research (not human-reviewed) |
+| [Counting full placements of modular queens](Conjectures/CountingFullPlacementsModular/) 🤖 | AI research run finished; see the folder's report. | AI research (not human-reviewed) |
 | [Critical exponents of morphic images (Currie Conj. 1)](Conjectures/CurrieExponent/) | 4 of 10 morphisms proved, the rest reduce to two words; numerics consistent | Partial proof |
 | [Erdős Problem 151 — cliqueFree four](Conjectures/ErdS151CliqueFree/) 🤖 | AI research run finished; see the folder's report. | AI research (not human-reviewed) |
 | [Erdős Problem 366 — weaker](Conjectures/ErdS366Weaker/) 🤖 | AI research run finished; see the folder's report. | AI research (not human-reviewed) |
@@ -91,6 +91,7 @@ See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and rep
 | [Lollipop graphs maximize the hitting time index among connected n-vertex graphs](Conjectures/LollipopGraphsMaximizeHitting/) 🤖 | AI research run finished; see the folder's report. | AI research (not human-reviewed) |
 | [Proper conflict-free colouring, Δ = 4](Conjectures/PCFColouring/) | No counterexample on ≤ 12 vertices (exhaustive) | Computational evidence |
 | [Schur positivity of monomial immanants of Jacobi–Trudi matrices](Conjectures/SchurPositivityMonomialImmanants/) 🤖 | AI research run finished; see the folder's report. | AI research (not human-reviewed) |
+| [Van Rees's obstruction for full queen placements on a non-toroidal cube](Conjectures/VanReesSObstruction/) 🤖 | Recorded from the literature; not yet researched. | AI research (not human-reviewed) |
 
 ## 📝 Notes and handoffs
 
