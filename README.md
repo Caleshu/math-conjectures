@@ -86,7 +86,7 @@ See also the [complete classification of two-digit anomaly fractions](ResearchNo
 | [Classifying board sizes that admit a full placement of modular hyperplane queens](Conjectures/ClassifyingBoardSizesAdmit/) 🤖 | Novelty pre-check: likely open. | AI research (not human-reviewed) |
 | [Counting full placements of modular queens](Conjectures/CountingFullPlacementsModular/) 🤖 | AI research run finished; see the folder's report. | AI research (not human-reviewed) |
 | [Critical exponents of morphic images (Currie Conj. 1)](Conjectures/CurrieExponent/) | 4 of 10 morphisms proved, the rest reduce to two words; numerics consistent | Partial proof |
-| [Erdős Problem 151 — cliqueFree four](Conjectures/ErdS151CliqueFree/) 🤖 | AI research run finished; see the folder's report. | AI research (not human-reviewed) |
+| [Erdős #151: K₄-free clique transversal](Conjectures/ErdS151CliqueFree/) | Verified when H(n) ≤ 12 and n ≠ 53, hence at every order through 60 except 53. The all-orders K₄-free variant remains open. | External Lean proof with published Ramsey inputs (partial range) |
 | [Erdős Problem 366 — weaker](Conjectures/ErdS366Weaker/) 🤖 | AI research run finished; see the folder's report. | AI research (not human-reviewed) |
 | [Erdős Problem 614](Conjectures/Erdos614/) | Exact in the full ERSS band k+2 ≤ n ≤ 2k; exact beyond 2k through the five-halves transition for k ≥ 660. The all-n problem is still open in this work. [Proofs](ResearchNotes/Erdos614/). | Earlier range Lean-verified; extended proof with exact finite checks |
 | [Erdős Problem 64 (Erdős–Gyárfás conjecture)](Conjectures/Erdos64/) | Statement formalized | Statement formalized in Lean |
@@ -95,7 +95,7 @@ See also the [complete classification of two-digit anomaly fractions](ResearchNo
 | [Local Irregularity Conjecture, subcubic](Conjectures/LocalIrregularity/) | Holds for all connected subcubic graphs on ≤ 16 vertices (exhaustive) | Computational evidence |
 | [Lollipop graphs maximize the hitting time index among connected n-vertex graphs](Conjectures/LollipopGraphsMaximizeHitting/) 🤖 | AI research run finished; see the folder's report. | AI research (not human-reviewed) |
 | [Proper conflict-free colouring, Δ = 4](Conjectures/PCFColouring/) | No counterexample on ≤ 12 vertices (exhaustive) | Computational evidence |
-| [Schur positivity of monomial immanants of Jacobi–Trudi matrices](Conjectures/SchurPositivityMonomialImmanants/) 🤖 | AI research run finished; see the folder's report. | AI research (not human-reviewed) |
+| [Schur positivity of monomial immanants of Jacobi–Trudi matrices](Conjectures/SchurPositivityMonomialImmanants/) | All skew Jacobi–Trudi matrices of size ≤ 10 are covered. All-size results include hook or at-most-two-column immanant indices and coefficient partitions with second part ≤ 2. | Published change of basis and exact graded computation (partial) |
 | [Van Rees's obstruction for full queen placements on a non-toroidal cube](Conjectures/VanReesSObstruction/) 🤖 | AI research run finished; see the folder's report. | AI research (not human-reviewed) |
 
 ## 📝 Notes and handoffs

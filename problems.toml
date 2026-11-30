@@ -271,3 +271,15 @@ title = "A000122: Plouffe’s Jacobi theta special value"
 category = "proved"
 result = "The exact sum equals π^(1/4)/Γ(3/4), a classical theta value cited in Romik’s paper."
 verification = "Classical evaluation (Romik, equations (1) and (3)); Euler reflection"
+
+[ErdS151CliqueFree]
+title = "Erdős #151: K₄-free clique transversal"
+category = "open"
+result = "Verified when H(n) ≤ 12 and n ≠ 53, hence at every order through 60 except 53. The all-orders K₄-free variant remains open."
+verification = "External Lean proof with published Ramsey inputs (partial range)"
+
+[SchurPositivityMonomialImmanants]
+title = "Schur positivity of monomial immanants of Jacobi–Trudi matrices"
+category = "open"
+result = "All skew Jacobi–Trudi matrices of size ≤ 10 are covered. All-size results include hook or at-most-two-column immanant indices and coefficient partitions with second part ≤ 2."
+verification = "Published change of basis and exact graded computation (partial)"
