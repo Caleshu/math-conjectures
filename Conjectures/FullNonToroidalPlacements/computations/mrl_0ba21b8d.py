@@ -2,7 +2,7 @@
 # Cube-symmetry validation and bounded central searches through order 40
 # sha256(code) = 469c72a0062f2a45d83047d5e83c4c1ddb7cc6ddab60fefb384c9f33951cce7f
 # parameters: {"wall_seconds": 110, "control_seconds": 9}
-# environment: {}
+# environment: {"python": "3.13.5", "platform": "macOS-27.0-arm64-arm-64bit-Mach-O", "networkx": "3.7", "sympy": "1.14.0", "ortools": "9.15.6755", "numpy": "2.5.5", "pysat": null, "isolation": "macos-sandbox-exec(no-network,write-confined)+rlimits", "limits": {"wall_timeout_s": 120, "memory_mb": 2048, "memory_enforced": false, "cpu_seconds": 965, "max_file_mb": 200, "max_open_files": 256}, "interpreter": "/Users/andrewcaleshu/Documents/myProjects/math-conjectures/platform/backend/.venv/bin/python", "host": "local", "cwd_isolated": true}
 
 import itertools, json, math, os, time
 from collections import Counter
