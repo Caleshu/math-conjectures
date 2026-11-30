@@ -33,6 +33,8 @@ Run in the MathResearchLab sandbox. Code and results are in `computations/`.
   - [Computational Mathematician] Of the $2{,}989$ eligible indices in $0\le m\le3000$, the search completed all $1{,}001$ through $m=1010$. It found certified prime witnesses at all $57$ eligible indices through $m=62$ and probable-prime witnesses at all $944$ eligible indices from $64$ through $1010$. It interrupted $m=1011$ at its time budget and left $1{,}987$ later eligible indices unstarted. The search tested gaps in increasing order and rejected every candidate at each smaller gap. Thus each reported gap is minimal for a certified prime row. For a probable-prime row, it is a lower bound on any prime-witness gap, attained if the reported candidate is prime.
 - **Recover the declaration from Git and check the signed proposition in Lean** [succeeded, finite computation]: No formal verdict obtained. ([code](computations/mrl_3defcdaa.py), [result](computations/mrl_3defcdaa.result.json))
   - [Computational Mathematician] The program reported `UNKNOWN` because it found no Git object database at the specified path. It inspected zero revisions and attempted zero Lean proofs. Exit code 0 records that the program handled the error.  (marked UNTRUSTWORTHY by the agent)
+- **Verify the revision-to-source link and inspect the predicate at zero** [succeeded, finite computation]: Missing provider revision record. No target source or formal verdict obtained. ([code](computations/mrl_11d73311.py), [result](computations/mrl_11d73311.result.json))
+  - [Computational Mathematician] The run passed its synthetic controls and returned at the missing-record check. Its target coverage was zero commits, zero source blobs, and zero evaluated pairs. The output establishes that this run lacked the required input. It gives no verdict on $\mathrm{AllComposite}(1)$.
 
 ## AI research runs
 
@@ -40,5 +42,6 @@ Reports from the six-agent research team. Everything in them is AI-generated and
 
 - [2026-11-30 run 2c14ed36](research/2026-11-30-run-2c14ed36.md): completed. focused round complete
 - [2026-11-30 run 98ca4bbd](research/2026-11-30-run-98ca4bbd.md): completed. focused round complete
-- [2026-11-30 run d36bf168](research/2026-11-30-run-d36bf168.md): running. 
+- [2026-11-30 run d36bf168](research/2026-11-30-run-d36bf168.md): completed. focused round complete
+- [2026-11-30 run cf344fb2](research/2026-11-30-run-cf344fb2.md): running. 
 
