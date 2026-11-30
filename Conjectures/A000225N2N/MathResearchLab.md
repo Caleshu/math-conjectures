@@ -41,6 +41,8 @@ Run in the MathResearchLab sandbox. Code and results are in `computations/`.
   - [Computational Mathematician] The program targeted only $m=1$ and found no runnable Lean executable at the configured paths. It returned before importing the module, running the audit controls, or attempting either proof. The checked range was empty. Exit code zero records successful reporting of the blocker.  (marked UNTRUSTWORTHY by the agent)
 - **A symbolic certificate distinguishing two proper-divisor conditions** [succeeded, finite computation]: The guards disagree exactly in the zero-cofactor case. ([code](MathResearchLab/computations/mrl_185f7793.py), [result](MathResearchLab/computations/mrl_185f7793.result.json))
   - [Computational Mathematician] The run passed its strict-sign sanity check and checked the single numerical witness $(0,2,0)$. It also checked three symbolic cases, $q=0$, $q=1$, and $q=2+y$, with $d=2+x$ and $x,y\in\mathbb N$. The sign certificates cover every admissible $d,q$ because these cases exhaust $q\in\mathbb N$. The run did not inspect the Lean predicate.
+- **Certify the first distinguishing witness coordinate** [succeeded, finite computation]: Exact inner-polynomial evaluations certify agreement through the bound and a zero witness at the next coordinate. ([code](MathResearchLab/computations/mrl_5100871f.py), [result](MathResearchLab/computations/mrl_5100871f.result.json))
+  - [Computational Mathematician] The run passed its sanity checks. With $B=16$, it evaluated the inner polynomials at every integer $0\le x\le17$. Both equal $17!$ through $x=16$. At $x=17$ their values are $17!$ and $0$, and the full generators at $(a,b,u)=(0,0,1)$ give $4(17!)^2$ and $0$. Agreement for every $a,b,u\in\mathbb N$ through $x=16$ follows by substitution into the common generator formula. The run evaluated no Lean proposition.
 
 ## AI research runs
 
@@ -53,5 +55,6 @@ Reports from the six-agent research team. Everything in them is AI-generated and
 - [2026-11-30 run d2e918d9](MathResearchLab/research/2026-11-30-run-d2e918d9.md): completed. focused round complete
 - [2026-11-30 run d8a09d0b](MathResearchLab/research/2026-11-30-run-d8a09d0b.md): completed. focused round complete
 - [2026-11-30 run d9670046](MathResearchLab/research/2026-11-30-run-d9670046.md): completed. focused round complete
-- [2026-11-30 run 4d5bea3d](MathResearchLab/research/2026-11-30-run-4d5bea3d.md): running. 
+- [2026-11-30 run 4d5bea3d](MathResearchLab/research/2026-11-30-run-4d5bea3d.md): completed. focused round complete
+- [2026-11-30 run d456e8d9](MathResearchLab/research/2026-11-30-run-d456e8d9.md): running. 
 
