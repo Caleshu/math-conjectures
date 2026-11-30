@@ -26,3 +26,7 @@ Source: Zachary Halberstam, Mitchell Lee, Carl Schildkraut, *Modular $n$-queens 
 
 - The paper constructs full toroidal placements whenever all prime divisors of $n$ exceed $2^d$. Such placements also work on the non-toroidal board because an ordinary attack would give a modular attack. *(Zachary Halberstam, Mitchell Lee, Carl Schildkraut, Modular $n$-queens in higher dimensions, arXiv:2611.14754 (Section 2, p. 2, with the non-toroidal attack definition in Section 4, p. 5))*
 
+## Novelty pre-check
+
+Verdict: **likely_open**. The planar case holds for every n ≥ 4. In higher dimensions, a full toroidal placement also works on the ordinary board, but the recorded construction covers only orders satisfying a prime-divisor condition. R3 concerns toroidal grids and gives no all-orders conclusion in its abstract. The recorded exclusions at n = 7 and 10 are compatible with a larger threshold. The supplied evidence therefore leaves the conjecture unresolved, without proving openness.
+
