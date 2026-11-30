@@ -39,6 +39,8 @@ Run in the MathResearchLab sandbox. Code and results are in `computations/`.
   - [Computational Mathematician] The run passed its synthetic controls and returned at the missing-record check. Its target coverage was zero commits, zero source blobs, and zero evaluated pairs. The output establishes that this run lacked the required input. It gives no verdict on $\mathrm{AllComposite}(1)$.
 - **Certify the sign of the imported Lean proposition at $m=1$** [succeeded, finite computation]: BLOCKED: no runnable bundled Lean executable at the configured paths. No declaration was evaluated. ([code](MathResearchLab/computations/mrl_820eca8d.py), [result](MathResearchLab/computations/mrl_820eca8d.result.json))
   - [Computational Mathematician] The program targeted only $m=1$ and found no runnable Lean executable at the configured paths. It returned before importing the module, running the audit controls, or attempting either proof. The checked range was empty. Exit code zero records successful reporting of the blocker.  (marked UNTRUSTWORTHY by the agent)
+- **A symbolic certificate distinguishing two proper-divisor conditions** [succeeded, finite computation]: The guards disagree exactly in the zero-cofactor case. ([code](MathResearchLab/computations/mrl_185f7793.py), [result](MathResearchLab/computations/mrl_185f7793.result.json))
+  - [Computational Mathematician] The run passed its strict-sign sanity check and checked the single numerical witness $(0,2,0)$. It also checked three symbolic cases, $q=0$, $q=1$, and $q=2+y$, with $d=2+x$ and $x,y\in\mathbb N$. The sign certificates cover every admissible $d,q$ because these cases exhaust $q\in\mathbb N$. The run did not inspect the Lean predicate.
 
 ## AI research runs
 
@@ -48,5 +50,6 @@ Reports from the six-agent research team. Everything in them is AI-generated and
 - [2026-11-30 run 98ca4bbd](MathResearchLab/research/2026-11-30-run-98ca4bbd.md): completed. focused round complete
 - [2026-11-30 run d36bf168](MathResearchLab/research/2026-11-30-run-d36bf168.md): completed. focused round complete
 - [2026-11-30 run cf344fb2](MathResearchLab/research/2026-11-30-run-cf344fb2.md): completed. focused round complete
-- [2026-11-30 run d2e918d9](MathResearchLab/research/2026-11-30-run-d2e918d9.md): running. 
+- [2026-11-30 run d2e918d9](MathResearchLab/research/2026-11-30-run-d2e918d9.md): completed. focused round complete
+- [2026-11-30 run d8a09d0b](MathResearchLab/research/2026-11-30-run-d8a09d0b.md): running. 
 

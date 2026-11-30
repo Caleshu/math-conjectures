@@ -1,0 +1,83 @@
+{
+ "status": "succeeded",
+ "runtime_seconds": 0.722,
+ "result": {
+  "summary": "The guards disagree exactly in the zero-cofactor case.",
+  "cases": [
+   {
+    "case": "q=0",
+    "N_minus_d_terms_in_x_y": [
+     [
+      [
+       1,
+       0
+      ],
+      -1
+     ],
+     [
+      [
+       0,
+       0
+      ],
+      -2
+     ]
+    ],
+    "sign": -1,
+    "d_lt_N": false,
+    "d_ne_N": true
+   },
+   {
+    "case": "q=1",
+    "N_minus_d_terms_in_x_y": [],
+    "sign": 0,
+    "d_lt_N": false,
+    "d_ne_N": false
+   },
+   {
+    "case": "q>=2",
+    "N_minus_d_terms_in_x_y": [
+     [
+      [
+       1,
+       1
+      ],
+      1
+     ],
+     [
+      [
+       1,
+       0
+      ],
+      1
+     ],
+     [
+      [
+       0,
+       1
+      ],
+      2
+     ],
+     [
+      [
+       0,
+       0
+      ],
+      2
+     ]
+    ],
+    "sign": 1,
+    "d_lt_N": true,
+    "d_ne_N": true
+   }
+  ],
+  "disagreement": [
+   "q=0"
+  ],
+  "unequal_divisor_witness": {
+   "N": 0,
+   "d": 2,
+   "q": 0
+  },
+  "matching_Lean_definition": "unknown"
+ }
+}
