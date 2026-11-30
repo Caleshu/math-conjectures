@@ -44,5 +44,5 @@ Run in the MathResearchLab sandbox. Code and results are in `computations/`.
 
 Reports from the six-agent research team. Everything in them is AI-generated and unverified unless the report lists it under *Established facts*.
 
-- [2026-11-30 run 07f8c6d3](research/2026-11-30-run-07f8c6d3.md): running. 
+- [2026-11-30 run 07f8c6d3](research/2026-11-30-run-07f8c6d3.md): failed. Codex call failed: Reconnecting... 2/5 (stream disconnected before completion: idle timeout waiting for websocket)
 
