@@ -11,7 +11,7 @@ See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and rep
 
 | ✅ Proved (true) | ❌ Disproved (false) | ⏳ Open |
 |:-:|:-:|:-:|
-| **23** | **12** | **29** |
+| **23** | **12** | **30** |
 
 *Verification* says how a result is known. **Lean-verified**: checked by the Lean kernel. **Computer-assisted / computer-checked**: an exact computation, reproducible from the folder. **AI research**: produced by MathResearchLab's AI agents and not yet checked by a human. Treat it as a lead, not a theorem. Problems marked 🤖 were found and researched by MathResearchLab (`platform/`). New folders are picked up automatically. To change a problem's category or summary, edit `problems.toml`.
 
@@ -80,6 +80,7 @@ See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and rep
 | [Can holonomic equations for Feynman diagrams be derived from the underlying functional integral?](Conjectures/CanHolonomicEquationsFeynman/) 🤖 | AI research run finished; see the folder's report. | AI research (not human-reviewed) |
 | [Chromatic vectors of Hamiltonian cycles of Qₙ (Sagols–Morales-Luna)](Conjectures/ChromaticVectors/) 🤖 | New necessary condition $\sum_{i\in S}c_i\ge 2^{\lvert S\rvert}$; with evenness it characterises chromatic vectors for $n\le 4$ (exhaustive) and $n=5$ (CP-SAT). Open for $n\ge 6$ | AI research + computation (not human-reviewed) |
 | [Chromatic-segment vectors δᵢ(h) of Hamiltonian cycles of Qₙ (Sagols–Morales-Luna)](Conjectures/ChromaticSegmentsVectors/) 🤖 | First AI research run stopped at its runtime limit before review (31 unreviewed claims); being re-run | AI research (not human-reviewed) |
+| [Classifying board sizes that admit a full placement of modular hyperplane queens](Conjectures/ClassifyingBoardSizesAdmit/) 🤖 | Recorded from the literature; not yet researched. | AI research (not human-reviewed) |
 | [Counting full placements of modular queens](Conjectures/CountingFullPlacementsModular/) 🤖 | AI research run finished; see the folder's report. | AI research (not human-reviewed) |
 | [Critical exponents of morphic images (Currie Conj. 1)](Conjectures/CurrieExponent/) | 4 of 10 morphisms proved, the rest reduce to two words; numerics consistent | Partial proof |
 | [Erdős Problem 151 — cliqueFree four](Conjectures/ErdS151CliqueFree/) 🤖 | AI research run finished; see the folder's report. | AI research (not human-reviewed) |
