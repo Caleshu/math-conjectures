@@ -4,6 +4,8 @@
 
 [Proof, exact ranges, and checker](../../ResearchNotes/ModularHyperplaneQueensNearThreshold.md)
 
+[Order 49: the 33-point witness and the additive digit-block obstruction](../../ResearchNotes/ModularHyperplaneQueensDigitBlocks.md)
+
 ## Statement
 
 Original wording (verbatim from the source):
