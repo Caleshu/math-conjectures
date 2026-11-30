@@ -62,5 +62,6 @@ Reports from the six-agent research team. Everything in them is AI-generated and
 - [2026-11-30 run 41bb4e55](MathResearchLab/research/2026-11-30-run-41bb4e55.md): completed. focused round complete
 - [2026-11-30 run a239c841](MathResearchLab/research/2026-11-30-run-a239c841.md): failed. all agents failed: strategist: Codex call failed: Reconnecting... 2/5 (stream disconnected before completion: idle timeout waiting for websocket)
 - [2026-11-30 run 8459c076](MathResearchLab/research/2026-11-30-run-8459c076.md): completed. focused round complete
-- [2026-11-30 run 0cf00182](MathResearchLab/research/2026-11-30-run-0cf00182.md): running. 
+- [2026-11-30 run 0cf00182](MathResearchLab/research/2026-11-30-run-0cf00182.md): completed. focused round complete
+- [2026-11-30 run 080658da](MathResearchLab/research/2026-11-30-run-080658da.md): running. 
 
