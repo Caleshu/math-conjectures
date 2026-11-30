@@ -1,5 +1,837 @@
 {
- "status": "running",
- "runtime_seconds": null,
- "result": null
+ "status": "succeeded",
+ "runtime_seconds": 83.695,
+ "result": {
+  "summary": "Implementation II. Raw graph counts and forward-checked completion counts are exact on completion. Sampled rho entries are Monte Carlo.",
+  "orders": {
+   "5": {
+    "status": "complete",
+    "R": 10,
+    "generation_seconds": 0.0,
+    "degree_histogram": {
+     "0": 10
+    },
+    "edges": 0,
+    "graph_seconds": 0.0,
+    "A": [
+     10,
+     0,
+     0,
+     0,
+     0
+    ],
+    "F": 0,
+    "affine": 0,
+    "witnesses_checked": 0,
+    "conditional": {
+     "hits": 0,
+     "oriented_simple_paths": 0,
+     "probability": null
+    },
+    "seconds": 0.001
+   },
+   "7": {
+    "status": "complete",
+    "R": 32,
+    "generation_seconds": 0.0,
+    "degree_histogram": {
+     "0": 32
+    },
+    "edges": 0,
+    "graph_seconds": 0.0,
+    "A": [
+     32,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "F": 0,
+    "affine": 0,
+    "witnesses_checked": 0,
+    "conditional": {
+     "hits": 0,
+     "oriented_simple_paths": 0,
+     "probability": null
+    },
+    "seconds": 0.002
+   },
+   "8": {
+    "status": "complete",
+    "R": 48,
+    "generation_seconds": 0.001,
+    "degree_histogram": {
+     "0": 48
+    },
+    "edges": 0,
+    "graph_seconds": 0.0,
+    "A": [
+     48,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "F": 0,
+    "affine": 0,
+    "witnesses_checked": 0,
+    "conditional": {
+     "hits": 0,
+     "oriented_simple_paths": 0,
+     "probability": null
+    },
+    "seconds": 0.003
+   },
+   "9": {
+    "status": "complete",
+    "R": 232,
+    "generation_seconds": 0.005,
+    "rho": {
+     "2": {
+      "kind": "iid_with_replacement",
+      "hits": 0,
+      "trials": 50000,
+      "rho": 0.0,
+      "poisson": 0.0014577455251970958
+     },
+     "3": {
+      "kind": "iid_with_replacement",
+      "hits": 29,
+      "trials": 50000,
+      "rho": 0.00058,
+      "poisson": 0.004320239474094062
+     },
+     "1": {
+      "kind": "exact",
+      "hits": 0,
+      "trials": 53824,
+      "rho": 0.0,
+      "poisson": 0.0004456175955920163
+     }
+    },
+    "degree_histogram": {
+     "0": 232
+    },
+    "edges": 0,
+    "graph_seconds": 0.001,
+    "A": [
+     232,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "F": 0,
+    "affine": 0,
+    "witnesses_checked": 0,
+    "conditional": {
+     "hits": 0,
+     "oriented_simple_paths": 0,
+     "probability": null
+    },
+    "seconds": 0.134
+   },
+   "10": {
+    "status": "complete",
+    "R": 544,
+    "generation_seconds": 0.025,
+    "rho": {
+     "2": {
+      "kind": "iid_with_replacement",
+      "hits": 28,
+      "trials": 50000,
+      "rho": 0.00056,
+      "poisson": 0.0011592291739045903
+     },
+     "3": {
+      "kind": "iid_with_replacement",
+      "hits": 16,
+      "trials": 50000,
+      "rho": 0.00032,
+      "poisson": 0.0031511115984444414
+     },
+     "1": {
+      "kind": "exact",
+      "hits": 0,
+      "trials": 295936,
+      "rho": 0.0,
+      "poisson": 0.0003936690406550786
+     }
+    },
+    "degree_histogram": {
+     "0": 544
+    },
+    "edges": 0,
+    "graph_seconds": 0.003,
+    "A": [
+     544,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "F": 0,
+    "affine": 0,
+    "witnesses_checked": 0,
+    "conditional": {
+     "hits": 0,
+     "oriented_simple_paths": 0,
+     "probability": null
+    },
+    "seconds": 0.191
+   },
+   "11": {
+    "status": "complete",
+    "R": 1744,
+    "generation_seconds": 0.117,
+    "rho": {
+     "2": {
+      "kind": "iid_with_replacement",
+      "hits": 7,
+      "trials": 50000,
+      "rho": 0.00014,
+      "poisson": 0.0009582391052990374
+     },
+     "3": {
+      "kind": "iid_with_replacement",
+      "hits": 17,
+      "trials": 50000,
+      "rho": 0.00034,
+      "poisson": 0.002418051113094179
+     },
+     "1": {
+      "kind": "exact",
+      "hits": 288,
+      "trials": 3041536,
+      "rho": 9.4688999242488e-05,
+      "poisson": 0.0003554418977013734
+     }
+    },
+    "degree_histogram": {
+     "0": 1632,
+     "1": 24,
+     "2": 44,
+     "4": 44
+    },
+    "edges": 144,
+    "graph_seconds": 0.008,
+    "witness": {
+     "slices": [
+      [
+       0,
+       6,
+       1,
+       7,
+       2,
+       8,
+       3,
+       9,
+       4,
+       10,
+       5
+      ],
+      [
+       9,
+       4,
+       10,
+       5,
+       0,
+       6,
+       1,
+       7,
+       2,
+       8,
+       3
+      ],
+      [
+       7,
+       2,
+       8,
+       3,
+       9,
+       4,
+       10,
+       5,
+       0,
+       6,
+       1
+      ],
+      [
+       5,
+       0,
+       6,
+       1,
+       7,
+       2,
+       8,
+       3,
+       9,
+       4,
+       10
+      ],
+      [
+       3,
+       9,
+       4,
+       10,
+       5,
+       0,
+       6,
+       1,
+       7,
+       2,
+       8
+      ],
+      [
+       1,
+       7,
+       2,
+       8,
+       3,
+       9,
+       4,
+       10,
+       5,
+       0,
+       6
+      ],
+      [
+       10,
+       5,
+       0,
+       6,
+       1,
+       7,
+       2,
+       8,
+       3,
+       9,
+       4
+      ],
+      [
+       8,
+       3,
+       9,
+       4,
+       10,
+       5,
+       0,
+       6,
+       1,
+       7,
+       2
+      ],
+      [
+       6,
+       1,
+       7,
+       2,
+       8,
+       3,
+       9,
+       4,
+       10,
+       5,
+       0
+      ],
+      [
+       4,
+       10,
+       5,
+       0,
+       6,
+       1,
+       7,
+       2,
+       8,
+       3,
+       9
+      ],
+      [
+       2,
+       8,
+       3,
+       9,
+       4,
+       10,
+       5,
+       0,
+       6,
+       1,
+       7
+      ]
+     ],
+     "pairs_checked": 7260,
+     "affine": true
+    },
+    "A": [
+     1744,
+     288,
+     440,
+     264,
+     264,
+     264,
+     264,
+     264,
+     264,
+     264,
+     264
+    ],
+    "F": 264,
+    "affine": 264,
+    "witnesses_checked": 264,
+    "conditional": {
+     "hits": 440,
+     "oriented_simple_paths": 616,
+     "probability": 0.7142857142857143
+    },
+    "seconds": 1.254
+   },
+   "14": {
+    "status": "complete",
+    "R": 238088,
+    "generation_seconds": 22.094,
+    "rho": {
+     "2": {
+      "kind": "iid_with_replacement",
+      "hits": 5,
+      "trials": 50000,
+      "rho": 0.0001,
+      "poisson": 0.0006315414766389981
+     },
+     "3": {
+      "kind": "iid_with_replacement",
+      "hits": 21,
+      "trials": 50000,
+      "rho": 0.00042,
+      "poisson": 0.0013438120398556212
+     },
+     "1": {
+      "kind": "exact",
+      "hits": 1529232,
+      "trials": 56685895744,
+      "rho": 2.6977292674463274e-05,
+      "poisson": 0.00028493048887656886
+     }
+    },
+    "degree_histogram": {
+     "0": 13520,
+     "1": 21712,
+     "2": 24384,
+     "3": 24912,
+     "4": 23536,
+     "5": 21080,
+     "6": 17864,
+     "7": 15232,
+     "8": 13008,
+     "9": 10976,
+     "10": 9216,
+     "11": 7112,
+     "12": 6552,
+     "13": 4936,
+     "14": 4312,
+     "15": 3304,
+     "16": 2488,
+     "17": 2376,
+     "18": 1944,
+     "19": 1768,
+     "20": 1408,
+     "21": 968,
+     "22": 976,
+     "23": 728,
+     "24": 704,
+     "25": 632,
+     "26": 400,
+     "27": 280,
+     "28": 296,
+     "29": 208,
+     "30": 168,
+     "31": 256,
+     "32": 160,
+     "33": 64,
+     "34": 144,
+     "35": 64,
+     "36": 48,
+     "37": 40,
+     "38": 24,
+     "39": 32,
+     "40": 40,
+     "41": 32,
+     "42": 24,
+     "43": 40,
+     "44": 16,
+     "45": 16,
+     "46": 24,
+     "47": 24,
+     "50": 8,
+     "52": 16,
+     "53": 8,
+     "72": 8
+    },
+    "edges": 764616,
+    "graph_seconds": 16.61,
+    "A": [
+     238088,
+     1529232,
+     1072,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "F": 0,
+    "affine": 0,
+    "witnesses_checked": 0,
+    "conditional": {
+     "hits": 1072,
+     "oriented_simple_paths": 15702896,
+     "probability": 6.82676622197587e-05
+    },
+    "forward_check": {
+     "F": 0,
+     "representative_nodes": 221049,
+     "unreachable_line_or_value_prunes": 2
+    },
+    "seconds": 71.345
+   },
+   "12": {
+    "status": "complete calibration",
+    "R": 9440,
+    "generation_seconds": 0.696,
+    "rho": {
+     "2": {
+      "kind": "iid_with_replacement",
+      "hits": 13,
+      "trials": 50000,
+      "rho": 0.00026,
+      "poisson": 0.0008159878350721483
+     },
+     "3": {
+      "kind": "iid_with_replacement",
+      "hits": 14,
+      "trials": 50000,
+      "rho": 0.00028,
+      "poisson": 0.0019304541362277093
+     },
+     "1": {
+      "kind": "exact",
+      "hits": 1712,
+      "trials": 89113600,
+      "rho": 1.9211433496121804e-05,
+      "poisson": 0.0003262724538031984
+     }
+    },
+    "degree_histogram": {
+     "0": 8016,
+     "1": 1160,
+     "2": 240,
+     "3": 24
+    },
+    "edges": 856,
+    "graph_seconds": 0.068,
+    "conditional": {
+     "hits": 0,
+     "oriented_simple_paths": 624,
+     "probability": 0.0
+    },
+    "seconds": 1.03
+   },
+   "13": {
+    "status": "complete",
+    "R": 52008,
+    "generation_seconds": 3.471,
+    "rho": {
+     "2": {
+      "kind": "iid_with_replacement",
+      "hits": 11,
+      "trials": 50000,
+      "rho": 0.00022,
+      "poisson": 0.0007112257200923495
+     },
+     "3": {
+      "kind": "iid_with_replacement",
+      "hits": 14,
+      "trials": 50000,
+      "rho": 0.00028,
+      "poisson": 0.0015903725496362018
+     },
+     "1": {
+      "kind": "exact",
+      "hits": 75176,
+      "trials": 2704832064,
+      "rho": 2.7793222729261463e-05,
+      "poisson": 0.0003033595822496887
+     }
+    },
+    "degree_histogram": {
+     "0": 20816,
+     "1": 13152,
+     "2": 7624,
+     "3": 4184,
+     "4": 2572,
+     "5": 1392,
+     "6": 988,
+     "7": 544,
+     "8": 192,
+     "9": 248,
+     "10": 120,
+     "11": 72,
+     "12": 36,
+     "13": 16,
+     "15": 32,
+     "16": 4,
+     "18": 8,
+     "19": 8
+    },
+    "edges": 37588,
+    "graph_seconds": 0.78,
+    "witness": {
+     "slices": [
+      [
+       0,
+       7,
+       1,
+       8,
+       2,
+       9,
+       3,
+       10,
+       4,
+       11,
+       5,
+       12,
+       6
+      ],
+      [
+       11,
+       5,
+       12,
+       6,
+       0,
+       7,
+       1,
+       8,
+       2,
+       9,
+       3,
+       10,
+       4
+      ],
+      [
+       9,
+       3,
+       10,
+       4,
+       11,
+       5,
+       12,
+       6,
+       0,
+       7,
+       1,
+       8,
+       2
+      ],
+      [
+       7,
+       1,
+       8,
+       2,
+       9,
+       3,
+       10,
+       4,
+       11,
+       5,
+       12,
+       6,
+       0
+      ],
+      [
+       5,
+       12,
+       6,
+       0,
+       7,
+       1,
+       8,
+       2,
+       9,
+       3,
+       10,
+       4,
+       11
+      ],
+      [
+       3,
+       10,
+       4,
+       11,
+       5,
+       12,
+       6,
+       0,
+       7,
+       1,
+       8,
+       2,
+       9
+      ],
+      [
+       1,
+       8,
+       2,
+       9,
+       3,
+       10,
+       4,
+       11,
+       5,
+       12,
+       6,
+       0,
+       7
+      ],
+      [
+       12,
+       6,
+       0,
+       7,
+       1,
+       8,
+       2,
+       9,
+       3,
+       10,
+       4,
+       11,
+       5
+      ],
+      [
+       10,
+       4,
+       11,
+       5,
+       12,
+       6,
+       0,
+       7,
+       1,
+       8,
+       2,
+       9,
+       3
+      ],
+      [
+       8,
+       2,
+       9,
+       3,
+       10,
+       4,
+       11,
+       5,
+       12,
+       6,
+       0,
+       7,
+       1
+      ],
+      [
+       6,
+       0,
+       7,
+       1,
+       8,
+       2,
+       9,
+       3,
+       10,
+       4,
+       11,
+       5,
+       12
+      ],
+      [
+       4,
+       11,
+       5,
+       12,
+       6,
+       0,
+       7,
+       1,
+       8,
+       2,
+       9,
+       3,
+       10
+      ],
+      [
+       2,
+       9,
+       3,
+       10,
+       4,
+       11,
+       5,
+       12,
+       6,
+       0,
+       7,
+       1,
+       8
+      ]
+     ],
+     "pairs_checked": 14196,
+     "affine": true
+    },
+    "A": [
+     52008,
+     75176,
+     2152,
+     1640,
+     976,
+     624,
+     624,
+     624,
+     624,
+     624,
+     624,
+     624,
+     624
+    ],
+    "F": 624,
+    "affine": 624,
+    "witnesses_checked": 624,
+    "conditional": {
+     "hits": 2152,
+     "oriented_simple_paths": 218984,
+     "probability": 0.009827201987359807
+    },
+    "seconds": 9.366
+   }
+  }
+ }
 }

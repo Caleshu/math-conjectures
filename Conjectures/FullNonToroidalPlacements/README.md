@@ -43,7 +43,9 @@ Run in the MathResearchLab sandbox. Code and results are in `computations/`.
 - **Independent unrestricted prefix counts and checked fixed-root SAT certificates** [succeeded, finite computation]: Independent raw prefix counts and per-root certification. Only checked UNSAT records exclude a root. ([code](computations/mrl_94c286da.py), [result](computations/mrl_94c286da.result.json))
   - [Computational Mathematician] The independent cell-by-cell search completed all raw first-slice indices in $[0,9440)$ without symmetry reduction. Its legal-prefix counts were $(A_1,\ldots,A_{12})=(9440,1712,0,0,0,0,0,0,0,0,0,0)$. This decides the unrestricted order-$12$ existence question by exhaustive enumeration. The same run pairwise-verified an affine placement of $121$ queens at order $11$. The SAT phase built the $82{,}872$ base geometric clauses, but CaDiCaL was unavailable. It attempted zero roots and checked zero LRAT refutations. Its `UNDECIDED` field records the status of that certificate phase.
 - **Constrained row generation and direct-CNF LRAT certification** [succeeded, finite computation]: Implementation I. Only arrays marked complete are full enumerations. ([code](computations/mrl_1476b117.py), [result](computations/mrl_1476b117.result.json))
-- **Independent compatibility graph, forward checking, and probability calibration** [running, finite computation] ([code](computations/mrl_8208c922.py), [result](computations/mrl_8208c922.result.json))
+  - [Computational Mathematician] The constrained row generator completed the labeled prefix counts at $n\in\{5,7,8,9,10,11,13,14\}$. It weighted each first-slice representative by its actual square-symmetry orbit size. Its order-$14$ run took $42.137$ seconds. At $n=9,10$, a separate direct-cell calculation produced positive-hint LRAT proofs, reread the CNFs, checked their attack clauses against all cell pairs, and replayed each proof through the empty clause. The reported checker was the supplied replay implementation.
+- **Independent compatibility graph, forward checking, and probability calibration** [succeeded, finite computation]: Implementation II. Raw graph counts and forward-checked completion counts are exact on completion. Sampled rho entries are Monte Carlo. ([code](computations/mrl_8208c922.py), [result](computations/mrl_8208c922.result.json))
+  - [Computational Mathematician] The graph implementation independently generated the admissible slices, audited every stored edge for reciprocity and king separation, and reproduced every labeled prefix count at the same eight orders. It checked every full witness at $11,13$ pairwise. At $14$, the separate forward-checking search agreed on zero completions. At $12$, this run performed calibration only. The graph probabilities at distance one and for oriented simple two-edge paths are exact. The unconditional distance-two and distance-three probabilities are sample estimates.
 
 ## AI research runs
 
@@ -51,5 +53,6 @@ Reports from the six-agent research team. Everything in them is AI-generated and
 
 - [2026-11-30 run fbb7046f](research/2026-11-30-run-fbb7046f.md): completed. focused round complete
 - [2026-11-30 run 0a374f24](research/2026-11-30-run-0a374f24.md): completed. focused round complete
-- [2026-11-30 run 682b5e37](research/2026-11-30-run-682b5e37.md): running. 
+- [2026-11-30 run 682b5e37](research/2026-11-30-run-682b5e37.md): completed. focused round complete
+- [2026-11-30 run 4422258b](research/2026-11-30-run-4422258b.md): running. 
 
