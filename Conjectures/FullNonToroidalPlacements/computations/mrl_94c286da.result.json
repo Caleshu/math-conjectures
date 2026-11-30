@@ -1,0 +1,39 @@
+{
+ "status": "succeeded",
+ "runtime_seconds": 6.947,
+ "result": {
+  "summary": "Independent raw prefix counts and per-root certification. Only checked UNSAT records exclude a root.",
+  "certificates": [],
+  "raw_rows": 9440,
+  "canonical_roots": 1180,
+  "raw_A": [
+   9440,
+   1712,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "raw_completed_half_open": [
+   0,
+   9440
+  ],
+  "raw_complete": true,
+  "solver": null,
+  "checker": "internal positive-hint LRAT",
+  "base_geometric_clauses": 82872,
+  "requested_root_range": [
+   0,
+   1180
+  ],
+  "solver_availability": "CaDiCaL unavailable; no SAT subcase attempted",
+  "checked_unsat_roots": [],
+  "decision": "UNDECIDED"
+ }
+}
