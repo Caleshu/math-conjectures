@@ -283,3 +283,9 @@ title = "Schur positivity of monomial immanants of Jacobi–Trudi matrices"
 category = "open"
 result = "All skew Jacobi–Trudi matrices of size ≤ 10 are covered. All-size results include hook or at-most-two-column immanant indices and coefficient partitions with second part ≤ 2."
 verification = "Published change of basis and exact graded computation (partial)"
+
+[ClassifyingBoardSizesAdmit]
+title = "Classifying board sizes that admit a full placement of modular hyperplane queens"
+category = "open"
+result = "Exact maximum 2 at side n=2^d, and p at odd n=2^d+r when the least prime factor p exceeds r (e.g. 23 at d=9, n=529). Full classification and d=3, n=49 remain open."
+verification = "Mathematical proof of the stated ranges and exact finite checks"
