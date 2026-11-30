@@ -53,5 +53,5 @@ Reports from the six-agent research team. Everything in them is AI-generated and
 
 - [2026-11-30 run 317b5569](MathResearchLab/research/2026-11-30-run-317b5569.md): completed. focused round complete
 - [2026-11-30 run ab9ba5c7](MathResearchLab/research/2026-11-30-run-ab9ba5c7.md): completed. focused round complete
-- [2026-11-30 run d36f481a](MathResearchLab/research/2026-11-30-run-d36f481a.md): running. 
+- [2026-11-30 run d36f481a](MathResearchLab/research/2026-11-30-run-d36f481a.md): completed. runtime limit reached (5400s)
 
