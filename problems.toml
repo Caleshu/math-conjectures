@@ -65,8 +65,8 @@ verification = "Computational evidence"
 [AdditiveColouring]
 title = "Additive colouring of bipartite graphs"
 category = "open"
-result = "η ≤ 2 for all connected bipartite graphs on ≤ 15 vertices (exhaustive)"
-verification = "Computational evidence"
+result = "η ≤ 2 in every order if one bipartition side has maximum degree ≤ 3; verified for all connected bipartite graphs on ≤ 15 vertices."
+verification = "Partial proof and exact computation"
 
 [DistantFaults]
 title = "Hypercubes with distant faulty vertices (Gregor–Škrekovski)"

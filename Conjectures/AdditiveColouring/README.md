@@ -3,6 +3,8 @@
 **Status:** Open. Computer-verified: every connected bipartite graph on at most 15 vertices has
 $\eta \le 2$.
 
+A [constructive proof](../../ResearchNotes/AdditiveBipartiteLeafRepair.md) establishes η ≤ 2 at every order when one bipartition side has maximum degree at most three, with no restriction on the other side. The unrestricted bipartite conjecture remains open.
+
 ## Statement
 
 Give each vertex a label $\ell(v) \in \{1, \dots, k\}$ and let $S(v)$ be the sum of the labels

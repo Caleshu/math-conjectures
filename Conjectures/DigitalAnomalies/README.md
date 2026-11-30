@@ -52,14 +52,16 @@ two solutions.
 
 ### A broader family
 
-The second paper solution $(1323, 36, 42)$ is not of this form. All known two-digit
-solutions fit a wider pattern: $B = pM$, $y = M^2$, $x = M^4p^2/(p^2 - 1)$ for integers
+The second paper solution $(1323, 36, 42)$ is not of the preceding form. Both paper examples fit the following wider family: $B = pM$, $y = M^2$, $x = M^4p^2/(p^2 - 1)$ for integers
 $p > M \ge 1$ with $(p^2 - 1) \mid M^4$. (Check: $B^2 - y = M^2(p^2-1)$, and
 $x(1/y - 1/B^2) = y$.) The Pell family is the case $p^2 - 1 = 8v^2$, $M = 2v$.
 `computations/family.py` lists the 156 such solutions with $p < 200{,}000$.
 
+The wider family does not cover every solution: it requires square $y$, whereas $(5{,}145{,}000, 2{,}268, 3{,}150)$ and $(1{,}119{,}456, 1{,}058, 3{,}588)$ are valid anomalies with nonsquare $y$.
+
+[Exact classification of two-digit fractional parts](../../ResearchNotes/DigitalAnomalyFractions.md): every nonsquare rational in $(0,1)$ occurs, and does so in infinitely many bases; no rational square occurs.
+
 ## Question (b): $k \ge 3$
 
 The same idea ($x = B^k/2$) needs $B^k = y(2y + 1)$ with coprime factors, so
-$y = a^k$ and $2a^k + 1 = b^k$. For $k = 3$, the Thue equation $b^3 - 2a^3 = 1$ has only
-trivial solutions, so this family stops at $k = 2$. Question (b) stays open.
+$y = a^k$ and $2a^k + 1 = b^k$. [Bennett's theorem](https://personal.math.ubc.ca/~bennett/B-Crelle2.pdf) rules out that equation for every $k \ge 3$: the absolute-value equation already has the positive solution $(1,1)$ with sign $-1$. So the fraction $1/2$ cannot occur at any longer length. The existence of a longer anomaly with a different fraction remains open.

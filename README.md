@@ -5,6 +5,9 @@ Conjectures I'm working on, each with an informal write-up and a formal statemen
 
 See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and reproducible checks.
 
+For the ordinary queens questions, see the [exact affine classification](ResearchNotes/OrdinaryAffineQueens.md). The unrestricted questions remain open.
+See also the [complete classification of two-digit anomaly fractions](ResearchNotes/DigitalAnomalyFractions.md).
+
 <!-- problems:begin (generated from problems.toml and MathResearchLab; edit problems.toml, not this block) -->
 
 ## Status at a glance
@@ -76,7 +79,7 @@ See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and rep
 | [A000166: Subfactorial or rencontres numbers, or derangements: number of permutations of n elements with no fixed points.](Conjectures/A000166SubfactorialOrRencontres/) 🤖 | AI research run finished; see the folder's report. | AI research (not human-reviewed) |
 | [A000215: Fermat numbers: a(n) = 2^(2^n) + 1.](Conjectures/A000215FermatNumbersN/) 🤖 | AI research run finished; see the folder's report. | AI research (not human-reviewed) |
 | [A000330: Square pyramidal numbers: a(n) = 0^2 + 1^2 + 2^2 + ... + n^2 = n*(n+1)*(2*n+1)/6.](Conjectures/A000330SquarePyramidalNumbers/) 🤖 | AI research run finished; see the folder's report. | AI research (not human-reviewed) |
-| [Additive colouring of bipartite graphs](Conjectures/AdditiveColouring/) | η ≤ 2 for all connected bipartite graphs on ≤ 15 vertices (exhaustive) | Computational evidence |
+| [Additive colouring of bipartite graphs](Conjectures/AdditiveColouring/) | η ≤ 2 in every order if one bipartition side has maximum degree ≤ 3; verified for all connected bipartite graphs on ≤ 15 vertices. | Partial proof and exact computation |
 | [Can holonomic equations for Feynman diagrams be derived from the underlying functional integral?](Conjectures/CanHolonomicEquationsFeynman/) 🤖 | AI research run finished; see the folder's report. | AI research (not human-reviewed) |
 | [Chromatic vectors of Hamiltonian cycles of Qₙ (Sagols–Morales-Luna)](Conjectures/ChromaticVectors/) 🤖 | New necessary condition $\sum_{i\in S}c_i\ge 2^{\lvert S\rvert}$; with evenness it characterises chromatic vectors for $n\le 4$ (exhaustive) and $n=5$ (CP-SAT). Open for $n\ge 6$ | AI research + computation (not human-reviewed) |
 | [Chromatic-segment vectors δᵢ(h) of Hamiltonian cycles of Qₙ (Sagols–Morales-Luna)](Conjectures/ChromaticSegmentsVectors/) 🤖 | First AI research run stopped at its runtime limit before review (31 unreviewed claims); being re-run | AI research (not human-reviewed) |
