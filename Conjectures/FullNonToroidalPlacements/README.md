@@ -30,3 +30,16 @@ Source: Zachary Halberstam, Mitchell Lee, Carl Schildkraut, *Modular $n$-queens 
 
 Verdict: **likely_open**. The planar case holds for every n ≥ 4. In higher dimensions, a full toroidal placement also works on the ordinary board, but the recorded construction covers only orders satisfying a prime-divisor condition. R3 concerns toroidal grids and gives no all-orders conclusion in its abstract. The recorded exclusions at n = 7 and 10 are compatible with a larger threshold. The supplied evidence therefore leaves the conjecture unresolved, without proving openness.
 
+## Computations
+
+Run in the MathResearchLab sandbox. Code and results are in `computations/`.
+
+- **Exact order-12 decision with witness and proof checking** [succeeded, finite computation]: Ordinary order-12 cube: UNKNOWN. INFEASIBLE requires a checked full-branch proof. Coordinates and heights are zero-based. ([code](computations/mrl_50c06dee.py), [result](computations/mrl_50c06dee.result.json))
+- **Witness-preserving local search from the order-13 restriction** [succeeded, heuristic search]: Verified 133 queens in the ordinary order-12 cube. Search upper bound from vertical lines is 144. ([code](computations/mrl_e9427f24.py), [result](computations/mrl_e9427f24.result.json))
+
+## AI research runs
+
+Reports from the six-agent research team. Everything in them is AI-generated and unverified unless the report lists it under *Established facts*.
+
+- [2026-11-30 run fbb7046f](research/2026-11-30-run-fbb7046f.md): running. 
+
