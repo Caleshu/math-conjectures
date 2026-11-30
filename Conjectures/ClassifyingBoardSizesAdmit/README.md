@@ -37,11 +37,14 @@ Verdict: **likely_open**. The source poses the classification as open. The repos
 Run in the MathResearchLab sandbox. Code and results are in `computations/`.
 
 - **Projective support enumeration and exact orbit-lift search** [succeeded, finite computation]: Projective supports and bounded exact lift searches. Indices are zero-based. ([code](computations/mrl_38f029f8.py), [result](computations/mrl_38f029f8.result.json))
-- **Fiber-sum certificates, plane lifts, and a complete exact-cover model** [running, finite computation] ([code](computations/mrl_66019fb2.py), [result](computations/mrl_66019fb2.result.json))
+  - [Computational Mathematician] The run enumerated all eight-point subsets of $PG(2,7)$ meeting each of the $13$ specified lines exactly once. The signed-permutation orbits contain $11{,}008$ distinct supports in total. The source emits INFEASIBLE only when enumeration finishes and the lift search exhausts every orbit representative. Thus the negative result is exact for the entire $\mu_6$ family at $(d,n)=(3,49)$. The run also checked all $342$ nonzero differences modulo $7$ and verified $(q(2),q(3),q(4),q(5),q(6))=(2,6,4,6,1)$. The excerpt gives no result for $P(b)$, and the supplied material gives no defining formula for $P$, so its proposed value table remains unverified.
+- **Fiber-sum certificates, plane lifts, and a complete exact-cover model** [succeeded, finite computation]: Full status concerns existence on the board. Plane and additional-support statuses concern only their specified supports. Linear FEASIBLE means the fiber equations are consistent. ([code](computations/mrl_66019fb2.py), [result](computations/mrl_66019fb2.result.json))
+  - [Computational Mathematician] The $91$ fiber equations were consistent for all $308$ balanced affine planes and for the two displayed nonplane supports. With plane normals $(0,1,2),(1,1,2),(1,1,3),(1,2,3)$ in that order, the ranks were $57,54,57,59$ out of $147$ unknowns. The two nonplane ranks were $65,70$. Each of the six fixed-support lift models retained $12{,}852$ candidate rows from $16{,}807$ raw lifts and stopped at node $25{,}001$. The unrestricted model retained $86{,}944$ rows and stopped at the same node count. Both size-$11$ control cases returned their expected outcomes. All seven size-$49$ exact-cover searches returned UNKNOWN, with neither a placement nor an unrestricted UNSAT certificate.
 
 ## AI research runs
 
 Reports from the six-agent research team. Everything in them is AI-generated and unverified unless the report lists it under *Established facts*.
 
-- [2026-11-30 run 317b5569](research/2026-11-30-run-317b5569.md): running. 
+- [2026-11-30 run 317b5569](research/2026-11-30-run-317b5569.md): completed. focused round complete
+- [2026-11-30 run ab9ba5c7](research/2026-11-30-run-ab9ba5c7.md): running. 
 
