@@ -32,3 +32,9 @@ Source: Zachary Halberstam, Mitchell Lee, Carl Schildkraut, *Modular $n$-queens 
 
 Verdict: **likely_open**. The source poses the classification as open. The repository results and recorded counts concern queens attacking along lines. In dimension three, those full placements have n² points, while this question asks for n points with 13 bijective projections. None of the returned records addresses that classification. The absence of a relevant result is not proof of openness.
 
+## AI research runs
+
+Reports from the six-agent research team. Everything in them is AI-generated and unverified unless the report lists it under *Established facts*.
+
+- [2026-11-30 run 317b5569](research/2026-11-30-run-317b5569.md): running. 
+

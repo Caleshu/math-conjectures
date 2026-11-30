@@ -1,0 +1,149 @@
+{
+ "status": "succeeded",
+ "runtime_seconds": 1.441,
+ "result": {
+  "complete": true,
+  "identity_counts": [
+   [
+    "C1",
+    1,
+    1,
+    0
+   ],
+   [
+    "C2",
+    1,
+    1,
+    0
+   ],
+   [
+    "C1",
+    2,
+    4,
+    0
+   ],
+   [
+    "C2",
+    2,
+    4,
+    0
+   ],
+   [
+    "C1",
+    3,
+    18,
+    0
+   ],
+   [
+    "C2",
+    3,
+    12,
+    0
+   ],
+   [
+    "C1",
+    4,
+    120,
+    0
+   ],
+   [
+    "C2",
+    4,
+    40,
+    0
+   ],
+   [
+    "C1",
+    5,
+    840,
+    0
+   ],
+   [
+    "C2",
+    5,
+    112,
+    0
+   ],
+   [
+    "C2",
+    6,
+    352,
+    0
+   ]
+  ],
+  "count_columns": [
+   "identity",
+   "n",
+   "coefficients",
+   "discrepancies"
+  ],
+  "first_discrepancies": [],
+  "kl": [
+   {
+    "n": 1,
+    "wc": [
+     1
+    ],
+    "evaluations": 1,
+    "negative": []
+   },
+   {
+    "n": 2,
+    "wc": [
+     2,
+     1
+    ],
+    "evaluations": 4,
+    "negative": []
+   },
+   {
+    "n": 3,
+    "wc": [
+     3,
+     2,
+     1
+    ],
+    "evaluations": 18,
+    "negative": []
+   },
+   {
+    "n": 4,
+    "wc": [
+     4,
+     3,
+     1,
+     2
+    ],
+    "evaluations": 120,
+    "negative": []
+   },
+   {
+    "n": 5,
+    "wc": [
+     5,
+     4,
+     1,
+     2,
+     3
+    ],
+    "evaluations": 840,
+    "negative": []
+   },
+   {
+    "n": 6,
+    "wc": [
+     6,
+     5,
+     1,
+     2,
+     3,
+     4
+    ],
+    "evaluations": 7920,
+    "negative": []
+   }
+  ],
+  "summary": "Finished the requested ranges. Identity discrepancies are counted exactly. KL negative lists use one-based permutations.",
+  "elapsed_seconds": 0.7813594159670174
+ }
+}
