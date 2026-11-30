@@ -1,0 +1,11 @@
+{
+ "status": "succeeded",
+ "runtime_seconds": 0.126,
+ "result": {
+  "summary": "BLOCKED: no runnable bundled Lean executable at the configured paths. No declaration was evaluated.",
+  "module": "OMAStatements.S_oeis_a000225",
+  "index": 1,
+  "revision_match": "assumed only if the supplied environment is identified as matching",
+  "attempts": []
+ }
+}
