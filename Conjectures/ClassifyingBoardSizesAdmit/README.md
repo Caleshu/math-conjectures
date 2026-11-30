@@ -32,6 +32,13 @@ Source: Zachary Halberstam, Mitchell Lee, Carl Schildkraut, *Modular $n$-queens 
 
 Verdict: **likely_open**. The source poses the classification as open. The repository results and recorded counts concern queens attacking along lines. In dimension three, those full placements have n² points, while this question asks for n points with 13 bijective projections. None of the returned records addresses that classification. The absence of a relevant result is not proof of openness.
 
+## Computations
+
+Run in the MathResearchLab sandbox. Code and results are in `computations/`.
+
+- **Projective support enumeration and exact orbit-lift search** [succeeded, finite computation]: Projective supports and bounded exact lift searches. Indices are zero-based. ([code](computations/mrl_38f029f8.py), [result](computations/mrl_38f029f8.result.json))
+- **Fiber-sum certificates, plane lifts, and a complete exact-cover model** [running, finite computation] ([code](computations/mrl_66019fb2.py), [result](computations/mrl_66019fb2.result.json))
+
 ## AI research runs
 
 Reports from the six-agent research team. Everything in them is AI-generated and unverified unless the report lists it under *Established facts*.
