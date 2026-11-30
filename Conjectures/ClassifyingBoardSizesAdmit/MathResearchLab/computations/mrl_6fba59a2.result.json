@@ -1,0 +1,64 @@
+{
+ "status": "succeeded",
+ "runtime_seconds": 86.74,
+ "result": {
+  "plane_orbit_sizes": {
+   "p120": 12,
+   "p112": 12,
+   "p113": 12,
+   "p123": 8
+  },
+  "cases": {
+   "p120": {
+    "status": "UNKNOWN",
+    "seconds": 12.214,
+    "branches": 451375,
+    "conflicts": 53034
+   },
+   "p112": {
+    "status": "UNKNOWN",
+    "seconds": 12.17,
+    "branches": 124119,
+    "conflicts": 11171
+   },
+   "p113": {
+    "status": "UNKNOWN",
+    "seconds": 12.168,
+    "branches": 346327,
+    "conflicts": 55101
+   },
+   "p123": {
+    "status": "UNKNOWN",
+    "seconds": 12.125,
+    "branches": 309303,
+    "conflicts": 46046
+   },
+   "l001": {
+    "status": "UNKNOWN",
+    "seconds": 12.143,
+    "branches": 403636,
+    "conflicts": 32912
+   },
+   "l111": {
+    "status": "UNKNOWN",
+    "seconds": 12.128,
+    "branches": 281783,
+    "conflicts": 70
+   },
+   "l110": {
+    "status": "UNKNOWN",
+    "seconds": 12.031,
+    "branches": 413044,
+    "conflicts": 31768
+   }
+  },
+  "sanity": {
+   "status": "OPTIMAL",
+   "seconds": 0.057,
+   "branches": 0,
+   "conflicts": 0,
+   "verified_projection_count": 3
+  },
+  "summary": "Each reported witness passed direct modular projection checks. CP-SAT infeasibility alone is recorded without certificate."
+ }
+}
