@@ -44,6 +44,7 @@ Run in the MathResearchLab sandbox. Code and results are in `computations/`.
 - **Certify the first distinguishing witness coordinate** [succeeded, finite computation]: Exact inner-polynomial evaluations certify agreement through the bound and a zero witness at the next coordinate. ([code](MathResearchLab/computations/mrl_5100871f.py), [result](MathResearchLab/computations/mrl_5100871f.result.json))
   - [Computational Mathematician] The run passed its sanity checks. With $B=16$, it evaluated the inner polynomials at every integer $0\le x\le17$. Both equal $17!$ through $x=16$. At $x=17$ their values are $17!$ and $0$, and the full generators at $(a,b,u)=(0,0,1)$ give $4(17!)^2$ and $0$. Agreement for every $a,b,u\in\mathbb N$ through $x=16$ follows by substitution into the common generator formula. The run evaluated no Lean proposition.
 - **Search for an independent exported lemma at the specialized Lean goal** [succeeded, heuristic search]: Matching environment unavailable or ambiguous. No goal checked. ([code](MathResearchLab/computations/mrl_68decdd1.py), [result](MathResearchLab/computations/mrl_68decdd1.result.json))
+  - [Computational Mathematician] The configured Lean executable was unavailable, and the configured library roots yielded zero matching module artifacts. The program returned before running its sanity checks or inspecting any exported lemma. It tested zero declarations in each direction. The limit of 64 per direction was never exercised, so the run gives no evidence about whether an independent lemma exists.  (marked UNTRUSTWORTHY by the agent)
 
 ## AI research runs
 
@@ -57,5 +58,6 @@ Reports from the six-agent research team. Everything in them is AI-generated and
 - [2026-11-30 run d8a09d0b](MathResearchLab/research/2026-11-30-run-d8a09d0b.md): completed. focused round complete
 - [2026-11-30 run d9670046](MathResearchLab/research/2026-11-30-run-d9670046.md): completed. focused round complete
 - [2026-11-30 run 4d5bea3d](MathResearchLab/research/2026-11-30-run-4d5bea3d.md): completed. focused round complete
-- [2026-11-30 run d456e8d9](MathResearchLab/research/2026-11-30-run-d456e8d9.md): running. 
+- [2026-11-30 run d456e8d9](MathResearchLab/research/2026-11-30-run-d456e8d9.md): completed. focused round complete
+- [2026-11-30 run 41bb4e55](MathResearchLab/research/2026-11-30-run-41bb4e55.md): running. 
 
