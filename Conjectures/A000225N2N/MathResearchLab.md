@@ -87,5 +87,6 @@ Reports from the six-agent research team. Everything in them is AI-generated and
 - [2026-12-01 run 0d789def](MathResearchLab/research/2026-12-01-run-0d789def.md): failed. all agents failed: strategist: Codex call failed: workspace routing discovery failed
 - [2026-12-01 run 309b28a9](MathResearchLab/research/2026-12-01-run-309b28a9.md): completed. focused round complete
 - [2026-12-01 run 6d607ab1](MathResearchLab/research/2026-12-01-run-6d607ab1.md): completed. focused round complete
-- [2026-12-01 run bb709d5f](MathResearchLab/research/2026-12-01-run-bb709d5f.md): running. 
+- [2026-12-01 run bb709d5f](MathResearchLab/research/2026-12-01-run-bb709d5f.md): completed. focused round complete
+- [2026-12-01 run 0b28efc7](MathResearchLab/research/2026-12-01-run-0b28efc7.md): running. 
 
