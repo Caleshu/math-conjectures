@@ -51,6 +51,8 @@ Run in the MathResearchLab sandbox. Code and results are in `computations/`.
   - [Computational Mathematician] The run checked exactly three symbolic residuals: one for each of the two decompositions and one for the proposed equality case. All three expanded to zero. Raising the proposed cofactor bound by one gave the residual $-2a-1$ at the equality case, as expected. The check used exact polynomial arithmetic and enumerated no integer indices. Divisibility and the inequalities on admissible exponents require the argument below.
 - **Search four positive indices with independently checkable factor and primality certificates** [succeeded, finite computation]: Each prime_witness rules out its index. Each all_composite_counterexample includes certificates for both remaining gaps. An unresolved index has no verdict. ([code](MathResearchLab/computations/mrl_213a2190.py), [result](MathResearchLab/computations/mrl_213a2190.result.json))
   - [Computational Mathematician] The run tested $m=3\cdot2^s-1$ for $s\in\{7,8,9,10\}$ with an 18-second limit per index. It reached a prime witness after visiting $61,28,38,110$ pairs, respectively. One prime suffices to disprove the all-composite condition at its index, so early termination leaves all four verdicts exact. Each witness passed the direct polynomial congruence check, and the sanity checks passed. The run gives no verdict at any other index.
+- **Check the coincident endpoints at exponent zero** [succeeded, finite computation]: Degree zero witnesses the polynomial test at exponent zero. The interior test has no witness. ([code](MathResearchLab/computations/mrl_721038fb.py), [result](MathResearchLab/computations/mrl_721038fb.result.json))
+  - [Computational Mathematician] The run exhaustively checked coefficients at exactly $t\in\{0,3,4\}$, using all degrees $0\le r\le t$ for the polynomial test and all indices $1\le r<t$ for the interior test. At $t=0$, the two endpoint subtractions act on the same constant coefficient, giving $1-1-1=-1$. The polynomial witness list is $[(0,-1)]$ and the interior list is empty. Both sanity controls passed. At $t=3$ both lists are empty, and at $t=4$ both consist of $(2,6)$. The run supplies no evaluation of $\mathrm{AllComposite}(1)$.
 
 ## AI research runs
 
@@ -90,5 +92,6 @@ Reports from the six-agent research team. Everything in them is AI-generated and
 - [2026-12-01 run bb709d5f](MathResearchLab/research/2026-12-01-run-bb709d5f.md): completed. focused round complete
 - [2026-12-01 run 0b28efc7](MathResearchLab/research/2026-12-01-run-0b28efc7.md): completed. focused round complete
 - [2026-12-01 run 68ee4120](MathResearchLab/research/2026-12-01-run-68ee4120.md): completed. focused round complete
-- [2026-12-01 run 52913f34](MathResearchLab/research/2026-12-01-run-52913f34.md): running. 
+- [2026-12-01 run 52913f34](MathResearchLab/research/2026-12-01-run-52913f34.md): completed. focused round complete
+- [2026-12-01 run 3d90c9be](MathResearchLab/research/2026-12-01-run-3d90c9be.md): running. 
 

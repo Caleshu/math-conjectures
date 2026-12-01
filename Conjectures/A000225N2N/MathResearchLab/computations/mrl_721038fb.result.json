@@ -1,0 +1,55 @@
+{
+ "status": "succeeded",
+ "runtime_seconds": 0.218,
+ "result": {
+  "summary": "Degree zero witnesses the polynomial test at exponent zero. The interior test has no witness.",
+  "finding": {
+   "exponent": 0,
+   "difference_coefficients_low_to_high": [
+    -1
+   ],
+   "polynomial_witnesses": [
+    [
+     0,
+     -1
+    ]
+   ],
+   "interior_witnesses": []
+  },
+  "sanity_controls": [
+   {
+    "exponent": 3,
+    "difference_coefficients_low_to_high": [
+     0,
+     3,
+     3,
+     0
+    ],
+    "polynomial_witnesses": [],
+    "interior_witnesses": []
+   },
+   {
+    "exponent": 4,
+    "difference_coefficients_low_to_high": [
+     0,
+     4,
+     6,
+     4,
+     0
+    ],
+    "polynomial_witnesses": [
+     [
+      2,
+      6
+     ]
+    ],
+    "interior_witnesses": [
+     [
+      2,
+      6
+     ]
+    ]
+   }
+  ]
+ }
+}
