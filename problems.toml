@@ -295,3 +295,15 @@ title = "A000225: Wu’s Mersenne prime-pair criterion"
 category = "open"
 result = "Power-of-two direction proved; 1,590 prime certificates verify the converse through m=1599. The unrestricted converse remains open."
 verification = "Attributed Lean direction and exact finite certificates"
+
+[HypercubeSquareFreeAllDimensions]
+title = "Square-free Hamiltonian cycles in every hypercube of dimension at least eight"
+category = "proved"
+result = "Every Q_n for n ≥ 8 has a Hamiltonian cycle containing no opposite edge pair of any square."
+verification = "Combinatorial induction with exact finite base checks"
+
+[ProppRightTriangleProblem30]
+title = "Blum’s right-triangle matching divisibility (Propp Problem 30)"
+category = "proved"
+result = "Matching count divisible by 3; exact 2-adic exponent n/4 at n ≡ 0 (mod 4), and 0 at n ≡ 3 (mod 4)."
+verification = "Binary adjacency proof for the remaining case; other cases by Dunkelberg"

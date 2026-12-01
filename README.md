@@ -14,7 +14,7 @@ See also the [complete classification of two-digit anomaly fractions](ResearchNo
 
 | ✅ Proved (true) | ❌ Disproved (false) | ⏳ Open |
 |:-:|:-:|:-:|
-| **25** | **12** | **29** |
+| **27** | **12** | **29** |
 
 *Verification* says how a result is known. **Lean-verified**: checked by the Lean kernel. **Computer-assisted / computer-checked**: an exact computation, reproducible from the folder. **AI research**: produced by MathResearchLab's AI agents and not yet checked by a human. Treat it as a lead, not a theorem. Problems marked 🤖 were found and researched by MathResearchLab (`platform/`). New folders are picked up automatically. To change a problem's category or summary, edit `problems.toml`.
 
@@ -26,6 +26,7 @@ See also the [complete classification of two-digit anomaly fractions](ResearchNo
 | [A000122: Plouffe’s Jacobi theta special value](Conjectures/A000122ExpansionJacobiTheta/) | The exact sum equals π^(1/4)/Γ(3/4), a classical theta value cited in Romik’s paper. | Classical evaluation (Romik, equations (1) and (3)); Euler reflection |
 | [A000188: Yanev’s square-multiple identity](Conjectures/A0001881NumberSolutions/) | For every positive n, the number of roots of x² ≡ 0 mod n equals the number of squares among n, 2n, …, n². | Published proof (Fried, Theorem 1) |
 | [A000254: Detlefs’s four Stirling-number congruences](Conjectures/A000254UnsignedStirlingNumbers/) | Sela Fried proves all four congruences, with n=4 excluded from the first. | Published proof (Fried, Theorem 1) |
+| [Blum’s right-triangle matching divisibility (Propp Problem 30)](Conjectures/ProppRightTriangleProblem30/) | Matching count divisible by 3; exact 2-adic exponent n/4 at n ≡ 0 (mod 4), and 0 at n ≡ 3 (mod 4). | Binary adjacency proof for the remaining case; other cases by Dunkelberg |
 | [Calkin–Wilf CW7: digit sets below 4b](Conjectures/CalkinWilfSmallDigitMonotonicity/) | Exact monotonicity criterion for nontrivial digit sets containing zero and with all digits below 4b in base b. Arbitrary sets are not classified. | Mathematical proof |
 | [Dorward’s Conjecture 4.1: unimodality for exactly one 112 pattern](Conjectures/Dorward112Unimodality/) | The coefficient sequence is unimodal at every length, proving Conjecture 4.1 as stated. The stronger Sperner claim is separate. | Mathematical proof via the isotropic Grassmannian and hard Lefschetz |
 | [Dorward’s Question 5.2: all-multiplicity Wilf equivalence](Conjectures/DorwardAllKWilf/) | Yes: the distinct patterns 1121 and 1211 have matching occurrence-count distributions at every length. More generally, reversing the two positive runs of 1 around a singleton 2 preserves all multiplicities. | Combinatorial proof by a length-preserving involution |
@@ -47,6 +48,7 @@ See also the [complete classification of two-digit anomaly fractions](ResearchNo
 | [Propp’s three-tetromino divisibility conjecture (A356514)](Conjectures/ProppAztecThreeTetrominoDivisibility/) | For every order n, the count with square, horizontal straight, and horizontal skew tetrominoes is divisible by 2^⌊n/2⌋. | Exact binary nullity and planar matching divisibility |
 | [Raney numbers: exact families of zero-run lengths](Conjectures/RaneyZeroRunFamilies/) | The lengths modulo each prime form computable exponential families plus finitely many individual lengths. | Mathematical proof |
 | [Side-five modular queens: affine packings in dimensions 4 and 6](Conjectures/ModularQueensAffine54And6/) | Exactly 2,700 and 9,975,000 affine maximum subsets, respectively; does not classify nonlinear packings. | Proof in dimension 4; exact enumeration in dimension 6 |
+| [Square-free Hamiltonian cycles in every hypercube of dimension at least eight](Conjectures/HypercubeSquareFreeAllDimensions/) | Every Q_n for n ≥ 8 has a Hamiltonian cycle containing no opposite edge pair of any square. | Combinatorial induction with exact finite base checks |
 
 ## ❌ Disproved — false
 

@@ -64,8 +64,9 @@ with no inscribed square.
 | 8 | **yes** | Lean kernel check + `check_square_free_cycle.py` |
 | 9, 10 | **yes** | `check_square_free_cycle.py` |
 
-So if the $n = 7$ claim holds, the conjecture is true exactly for $n \le 7$ among the cases
-checked so far. Whether square-free cycles exist for every $n \ge 8$ is open.
+**All-dimension follow-up.** Square-free Hamiltonian cycles exist for every $n \ge 8$.
+A four-dimension lift from four explicit bases proves this;
+see the [separate theorem and checker](../HypercubeSquareFreeAllDimensions/README.md).
 
 ## Files
 
@@ -103,4 +104,4 @@ kernel ($Q_8$) and by a new Python checker that shares no code with the audit ($
 - [x] Formal statement (`Main.lean`)
 - [x] Disproof, Lean-verified (`Counterexample.lean`)
 - [ ] Independent check of the $n = 7$ DRUP refutation (drat-trim)
-- [ ] Square-free cycles for all $n \ge 8$ (e.g. a recursive construction)
+- [x] [Square-free cycles for all $n \ge 8$](../HypercubeSquareFreeAllDimensions/README.md)
