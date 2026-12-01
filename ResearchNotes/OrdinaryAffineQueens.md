@@ -39,3 +39,5 @@ The checker directly classified 36,351 affine graphs by examining ordinary point
 ## Scope and related work
 
 The two ordinary-board questions in §4 concern arbitrary placements and stay Open. This proof does not decide whether every full ordinary placement at orders 11 or 13 is affine. Klarner’s classical construction and the corresponding unit condition for modular affine placements are standard, and Bell and Stevens discuss the sufficient ordinary construction in Theorem 20. Priority for the ordinary-to-toroidal equivalence and the exact affine cube count is unverified. [Bell and Stevens, Theorem 20](https://doi.org/10.1016/j.disc.2007.12.043) · [Lab ordinary Van Rees row](https://github.com/Caleshu/math-conjectures/tree/main/Conjectures/VanReesSObstruction) · [Lab eventual existence row](https://github.com/Caleshu/math-conjectures/tree/main/Conjectures/FullNonToroidalPlacements)
+
+See [exact affine counts in dimensions four through six](./AffineQueensCounts456.md) for every torus side.

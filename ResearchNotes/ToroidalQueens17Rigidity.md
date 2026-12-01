@@ -1,0 +1,33 @@
+# Exactly 816 full four-dimensional toroidal queen placements at side 17
+
+The number of sets of 17³ nonattacking queens in the torus (Z/17Z)^4 is **816**. Every such set is an affine graph. This determines one unrestricted case of Halberstam, Lee and Schildkraut’s counting question. It does not require an affine assumption about the placement. [Counting question in §4](https://arxiv.org/html/2611.14754v1#S4) · [Lab entry](https://github.com/Caleshu/math-conjectures/tree/main/Conjectures/CountingFullPlacementsModular)
+
+## Rigidity transfers between dimensions
+
+A full toroidal placement in dimension d is the graph of a height function f on (Z/nZ)^(d−1). There are n^(d−1) vertical lines, each has at most one queen, and equality puts one on every line. After fixing any input coordinate, its slice is a full placement in dimension d−1. It is a graph with exactly n^(d−2) queens, and any permitted attack within the slice would be an attack on the original board.
+
+Suppose all full placements are affine in dimension d−1, with d≥4. Then every fixed-input-coordinate restriction of f is affine. For each pair of distinct input coordinates i,j, fix a third one. The corresponding mixed difference Δ_iΔ_j f vanishes, for arbitrary step sizes and at every point. Thus the increment along coordinate i is independent of all the other inputs. Apply this along a coordinate path from the origin. It gives f(x)=f(0)+Σ_i(f(x_i e_i)−f(0)). Each summand is linear in x_i by restricting a suitable affine slice to an axis. Hence f itself is affine. The argument works over Z/nZ, including composite n.
+
+## Verified starting case at side 17
+
+MathResearchLab previously obtained 2,040 unrestricted three-dimensional placements at side 17, all affine. I independently replayed the needed rigidity with a separate exact JavaScript implementation. Every fixed-x row r(y) is a permutation for which r(y)+y and r(y)−y are permutations too. Set r(0)=0 to enumerate 8,276 normalized rows by three occupied residue sets. Restoring the output offset gives 140,692 row candidates in total.
+
+If all fixed-x rows are affine, their slopes must agree, since distinct slopes over F_17 intersect at some y and equal heights there would give an attack along the x-axis. This yields f(x,y)=a(x)+by. If a is nonlinear, swap x and y so a nonlinear row does occur. Therefore any nonaffine board can be moved by translations and permutations to have a nonlinear normalized first row. Acting on such rows by y↦s+ty and output scale ±1/t, followed by output normalization, gives 27 nonlinear orbits. Each is induced by a toroidal symmetry on the whole graph, using a common scaling of all coordinates and a possible output reflection.
+
+For rows with coordinates x and x+h, the exact compatibility condition is that there is no y and offset pair (δ,ε) in {0,h,−h}² with r_new(y+δ)=r_current(y)+ε. This is exactly the condition that no pair attacks with nonzero x separation. The checker forms the allowed domain for every other row as a packed bitset, intersects it with each newly chosen row’s condition, and branches over every remaining value. An empty domain closes only the corresponding branch. All 27 nonlinear roots closed, after 232 visited search nodes. I also tested a valid affine row pair for every separation and confirmed that duplicating a row always fails. [Earlier Lab test and compressed proof trees](https://github.com/Caleshu/math-conjectures/blob/main/Conjectures/CountingFullPlacementsModular/computations/mrl_8d421180.py) · [Earlier direct unrestricted counts](https://github.com/Caleshu/math-conjectures/blob/main/Conjectures/CountingFullPlacementsModular/computations/mrl_bdbff1e4.result.json) · [Independent checker](./check-toroidal-queens-17.cjs). Run `node ResearchNotes/check-toroidal-queens-17.cjs` from the repo root.
+
+## Counting the four-dimensional graphs
+
+By the transfer lemma every full four-dimensional placement at 17 is affine. Its ordered slope triple is admissible exactly when the four weights consisting of its three negative slopes and 1 have all 16 subset sums distinct mod 17. This is equivalent to avoiding zero dot products with every nonzero signed direction. The checker enumerates the possible ordered weights directly, starting at the subset-sum set {0,1}. It finds 48 normalized slope triples, agreeing with the earlier finite-field count. Every such triple and every one of the 17 offsets give distinct full sets. Thus the total is 48·17=816. [Earlier affine check](./AffineQueensCounts456.md)
+
+For completeness, the same checker counts 140,692 full boards for d=2 (one unrestricted row with its offset), and 2,040 for d=3 (120 slope pairs and 17 offsets). There is no full board at d≥5 by the prime-divisor obstruction in Theorem 1.1 of the same paper. Alternatively, slicing a putative d=5 board would force it to be affine by the rigidity transfer, whereas five weights cannot have 32 distinct subset sums modulo 17; every full board with d>5 would restrict to one at d=5. This gives the full side-17 count in every dimension d≥2.
+
+## A large, exactly counted class at side 289
+
+There are **816^4914** full four-dimensional placements at side 289 whose reduction modulo 17 is a nonattacking set. To see this, split every coordinate into a low digit q and a high digit u, with q+17u as its representative. Choose any full base at side 17. For each of its 17³ occupied residues choose a full side-17 placement for the high digits in that fiber. If two queens in the resulting set attacked at a step not divisible by 17, their low residues would attack. If their step were divisible by 17, they would share a low residue and their high digits would attack. This proves the construction. Conversely, a full placement whose reduction is nonattacking has at most 17³ residue fibers, each with at most 17³ points, so equality forces the base and every fiber to be full. The low and high data are recoverable. The count is therefore 816·816^(17³). The same argument gives 816^(1+17³+⋯+17^(3(e−1))) at side 17^e for the recursively digit-stratified class.
+
+This class includes explicitly nonaffine graphs. An affine function modulo 289 has the same slopes modulo 17 in every high-digit fiber. Choose different admissible slopes in two fibers to contradict that condition. The formula does not decide whether any full placements at side 289 have a reduction that attacks. Likewise it makes no claim about four-dimensional placements on the ordinary, non-toroidal side-17 board.
+
+The slice argument is direct mathematics. Its side-17 result uses the exact three-dimensional row search as a finite base. Priority has not been established.
+
+See also [the unrestricted small-prime census](./ToroidalQueensSmallPrimes.md).

@@ -30,9 +30,11 @@ For i=2 the starting norm is 2. For i≥3 put h=i−2. When seed i is first intr
 
 ## Reproducible checks
 
-The [standalone checker](./check-propp-conjecture-4-residues.cjs) computes the normalized determinants modulo 256 at orders 1 through 560. Run it with `node ResearchNotes/check-propp-conjecture-4-residues.cjs`. It checks the formulas modulo four, and checks the predicted period modulo each power of two up through 256 wherever both indices are in range. The checks above modulus four, including 48 comparisons at modulus 256, are finite evidence only.
+The [standalone checker](./check-propp-conjecture-4-residues.cjs) computes the normalized determinants modulo 256 at orders 1 through 560. Run it with `node ResearchNotes/check-propp-conjecture-4-residues.cjs`. It checks the formulas modulo four, and checks the predicted period modulo each power of two up through 256 wherever both indices are in range. The checks above modulus eight, including 48 comparisons at modulus 256, are finite evidence only.
 
 ## Sources
 
 - Propp, §4 and Figure 9: https://math.colgate.edu/~integers/x30/x30.pdf#page=8
 - [Proof of Conjecture 3 and the boundary Gram formula](./ProppAztecConjecture3.md)
+
+The [modulo-eight follow-up](./ProppAztecConjecture4ModuloEight.md) proves both sequences modulo eight at all orders. Checks above eight remain finite evidence.
