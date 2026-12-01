@@ -1,0 +1,367 @@
+{
+ "status": "succeeded",
+ "runtime_seconds": 1.563,
+ "result": {
+  "summary": "Exhausted (3,12): 2 full ordered pairs, 0 of rank 6.",
+  "status": "EXHAUSTED",
+  "root": [
+   3,
+   12
+  ],
+  "fixed_labels": [
+   -1,
+   6,
+   25
+  ],
+  "remaining_labels_per_direction": 58,
+  "full_count": 2,
+  "rank6_count": 0,
+  "verified_rank_histogram": {
+   "5": 2
+  },
+  "witness": null,
+  "positive_controls_h_b": [
+   [
+    1,
+    14
+   ],
+   [
+    28,
+    15
+   ]
+  ],
+  "controls_recovered_in_join": [
+   [
+    1,
+    14
+   ],
+   [
+    28,
+    15
+   ]
+  ],
+  "first_rows_indexed": 2,
+  "first_row_signatures": 2,
+  "joined_pair_stream_sha256": "cebec43337896f098818989ff78ab31edfc80f1036382964c749573b562ab3f2",
+  "branch_records": [
+   {
+    "j": 1,
+    "legal_heights_at_zero": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24
+    ],
+    "exhausted": true,
+    "shards": [
+     {
+      "heights_at_zero": [
+       5,
+       24
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 12014,
+      "dead_leaves": 2113,
+      "completed_leaves": 0,
+      "child_edges_declared": 12013,
+      "tree_sha256": "6766864378d003efb8bfe9715a61f992302d9000df9d1e5708c9cea63d02951b",
+      "row_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "heights_at_zero": [
+       6,
+       23
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 14231,
+      "dead_leaves": 2472,
+      "completed_leaves": 0,
+      "child_edges_declared": 14230,
+      "tree_sha256": "ef9fc833e4aa408d20fdb508f4c09eea152f065ad1cf7cd3a443821a5e030165",
+      "row_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "heights_at_zero": [
+       7,
+       22
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 16710,
+      "dead_leaves": 2938,
+      "completed_leaves": 0,
+      "child_edges_declared": 16709,
+      "tree_sha256": "e6e3e45a55cc27070481b805a32fcb642aab9244a0b356b809e4a9515fad8f35",
+      "row_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "heights_at_zero": [
+       8,
+       21
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 17492,
+      "dead_leaves": 3046,
+      "completed_leaves": 0,
+      "child_edges_declared": 17491,
+      "tree_sha256": "8793a0444def162cbefc3d161403cc941a36c92fa30fcc0c854cb066c6e8aceb",
+      "row_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "heights_at_zero": [
+       9,
+       20
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 17227,
+      "dead_leaves": 3034,
+      "completed_leaves": 0,
+      "child_edges_declared": 17226,
+      "tree_sha256": "fada8a03bd0adef864ac1673fcc50978aaf925f3d320a114e9e7d0acc243aa6c",
+      "row_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "heights_at_zero": [
+       10,
+       19
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 18766,
+      "dead_leaves": 3238,
+      "completed_leaves": 0,
+      "child_edges_declared": 18765,
+      "tree_sha256": "5844cdae379106fd83707c11f47830fda64f2027d78a9dd61e9af1657cfba704",
+      "row_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "heights_at_zero": [
+       11,
+       18
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 20079,
+      "dead_leaves": 3501,
+      "completed_leaves": 0,
+      "child_edges_declared": 20078,
+      "tree_sha256": "2d9d8c216b206b0d0c1464189b6da4e8a89f4c8be4630fac769ee0a664d0aecb",
+      "row_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "heights_at_zero": [
+       12,
+       17
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 18653,
+      "dead_leaves": 3264,
+      "completed_leaves": 1,
+      "child_edges_declared": 18652,
+      "tree_sha256": "d5c2d64e71188eeb9c932a2ab2c026f211a2dabebcf62a2c5bb416dbea4d6dd2",
+      "row_stream_sha256": "a52ecd81840e9ea2fbb3095f3ec3aad6945b8ccf75d7fa76b02200da288dca62"
+     },
+     {
+      "heights_at_zero": [
+       13,
+       16
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 21154,
+      "dead_leaves": 3702,
+      "completed_leaves": 0,
+      "child_edges_declared": 21153,
+      "tree_sha256": "a3b01982169cdac257dce3cf0bc21606957fa2201f1aecf60e1194511a3c104f",
+      "row_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "heights_at_zero": [
+       14,
+       15
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 24501,
+      "dead_leaves": 4363,
+      "completed_leaves": 0,
+      "child_edges_declared": 24500,
+      "tree_sha256": "07dc0a07d550f943d6724e87a47b4d41b5f14f8f5bdc9fef8942af986344a5f7",
+      "row_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     }
+    ]
+   },
+   {
+    "j": 2,
+    "legal_heights_at_zero": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     14,
+     15,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27
+    ],
+    "exhausted": true,
+    "shards": [
+     {
+      "heights_at_zero": [
+       2,
+       27
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 36144,
+      "dead_leaves": 6277,
+      "completed_leaves": 0,
+      "child_edges_declared": 36143,
+      "tree_sha256": "0e8b52aafb3e9b68efed240b7128f0903e8d3de26e6d670813a7117a151b0e38",
+      "row_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "heights_at_zero": [
+       3,
+       26
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 21883,
+      "dead_leaves": 3770,
+      "completed_leaves": 1,
+      "child_edges_declared": 21882,
+      "tree_sha256": "1b3257fea271469b0305245a668d90f6b3fd0b1a54d149685a5ccd116be5bec3",
+      "row_stream_sha256": "a84d58a3a2e6a9f40d0e872a608bd22f19f63b91fe48ad1a228f59cff3340320"
+     },
+     {
+      "heights_at_zero": [
+       4,
+       25
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 19310,
+      "dead_leaves": 3336,
+      "completed_leaves": 0,
+      "child_edges_declared": 19309,
+      "tree_sha256": "6d58ee81e85037e11ae87e79fe0b294fbf4b0ee50f39e2e9094d8b0c8880f3be",
+      "row_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "heights_at_zero": [
+       5,
+       24
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 15370,
+      "dead_leaves": 2623,
+      "completed_leaves": 0,
+      "child_edges_declared": 15369,
+      "tree_sha256": "64c1b0f443ca6278bf35e22af31e31b1a5202aae6da2eb386b016f280b731425",
+      "row_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "heights_at_zero": [
+       6,
+       23
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 14221,
+      "dead_leaves": 2452,
+      "completed_leaves": 0,
+      "child_edges_declared": 14220,
+      "tree_sha256": "9c13b34873053584fe744b016e71c6712efd8f3a8196de35751dcaf8d5995cfe",
+      "row_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "heights_at_zero": [
+       7,
+       22
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 18658,
+      "dead_leaves": 3247,
+      "completed_leaves": 0,
+      "child_edges_declared": 18657,
+      "tree_sha256": "234c40c5e080094e819c722438b81a9b4b5d21ad6ef2472aa1cf6f4c6b39ed52",
+      "row_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "heights_at_zero": [
+       8,
+       21
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 21322,
+      "dead_leaves": 3704,
+      "completed_leaves": 0,
+      "child_edges_declared": 21321,
+      "tree_sha256": "24be442b216f2f5f4784dbbc509e01ac6b26be05e4bb554856959add2d714b35",
+      "row_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "heights_at_zero": [
+       9,
+       20
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 20917,
+      "dead_leaves": 3577,
+      "completed_leaves": 0,
+      "child_edges_declared": 20916,
+      "tree_sha256": "593276017041b61a59451f102d2141000879911e4060969eca6a1342b6571414",
+      "row_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "heights_at_zero": [
+       10,
+       19
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 22367,
+      "dead_leaves": 3889,
+      "completed_leaves": 0,
+      "child_edges_declared": 22366,
+      "tree_sha256": "51f589c04e4af34a3bae741441d901fc3b37faa9ef6db3a73fae398739b08dd2",
+      "row_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "heights_at_zero": [
+       14,
+       15
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 22138,
+      "dead_leaves": 3844,
+      "completed_leaves": 0,
+      "child_edges_declared": 22137,
+      "tree_sha256": "d1b9961f337b92e9471f6ea8bb63abc077a3e88a1632646756a6184b4bf63a4c",
+      "row_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     }
+    ]
+   }
+  ],
+  "tree_encoding": "One byte per visited node in preorder: chosen primary column 0..115, or 116 for a complete row. Children follow ascending (t,w). Each shard forces its smaller initial height before the first node.",
+  "elapsed_seconds": 1.4710381250042701
+ }
+}

@@ -1,0 +1,4193 @@
+{
+ "status": "succeeded",
+ "runtime_seconds": 10.699,
+ "result": {
+  "summary": "Labeled counts or certified lower bounds at cutoff. At 23 each listed vector represents exactly its 23 output translates, obtained by adding c modulo 23 for c=0,...,22.",
+  "sanity_Sep_11": 264,
+  "primes": {
+   "17": {
+    "by_beta": {
+     "2": {
+      "affine": 170,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 170,
+      "C_exact": 170
+     },
+     "3": {
+      "affine": 136,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 136,
+      "C_exact": 136
+     },
+     "4": {
+      "affine": 136,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 136,
+      "C_exact": 136
+     },
+     "5": {
+      "affine": 136,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 136,
+      "C_exact": 136
+     },
+     "6": {
+      "affine": 136,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 136,
+      "C_exact": 136
+     },
+     "7": {
+      "affine": 136,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 136,
+      "C_exact": 136
+     },
+     "8": {
+      "affine": 170,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 170,
+      "C_exact": 170
+     },
+     "9": {
+      "affine": 170,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 170,
+      "C_exact": 170
+     },
+     "10": {
+      "affine": 136,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 136,
+      "C_exact": 136
+     },
+     "11": {
+      "affine": 136,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 136,
+      "C_exact": 136
+     },
+     "12": {
+      "affine": 136,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 136,
+      "C_exact": 136
+     },
+     "13": {
+      "affine": 136,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 136,
+      "C_exact": 136
+     },
+     "14": {
+      "affine": 136,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 136,
+      "C_exact": 136
+     },
+     "15": {
+      "affine": 170,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 170,
+      "C_exact": 170
+     }
+    },
+    "Sep_lower": 2040,
+    "Sep_exact": 2040,
+    "agrees_with_proposed_total": true,
+    "searches": [
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       9,
+       12,
+       13
+      ],
+      "fibers": 16,
+      "nodes": 18,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       7,
+       8,
+       12,
+       15
+      ],
+      "fibers": 16,
+      "nodes": 16,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       10
+      ],
+      "fibers": 8,
+      "nodes": 16,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       9,
+       15
+      ],
+      "fibers": 8,
+      "nodes": 16,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       7,
+       8,
+       10,
+       12
+      ],
+      "fibers": 8,
+      "nodes": 16,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       8,
+       10,
+       12,
+       13
+      ],
+      "fibers": 8,
+      "nodes": 16,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       8,
+       10,
+       12,
+       14
+      ],
+      "fibers": 8,
+      "nodes": 20,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       6,
+       7,
+       8,
+       9,
+       11
+      ],
+      "fibers": 8,
+      "nodes": 16,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       7,
+       8
+      ],
+      "fibers": 8,
+      "nodes": 21,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       6,
+       7,
+       9
+      ],
+      "fibers": 8,
+      "nodes": 27,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       6,
+       8,
+       11
+      ],
+      "fibers": 8,
+      "nodes": 24,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       6,
+       7,
+       10
+      ],
+      "fibers": 8,
+      "nodes": 29,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       12,
+       13,
+       14
+      ],
+      "fibers": 8,
+      "nodes": 22,
+      "completed": true,
+      "nonaffine_leaves": 0
+     }
+    ]
+   },
+   "19": {
+    "by_beta": {
+     "2": {
+      "affine": 228,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 228,
+      "C_exact": 228
+     },
+     "3": {
+      "affine": 190,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 190,
+      "C_exact": 190
+     },
+     "4": {
+      "affine": 190,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 190,
+      "C_exact": 190
+     },
+     "5": {
+      "affine": 190,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 190,
+      "C_exact": 190
+     },
+     "6": {
+      "affine": 190,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 190,
+      "C_exact": 190
+     },
+     "7": {
+      "affine": 190,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 190,
+      "C_exact": 190
+     },
+     "8": {
+      "affine": 190,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 190,
+      "C_exact": 190
+     },
+     "9": {
+      "affine": 228,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 228,
+      "C_exact": 228
+     },
+     "10": {
+      "affine": 228,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 228,
+      "C_exact": 228
+     },
+     "11": {
+      "affine": 190,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 190,
+      "C_exact": 190
+     },
+     "12": {
+      "affine": 190,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 190,
+      "C_exact": 190
+     },
+     "13": {
+      "affine": 190,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 190,
+      "C_exact": 190
+     },
+     "14": {
+      "affine": 190,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 190,
+      "C_exact": 190
+     },
+     "15": {
+      "affine": 190,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 190,
+      "C_exact": 190
+     },
+     "16": {
+      "affine": 190,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 190,
+      "C_exact": 190
+     },
+     "17": {
+      "affine": 228,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 228,
+      "C_exact": 228
+     }
+    },
+    "Sep_lower": 3192,
+    "Sep_exact": 3192,
+    "agrees_with_proposed_total": true,
+    "searches": [
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       9,
+       12
+      ],
+      "fibers": 16,
+      "nodes": 20,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       7,
+       10,
+       11,
+       16
+      ],
+      "fibers": 16,
+      "nodes": 23,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       10,
+       13
+      ],
+      "fibers": 8,
+      "nodes": 24,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       11,
+       15
+      ],
+      "fibers": 8,
+      "nodes": 27,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       8,
+       10,
+       13
+      ],
+      "fibers": 8,
+      "nodes": 23,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       9,
+       10,
+       12
+      ],
+      "fibers": 8,
+      "nodes": 26,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       7,
+       9,
+       10,
+       12
+      ],
+      "fibers": 8,
+      "nodes": 18,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       7,
+       9,
+       10,
+       15
+      ],
+      "fibers": 8,
+      "nodes": 22,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       7,
+       9,
+       14,
+       15
+      ],
+      "fibers": 8,
+      "nodes": 23,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       7,
+       10,
+       13,
+       14
+      ],
+      "fibers": 8,
+      "nodes": 23,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       7,
+       13,
+       14,
+       16
+      ],
+      "fibers": 8,
+      "nodes": 22,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       8,
+       10,
+       13,
+       14
+      ],
+      "fibers": 8,
+      "nodes": 24,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       8,
+       9,
+       10,
+       13,
+       14
+      ],
+      "fibers": 8,
+      "nodes": 25,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       7,
+       13
+      ],
+      "fibers": 8,
+      "nodes": 57,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       10,
+       13
+      ],
+      "fibers": 8,
+      "nodes": 49,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       6,
+       9,
+       11
+      ],
+      "fibers": 8,
+      "nodes": 49,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       7,
+       8,
+       17
+      ],
+      "fibers": 8,
+      "nodes": 59,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       7,
+       13,
+       17
+      ],
+      "fibers": 8,
+      "nodes": 66,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       9,
+       11,
+       15
+      ],
+      "fibers": 8,
+      "nodes": 70,
+      "completed": true,
+      "nonaffine_leaves": 0
+     }
+    ]
+   },
+   "23": {
+    "by_beta": {
+     "2": {
+      "affine": 368,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "normalized_nonaffine_vectors": [],
+      "C_lower": 368,
+      "C_exact": 368
+     },
+     "3": {
+      "affine": 322,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "normalized_nonaffine_vectors": [],
+      "C_lower": 322,
+      "C_exact": 322
+     },
+     "4": {
+      "affine": 322,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "normalized_nonaffine_vectors": [],
+      "C_lower": 322,
+      "C_exact": 322
+     },
+     "5": {
+      "affine": 322,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "normalized_nonaffine_vectors": [],
+      "C_lower": 322,
+      "C_exact": 322
+     },
+     "6": {
+      "affine": 322,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "normalized_nonaffine_vectors": [],
+      "C_lower": 322,
+      "C_exact": 322
+     },
+     "7": {
+      "affine": 322,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "normalized_nonaffine_vectors": [],
+      "C_lower": 322,
+      "C_exact": 322
+     },
+     "8": {
+      "affine": 322,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "normalized_nonaffine_vectors": [],
+      "C_lower": 322,
+      "C_exact": 322
+     },
+     "9": {
+      "affine": 322,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "normalized_nonaffine_vectors": [],
+      "C_lower": 322,
+      "C_exact": 322
+     },
+     "10": {
+      "affine": 322,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "normalized_nonaffine_vectors": [],
+      "C_lower": 322,
+      "C_exact": 322
+     },
+     "11": {
+      "affine": 368,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "normalized_nonaffine_vectors": [],
+      "C_lower": 368,
+      "C_exact": 368
+     },
+     "12": {
+      "affine": 368,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "normalized_nonaffine_vectors": [],
+      "C_lower": 368,
+      "C_exact": 368
+     },
+     "13": {
+      "affine": 322,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "normalized_nonaffine_vectors": [],
+      "C_lower": 322,
+      "C_exact": 322
+     },
+     "14": {
+      "affine": 322,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "normalized_nonaffine_vectors": [],
+      "C_lower": 322,
+      "C_exact": 322
+     },
+     "15": {
+      "affine": 322,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "normalized_nonaffine_vectors": [],
+      "C_lower": 322,
+      "C_exact": 322
+     },
+     "16": {
+      "affine": 322,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "normalized_nonaffine_vectors": [],
+      "C_lower": 322,
+      "C_exact": 322
+     },
+     "17": {
+      "affine": 322,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "normalized_nonaffine_vectors": [],
+      "C_lower": 322,
+      "C_exact": 322
+     },
+     "18": {
+      "affine": 322,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "normalized_nonaffine_vectors": [],
+      "C_lower": 322,
+      "C_exact": 322
+     },
+     "19": {
+      "affine": 322,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "normalized_nonaffine_vectors": [],
+      "C_lower": 322,
+      "C_exact": 322
+     },
+     "20": {
+      "affine": 322,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "normalized_nonaffine_vectors": [],
+      "C_lower": 322,
+      "C_exact": 322
+     },
+     "21": {
+      "affine": 368,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "normalized_nonaffine_vectors": [],
+      "C_lower": 368,
+      "C_exact": 368
+     }
+    },
+    "Sep_lower": 6624,
+    "Sep_exact": 6624,
+    "agrees_with_proposed_total": null,
+    "searches": [
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       7,
+       11,
+       14,
+       16
+      ],
+      "fibers": 16,
+      "nodes": 73,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       7,
+       12,
+       14,
+       16
+      ],
+      "fibers": 16,
+      "nodes": 69,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       8,
+       10,
+       11,
+       19
+      ],
+      "fibers": 16,
+      "nodes": 86,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       14,
+       16
+      ],
+      "fibers": 8,
+      "nodes": 76,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       7,
+       8,
+       12,
+       13
+      ],
+      "fibers": 8,
+      "nodes": 52,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       7,
+       9,
+       10,
+       21
+      ],
+      "fibers": 8,
+      "nodes": 53,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       7,
+       9,
+       12,
+       20
+      ],
+      "fibers": 8,
+      "nodes": 69,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       7,
+       9,
+       17,
+       21
+      ],
+      "fibers": 8,
+      "nodes": 81,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       7,
+       10,
+       11,
+       21
+      ],
+      "fibers": 8,
+      "nodes": 47,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       7,
+       11,
+       13,
+       21
+      ],
+      "fibers": 8,
+      "nodes": 42,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       7,
+       12,
+       17,
+       18
+      ],
+      "fibers": 8,
+      "nodes": 64,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       6,
+       7,
+       9,
+       18,
+       19
+      ],
+      "fibers": 8,
+      "nodes": 55,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       6,
+       7,
+       10,
+       15,
+       19
+      ],
+      "fibers": 8,
+      "nodes": 82,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       6,
+       7,
+       10,
+       18,
+       19
+      ],
+      "fibers": 8,
+      "nodes": 54,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       6,
+       7,
+       11,
+       12,
+       14
+      ],
+      "fibers": 8,
+      "nodes": 45,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       6,
+       11,
+       12,
+       14,
+       18
+      ],
+      "fibers": 8,
+      "nodes": 71,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       7,
+       9,
+       15,
+       18,
+       19
+      ],
+      "fibers": 8,
+      "nodes": 55,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       8,
+       11,
+       12,
+       17,
+       18
+      ],
+      "fibers": 8,
+      "nodes": 68,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       6,
+       7,
+       14,
+       18,
+       19
+      ],
+      "fibers": 8,
+      "nodes": 61,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       6,
+       7,
+       18,
+       19,
+       20
+      ],
+      "fibers": 8,
+      "nodes": 47,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       6,
+       8,
+       10,
+       18,
+       20
+      ],
+      "fibers": 8,
+      "nodes": 71,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       6,
+       10,
+       11,
+       12,
+       21
+      ],
+      "fibers": 8,
+      "nodes": 57,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       6,
+       15,
+       16,
+       19,
+       21
+      ],
+      "fibers": 8,
+      "nodes": 68,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       7,
+       8,
+       12,
+       15,
+       19
+      ],
+      "fibers": 8,
+      "nodes": 77,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       7,
+       10,
+       12,
+       18,
+       21
+      ],
+      "fibers": 8,
+      "nodes": 52,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       7,
+       17
+      ],
+      "fibers": 8,
+      "nodes": 360,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       7,
+       18
+      ],
+      "fibers": 8,
+      "nodes": 345,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       6,
+       10,
+       11
+      ],
+      "fibers": 8,
+      "nodes": 444,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       7,
+       11,
+       21
+      ],
+      "fibers": 8,
+      "nodes": 494,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       11,
+       13,
+       15
+      ],
+      "fibers": 8,
+      "nodes": 404,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       11,
+       13,
+       17
+      ],
+      "fibers": 8,
+      "nodes": 404,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       6,
+       10,
+       14,
+       16
+      ],
+      "fibers": 8,
+      "nodes": 401,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       7,
+       8,
+       17,
+       19
+      ],
+      "fibers": 8,
+      "nodes": 354,
+      "completed": true,
+      "nonaffine_leaves": 0
+     }
+    ]
+   },
+   "29": {
+    "by_beta": {
+     "2": {
+      "affine": 638,
+      "nonaffine_found": 1682,
+      "incomplete_slopes": [],
+      "C_lower": 2320,
+      "C_exact": 2320
+     },
+     "3": {
+      "affine": 580,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 580,
+      "C_exact": 580
+     },
+     "4": {
+      "affine": 580,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 580,
+      "C_exact": 580
+     },
+     "5": {
+      "affine": 580,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 580,
+      "C_exact": 580
+     },
+     "6": {
+      "affine": 580,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 580,
+      "C_exact": 580
+     },
+     "7": {
+      "affine": 580,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 580,
+      "C_exact": 580
+     },
+     "8": {
+      "affine": 580,
+      "nonaffine_found": 1682,
+      "incomplete_slopes": [],
+      "C_lower": 2262,
+      "C_exact": 2262
+     },
+     "9": {
+      "affine": 580,
+      "nonaffine_found": 1682,
+      "incomplete_slopes": [],
+      "C_lower": 2262,
+      "C_exact": 2262
+     },
+     "10": {
+      "affine": 580,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 580,
+      "C_exact": 580
+     },
+     "11": {
+      "affine": 580,
+      "nonaffine_found": 1682,
+      "incomplete_slopes": [],
+      "C_lower": 2262,
+      "C_exact": 2262
+     },
+     "12": {
+      "affine": 580,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 580,
+      "C_exact": 580
+     },
+     "13": {
+      "affine": 580,
+      "nonaffine_found": 1682,
+      "incomplete_slopes": [],
+      "C_lower": 2262,
+      "C_exact": 2262
+     },
+     "14": {
+      "affine": 638,
+      "nonaffine_found": 1682,
+      "incomplete_slopes": [],
+      "C_lower": 2320,
+      "C_exact": 2320
+     },
+     "15": {
+      "affine": 638,
+      "nonaffine_found": 1682,
+      "incomplete_slopes": [],
+      "C_lower": 2320,
+      "C_exact": 2320
+     },
+     "16": {
+      "affine": 580,
+      "nonaffine_found": 1682,
+      "incomplete_slopes": [],
+      "C_lower": 2262,
+      "C_exact": 2262
+     },
+     "17": {
+      "affine": 580,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 580,
+      "C_exact": 580
+     },
+     "18": {
+      "affine": 580,
+      "nonaffine_found": 1682,
+      "incomplete_slopes": [],
+      "C_lower": 2262,
+      "C_exact": 2262
+     },
+     "19": {
+      "affine": 580,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 580,
+      "C_exact": 580
+     },
+     "20": {
+      "affine": 580,
+      "nonaffine_found": 1682,
+      "incomplete_slopes": [],
+      "C_lower": 2262,
+      "C_exact": 2262
+     },
+     "21": {
+      "affine": 580,
+      "nonaffine_found": 1682,
+      "incomplete_slopes": [],
+      "C_lower": 2262,
+      "C_exact": 2262
+     },
+     "22": {
+      "affine": 580,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 580,
+      "C_exact": 580
+     },
+     "23": {
+      "affine": 580,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 580,
+      "C_exact": 580
+     },
+     "24": {
+      "affine": 580,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 580,
+      "C_exact": 580
+     },
+     "25": {
+      "affine": 580,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 580,
+      "C_exact": 580
+     },
+     "26": {
+      "affine": 580,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 580,
+      "C_exact": 580
+     },
+     "27": {
+      "affine": 638,
+      "nonaffine_found": 1682,
+      "incomplete_slopes": [],
+      "C_lower": 2320,
+      "C_exact": 2320
+     }
+    },
+    "Sep_lower": 55680,
+    "Sep_exact": 55680,
+    "agrees_with_proposed_total": null,
+    "searches": [
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       8,
+       9,
+       10,
+       15,
+       21
+      ],
+      "fibers": 16,
+      "nodes": 777,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       8,
+       10,
+       13,
+       15,
+       20
+      ],
+      "fibers": 16,
+      "nodes": 736,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       8,
+       13,
+       16,
+       19,
+       20
+      ],
+      "fibers": 16,
+      "nodes": 871,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       6,
+       8,
+       13,
+       26,
+       27
+      ],
+      "fibers": 16,
+      "nodes": 814,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       6,
+       8,
+       15,
+       19,
+       25
+      ],
+      "fibers": 16,
+      "nodes": 698,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       8,
+       15,
+       18,
+       23,
+       25
+      ],
+      "fibers": 16,
+      "nodes": 790,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       8,
+       13,
+       21,
+       26
+      ],
+      "fibers": 8,
+      "nodes": 977,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       11,
+       14,
+       19,
+       21
+      ],
+      "fibers": 8,
+      "nodes": 738,
+      "completed": true,
+      "nonaffine_leaves": 2
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       12,
+       15,
+       19,
+       20
+      ],
+      "fibers": 8,
+      "nodes": 862,
+      "completed": true,
+      "nonaffine_leaves": 2
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       6,
+       7,
+       9,
+       10,
+       16
+      ],
+      "fibers": 8,
+      "nodes": 640,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       6,
+       7,
+       13,
+       20,
+       23
+      ],
+      "fibers": 8,
+      "nodes": 790,
+      "completed": true,
+      "nonaffine_leaves": 2
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       6,
+       9,
+       13,
+       18,
+       27
+      ],
+      "fibers": 8,
+      "nodes": 662,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       6,
+       10,
+       11,
+       12,
+       13
+      ],
+      "fibers": 8,
+      "nodes": 776,
+      "completed": true,
+      "nonaffine_leaves": 2
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       6,
+       12,
+       13,
+       19,
+       24
+      ],
+      "fibers": 8,
+      "nodes": 787,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       6,
+       12,
+       13,
+       20,
+       27
+      ],
+      "fibers": 8,
+      "nodes": 856,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       6,
+       13,
+       15,
+       20,
+       21
+      ],
+      "fibers": 8,
+      "nodes": 790,
+      "completed": true,
+      "nonaffine_leaves": 2
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       7,
+       9,
+       11,
+       14,
+       19
+      ],
+      "fibers": 8,
+      "nodes": 748,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       7,
+       11,
+       16,
+       22,
+       25
+      ],
+      "fibers": 8,
+      "nodes": 753,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       7,
+       16,
+       21,
+       22,
+       25
+      ],
+      "fibers": 8,
+      "nodes": 790,
+      "completed": true,
+      "nonaffine_leaves": 2
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       10,
+       11,
+       19,
+       21,
+       22
+      ],
+      "fibers": 8,
+      "nodes": 679,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       6,
+       7,
+       8,
+       16,
+       20
+      ],
+      "fibers": 8,
+      "nodes": 772,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       6,
+       7,
+       16,
+       20,
+       23
+      ],
+      "fibers": 8,
+      "nodes": 870,
+      "completed": true,
+      "nonaffine_leaves": 2
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       6,
+       7,
+       18,
+       19,
+       20
+      ],
+      "fibers": 8,
+      "nodes": 836,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       6,
+       8,
+       9,
+       10,
+       11
+      ],
+      "fibers": 8,
+      "nodes": 869,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       6,
+       8,
+       11,
+       15,
+       27
+      ],
+      "fibers": 8,
+      "nodes": 775,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       6,
+       8,
+       14,
+       16,
+       20
+      ],
+      "fibers": 8,
+      "nodes": 861,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       6,
+       8,
+       14,
+       16,
+       22
+      ],
+      "fibers": 8,
+      "nodes": 822,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       6,
+       8,
+       15,
+       20,
+       24
+      ],
+      "fibers": 8,
+      "nodes": 708,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       6,
+       9,
+       10,
+       18,
+       27
+      ],
+      "fibers": 8,
+      "nodes": 735,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       6,
+       18,
+       19,
+       21,
+       23
+      ],
+      "fibers": 8,
+      "nodes": 813,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       7,
+       8,
+       16,
+       18,
+       20
+      ],
+      "fibers": 8,
+      "nodes": 741,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       7,
+       11,
+       14,
+       16,
+       21
+      ],
+      "fibers": 8,
+      "nodes": 803,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       7,
+       15,
+       20,
+       21,
+       23
+      ],
+      "fibers": 8,
+      "nodes": 830,
+      "completed": true,
+      "nonaffine_leaves": 2
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       7,
+       18,
+       20,
+       23,
+       25
+      ],
+      "fibers": 8,
+      "nodes": 840,
+      "completed": true,
+      "nonaffine_leaves": 2
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       7,
+       20,
+       22,
+       23,
+       24
+      ],
+      "fibers": 8,
+      "nodes": 958,
+      "completed": true,
+      "nonaffine_leaves": 2
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       8,
+       10,
+       13,
+       15,
+       19
+      ],
+      "fibers": 8,
+      "nodes": 774,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       8,
+       12,
+       15,
+       20,
+       24
+      ],
+      "fibers": 8,
+      "nodes": 733,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       8,
+       14,
+       18,
+       23,
+       26
+      ],
+      "fibers": 8,
+      "nodes": 783,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       9,
+       12,
+       19,
+       20,
+       26
+      ],
+      "fibers": 8,
+      "nodes": 1140,
+      "completed": true,
+      "nonaffine_leaves": 15
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       9,
+       14,
+       17,
+       21,
+       27
+      ],
+      "fibers": 8,
+      "nodes": 791,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       9,
+       16,
+       19,
+       21,
+       26
+      ],
+      "fibers": 8,
+      "nodes": 1120,
+      "completed": true,
+      "nonaffine_leaves": 15
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       11,
+       14,
+       21,
+       24,
+       26
+      ],
+      "fibers": 8,
+      "nodes": 799,
+      "completed": true,
+      "nonaffine_leaves": 2
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       6,
+       7,
+       10,
+       11,
+       14,
+       16
+      ],
+      "fibers": 8,
+      "nodes": 816,
+      "completed": true,
+      "nonaffine_leaves": 2
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       6,
+       15,
+       18,
+       19,
+       20,
+       24
+      ],
+      "fibers": 8,
+      "nodes": 743,
+      "completed": true,
+      "nonaffine_leaves": 2
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       7,
+       9,
+       10,
+       11,
+       14,
+       16
+      ],
+      "fibers": 8,
+      "nodes": 823,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       7,
+       9,
+       10,
+       12,
+       14,
+       18
+      ],
+      "fibers": 8,
+      "nodes": 785,
+      "completed": true,
+      "nonaffine_leaves": 2
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       7,
+       10,
+       11,
+       16,
+       22,
+       25
+      ],
+      "fibers": 8,
+      "nodes": 868,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       7,
+       17,
+       21,
+       22,
+       23,
+       24
+      ],
+      "fibers": 8,
+      "nodes": 864,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       4,
+       7,
+       8,
+       9,
+       11,
+       24,
+       26
+      ],
+      "fibers": 8,
+      "nodes": 717,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       6,
+       7,
+       16
+      ],
+      "fibers": 8,
+      "nodes": 19447,
+      "completed": true,
+      "nonaffine_leaves": 2
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       7,
+       8,
+       16
+      ],
+      "fibers": 8,
+      "nodes": 20122,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       8,
+       20,
+       24
+      ],
+      "fibers": 8,
+      "nodes": 20519,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       12,
+       20,
+       24
+      ],
+      "fibers": 8,
+      "nodes": 20676,
+      "completed": true,
+      "nonaffine_leaves": 15
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       7,
+       10,
+       16,
+       25
+      ],
+      "fibers": 8,
+      "nodes": 19771,
+      "completed": true,
+      "nonaffine_leaves": 2
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       7,
+       11,
+       16,
+       22
+      ],
+      "fibers": 8,
+      "nodes": 20258,
+      "completed": true,
+      "nonaffine_leaves": 2
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       4,
+       5,
+       7,
+       13,
+       15
+      ],
+      "fibers": 8,
+      "nodes": 19778,
+      "completed": true,
+      "nonaffine_leaves": 2
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       4,
+       8,
+       9,
+       22,
+       26
+      ],
+      "fibers": 8,
+      "nodes": 20702,
+      "completed": true,
+      "nonaffine_leaves": 2
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       4,
+       9,
+       11,
+       24,
+       26
+      ],
+      "fibers": 8,
+      "nodes": 21535,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       4,
+       17,
+       19,
+       22,
+       23
+      ],
+      "fibers": 8,
+      "nodes": 20792,
+      "completed": true,
+      "nonaffine_leaves": 2
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       5,
+       7,
+       12,
+       14,
+       20
+      ],
+      "fibers": 8,
+      "nodes": 20067,
+      "completed": true,
+      "nonaffine_leaves": 2
+     }
+    ]
+   },
+   "31": {
+    "by_beta": {
+     "2": {
+      "affine": 744,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 744,
+      "C_exact": 744
+     },
+     "3": {
+      "affine": 682,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 682,
+      "C_exact": 682
+     },
+     "4": {
+      "affine": 682,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 682,
+      "C_exact": 682
+     },
+     "5": {
+      "affine": 682,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 682,
+      "C_exact": 682
+     },
+     "6": {
+      "affine": 682,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 682,
+      "C_exact": 682
+     },
+     "7": {
+      "affine": 682,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 682,
+      "C_exact": 682
+     },
+     "8": {
+      "affine": 682,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 682,
+      "C_exact": 682
+     },
+     "9": {
+      "affine": 682,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 682,
+      "C_exact": 682
+     },
+     "10": {
+      "affine": 682,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 682,
+      "C_exact": 682
+     },
+     "11": {
+      "affine": 682,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 682,
+      "C_exact": 682
+     },
+     "12": {
+      "affine": 682,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 682,
+      "C_exact": 682
+     },
+     "13": {
+      "affine": 682,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 682,
+      "C_exact": 682
+     },
+     "14": {
+      "affine": 682,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 682,
+      "C_exact": 682
+     },
+     "15": {
+      "affine": 744,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 744,
+      "C_exact": 744
+     },
+     "16": {
+      "affine": 744,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 744,
+      "C_exact": 744
+     },
+     "17": {
+      "affine": 682,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 682,
+      "C_exact": 682
+     },
+     "18": {
+      "affine": 682,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 682,
+      "C_exact": 682
+     },
+     "19": {
+      "affine": 682,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 682,
+      "C_exact": 682
+     },
+     "20": {
+      "affine": 682,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 682,
+      "C_exact": 682
+     },
+     "21": {
+      "affine": 682,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 682,
+      "C_exact": 682
+     },
+     "22": {
+      "affine": 682,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 682,
+      "C_exact": 682
+     },
+     "23": {
+      "affine": 682,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 682,
+      "C_exact": 682
+     },
+     "24": {
+      "affine": 682,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 682,
+      "C_exact": 682
+     },
+     "25": {
+      "affine": 682,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 682,
+      "C_exact": 682
+     },
+     "26": {
+      "affine": 682,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 682,
+      "C_exact": 682
+     },
+     "27": {
+      "affine": 682,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 682,
+      "C_exact": 682
+     },
+     "28": {
+      "affine": 682,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 682,
+      "C_exact": 682
+     },
+     "29": {
+      "affine": 744,
+      "nonaffine_found": 0,
+      "incomplete_slopes": [],
+      "C_lower": 744,
+      "C_exact": 744
+     }
+    },
+    "Sep_lower": 19344,
+    "Sep_exact": 19344,
+    "agrees_with_proposed_total": null,
+    "searches": [
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       9,
+       16,
+       27
+      ],
+      "fibers": 16,
+      "nodes": 2795,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       6,
+       11,
+       20,
+       21,
+       28
+      ],
+      "fibers": 16,
+      "nodes": 2480,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       12,
+       14,
+       19,
+       21,
+       22
+      ],
+      "fibers": 16,
+      "nodes": 2710,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       6,
+       17,
+       19,
+       24,
+       28
+      ],
+      "fibers": 16,
+      "nodes": 2490,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       8,
+       9,
+       16,
+       19,
+       27
+      ],
+      "fibers": 16,
+      "nodes": 2341,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       9,
+       11,
+       14,
+       24,
+       27
+      ],
+      "fibers": 16,
+      "nodes": 2324,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       13,
+       14,
+       16,
+       18,
+       20
+      ],
+      "fibers": 16,
+      "nodes": 2531,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       6,
+       7,
+       9,
+       10,
+       24,
+       27
+      ],
+      "fibers": 16,
+      "nodes": 2375,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       6,
+       14,
+       16,
+       21,
+       22,
+       24
+      ],
+      "fibers": 16,
+      "nodes": 2411,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       6,
+       15,
+       18,
+       22,
+       23,
+       24
+      ],
+      "fibers": 16,
+      "nodes": 2489,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       10,
+       11,
+       13,
+       25
+      ],
+      "fibers": 8,
+      "nodes": 2243,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       11,
+       14,
+       17,
+       24
+      ],
+      "fibers": 8,
+      "nodes": 2516,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       6,
+       7,
+       16,
+       22,
+       24
+      ],
+      "fibers": 8,
+      "nodes": 2357,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       6,
+       7,
+       16,
+       24,
+       26
+      ],
+      "fibers": 8,
+      "nodes": 2378,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       6,
+       7,
+       16,
+       25,
+       29
+      ],
+      "fibers": 8,
+      "nodes": 2711,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       6,
+       14,
+       21,
+       22,
+       28
+      ],
+      "fibers": 8,
+      "nodes": 2258,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       6,
+       19,
+       21,
+       24,
+       28
+      ],
+      "fibers": 8,
+      "nodes": 2165,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       7,
+       8,
+       10,
+       21,
+       25
+      ],
+      "fibers": 8,
+      "nodes": 2222,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       7,
+       10,
+       15,
+       18,
+       22
+      ],
+      "fibers": 8,
+      "nodes": 2190,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       7,
+       10,
+       18,
+       22,
+       26
+      ],
+      "fibers": 8,
+      "nodes": 2327,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       7,
+       15,
+       18,
+       22,
+       23
+      ],
+      "fibers": 8,
+      "nodes": 2600,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       8,
+       12,
+       15,
+       17,
+       19
+      ],
+      "fibers": 8,
+      "nodes": 2396,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       9,
+       14,
+       16,
+       21,
+       22
+      ],
+      "fibers": 8,
+      "nodes": 2468,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       11,
+       12,
+       13,
+       14,
+       20
+      ],
+      "fibers": 8,
+      "nodes": 2721,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       12,
+       13,
+       14,
+       15,
+       22
+      ],
+      "fibers": 8,
+      "nodes": 2716,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       6,
+       9,
+       11,
+       13,
+       16
+      ],
+      "fibers": 8,
+      "nodes": 2933,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       6,
+       10,
+       11,
+       20,
+       28
+      ],
+      "fibers": 8,
+      "nodes": 2348,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       6,
+       11,
+       19,
+       22,
+       29
+      ],
+      "fibers": 8,
+      "nodes": 2830,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       6,
+       12,
+       22,
+       28,
+       29
+      ],
+      "fibers": 8,
+      "nodes": 2971,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       6,
+       12,
+       24,
+       27,
+       28
+      ],
+      "fibers": 8,
+      "nodes": 2304,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       6,
+       14,
+       19,
+       26,
+       28
+      ],
+      "fibers": 8,
+      "nodes": 2401,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       6,
+       15,
+       19,
+       21,
+       22
+      ],
+      "fibers": 8,
+      "nodes": 2455,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       6,
+       15,
+       21,
+       23,
+       27
+      ],
+      "fibers": 8,
+      "nodes": 2273,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       6,
+       15,
+       23,
+       25,
+       27
+      ],
+      "fibers": 8,
+      "nodes": 2611,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       7,
+       10,
+       16,
+       19,
+       27
+      ],
+      "fibers": 8,
+      "nodes": 2488,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       7,
+       11,
+       14,
+       22,
+       25
+      ],
+      "fibers": 8,
+      "nodes": 2754,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       7,
+       12,
+       15,
+       20,
+       21
+      ],
+      "fibers": 8,
+      "nodes": 2262,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       7,
+       13,
+       14,
+       15,
+       25
+      ],
+      "fibers": 8,
+      "nodes": 2429,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       7,
+       15,
+       19,
+       27,
+       29
+      ],
+      "fibers": 8,
+      "nodes": 2741,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       7,
+       15,
+       21,
+       23,
+       29
+      ],
+      "fibers": 8,
+      "nodes": 2247,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       8,
+       10,
+       18,
+       27,
+       28
+      ],
+      "fibers": 8,
+      "nodes": 2516,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       8,
+       10,
+       21,
+       27,
+       28
+      ],
+      "fibers": 8,
+      "nodes": 2197,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       8,
+       16,
+       21,
+       23,
+       28
+      ],
+      "fibers": 8,
+      "nodes": 2561,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       9,
+       11,
+       15,
+       20,
+       27
+      ],
+      "fibers": 8,
+      "nodes": 2532,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       10,
+       12,
+       13,
+       17,
+       28
+      ],
+      "fibers": 8,
+      "nodes": 2492,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       11,
+       12,
+       13,
+       14,
+       18
+      ],
+      "fibers": 8,
+      "nodes": 2666,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       11,
+       14,
+       21,
+       24,
+       25
+      ],
+      "fibers": 8,
+      "nodes": 2630,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       18,
+       20,
+       23,
+       24,
+       27
+      ],
+      "fibers": 8,
+      "nodes": 2137,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       6,
+       8,
+       14,
+       16,
+       18,
+       26
+      ],
+      "fibers": 8,
+      "nodes": 2328,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       6,
+       10,
+       11,
+       20,
+       25,
+       26
+      ],
+      "fibers": 8,
+      "nodes": 2320,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       6,
+       11,
+       17,
+       23,
+       24,
+       26
+      ],
+      "fibers": 8,
+      "nodes": 2148,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       6,
+       11,
+       17,
+       23,
+       25,
+       26
+      ],
+      "fibers": 8,
+      "nodes": 2266,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       6,
+       15,
+       17,
+       21,
+       22,
+       26
+      ],
+      "fibers": 8,
+      "nodes": 2064,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       7,
+       8,
+       9,
+       18,
+       20,
+       22
+      ],
+      "fibers": 8,
+      "nodes": 2488,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       7,
+       10,
+       15,
+       21,
+       25,
+       26
+      ],
+      "fibers": 8,
+      "nodes": 2231,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       4,
+       5,
+       7,
+       17,
+       19,
+       21,
+       28
+      ],
+      "fibers": 8,
+      "nodes": 2165,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       6,
+       15,
+       23
+      ],
+      "fibers": 8,
+      "nodes": 89096,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       12,
+       15,
+       21
+      ],
+      "fibers": 8,
+      "nodes": 91113,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       6,
+       17,
+       23,
+       26
+      ],
+      "fibers": 8,
+      "nodes": 87307,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       7,
+       10,
+       11,
+       16
+      ],
+      "fibers": 8,
+      "nodes": 90922,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       7,
+       10,
+       16,
+       21
+      ],
+      "fibers": 8,
+      "nodes": 88503,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       8,
+       10,
+       11,
+       17
+      ],
+      "fibers": 8,
+      "nodes": 85640,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       8,
+       12,
+       15,
+       17
+      ],
+      "fibers": 8,
+      "nodes": 85667,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       3,
+       8,
+       15,
+       17,
+       26
+      ],
+      "fibers": 8,
+      "nodes": 87047,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       4,
+       7,
+       14,
+       15,
+       22
+      ],
+      "fibers": 8,
+      "nodes": 84578,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       4,
+       13,
+       14,
+       18,
+       20
+      ],
+      "fibers": 8,
+      "nodes": 84124,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       5,
+       6,
+       15,
+       23,
+       25
+      ],
+      "fibers": 8,
+      "nodes": 89368,
+      "completed": true,
+      "nonaffine_leaves": 0
+     },
+     {
+      "canonical_slopes": [
+       0,
+       1,
+       2,
+       5,
+       9,
+       12,
+       14,
+       15
+      ],
+      "fibers": 8,
+      "nodes": 87498,
+      "completed": true,
+      "nonaffine_leaves": 0
+     }
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,1318 @@
+{
+ "status": "succeeded",
+ "runtime_seconds": 0.363,
+ "result": {
+  "summary": "Exact collision counts. Pencil coordinates delete the first nonzero coordinate k of normalized u after subtracting v[k]u. The two remaining coordinates in increasing order are x,y, and slope is y/x. The comparison term is reported with its sign.",
+  "results": [
+   {
+    "p": 29,
+    "period_line_orbits": 46,
+    "S_size_distribution_over_lines": {
+     "8": 36,
+     "10": 222,
+     "11": 96,
+     "12": 216,
+     "13": 288
+    },
+    "sum_R": 108,
+    "two_slope_labeled_nonplanes": 181656,
+    "proposed_main_term_for_sum_R": {
+     "numerator": -1976589,
+     "denominator": 256,
+     "decimal": -7721.05078125
+    },
+    "sum_R_minus_main_term": {
+     "numerator": 2004237,
+     "denominator": 256,
+     "decimal": 7829.05078125
+    },
+    "ratio_of_two_slope_count_to_p6_over_4096": {
+     "numerator": 884736,
+     "denominator": 707281,
+     "decimal": 1.2508974509424118
+    },
+    "table": [
+     {
+      "u": [
+       0,
+       1,
+       2
+      ],
+      "size": 12,
+      "S_size": 8,
+      "finite_slopes": [
+       0,
+       1,
+       2,
+       3,
+       26,
+       27,
+       28
+      ],
+      "R": 1,
+      "pairs": [
+       [
+        11,
+        18
+       ]
+      ]
+     },
+     {
+      "u": [
+       0,
+       1,
+       3
+      ],
+      "size": 12,
+      "S_size": 10,
+      "finite_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       25,
+       26,
+       27,
+       28
+      ],
+      "R": 0,
+      "pairs": []
+     },
+     {
+      "u": [
+       0,
+       1,
+       4
+      ],
+      "size": 12,
+      "S_size": 10,
+      "finite_slopes": [
+       0,
+       1,
+       3,
+       4,
+       5,
+       24,
+       25,
+       26,
+       28
+      ],
+      "R": 0,
+      "pairs": []
+     },
+     {
+      "u": [
+       0,
+       1,
+       5
+      ],
+      "size": 12,
+      "S_size": 10,
+      "finite_slopes": [
+       0,
+       1,
+       4,
+       5,
+       6,
+       23,
+       24,
+       25,
+       28
+      ],
+      "R": 0,
+      "pairs": []
+     },
+     {
+      "u": [
+       0,
+       1,
+       8
+      ],
+      "size": 12,
+      "S_size": 10,
+      "finite_slopes": [
+       0,
+       1,
+       7,
+       8,
+       9,
+       20,
+       21,
+       22,
+       28
+      ],
+      "R": 1,
+      "pairs": [
+       [
+        6,
+        23
+       ]
+      ]
+     },
+     {
+      "u": [
+       0,
+       1,
+       9
+      ],
+      "size": 12,
+      "S_size": 10,
+      "finite_slopes": [
+       0,
+       1,
+       8,
+       9,
+       10,
+       19,
+       20,
+       21,
+       28
+      ],
+      "R": 1,
+      "pairs": [
+       [
+        6,
+        23
+       ]
+      ]
+     },
+     {
+      "u": [
+       0,
+       1,
+       12
+      ],
+      "size": 6,
+      "S_size": 10,
+      "finite_slopes": [
+       0,
+       1,
+       11,
+       12,
+       13,
+       16,
+       17,
+       18,
+       28
+      ],
+      "R": 0,
+      "pairs": []
+     },
+     {
+      "u": [
+       1,
+       1,
+       2
+      ],
+      "size": 12,
+      "S_size": 8,
+      "finite_slopes": [
+       0,
+       1,
+       2,
+       3,
+       15,
+       16,
+       28
+      ],
+      "R": 2,
+      "pairs": [
+       [
+        6,
+        24
+       ],
+       [
+        7,
+        25
+       ]
+      ]
+     },
+     {
+      "u": [
+       1,
+       1,
+       3
+      ],
+      "size": 12,
+      "S_size": 8,
+      "finite_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       16,
+       28
+      ],
+      "R": 1,
+      "pairs": [
+       [
+        7,
+        25
+       ]
+      ]
+     },
+     {
+      "u": [
+       1,
+       1,
+       4
+      ],
+      "size": 12,
+      "S_size": 10,
+      "finite_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       16,
+       17,
+       28
+      ],
+      "R": 0,
+      "pairs": []
+     },
+     {
+      "u": [
+       1,
+       1,
+       5
+      ],
+      "size": 12,
+      "S_size": 10,
+      "finite_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       17,
+       28
+      ],
+      "R": 0,
+      "pairs": []
+     },
+     {
+      "u": [
+       1,
+       1,
+       6
+      ],
+      "size": 12,
+      "S_size": 10,
+      "finite_slopes": [
+       0,
+       1,
+       3,
+       5,
+       6,
+       7,
+       17,
+       18,
+       28
+      ],
+      "R": 0,
+      "pairs": []
+     },
+     {
+      "u": [
+       1,
+       1,
+       7
+      ],
+      "size": 12,
+      "S_size": 10,
+      "finite_slopes": [
+       0,
+       1,
+       3,
+       4,
+       6,
+       7,
+       8,
+       18,
+       28
+      ],
+      "R": 1,
+      "pairs": [
+       [
+        10,
+        26
+       ]
+      ]
+     },
+     {
+      "u": [
+       1,
+       1,
+       8
+      ],
+      "size": 12,
+      "S_size": 10,
+      "finite_slopes": [
+       0,
+       1,
+       4,
+       7,
+       8,
+       9,
+       18,
+       19,
+       28
+      ],
+      "R": 0,
+      "pairs": []
+     },
+     {
+      "u": [
+       1,
+       1,
+       9
+      ],
+      "size": 12,
+      "S_size": 10,
+      "finite_slopes": [
+       0,
+       1,
+       4,
+       5,
+       8,
+       9,
+       10,
+       19,
+       28
+      ],
+      "R": 0,
+      "pairs": []
+     },
+     {
+      "u": [
+       1,
+       1,
+       10
+      ],
+      "size": 12,
+      "S_size": 10,
+      "finite_slopes": [
+       0,
+       1,
+       5,
+       9,
+       10,
+       11,
+       19,
+       20,
+       28
+      ],
+      "R": 0,
+      "pairs": []
+     },
+     {
+      "u": [
+       1,
+       1,
+       11
+      ],
+      "size": 12,
+      "S_size": 10,
+      "finite_slopes": [
+       0,
+       1,
+       5,
+       6,
+       10,
+       11,
+       12,
+       20,
+       28
+      ],
+      "R": 0,
+      "pairs": []
+     },
+     {
+      "u": [
+       1,
+       1,
+       12
+      ],
+      "size": 12,
+      "S_size": 10,
+      "finite_slopes": [
+       0,
+       1,
+       6,
+       11,
+       12,
+       13,
+       20,
+       21,
+       28
+      ],
+      "R": 1,
+      "pairs": [
+       [
+        2,
+        10
+       ]
+      ]
+     },
+     {
+      "u": [
+       1,
+       1,
+       13
+      ],
+      "size": 12,
+      "S_size": 10,
+      "finite_slopes": [
+       0,
+       1,
+       6,
+       7,
+       12,
+       13,
+       14,
+       21,
+       28
+      ],
+      "R": 0,
+      "pairs": []
+     },
+     {
+      "u": [
+       1,
+       1,
+       14
+      ],
+      "size": 12,
+      "S_size": 10,
+      "finite_slopes": [
+       0,
+       1,
+       7,
+       13,
+       14,
+       15,
+       21,
+       22,
+       28
+      ],
+      "R": 1,
+      "pairs": [
+       [
+        17,
+        26
+       ]
+      ]
+     },
+     {
+      "u": [
+       1,
+       2,
+       3
+      ],
+      "size": 24,
+      "S_size": 10,
+      "finite_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       11,
+       16,
+       20,
+       28
+      ],
+      "R": 0,
+      "pairs": []
+     },
+     {
+      "u": [
+       1,
+       2,
+       4
+      ],
+      "size": 24,
+      "S_size": 12,
+      "finite_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       11,
+       16,
+       17,
+       21,
+       28
+      ],
+      "R": 0,
+      "pairs": []
+     },
+     {
+      "u": [
+       1,
+       2,
+       5
+      ],
+      "size": 24,
+      "S_size": 12,
+      "finite_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       11,
+       17,
+       21,
+       28
+      ],
+      "R": 0,
+      "pairs": []
+     },
+     {
+      "u": [
+       1,
+       2,
+       6
+      ],
+      "size": 24,
+      "S_size": 13,
+      "finite_slopes": [
+       0,
+       1,
+       2,
+       3,
+       5,
+       6,
+       7,
+       12,
+       17,
+       18,
+       21,
+       28
+      ],
+      "R": 0,
+      "pairs": []
+     },
+     {
+      "u": [
+       1,
+       2,
+       7
+      ],
+      "size": 24,
+      "S_size": 13,
+      "finite_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       6,
+       7,
+       8,
+       12,
+       18,
+       22,
+       28
+      ],
+      "R": 0,
+      "pairs": []
+     },
+     {
+      "u": [
+       1,
+       2,
+       8
+      ],
+      "size": 24,
+      "S_size": 13,
+      "finite_slopes": [
+       0,
+       1,
+       3,
+       4,
+       7,
+       8,
+       9,
+       12,
+       18,
+       19,
+       22,
+       28
+      ],
+      "R": 0,
+      "pairs": []
+     },
+     {
+      "u": [
+       1,
+       2,
+       9
+      ],
+      "size": 24,
+      "S_size": 13,
+      "finite_slopes": [
+       0,
+       1,
+       3,
+       4,
+       5,
+       8,
+       9,
+       10,
+       13,
+       19,
+       22,
+       28
+      ],
+      "R": 0,
+      "pairs": []
+     },
+     {
+      "u": [
+       1,
+       2,
+       10
+      ],
+      "size": 24,
+      "S_size": 13,
+      "finite_slopes": [
+       0,
+       1,
+       3,
+       5,
+       9,
+       10,
+       11,
+       13,
+       19,
+       20,
+       23,
+       28
+      ],
+      "R": 0,
+      "pairs": []
+     },
+     {
+      "u": [
+       1,
+       2,
+       11
+      ],
+      "size": 24,
+      "S_size": 13,
+      "finite_slopes": [
+       0,
+       1,
+       4,
+       5,
+       6,
+       10,
+       11,
+       12,
+       13,
+       20,
+       23,
+       28
+      ],
+      "R": 0,
+      "pairs": []
+     },
+     {
+      "u": [
+       1,
+       2,
+       12
+      ],
+      "size": 24,
+      "S_size": 13,
+      "finite_slopes": [
+       0,
+       1,
+       4,
+       6,
+       11,
+       12,
+       13,
+       14,
+       20,
+       21,
+       23,
+       28
+      ],
+      "R": 0,
+      "pairs": []
+     },
+     {
+      "u": [
+       1,
+       2,
+       13
+      ],
+      "size": 24,
+      "S_size": 12,
+      "finite_slopes": [
+       0,
+       1,
+       4,
+       6,
+       7,
+       12,
+       13,
+       14,
+       21,
+       24,
+       28
+      ],
+      "R": 0,
+      "pairs": []
+     },
+     {
+      "u": [
+       1,
+       3,
+       4
+      ],
+      "size": 24,
+      "S_size": 11,
+      "finite_slopes": [
+       0,
+       1,
+       2,
+       8,
+       11,
+       16,
+       17,
+       21,
+       23,
+       28
+      ],
+      "R": 0,
+      "pairs": []
+     },
+     {
+      "u": [
+       1,
+       3,
+       5
+      ],
+      "size": 24,
+      "S_size": 11,
+      "finite_slopes": [
+       0,
+       1,
+       2,
+       3,
+       11,
+       16,
+       17,
+       21,
+       23,
+       28
+      ],
+      "R": 0,
+      "pairs": []
+     },
+     {
+      "u": [
+       1,
+       3,
+       7
+      ],
+      "size": 24,
+      "S_size": 12,
+      "finite_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       9,
+       12,
+       16,
+       18,
+       22,
+       28
+      ],
+      "R": 0,
+      "pairs": []
+     },
+     {
+      "u": [
+       1,
+       3,
+       8
+      ],
+      "size": 24,
+      "S_size": 13,
+      "finite_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       9,
+       12,
+       18,
+       19,
+       22,
+       24,
+       28
+      ],
+      "R": 0,
+      "pairs": []
+     },
+     {
+      "u": [
+       1,
+       3,
+       9
+      ],
+      "size": 24,
+      "S_size": 13,
+      "finite_slopes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       13,
+       17,
+       19,
+       22,
+       24,
+       28
+      ],
+      "R": 0,
+      "pairs": []
+     },
+     {
+      "u": [
+       1,
+       3,
+       11
+      ],
+      "size": 24,
+      "S_size": 13,
+      "finite_slopes": [
+       0,
+       1,
+       3,
+       4,
+       5,
+       6,
+       10,
+       13,
+       17,
+       20,
+       23,
+       28
+      ],
+      "R": 0,
+      "pairs": []
+     },
+     {
+      "u": [
+       1,
+       3,
+       12
+      ],
+      "size": 24,
+      "S_size": 13,
+      "finite_slopes": [
+       0,
+       1,
+       3,
+       4,
+       6,
+       10,
+       14,
+       20,
+       21,
+       23,
+       25,
+       28
+      ],
+      "R": 0,
+      "pairs": []
+     },
+     {
+      "u": [
+       1,
+       4,
+       5
+      ],
+      "size": 24,
+      "S_size": 11,
+      "finite_slopes": [
+       0,
+       1,
+       2,
+       7,
+       11,
+       16,
+       21,
+       23,
+       24,
+       28
+      ],
+      "R": 0,
+      "pairs": []
+     },
+     {
+      "u": [
+       1,
+       4,
+       6
+      ],
+      "size": 24,
+      "S_size": 12,
+      "finite_slopes": [
+       0,
+       1,
+       2,
+       7,
+       9,
+       12,
+       13,
+       16,
+       21,
+       23,
+       28
+      ],
+      "R": 0,
+      "pairs": []
+     },
+     {
+      "u": [
+       1,
+       4,
+       7
+      ],
+      "size": 24,
+      "S_size": 12,
+      "finite_slopes": [
+       0,
+       1,
+       2,
+       7,
+       9,
+       12,
+       13,
+       16,
+       19,
+       22,
+       28
+      ],
+      "R": 0,
+      "pairs": []
+     },
+     {
+      "u": [
+       1,
+       4,
+       9
+      ],
+      "size": 24,
+      "S_size": 12,
+      "finite_slopes": [
+       0,
+       1,
+       2,
+       3,
+       13,
+       17,
+       19,
+       22,
+       24,
+       25,
+       28
+      ],
+      "R": 0,
+      "pairs": []
+     },
+     {
+      "u": [
+       1,
+       5,
+       11
+      ],
+      "size": 24,
+      "S_size": 12,
+      "finite_slopes": [
+       0,
+       1,
+       2,
+       3,
+       8,
+       10,
+       14,
+       17,
+       21,
+       26,
+       28
+      ],
+      "R": 0,
+      "pairs": []
+     },
+     {
+      "u": [
+       1,
+       5,
+       13
+      ],
+      "size": 24,
+      "S_size": 13,
+      "finite_slopes": [
+       0,
+       1,
+       2,
+       3,
+       7,
+       12,
+       14,
+       18,
+       20,
+       25,
+       26,
+       28
+      ],
+      "R": 0,
+      "pairs": []
+     },
+     {
+      "u": [
+       1,
+       8,
+       9
+      ],
+      "size": 24,
+      "S_size": 11,
+      "finite_slopes": [
+       0,
+       1,
+       12,
+       14,
+       17,
+       18,
+       22,
+       23,
+       26,
+       28
+      ],
+      "R": 0,
+      "pairs": []
+     },
+     {
+      "u": [
+       1,
+       8,
+       12
+      ],
+      "size": 24,
+      "S_size": 12,
+      "finite_slopes": [
+       0,
+       1,
+       5,
+       6,
+       10,
+       11,
+       14,
+       16,
+       24,
+       27,
+       28
+      ],
+      "R": 0,
+      "pairs": []
+     }
+    ],
+    "all_eight_orbits_and_zeros_match": true,
+    "sum_matches_108": true,
+    "orbit_count_matches_46": true
+   },
+   {
+    "p": 17,
+    "period_line_orbits": 18,
+    "S_size_distribution_over_lines": {
+     "8": 36,
+     "10": 114,
+     "11": 48,
+     "12": 72,
+     "13": 24
+    },
+    "sum_R": 0,
+    "two_slope_labeled_nonplanes": 0,
+    "proposed_main_term_for_sum_R": {
+     "numerator": -1082325,
+     "denominator": 1024,
+     "decimal": -1056.9580078125
+    },
+    "sum_R_minus_main_term": {
+     "numerator": 1082325,
+     "denominator": 1024,
+     "decimal": 1056.9580078125
+    },
+    "ratio_of_two_slope_count_to_p6_over_4096": {
+     "numerator": 0,
+     "denominator": 1,
+     "decimal": 0.0
+    }
+   },
+   {
+    "p": 19,
+    "period_line_orbits": 22,
+    "S_size_distribution_over_lines": {
+     "8": 36,
+     "10": 132,
+     "11": 56,
+     "12": 96,
+     "13": 48
+    },
+    "sum_R": 0,
+    "two_slope_labeled_nonplanes": 0,
+    "proposed_main_term_for_sum_R": {
+     "numerator": -841143,
+     "denominator": 512,
+     "decimal": -1642.857421875
+    },
+    "sum_R_minus_main_term": {
+     "numerator": 841143,
+     "denominator": 512,
+     "decimal": 1642.857421875
+    },
+    "ratio_of_two_slope_count_to_p6_over_4096": {
+     "numerator": 0,
+     "denominator": 1,
+     "decimal": 0.0
+    }
+   },
+   {
+    "p": 23,
+    "period_line_orbits": 30,
+    "S_size_distribution_over_lines": {
+     "8": 36,
+     "10": 168,
+     "11": 72,
+     "12": 144,
+     "13": 120
+    },
+    "sum_R": 0,
+    "two_slope_labeled_nonplanes": 0,
+    "proposed_main_term_for_sum_R": {
+     "numerator": -3456069,
+     "denominator": 1024,
+     "decimal": -3375.0673828125
+    },
+    "sum_R_minus_main_term": {
+     "numerator": 3456069,
+     "denominator": 1024,
+     "decimal": 3375.0673828125
+    },
+    "ratio_of_two_slope_count_to_p6_over_4096": {
+     "numerator": 0,
+     "denominator": 1,
+     "decimal": 0.0
+    }
+   },
+   {
+    "p": 31,
+    "period_line_orbits": 52,
+    "S_size_distribution_over_lines": {
+     "8": 36,
+     "10": 240,
+     "11": 104,
+     "12": 240,
+     "13": 360
+    },
+    "sum_R": 0,
+    "two_slope_labeled_nonplanes": 0,
+    "proposed_main_term_for_sum_R": {
+     "numerator": -9961335,
+     "denominator": 1024,
+     "decimal": -9727.8662109375
+    },
+    "sum_R_minus_main_term": {
+     "numerator": 9961335,
+     "denominator": 1024,
+     "decimal": 9727.8662109375
+    },
+    "ratio_of_two_slope_count_to_p6_over_4096": {
+     "numerator": 0,
+     "denominator": 1,
+     "decimal": 0.0
+    }
+   },
+   {
+    "p": 37,
+    "period_line_orbits": 72,
+    "S_size_distribution_over_lines": {
+     "8": 36,
+     "10": 294,
+     "11": 128,
+     "12": 312,
+     "13": 624
+    },
+    "sum_R": 204,
+    "two_slope_labeled_nonplanes": 558552,
+    "proposed_main_term_for_sum_R": {
+     "numerator": -9084765,
+     "denominator": 512,
+     "decimal": -17743.681640625
+    },
+    "sum_R_minus_main_term": {
+     "numerator": 9189213,
+     "denominator": 512,
+     "decimal": 17947.681640625
+    },
+    "ratio_of_two_slope_count_to_p6_over_4096": {
+     "numerator": 1671168,
+     "denominator": 1874161,
+     "decimal": 0.891688600925961
+    }
+   },
+   {
+    "p": 41,
+    "period_line_orbits": 86,
+    "S_size_distribution_over_lines": {
+     "8": 36,
+     "10": 330,
+     "11": 144,
+     "12": 360,
+     "13": 840
+    },
+    "sum_R": 312,
+    "two_slope_labeled_nonplanes": 1048944,
+    "proposed_main_term_for_sum_R": {
+     "numerator": -25578015,
+     "denominator": 1024,
+     "decimal": -24978.5302734375
+    },
+    "sum_R_minus_main_term": {
+     "numerator": 25897503,
+     "denominator": 1024,
+     "decimal": 25290.5302734375
+    },
+    "ratio_of_two_slope_count_to_p6_over_4096": {
+     "numerator": 2555904,
+     "denominator": 2825761,
+     "decimal": 0.9045011237680752
+    }
+   }
+  ]
+ }
+}

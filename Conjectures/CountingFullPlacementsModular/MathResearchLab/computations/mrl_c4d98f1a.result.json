@@ -1,0 +1,1580 @@
+{
+ "status": "succeeded",
+ "runtime_seconds": 90.092,
+ "result": {
+  "summary": "Counts are labeled. Identical projective keys describe a single comparison. Partial rows give rigorous lower bounds only.",
+  "solver": "direct enumeration, no external solver",
+  "sanity": "single slope at p=7 agrees with 7!",
+  "rows": [
+   {
+    "p": 2,
+    "M": [
+     0,
+     1,
+     2
+    ],
+    "effective_r": 2,
+    "projective_key": [
+     0,
+     1,
+     2
+    ],
+    "affine": 0,
+    "status": "supplied toroidal count transferred by projective equivalence",
+    "N": 0,
+    "nonaffine": 0,
+    "comparison": "slopes coalesce modulo p; nominal r comparison inapplicable"
+   },
+   {
+    "p": 2,
+    "M": [
+     0,
+     1,
+     3
+    ],
+    "effective_r": 2,
+    "projective_key": [
+     0,
+     1,
+     2
+    ],
+    "affine": 0,
+    "status": "supplied toroidal count transferred by projective equivalence",
+    "N": 0,
+    "nonaffine": 0,
+    "comparison": "slopes coalesce modulo p; nominal r comparison inapplicable"
+   },
+   {
+    "p": 2,
+    "M": [
+     0,
+     1,
+     5
+    ],
+    "effective_r": 2,
+    "projective_key": [
+     0,
+     1,
+     2
+    ],
+    "affine": 0,
+    "status": "supplied toroidal count transferred by projective equivalence",
+    "N": 0,
+    "nonaffine": 0,
+    "comparison": "slopes coalesce modulo p; nominal r comparison inapplicable"
+   },
+   {
+    "p": 2,
+    "M": [
+     -1,
+     0,
+     1
+    ],
+    "effective_r": 2,
+    "projective_key": [
+     0,
+     1,
+     2
+    ],
+    "affine": 0,
+    "status": "supplied toroidal count transferred by projective equivalence",
+    "N": 0,
+    "nonaffine": 0,
+    "comparison": "slopes coalesce modulo p; nominal r comparison inapplicable"
+   },
+   {
+    "p": 3,
+    "M": [
+     0,
+     1,
+     2
+    ],
+    "effective_r": 3,
+    "projective_key": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "affine": 0,
+    "status": "supplied toroidal count transferred by projective equivalence",
+    "N": 0,
+    "nonaffine": 0,
+    "prediction": 0.22313016014842982,
+    "R_exact": "0",
+    "R": 0.0,
+    "R_minus_prediction": -0.22313016014842982
+   },
+   {
+    "p": 3,
+    "M": [
+     0,
+     1,
+     3
+    ],
+    "effective_r": 2,
+    "projective_key": [
+     0,
+     1,
+     3
+    ],
+    "affine": 3,
+    "representative": [
+     0,
+     1,
+     3
+    ],
+    "nodes": 2,
+    "finished_first_realized_slopes": [
+     2
+    ],
+    "status": "exhaustive",
+    "N": 3,
+    "nonaffine": 0,
+    "comparison": "slopes coalesce modulo p; nominal r comparison inapplicable"
+   },
+   {
+    "p": 3,
+    "M": [
+     0,
+     1,
+     5
+    ],
+    "effective_r": 3,
+    "projective_key": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "affine": 0,
+    "status": "supplied toroidal count transferred by projective equivalence",
+    "N": 0,
+    "nonaffine": 0,
+    "prediction": 0.22313016014842982,
+    "R_exact": "0",
+    "R": 0.0,
+    "R_minus_prediction": -0.22313016014842982
+   },
+   {
+    "p": 3,
+    "M": [
+     -1,
+     0,
+     1
+    ],
+    "effective_r": 3,
+    "projective_key": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "affine": 0,
+    "status": "supplied toroidal count transferred by projective equivalence",
+    "N": 0,
+    "nonaffine": 0,
+    "prediction": 0.22313016014842982,
+    "R_exact": "0",
+    "R": 0.0,
+    "R_minus_prediction": -0.22313016014842982
+   },
+   {
+    "p": 5,
+    "M": [
+     0,
+     1,
+     2
+    ],
+    "effective_r": 3,
+    "projective_key": [
+     0,
+     1,
+     2,
+     5
+    ],
+    "affine": 10,
+    "status": "supplied toroidal count transferred by projective equivalence",
+    "N": 10,
+    "nonaffine": 0,
+    "prediction": 0.22313016014842982,
+    "R_exact": "3125/6912",
+    "R": 0.45211226851851855,
+    "R_minus_prediction": 0.22898210837008873
+   },
+   {
+    "p": 5,
+    "M": [
+     0,
+     1,
+     3
+    ],
+    "effective_r": 3,
+    "projective_key": [
+     0,
+     1,
+     2,
+     5
+    ],
+    "affine": 10,
+    "status": "supplied toroidal count transferred by projective equivalence",
+    "N": 10,
+    "nonaffine": 0,
+    "prediction": 0.22313016014842982,
+    "R_exact": "3125/6912",
+    "R": 0.45211226851851855,
+    "R_minus_prediction": 0.22898210837008873
+   },
+   {
+    "p": 5,
+    "M": [
+     0,
+     1,
+     5
+    ],
+    "effective_r": 2,
+    "projective_key": [
+     0,
+     1,
+     5
+    ],
+    "affine": 15,
+    "representative": [
+     0,
+     1,
+     5
+    ],
+    "nodes": 12,
+    "finished_first_realized_slopes": [
+     4,
+     3,
+     2
+    ],
+    "status": "exhaustive",
+    "N": 15,
+    "nonaffine": 0,
+    "comparison": "slopes coalesce modulo p; nominal r comparison inapplicable"
+   },
+   {
+    "p": 5,
+    "M": [
+     -1,
+     0,
+     1
+    ],
+    "effective_r": 3,
+    "projective_key": [
+     0,
+     1,
+     2,
+     5
+    ],
+    "affine": 10,
+    "status": "supplied toroidal count transferred by projective equivalence",
+    "N": 10,
+    "nonaffine": 0,
+    "prediction": 0.22313016014842982,
+    "R_exact": "3125/6912",
+    "R": 0.45211226851851855,
+    "R_minus_prediction": 0.22898210837008873
+   },
+   {
+    "p": 7,
+    "M": [
+     0,
+     1,
+     2
+    ],
+    "effective_r": 3,
+    "projective_key": [
+     0,
+     1,
+     2,
+     7
+    ],
+    "affine": 28,
+    "status": "supplied toroidal count transferred by projective equivalence",
+    "N": 28,
+    "nonaffine": 0,
+    "prediction": 0.22313016014842982,
+    "R_exact": "40353607/93312000",
+    "R": 0.4324589227537723,
+    "R_minus_prediction": 0.20932876260534247
+   },
+   {
+    "p": 7,
+    "M": [
+     0,
+     1,
+     3
+    ],
+    "effective_r": 3,
+    "projective_key": [
+     0,
+     1,
+     3,
+     7
+    ],
+    "affine": 28,
+    "representative": [
+     0,
+     1,
+     3
+    ],
+    "nodes": 24,
+    "finished_first_realized_slopes": [
+     6,
+     5,
+     4,
+     2
+    ],
+    "status": "exhaustive",
+    "N": 28,
+    "nonaffine": 0,
+    "prediction": 0.22313016014842982,
+    "R_exact": "40353607/93312000",
+    "R": 0.4324589227537723,
+    "R_minus_prediction": 0.20932876260534247
+   },
+   {
+    "p": 7,
+    "M": [
+     0,
+     1,
+     5
+    ],
+    "effective_r": 3,
+    "projective_key": [
+     0,
+     1,
+     3,
+     7
+    ],
+    "affine": 28,
+    "representative": [
+     0,
+     1,
+     3
+    ],
+    "nodes": 24,
+    "finished_first_realized_slopes": [
+     6,
+     5,
+     4,
+     2
+    ],
+    "status": "exhaustive",
+    "N": 28,
+    "nonaffine": 0,
+    "prediction": 0.22313016014842982,
+    "R_exact": "40353607/93312000",
+    "R": 0.4324589227537723,
+    "R_minus_prediction": 0.20932876260534247
+   },
+   {
+    "p": 7,
+    "M": [
+     -1,
+     0,
+     1
+    ],
+    "effective_r": 3,
+    "projective_key": [
+     0,
+     1,
+     2,
+     7
+    ],
+    "affine": 28,
+    "status": "supplied toroidal count transferred by projective equivalence",
+    "N": 28,
+    "nonaffine": 0,
+    "prediction": 0.22313016014842982,
+    "R_exact": "40353607/93312000",
+    "R": 0.4324589227537723,
+    "R_minus_prediction": 0.20932876260534247
+   },
+   {
+    "p": 11,
+    "M": [
+     0,
+     1,
+     2
+    ],
+    "effective_r": 3,
+    "projective_key": [
+     0,
+     1,
+     2,
+     11
+    ],
+    "affine": 88,
+    "status": "supplied toroidal count transferred by projective equivalence",
+    "N": 88,
+    "nonaffine": 0,
+    "prediction": 0.22313016014842982,
+    "R_exact": "505447028499293771/5973090729984000000",
+    "R": 0.08462068489300308,
+    "R_minus_prediction": -0.13850947525542673
+   },
+   {
+    "p": 11,
+    "M": [
+     0,
+     1,
+     3
+    ],
+    "effective_r": 3,
+    "projective_key": [
+     0,
+     1,
+     3,
+     11
+    ],
+    "affine": 88,
+    "representative": [
+     0,
+     1,
+     3
+    ],
+    "nodes": 179,
+    "finished_first_realized_slopes": [
+     10,
+     9,
+     8,
+     7,
+     6,
+     5,
+     4,
+     2
+    ],
+    "status": "exhaustive",
+    "N": 1782,
+    "nonaffine": 1694,
+    "prediction": 0.22313016014842982,
+    "R_exact": "505447028499293771/294967443456000000",
+    "R": 1.7135688690833122,
+    "R_minus_prediction": 1.4904387089348823
+   },
+   {
+    "p": 11,
+    "M": [
+     0,
+     1,
+     5
+    ],
+    "effective_r": 3,
+    "projective_key": [
+     0,
+     1,
+     3,
+     11
+    ],
+    "affine": 88,
+    "representative": [
+     0,
+     1,
+     3
+    ],
+    "nodes": 179,
+    "finished_first_realized_slopes": [
+     10,
+     9,
+     8,
+     7,
+     6,
+     5,
+     4,
+     2
+    ],
+    "status": "exhaustive",
+    "N": 1782,
+    "nonaffine": 1694,
+    "prediction": 0.22313016014842982,
+    "R_exact": "505447028499293771/294967443456000000",
+    "R": 1.7135688690833122,
+    "R_minus_prediction": 1.4904387089348823
+   },
+   {
+    "p": 11,
+    "M": [
+     -1,
+     0,
+     1
+    ],
+    "effective_r": 3,
+    "projective_key": [
+     0,
+     1,
+     2,
+     11
+    ],
+    "affine": 88,
+    "status": "supplied toroidal count transferred by projective equivalence",
+    "N": 88,
+    "nonaffine": 0,
+    "prediction": 0.22313016014842982,
+    "R_exact": "505447028499293771/5973090729984000000",
+    "R": 0.08462068489300308,
+    "R_minus_prediction": -0.13850947525542673
+   },
+   {
+    "p": 13,
+    "M": [
+     0,
+     1,
+     2
+    ],
+    "effective_r": 3,
+    "projective_key": [
+     0,
+     1,
+     2,
+     13
+    ],
+    "affine": 130,
+    "status": "supplied toroidal count transferred by projective equivalence",
+    "N": 4524,
+    "nonaffine": 4394,
+    "prediction": 0.22313016014842982,
+    "R_exact": "7164871343130061388427977/9158611693373227008000000",
+    "R": 0.7823097629867036,
+    "R_minus_prediction": 0.5591796028382738
+   },
+   {
+    "p": 13,
+    "M": [
+     0,
+     1,
+     3
+    ],
+    "effective_r": 3,
+    "projective_key": [
+     0,
+     1,
+     3,
+     13
+    ],
+    "affine": 130,
+    "representative": [
+     0,
+     1,
+     3
+    ],
+    "nodes": 383,
+    "finished_first_realized_slopes": [
+     12,
+     11,
+     10,
+     9,
+     8,
+     7,
+     6,
+     5,
+     4,
+     2
+    ],
+    "status": "exhaustive",
+    "N": 1820,
+    "nonaffine": 1690,
+    "prediction": 0.22313016014842982,
+    "R_exact": "247064529073450392704413/785023859431990886400000",
+    "R": 0.31472231844292675,
+    "R_minus_prediction": 0.09159215829449693
+   },
+   {
+    "p": 13,
+    "M": [
+     0,
+     1,
+     5
+    ],
+    "effective_r": 3,
+    "projective_key": [
+     0,
+     1,
+     3,
+     13
+    ],
+    "affine": 130,
+    "representative": [
+     0,
+     1,
+     3
+    ],
+    "nodes": 383,
+    "finished_first_realized_slopes": [
+     12,
+     11,
+     10,
+     9,
+     8,
+     7,
+     6,
+     5,
+     4,
+     2
+    ],
+    "status": "exhaustive",
+    "N": 1820,
+    "nonaffine": 1690,
+    "prediction": 0.22313016014842982,
+    "R_exact": "247064529073450392704413/785023859431990886400000",
+    "R": 0.31472231844292675,
+    "R_minus_prediction": 0.09159215829449693
+   },
+   {
+    "p": 13,
+    "M": [
+     -1,
+     0,
+     1
+    ],
+    "effective_r": 3,
+    "projective_key": [
+     0,
+     1,
+     2,
+     13
+    ],
+    "affine": 130,
+    "status": "supplied toroidal count transferred by projective equivalence",
+    "N": 4524,
+    "nonaffine": 4394,
+    "prediction": 0.22313016014842982,
+    "R_exact": "7164871343130061388427977/9158611693373227008000000",
+    "R": 0.7823097629867036,
+    "R_minus_prediction": 0.5591796028382738
+   },
+   {
+    "p": 17,
+    "M": [
+     0,
+     1,
+     2
+    ],
+    "effective_r": 3,
+    "projective_key": [
+     0,
+     1,
+     2,
+     17
+    ],
+    "affine": 238,
+    "status": "supplied toroidal count transferred by projective equivalence",
+    "N": 140692,
+    "nonaffine": 140454,
+    "prediction": 0.22313016014842982,
+    "R_exact": "997192975688867643324131066386535341093/2289806532457854730327207968768000000000",
+    "R": 0.4354922398699295,
+    "R_minus_prediction": 0.2123620797214997
+   },
+   {
+    "p": 17,
+    "M": [
+     0,
+     1,
+     3
+    ],
+    "effective_r": 3,
+    "projective_key": [
+     0,
+     1,
+     3,
+     17
+    ],
+    "affine": 238,
+    "representative": [
+     0,
+     1,
+     3
+    ],
+    "nodes": 31933,
+    "finished_first_realized_slopes": [
+     16,
+     15,
+     14,
+     13,
+     12,
+     11,
+     10,
+     9,
+     8,
+     7,
+     6,
+     5,
+     4,
+     2
+    ],
+    "status": "exhaustive",
+    "N": 363222,
+    "nonaffine": 362984,
+    "prediction": 0.22313016014842982,
+    "R_exact": "572096695090713336213505836539786104339/508845896101745495628268437504000000000",
+    "R": 1.1243024646037838,
+    "R_minus_prediction": 0.901172304455354
+   },
+   {
+    "p": 17,
+    "M": [
+     0,
+     1,
+     5
+    ],
+    "effective_r": 3,
+    "projective_key": [
+     0,
+     1,
+     4,
+     17
+    ],
+    "affine": 238,
+    "representative": [
+     0,
+     1,
+     5
+    ],
+    "nodes": 27008,
+    "finished_first_realized_slopes": [
+     16,
+     15,
+     14,
+     13,
+     12,
+     11,
+     10,
+     9,
+     8,
+     7,
+     6,
+     4,
+     3,
+     2
+    ],
+    "status": "exhaustive",
+    "N": 147050,
+    "nonaffine": 146812,
+    "prediction": 0.22313016014842982,
+    "R_exact": "83380562974467908310814245763591403581/183184522596628378426176637501440000000",
+    "R": 0.4551725320051825,
+    "R_minus_prediction": 0.23204237185675267
+   },
+   {
+    "p": 17,
+    "M": [
+     -1,
+     0,
+     1
+    ],
+    "effective_r": 3,
+    "projective_key": [
+     0,
+     1,
+     2,
+     17
+    ],
+    "affine": 238,
+    "status": "supplied toroidal count transferred by projective equivalence",
+    "N": 140692,
+    "nonaffine": 140454,
+    "prediction": 0.22313016014842982,
+    "R_exact": "997192975688867643324131066386535341093/2289806532457854730327207968768000000000",
+    "R": 0.4354922398699295,
+    "R_minus_prediction": 0.2123620797214997
+   },
+   {
+    "p": 19,
+    "M": [
+     0,
+     1,
+     2
+    ],
+    "effective_r": 3,
+    "projective_key": [
+     0,
+     1,
+     2,
+     19
+    ],
+    "affine": 304,
+    "status": "supplied toroidal count transferred by projective equivalence",
+    "N": 820496,
+    "nonaffine": 820192,
+    "prediction": 0.22313016014842982,
+    "R_exact": "4266499666291370484012307292940695144021701841/16402236822201611942962261070312374272000000000",
+    "R": 0.26011694091115395,
+    "R_minus_prediction": 0.03698678076272413
+   },
+   {
+    "p": 19,
+    "M": [
+     0,
+     1,
+     3
+    ],
+    "effective_r": 3,
+    "projective_key": [
+     0,
+     1,
+     3,
+     19
+    ],
+    "affine": 304,
+    "representative": [
+     0,
+     1,
+     3
+    ],
+    "nodes": 396698,
+    "finished_first_realized_slopes": [
+     18,
+     17,
+     16,
+     15,
+     14,
+     13,
+     12,
+     11,
+     10,
+     9,
+     8,
+     7,
+     6,
+     5,
+     4,
+     2
+    ],
+    "status": "exhaustive",
+    "N": 1092690,
+    "nonaffine": 1092386,
+    "prediction": 0.22313016014842982,
+    "R_exact": "112234707783137200579797635345976048620059589/323994801426204680354810095216046899200000000",
+    "R": 0.3464089772091623,
+    "R_minus_prediction": 0.12327881706073249
+   },
+   {
+    "p": 19,
+    "M": [
+     0,
+     1,
+     5
+    ],
+    "effective_r": 3,
+    "projective_key": [
+     0,
+     1,
+     4,
+     19
+    ],
+    "affine": 304,
+    "representative": [
+     0,
+     1,
+     5
+    ],
+    "nodes": 409054,
+    "finished_first_realized_slopes": [
+     18,
+     17,
+     16,
+     15,
+     14,
+     13,
+     12,
+     11,
+     10,
+     9,
+     8,
+     7,
+     6,
+     4,
+     3,
+     2
+    ],
+    "status": "exhaustive",
+    "N": 1781478,
+    "nonaffine": 1781174,
+    "prediction": 0.22313016014842982,
+    "R_exact": "8234233702005094053805153274889989257209723931/14579766064179210615966454284722110464000000000",
+    "R": 0.5647713183982869,
+    "R_minus_prediction": 0.3416411582498571
+   },
+   {
+    "p": 19,
+    "M": [
+     -1,
+     0,
+     1
+    ],
+    "effective_r": 3,
+    "projective_key": [
+     0,
+     1,
+     2,
+     19
+    ],
+    "affine": 304,
+    "status": "supplied toroidal count transferred by projective equivalence",
+    "N": 820496,
+    "nonaffine": 820192,
+    "prediction": 0.22313016014842982,
+    "R_exact": "4266499666291370484012307292940695144021701841/16402236822201611942962261070312374272000000000",
+    "R": 0.26011694091115395,
+    "R_minus_prediction": 0.03698678076272413
+   },
+   {
+    "p": 23,
+    "M": [
+     0,
+     1,
+     2
+    ],
+    "effective_r": 3,
+    "projective_key": [
+     0,
+     1,
+     2,
+     23
+    ],
+    "affine": 460,
+    "status": "supplied toroidal count transferred by projective equivalence",
+    "N": 128850048,
+    "nonaffine": 128849588,
+    "prediction": 0.22313016014842982,
+    "R_exact": "109805549991667999773904678625442254644616794104820649840483/410890446288216046214941428415259300340613251072000000000000",
+    "R": 0.2672380216760886,
+    "R_minus_prediction": 0.044107861527658804
+   },
+   {
+    "p": 23,
+    "M": [
+     0,
+     1,
+     3
+    ],
+    "effective_r": 3,
+    "projective_key": [
+     0,
+     1,
+     3,
+     23
+    ],
+    "affine": 460,
+    "representative": [
+     0,
+     1,
+     3
+    ],
+    "nodes": 4939776,
+    "finished_first_realized_slopes": [
+     22,
+     21,
+     20,
+     19,
+     18,
+     17,
+     16,
+     15,
+     14,
+     13,
+     12,
+     11,
+     10,
+     9,
+     8,
+     7,
+     6,
+     5,
+     4
+    ],
+    "status": "partial exhaustive traversal",
+    "N_lower": 1337205,
+    "nonaffine_lower": 1336745,
+    "N": null,
+    "nonaffine": null,
+    "prediction": 0.22313016014842982,
+    "R_lower": 0.0027733945335850713
+   },
+   {
+    "p": 23,
+    "M": [
+     0,
+     1,
+     5
+    ],
+    "effective_r": 3,
+    "projective_key": [
+     0,
+     1,
+     5,
+     23
+    ],
+    "affine": 460,
+    "representative": [
+     0,
+     1,
+     5
+    ],
+    "nodes": 4915200,
+    "finished_first_realized_slopes": [
+     22,
+     21,
+     20,
+     19,
+     18,
+     17,
+     16,
+     15,
+     14,
+     13,
+     12,
+     11,
+     10,
+     9,
+     8,
+     7,
+     6,
+     4,
+     3
+    ],
+    "status": "partial exhaustive traversal",
+    "N_lower": 1311285,
+    "nonaffine_lower": 1310825,
+    "N": null,
+    "nonaffine": null,
+    "prediction": 0.22313016014842982,
+    "R_lower": 0.0027196358456422916
+   },
+   {
+    "p": 23,
+    "M": [
+     -1,
+     0,
+     1
+    ],
+    "effective_r": 3,
+    "projective_key": [
+     0,
+     1,
+     2,
+     23
+    ],
+    "affine": 460,
+    "status": "supplied toroidal count transferred by projective equivalence",
+    "N": 128850048,
+    "nonaffine": 128849588,
+    "prediction": 0.22313016014842982,
+    "R_exact": "109805549991667999773904678625442254644616794104820649840483/410890446288216046214941428415259300340613251072000000000000",
+    "R": 0.2672380216760886,
+    "R_minus_prediction": 0.044107861527658804
+   },
+   {
+    "p": 23,
+    "M": [
+     -1,
+     0,
+     1,
+     2
+    ],
+    "effective_r": 4,
+    "projective_key": [
+     0,
+     1,
+     2,
+     3,
+     23
+    ],
+    "affine": 437,
+    "representative": [
+     -1,
+     0,
+     1,
+     2
+    ],
+    "nodes": 595606,
+    "finished_first_realized_slopes": [
+     21,
+     20,
+     19,
+     18,
+     17,
+     16,
+     15,
+     14,
+     13,
+     12,
+     11,
+     10,
+     9,
+     8,
+     7,
+     6,
+     5,
+     4,
+     3
+    ],
+    "status": "exhaustive",
+    "N": 5727,
+    "nonaffine": 5290,
+    "prediction": 0.049787068367863944,
+    "R_exact": "419515733693144477657426829234617659884379570215244373495745389072257981558090864883/532041017085873623981956671172389078100496451418040458699033458769920000000000000000",
+    "R": 0.7885026158151128,
+    "R_minus_prediction": 0.7387155474472489
+   },
+   {
+    "p": 23,
+    "M": [
+     0,
+     1,
+     3,
+     7
+    ],
+    "effective_r": 4,
+    "projective_key": [
+     0,
+     1,
+     3,
+     7,
+     23
+    ],
+    "affine": 437,
+    "representative": [
+     0,
+     1,
+     3,
+     7
+    ],
+    "nodes": 542684,
+    "finished_first_realized_slopes": [
+     22,
+     21,
+     20,
+     19,
+     18,
+     17,
+     16,
+     15,
+     14,
+     13,
+     12,
+     11,
+     10,
+     9,
+     8,
+     6,
+     5,
+     4,
+     2
+    ],
+    "status": "exhaustive",
+    "N": 4669,
+    "nonaffine": 4232,
+    "prediction": 0.049787068367863944,
+    "R_exact": "146577786471098672916450337925348338995747078749904660618995376904764836929935362429/228017578751088695992267144788166747757355622036303053728157196615680000000000000000",
+    "R": 0.6428354659054936,
+    "R_minus_prediction": 0.5930483975376296
+   },
+   {
+    "p": 23,
+    "M": [
+     0,
+     1,
+     4,
+     10
+    ],
+    "effective_r": 4,
+    "projective_key": [
+     0,
+     1,
+     3,
+     14,
+     23
+    ],
+    "affine": 437,
+    "representative": [
+     0,
+     1,
+     4,
+     10
+    ],
+    "nodes": 536101,
+    "finished_first_realized_slopes": [
+     22,
+     21,
+     20,
+     19,
+     18,
+     17,
+     16,
+     15,
+     14,
+     13,
+     12,
+     11,
+     9,
+     8,
+     7,
+     6,
+     5,
+     3,
+     2
+    ],
+    "status": "exhaustive",
+    "N": 30061,
+    "nonaffine": 29624,
+    "prediction": 0.049787068367863944,
+    "R_exact": "6606109204059516051786227298911388933360049376762944532035412331535435926462948920507/1596123051257620871945870013517167234301489354254121376097100376309760000000000000000",
+    "R": 4.138847063736355,
+    "R_minus_prediction": 4.089059995368491
+   },
+   {
+    "p": 29,
+    "M": [
+     -1,
+     0,
+     1,
+     2
+    ],
+    "effective_r": 4,
+    "projective_key": [
+     0,
+     1,
+     2,
+     3,
+     29
+    ],
+    "affine": 725,
+    "representative": [
+     -1,
+     0,
+     1,
+     2
+    ],
+    "nodes": 3270656,
+    "finished_first_realized_slopes": [
+     27,
+     26,
+     25,
+     24,
+     23,
+     22,
+     21,
+     20,
+     19,
+     18,
+     17,
+     16,
+     15,
+     14,
+     13,
+     12,
+     11,
+     10,
+     9,
+     8,
+     7,
+     6,
+     5
+    ],
+    "status": "partial exhaustive traversal",
+    "N_lower": 5771,
+    "nonaffine_lower": 5046,
+    "N": null,
+    "nonaffine": null,
+    "prediction": 0.049787068367863944,
+    "R_lower": 0.026874081091671474
+   },
+   {
+    "p": 29,
+    "M": [
+     0,
+     1,
+     3,
+     7
+    ],
+    "effective_r": 4,
+    "projective_key": [
+     0,
+     1,
+     3,
+     7,
+     29
+    ],
+    "affine": 725,
+    "representative": [
+     0,
+     1,
+     3,
+     7
+    ],
+    "nodes": 3270656,
+    "finished_first_realized_slopes": [
+     28,
+     27,
+     26,
+     25,
+     24,
+     23,
+     22,
+     21,
+     20,
+     19,
+     18,
+     17,
+     16,
+     15,
+     14,
+     13,
+     12,
+     11,
+     10,
+     9,
+     8,
+     6,
+     5
+    ],
+    "status": "partial exhaustive traversal",
+    "N_lower": 4874,
+    "nonaffine_lower": 4149,
+    "N": null,
+    "nonaffine": null,
+    "prediction": 0.049787068367863944,
+    "R_lower": 0.02269697994122453
+   },
+   {
+    "p": 29,
+    "M": [
+     0,
+     1,
+     4,
+     10
+    ],
+    "effective_r": 4,
+    "projective_key": [
+     0,
+     1,
+     3,
+     7,
+     29
+    ],
+    "affine": 725,
+    "representative": [
+     0,
+     1,
+     3,
+     7
+    ],
+    "nodes": 3270656,
+    "finished_first_realized_slopes": [
+     28,
+     27,
+     26,
+     25,
+     24,
+     23,
+     22,
+     21,
+     20,
+     19,
+     18,
+     17,
+     16,
+     15,
+     14,
+     13,
+     12,
+     11,
+     10,
+     9,
+     8,
+     6,
+     5
+    ],
+    "status": "partial exhaustive traversal",
+    "N_lower": 4874,
+    "nonaffine_lower": 4149,
+    "N": null,
+    "nonaffine": null,
+    "prediction": 0.049787068367863944,
+    "R_lower": 0.02269697994122453
+   },
+   {
+    "p": 31,
+    "M": [
+     -1,
+     0,
+     1,
+     2
+    ],
+    "effective_r": 4,
+    "projective_key": [
+     0,
+     1,
+     2,
+     3,
+     31
+    ],
+    "affine": 837,
+    "representative": [
+     -1,
+     0,
+     1,
+     2
+    ],
+    "nodes": 2786304,
+    "finished_first_realized_slopes": [
+     29,
+     28,
+     27,
+     26,
+     25,
+     24,
+     23,
+     22,
+     21,
+     20,
+     19,
+     18,
+     17,
+     16,
+     15,
+     14,
+     13,
+     12,
+     11,
+     10,
+     9,
+     8,
+     7,
+     6,
+     5
+    ],
+    "status": "partial exhaustive traversal",
+    "N_lower": 8525,
+    "nonaffine_lower": 7688,
+    "N": null,
+    "nonaffine": null,
+    "prediction": 0.049787068367863944,
+    "R_lower": 0.010448998725518428
+   },
+   {
+    "p": 31,
+    "M": [
+     0,
+     1,
+     3,
+     7
+    ],
+    "effective_r": 4,
+    "projective_key": [
+     0,
+     1,
+     3,
+     7,
+     31
+    ],
+    "affine": 837,
+    "representative": [
+     0,
+     1,
+     3,
+     7
+    ],
+    "nodes": 2818048,
+    "finished_first_realized_slopes": [
+     30,
+     29,
+     28,
+     27,
+     26,
+     25,
+     24,
+     23,
+     22,
+     21,
+     20,
+     19,
+     18,
+     17,
+     16,
+     15,
+     14,
+     13,
+     12,
+     11,
+     10,
+     9,
+     8,
+     6,
+     5
+    ],
+    "status": "partial exhaustive traversal",
+    "N_lower": 2759,
+    "nonaffine_lower": 1922,
+    "N": null,
+    "nonaffine": null,
+    "prediction": 0.049787068367863944,
+    "R_lower": 0.0033816759511677823
+   },
+   {
+    "p": 31,
+    "M": [
+     0,
+     1,
+     4,
+     10
+    ],
+    "effective_r": 4,
+    "projective_key": [
+     0,
+     1,
+     3,
+     10,
+     31
+    ],
+    "affine": 837,
+    "representative": [
+     0,
+     1,
+     4,
+     10
+    ],
+    "nodes": 2729984,
+    "finished_first_realized_slopes": [
+     30,
+     29,
+     28,
+     27,
+     26,
+     25,
+     24,
+     23,
+     22,
+     21,
+     20,
+     19,
+     18,
+     17,
+     16,
+     15,
+     14,
+     13,
+     12,
+     11,
+     9,
+     8,
+     7,
+     6,
+     5
+    ],
+    "status": "partial exhaustive traversal",
+    "N_lower": 6844,
+    "nonaffine_lower": 6007,
+    "N": null,
+    "nonaffine": null,
+    "prediction": 0.049787068367863944,
+    "R_lower": 0.008388615516416202
+   }
+  ]
+ }
+}

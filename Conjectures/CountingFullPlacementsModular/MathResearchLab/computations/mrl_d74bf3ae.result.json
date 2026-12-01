@@ -1,0 +1,82 @@
+{
+ "status": "succeeded",
+ "runtime_seconds": 3.329,
+ "result": {
+  "summary": "Each accepted sample was checked on every line direction. Exact base totals are populated only for exhausted searches.",
+  "seed": 310143,
+  "affine_counts": {
+   "11": 264,
+   "13": 624
+  },
+  "sample_checks": [
+   {
+    "factor_order": [
+     11,
+     11
+    ],
+    "requested": 1000,
+    "boards_passing_all_13_directions": 1000,
+    "completed": true,
+    "invalid_replacements_rejected": 8,
+    "opposite_order_inspected": 0,
+    "opposite_order_descends": 0,
+    "opposite_affine_class_members": 0,
+    "crt_controls_passing_both": 0
+   },
+   {
+    "factor_order": [
+     13,
+     11
+    ],
+    "requested": 1000,
+    "boards_passing_all_13_directions": 1000,
+    "completed": true,
+    "invalid_replacements_rejected": 8,
+    "opposite_order_inspected": 8,
+    "opposite_order_descends": 0,
+    "opposite_affine_class_members": 0,
+    "crt_controls_passing_both": 8
+   },
+   {
+    "factor_order": [
+     11,
+     13
+    ],
+    "requested": 1000,
+    "boards_passing_all_13_directions": 1000,
+    "completed": true,
+    "invalid_replacements_rejected": 8,
+    "opposite_order_inspected": 8,
+    "opposite_order_descends": 0,
+    "opposite_affine_class_members": 0,
+    "crt_controls_passing_both": 8
+   }
+  ],
+  "base_searches": [
+   {
+    "p": 11,
+    "toroidal_rows": 88,
+    "normalized_root_rows": 8,
+    "completed_root_rows": 8,
+    "visited_states": 224,
+    "normalized_completions_seen": 24,
+    "complete": true,
+    "F3_exact": 264,
+    "F3_lower_bound": 264,
+    "equals_affine_count": true
+   },
+   {
+    "p": 13,
+    "toroidal_rows": 4524,
+    "normalized_root_rows": 348,
+    "completed_root_rows": 348,
+    "visited_states": 538,
+    "normalized_completions_seen": 48,
+    "complete": true,
+    "F3_exact": 624,
+    "F3_lower_bound": 624,
+    "equals_affine_count": true
+   }
+  ]
+ }
+}

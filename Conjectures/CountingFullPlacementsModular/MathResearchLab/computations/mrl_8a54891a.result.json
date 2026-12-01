@@ -1,0 +1,793 @@
+{
+ "status": "succeeded",
+ "runtime_seconds": 96.402,
+ "result": {
+  "summary": "Counts include output translations. Exact ratios identify their input source. TIME_LIMIT rows contain only the independently enumerated lower bound and any separate literature benchmark.",
+  "direct_sanity_primes": [
+   5,
+   7
+  ],
+  "rows": [
+   {
+    "complete": true,
+    "N": 0,
+    "p": 2,
+    "r": 2,
+    "enumeration_status": "EXHAUSTED",
+    "literature_N": 0,
+    "ratio_from_literature_N": {
+     "numerator": "0",
+     "denominator": "1",
+     "decimal": 0.0
+    },
+    "independent_comparison": "agrees",
+    "ratio_from_enumeration": {
+     "numerator": "0",
+     "denominator": "1",
+     "decimal": 0.0
+    }
+   },
+   {
+    "complete": true,
+    "N": 0,
+    "p": 2,
+    "r": 3,
+    "enumeration_status": "EXHAUSTED",
+    "literature_N": 0,
+    "ratio_from_literature_N": {
+     "numerator": "0",
+     "denominator": "1",
+     "decimal": 0.0
+    },
+    "independent_comparison": "agrees",
+    "ratio_from_enumeration": {
+     "numerator": "0",
+     "denominator": "1",
+     "decimal": 0.0
+    }
+   },
+   {
+    "complete": true,
+    "N": 3,
+    "p": 3,
+    "r": 2,
+    "enumeration_status": "EXHAUSTED",
+    "literature_N": 3,
+    "ratio_from_literature_N": {
+     "numerator": "3",
+     "denominator": "4",
+     "decimal": 0.75
+    },
+    "independent_comparison": "agrees",
+    "ratio_from_enumeration": {
+     "numerator": "3",
+     "denominator": "4",
+     "decimal": 0.75
+    }
+   },
+   {
+    "complete": true,
+    "N": 0,
+    "p": 3,
+    "r": 3,
+    "enumeration_status": "EXHAUSTED",
+    "literature_N": 0,
+    "ratio_from_literature_N": {
+     "numerator": "0",
+     "denominator": "1",
+     "decimal": 0.0
+    },
+    "independent_comparison": "agrees",
+    "ratio_from_enumeration": {
+     "numerator": "0",
+     "denominator": "1",
+     "decimal": 0.0
+    }
+   },
+   {
+    "complete": true,
+    "N": 15,
+    "finished_orbits": [
+     {
+      "orbit": [
+       1,
+       2,
+       3
+      ],
+      "pinned_count": 1
+     }
+    ],
+    "batch_states": 3,
+    "p": 5,
+    "r": 2,
+    "enumeration_status": "EXHAUSTED",
+    "literature_N": 15,
+    "ratio_from_literature_N": {
+     "numerator": "125",
+     "denominator": "192",
+     "decimal": 0.6510416666666666
+    },
+    "independent_comparison": "agrees",
+    "ratio_from_enumeration": {
+     "numerator": "125",
+     "denominator": "192",
+     "decimal": 0.6510416666666666
+    }
+   },
+   {
+    "complete": true,
+    "N": 10,
+    "finished_orbits": [
+     {
+      "orbit": [
+       2,
+       3
+      ],
+      "pinned_count": 1
+     }
+    ],
+    "batch_states": 2,
+    "p": 5,
+    "r": 3,
+    "enumeration_status": "EXHAUSTED",
+    "literature_N": 10,
+    "ratio_from_literature_N": {
+     "numerator": "3125",
+     "denominator": "6912",
+     "decimal": 0.45211226851851855
+    },
+    "independent_comparison": "agrees",
+    "ratio_from_enumeration": {
+     "numerator": "3125",
+     "denominator": "6912",
+     "decimal": 0.45211226851851855
+    }
+   },
+   {
+    "complete": true,
+    "N": 133,
+    "finished_orbits": [
+     {
+      "orbit": [
+       1,
+       3,
+       5
+      ],
+      "pinned_count": 3
+     },
+     {
+      "orbit": [
+       2,
+       4
+      ],
+      "pinned_count": 5
+     }
+    ],
+    "batch_states": 40,
+    "p": 7,
+    "r": 2,
+    "enumeration_status": "EXHAUSTED",
+    "literature_N": 133,
+    "ratio_from_literature_N": {
+     "numerator": "319333",
+     "denominator": "518400",
+     "decimal": 0.6159972993827161
+    },
+    "independent_comparison": "agrees",
+    "ratio_from_enumeration": {
+     "numerator": "319333",
+     "denominator": "518400",
+     "decimal": 0.6159972993827161
+    }
+   },
+   {
+    "complete": true,
+    "N": 28,
+    "finished_orbits": [
+     {
+      "orbit": [
+       2,
+       3,
+       4,
+       5
+      ],
+      "pinned_count": 1
+     }
+    ],
+    "batch_states": 7,
+    "p": 7,
+    "r": 3,
+    "enumeration_status": "EXHAUSTED",
+    "literature_N": 28,
+    "ratio_from_literature_N": {
+     "numerator": "40353607",
+     "denominator": "93312000",
+     "decimal": 0.4324589227537723
+    },
+    "independent_comparison": "agrees",
+    "ratio_from_enumeration": {
+     "numerator": "40353607",
+     "denominator": "93312000",
+     "decimal": 0.4324589227537723
+    }
+   },
+   {
+    "complete": true,
+    "N": 37851,
+    "finished_orbits": [
+     {
+      "orbit": [
+       1,
+       5,
+       9
+      ],
+      "pinned_count": 389
+     },
+     {
+      "orbit": [
+       2,
+       3,
+       4,
+       6,
+       7,
+       8
+      ],
+      "pinned_count": 379
+     }
+    ],
+    "batch_states": 9018,
+    "p": 11,
+    "r": 2,
+    "enumeration_status": "EXHAUSTED",
+    "literature_N": 37851,
+    "ratio_from_literature_N": {
+     "numerator": "2704566001577",
+     "denominator": "4389396480000",
+     "decimal": 0.6161589671610161
+    },
+    "independent_comparison": "agrees",
+    "ratio_from_enumeration": {
+     "numerator": "2704566001577",
+     "denominator": "4389396480000",
+     "decimal": 0.6161589671610161
+    }
+   },
+   {
+    "complete": true,
+    "N": 88,
+    "finished_orbits": [
+     {
+      "orbit": [
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9
+      ],
+      "pinned_count": 1
+     }
+    ],
+    "batch_states": 315,
+    "p": 11,
+    "r": 3,
+    "enumeration_status": "EXHAUSTED",
+    "literature_N": 88,
+    "ratio_from_literature_N": {
+     "numerator": "505447028499293771",
+     "denominator": "5973090729984000000",
+     "decimal": 0.08462068489300308
+    },
+    "independent_comparison": "agrees",
+    "ratio_from_enumeration": {
+     "numerator": "505447028499293771",
+     "denominator": "5973090729984000000",
+     "decimal": 0.08462068489300308
+    }
+   },
+   {
+    "complete": true,
+    "N": 1030367,
+    "finished_orbits": [
+     {
+      "orbit": [
+       1,
+       6,
+       11
+      ],
+      "pinned_count": 7161
+     },
+     {
+      "orbit": [
+       2,
+       4,
+       5,
+       7,
+       8,
+       10
+      ],
+      "pinned_count": 7215
+     },
+     {
+      "orbit": [
+       3,
+       9
+      ],
+      "pinned_count": 7243
+     }
+    ],
+    "batch_states": 379303,
+    "p": 13,
+    "r": 2,
+    "enumeration_status": "EXHAUSTED",
+    "literature_N": 1030367,
+    "ratio_from_literature_N": {
+     "numerator": "142044840670978583",
+     "denominator": "229442532802560000",
+     "decimal": 0.6190867880333725
+    },
+    "independent_comparison": "agrees",
+    "ratio_from_enumeration": {
+     "numerator": "142044840670978583",
+     "denominator": "229442532802560000",
+     "decimal": 0.6190867880333725
+    }
+   },
+   {
+    "complete": true,
+    "N": 4524,
+    "finished_orbits": [
+     {
+      "orbit": [
+       2,
+       3,
+       4,
+       6,
+       7,
+       9,
+       10,
+       11
+      ],
+      "pinned_count": 29
+     },
+     {
+      "orbit": [
+       5,
+       8
+      ],
+      "pinned_count": 58
+     }
+    ],
+    "batch_states": 7212,
+    "p": 13,
+    "r": 3,
+    "enumeration_status": "EXHAUSTED",
+    "literature_N": 4524,
+    "ratio_from_literature_N": {
+     "numerator": "7164871343130061388427977",
+     "denominator": "9158611693373227008000000",
+     "decimal": 0.7823097629867036
+    },
+    "independent_comparison": "agrees",
+    "ratio_from_enumeration": {
+     "numerator": "7164871343130061388427977",
+     "denominator": "9158611693373227008000000",
+     "decimal": 0.7823097629867036
+    }
+   },
+   {
+    "complete": false,
+    "N_lower_bound": 67788384,
+    "finished_orbits": [],
+    "batch_states": 43454824,
+    "p": 17,
+    "r": 2,
+    "enumeration_status": "TIME_LIMIT",
+    "literature_N": 1606008513,
+    "ratio_from_literature_N": {
+     "numerator": "90138740951611797384702859",
+     "denominator": "145921045565798350848000000",
+     "decimal": 0.6177226910765703
+    },
+    "independent_comparison": "unresolved"
+   },
+   {
+    "complete": true,
+    "N": 140692,
+    "finished_orbits": [
+     {
+      "orbit": [
+       2,
+       3,
+       6,
+       8,
+       9,
+       11,
+       14,
+       15
+      ],
+      "pinned_count": 507
+     },
+     {
+      "orbit": [
+       4,
+       13
+      ],
+      "pinned_count": 970
+     },
+     {
+      "orbit": [
+       5,
+       7,
+       10,
+       12
+      ],
+      "pinned_count": 570
+     }
+    ],
+    "batch_states": 2777244,
+    "p": 17,
+    "r": 3,
+    "enumeration_status": "EXHAUSTED",
+    "literature_N": 140692,
+    "ratio_from_literature_N": {
+     "numerator": "997192975688867643324131066386535341093",
+     "denominator": "2289806532457854730327207968768000000000",
+     "decimal": 0.4354922398699295
+    },
+    "independent_comparison": "agrees",
+    "ratio_from_enumeration": {
+     "numerator": "997192975688867643324131066386535341093",
+     "denominator": "2289806532457854730327207968768000000000",
+     "decimal": 0.4354922398699295
+    }
+   },
+   {
+    "complete": true,
+    "N": 1377,
+    "finished_orbits": [
+     {
+      "orbit": [
+       2,
+       14
+      ],
+      "pinned_count": 3
+     },
+     {
+      "orbit": [
+       3,
+       13
+      ],
+      "pinned_count": 5
+     },
+     {
+      "orbit": [
+       4,
+       12
+      ],
+      "pinned_count": 5
+     },
+     {
+      "orbit": [
+       5,
+       11
+      ],
+      "pinned_count": 12
+     },
+     {
+      "orbit": [
+       6,
+       10
+      ],
+      "pinned_count": 10
+     },
+     {
+      "orbit": [
+       7,
+       9
+      ],
+      "pinned_count": 3
+     },
+     {
+      "orbit": [
+       8
+      ],
+      "pinned_count": 5
+     }
+    ],
+    "batch_states": 208333,
+    "p": 17,
+    "r": 4,
+    "enumeration_status": "EXHAUSTED",
+    "ratio_from_enumeration": {
+     "numerator": "4773695331839566234818968439734627784374274207965089",
+     "denominator": "2365883504335088727795707349146278035456000000000000",
+     "decimal": 2.0177220573593595
+    }
+   },
+   {
+    "complete": false,
+    "N_lower_bound": 71120838,
+    "finished_orbits": [],
+    "batch_states": 51938604,
+    "p": 19,
+    "r": 2,
+    "enumeration_status": "TIME_LIMIT",
+    "literature_N": 87656896891,
+    "ratio_from_literature_N": {
+     "numerator": "25283879248191257151562438579771",
+     "denominator": "40990389067797283140009984000000",
+     "decimal": 0.6168245733499194
+    },
+    "independent_comparison": "unresolved"
+   },
+   {
+    "complete": true,
+    "N": 820496,
+    "finished_orbits": [
+     {
+      "orbit": [
+       2,
+       3,
+       6,
+       9,
+       10,
+       13,
+       16,
+       17
+      ],
+      "pinned_count": 2551
+     },
+     {
+      "orbit": [
+       4,
+       5,
+       7,
+       8,
+       11,
+       12,
+       14,
+       15
+      ],
+      "pinned_count": 2847
+     }
+    ],
+    "batch_states": 41787587,
+    "p": 19,
+    "r": 3,
+    "enumeration_status": "EXHAUSTED",
+    "literature_N": 820496,
+    "ratio_from_literature_N": {
+     "numerator": "4266499666291370484012307292940695144021701841",
+     "denominator": "16402236822201611942962261070312374272000000000",
+     "decimal": 0.26011694091115395
+    },
+    "independent_comparison": "agrees",
+    "ratio_from_enumeration": {
+     "numerator": "4266499666291370484012307292940695144021701841",
+     "denominator": "16402236822201611942962261070312374272000000000",
+     "decimal": 0.26011694091115395
+    }
+   },
+   {
+    "complete": true,
+    "N": 3895,
+    "finished_orbits": [
+     {
+      "orbit": [
+       2,
+       16
+      ],
+      "pinned_count": 9
+     },
+     {
+      "orbit": [
+       3,
+       15
+      ],
+      "pinned_count": 15
+     },
+     {
+      "orbit": [
+       4,
+       14
+      ],
+      "pinned_count": 7
+     },
+     {
+      "orbit": [
+       5,
+       13
+      ],
+      "pinned_count": 9
+     },
+     {
+      "orbit": [
+       6,
+       12
+      ],
+      "pinned_count": 7
+     },
+     {
+      "orbit": [
+       7,
+       11
+      ],
+      "pinned_count": 36
+     },
+     {
+      "orbit": [
+       8,
+       10
+      ],
+      "pinned_count": 17
+     },
+     {
+      "orbit": [
+       9
+      ],
+      "pinned_count": 5
+     }
+    ],
+    "batch_states": 2867523,
+    "p": 19,
+    "r": 4,
+    "enumeration_status": "EXHAUSTED",
+    "ratio_from_enumeration": {
+     "numerator": "983913008404000364244890765173639060190943140583522827833371881",
+     "denominator": "336042399185879004540154603450846807149947923936051200000000000",
+     "decimal": 2.927943053578061
+    }
+   },
+   {
+    "complete": false,
+    "N_lower_bound": 63564870,
+    "finished_orbits": [],
+    "batch_states": 63257659,
+    "p": 23,
+    "r": 2,
+    "enumeration_status": "TIME_LIMIT",
+    "literature_N": 452794797220965,
+    "ratio_from_literature_N": {
+     "numerator": "51804428776581375699602959016683180005931",
+     "denominator": "84225175736306114992416028266332160000000",
+     "decimal": 0.6150705928922218
+    },
+    "independent_comparison": "unresolved"
+   },
+   {
+    "complete": false,
+    "N_lower_bound": 541144,
+    "finished_orbits": [],
+    "batch_states": 185069936,
+    "p": 23,
+    "r": 3,
+    "enumeration_status": "TIME_LIMIT",
+    "literature_N": 128850048,
+    "ratio_from_literature_N": {
+     "numerator": "109805549991667999773904678625442254644616794104820649840483",
+     "denominator": "410890446288216046214941428415259300340613251072000000000000",
+     "decimal": 0.2672380216760886
+    },
+    "independent_comparison": "unresolved"
+   },
+   {
+    "complete": false,
+    "N_lower_bound": 644,
+    "finished_orbits": [
+     {
+      "orbit": [
+       2,
+       20
+      ],
+      "pinned_count": 7
+     },
+     {
+      "orbit": [
+       3,
+       19
+      ],
+      "pinned_count": 7
+     }
+    ],
+    "batch_states": 157952709,
+    "p": 23,
+    "r": 4,
+    "enumeration_status": "TIME_LIMIT"
+   },
+   {
+    "complete": false,
+    "N_lower_bound": 11874630,
+    "finished_orbits": [],
+    "batch_states": 52744377,
+    "p": 29,
+    "r": 2,
+    "enumeration_status": "TIME_LIMIT",
+    "literature_N": 541552703138974221087,
+    "ratio_from_literature_N": {
+     "numerator": "19004980073762325471962899811069578121539153814763253606909",
+     "denominator": "30985634226690396078164991756135165180795420672000000000000",
+     "decimal": 0.6133481062456944
+    },
+    "independent_comparison": "unresolved"
+   },
+   {
+    "complete": false,
+    "N_lower_bound": 0,
+    "finished_orbits": [],
+    "batch_states": 48084638,
+    "p": 29,
+    "r": 3,
+    "enumeration_status": "TIME_LIMIT",
+    "literature_N": 605917055356,
+    "ratio_from_literature_N": {
+     "numerator": "1678993738848402558078080414926181038665169185354653579806894262269083015573112842587599",
+     "denominator": "7085369044589773045404101709320258678202639758715166272316905426518016000000000000000000",
+     "decimal": 0.2369663073697543
+    },
+    "independent_comparison": "unresolved"
+   },
+   {
+    "complete": false,
+    "N_lower_bound": 0,
+    "finished_orbits": [],
+    "batch_states": 43959272,
+    "p": 29,
+    "r": 4,
+    "enumeration_status": "TIME_LIMIT"
+   },
+   {
+    "complete": false,
+    "N_lower_bound": 5649192,
+    "finished_orbits": [],
+    "batch_states": 50281130,
+    "p": 31,
+    "r": 2,
+    "enumeration_status": "TIME_LIMIT",
+    "literature_N": 75265368000033801802565,
+    "ratio_from_literature_N": {
+     "numerator": "8624871084592940347283254195034170618031708354379132108714340033",
+     "denominator": "14071815927709176474937849356131223915206432343982080000000000000",
+     "decimal": 0.6129181286126323
+    },
+    "independent_comparison": "unresolved"
+   },
+   {
+    "complete": false,
+    "N_lower_bound": 0,
+    "finished_orbits": [],
+    "batch_states": 46072755,
+    "p": 31,
+    "r": 3,
+    "enumeration_status": "TIME_LIMIT",
+    "literature_N": 13404947681712,
+    "ratio_from_literature_N": {
+     "numerator": "91680873124406871843124643411828974278252918014825669033826560297675479610912594817940313697289",
+     "denominator": "388811397664124943309811432324376525031039407419434427984958264506532757504000000000000000000000",
+     "decimal": 0.2357978024183475
+    },
+    "independent_comparison": "unresolved"
+   },
+   {
+    "complete": false,
+    "N_lower_bound": 0,
+    "finished_orbits": [],
+    "batch_states": 44770024,
+    "p": 31,
+    "r": 4,
+    "enumeration_status": "TIME_LIMIT"
+   },
+   {
+    "complete": false,
+    "N_lower_bound": 0,
+    "finished_orbits": [],
+    "batch_states": 39020117,
+    "p": 37,
+    "r": 4,
+    "enumeration_status": "TIME_LIMIT"
+   }
+  ]
+ }
+}

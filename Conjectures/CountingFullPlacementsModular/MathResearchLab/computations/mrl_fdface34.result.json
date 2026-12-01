@@ -1,0 +1,17 @@
+{
+ "status": "succeeded",
+ "runtime_seconds": 65.225,
+ "result": {
+  "summary": "All stratified indices checked. Unrestricted count partial at the deadline.",
+  "base_graphs_by_brute_force": 10,
+  "valid_distinct_lifts": 1000000,
+  "permutation_tests": 3000000,
+  "unrestricted_nodes": 155746304,
+  "finished_normalized_first_values": [],
+  "normalized_exterior_leaves_including_partial_branch": 1018,
+  "T25_lower_bound": 1050900,
+  "ratio_lower_bound": "10509/10000",
+  "T25_exact": null,
+  "ratio_exact": null
+ }
+}

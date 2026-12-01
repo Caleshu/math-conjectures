@@ -1,0 +1,3605 @@
+{
+ "status": "succeeded",
+ "runtime_seconds": 0.518,
+ "result": {
+  "summary": "Exact existential decisions for each completed prime. Witnesses use field residues. Null in a completed row means exhaustive absence in the indicated family.",
+  "complete": true,
+  "first_unfinished": null,
+  "rows": [
+   {
+    "p": 17,
+    "window_pair": null,
+    "general_u_v_a_b": null
+   },
+   {
+    "p": 19,
+    "window_pair": null,
+    "general_u_v_a_b": null
+   },
+   {
+    "p": 23,
+    "window_pair": null,
+    "general_u_v_a_b": null
+   },
+   {
+    "p": 29,
+    "window_pair": null,
+    "general_u_v_a_b": null
+   },
+   {
+    "p": 31,
+    "window_pair": null,
+    "general_u_v_a_b": null
+   },
+   {
+    "p": 37,
+    "window_pair": null,
+    "general_u_v_a_b": null
+   },
+   {
+    "p": 41,
+    "window_pair": null,
+    "general_u_v_a_b": null
+   },
+   {
+    "p": 43,
+    "window_pair": null,
+    "general_u_v_a_b": null
+   },
+   {
+    "p": 47,
+    "window_pair": null,
+    "general_u_v_a_b": null
+   },
+   {
+    "p": 53,
+    "window_pair": null,
+    "general_u_v_a_b": null
+   },
+   {
+    "p": 59,
+    "window_pair": null,
+    "general_u_v_a_b": null
+   },
+   {
+    "p": 61,
+    "window_pair": null,
+    "general_u_v_a_b": null
+   },
+   {
+    "p": 67,
+    "window_pair": null,
+    "general_u_v_a_b": null
+   },
+   {
+    "p": 71,
+    "window_pair": null,
+    "general_u_v_a_b": null
+   },
+   {
+    "p": 73,
+    "window_pair": null,
+    "general_u_v_a_b": null
+   },
+   {
+    "p": 79,
+    "window_pair": null,
+    "general_u_v_a_b": null
+   },
+   {
+    "p": 83,
+    "window_pair": null,
+    "general_u_v_a_b": null
+   },
+   {
+    "p": 89,
+    "window_pair": null,
+    "general_u_v_a_b": null
+   },
+   {
+    "p": 97,
+    "window_pair": null,
+    "general_u_v_a_b": null
+   },
+   {
+    "p": 101,
+    "window_pair": null,
+    "general_u_v_a_b": null
+   },
+   {
+    "p": 103,
+    "window_pair": null,
+    "general_u_v_a_b": null
+   },
+   {
+    "p": 107,
+    "window_pair": null,
+    "general_u_v_a_b": null
+   },
+   {
+    "p": 109,
+    "window_pair": null,
+    "general_u_v_a_b": [
+     6,
+     13,
+     37,
+     72
+    ]
+   },
+   {
+    "p": 113,
+    "window_pair": null,
+    "general_u_v_a_b": null
+   },
+   {
+    "p": 127,
+    "window_pair": null,
+    "general_u_v_a_b": null
+   },
+   {
+    "p": 131,
+    "window_pair": null,
+    "general_u_v_a_b": null
+   },
+   {
+    "p": 137,
+    "window_pair": null,
+    "general_u_v_a_b": null
+   },
+   {
+    "p": 139,
+    "window_pair": [
+     62,
+     76
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     62,
+     76
+    ]
+   },
+   {
+    "p": 149,
+    "window_pair": null,
+    "general_u_v_a_b": null
+   },
+   {
+    "p": 151,
+    "window_pair": null,
+    "general_u_v_a_b": [
+     2,
+     64,
+     135,
+     15
+    ]
+   },
+   {
+    "p": 157,
+    "window_pair": null,
+    "general_u_v_a_b": [
+     2,
+     27,
+     145,
+     11
+    ]
+   },
+   {
+    "p": 163,
+    "window_pair": null,
+    "general_u_v_a_b": [
+     2,
+     38,
+     130,
+     32
+    ]
+   },
+   {
+    "p": 167,
+    "window_pair": null,
+    "general_u_v_a_b": [
+     9,
+     19,
+     133,
+     25
+    ]
+   },
+   {
+    "p": 173,
+    "window_pair": null,
+    "general_u_v_a_b": [
+     6,
+     52,
+     136,
+     37
+    ]
+   },
+   {
+    "p": 179,
+    "window_pair": null,
+    "general_u_v_a_b": null
+   },
+   {
+    "p": 181,
+    "window_pair": null,
+    "general_u_v_a_b": [
+     2,
+     74,
+     62,
+     119
+    ]
+   },
+   {
+    "p": 191,
+    "window_pair": null,
+    "general_u_v_a_b": null
+   },
+   {
+    "p": 193,
+    "window_pair": null,
+    "general_u_v_a_b": [
+     2,
+     45,
+     52,
+     141
+    ]
+   },
+   {
+    "p": 197,
+    "window_pair": [
+     72,
+     123
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     72,
+     123
+    ]
+   },
+   {
+    "p": 199,
+    "window_pair": null,
+    "general_u_v_a_b": null
+   },
+   {
+    "p": 211,
+    "window_pair": null,
+    "general_u_v_a_b": null
+   },
+   {
+    "p": 223,
+    "window_pair": null,
+    "general_u_v_a_b": null
+   },
+   {
+    "p": 227,
+    "window_pair": null,
+    "general_u_v_a_b": [
+     2,
+     60,
+     68,
+     158
+    ]
+   },
+   {
+    "p": 229,
+    "window_pair": null,
+    "general_u_v_a_b": [
+     2,
+     16,
+     199,
+     30
+    ]
+   },
+   {
+    "p": 233,
+    "window_pair": null,
+    "general_u_v_a_b": [
+     2,
+     10,
+     87,
+     146
+    ]
+   },
+   {
+    "p": 239,
+    "window_pair": null,
+    "general_u_v_a_b": null
+   },
+   {
+    "p": 241,
+    "window_pair": null,
+    "general_u_v_a_b": [
+     2,
+     52,
+     64,
+     177
+    ]
+   },
+   {
+    "p": 251,
+    "window_pair": null,
+    "general_u_v_a_b": [
+     2,
+     99,
+     144,
+     9
+    ]
+   },
+   {
+    "p": 257,
+    "window_pair": null,
+    "general_u_v_a_b": [
+     2,
+     42,
+     76,
+     181
+    ]
+   },
+   {
+    "p": 263,
+    "window_pair": null,
+    "general_u_v_a_b": [
+     6,
+     11,
+     249,
+     9
+    ]
+   },
+   {
+    "p": 269,
+    "window_pair": [
+     110,
+     159
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     110,
+     159
+    ]
+   },
+   {
+    "p": 271,
+    "window_pair": null,
+    "general_u_v_a_b": [
+     2,
+     122,
+     250,
+     20
+    ]
+   },
+   {
+    "p": 277,
+    "window_pair": [
+     104,
+     173
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     104,
+     173
+    ]
+   },
+   {
+    "p": 281,
+    "window_pair": [
+     115,
+     166
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     115,
+     166
+    ]
+   },
+   {
+    "p": 283,
+    "window_pair": [
+     82,
+     200
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     228,
+     52
+    ]
+   },
+   {
+    "p": 293,
+    "window_pair": [
+     122,
+     168
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     277,
+     15
+    ]
+   },
+   {
+    "p": 307,
+    "window_pair": null,
+    "general_u_v_a_b": [
+     2,
+     20,
+     302,
+     4
+    ]
+   },
+   {
+    "p": 311,
+    "window_pair": null,
+    "general_u_v_a_b": [
+     2,
+     25,
+     129,
+     181
+    ]
+   },
+   {
+    "p": 313,
+    "window_pair": [
+     23,
+     285
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     285,
+     23
+    ]
+   },
+   {
+    "p": 317,
+    "window_pair": [
+     61,
+     254
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     285,
+     30
+    ]
+   },
+   {
+    "p": 331,
+    "window_pair": null,
+    "general_u_v_a_b": [
+     2,
+     28,
+     108,
+     222
+    ]
+   },
+   {
+    "p": 337,
+    "window_pair": null,
+    "general_u_v_a_b": [
+     2,
+     31,
+     257,
+     80
+    ]
+   },
+   {
+    "p": 347,
+    "window_pair": null,
+    "general_u_v_a_b": [
+     2,
+     133,
+     171,
+     175
+    ]
+   },
+   {
+    "p": 349,
+    "window_pair": null,
+    "general_u_v_a_b": [
+     2,
+     16,
+     93,
+     256
+    ]
+   },
+   {
+    "p": 353,
+    "window_pair": [
+     42,
+     310
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     310,
+     42
+    ]
+   },
+   {
+    "p": 359,
+    "window_pair": null,
+    "general_u_v_a_b": [
+     2,
+     24,
+     85,
+     250
+    ]
+   },
+   {
+    "p": 367,
+    "window_pair": null,
+    "general_u_v_a_b": [
+     2,
+     19,
+     279,
+     87
+    ]
+   },
+   {
+    "p": 373,
+    "window_pair": [
+     38,
+     334
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     334,
+     38
+    ]
+   },
+   {
+    "p": 379,
+    "window_pair": null,
+    "general_u_v_a_b": [
+     2,
+     17,
+     315,
+     63
+    ]
+   },
+   {
+    "p": 383,
+    "window_pair": [
+     101,
+     277
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     101,
+     277
+    ]
+   },
+   {
+    "p": 389,
+    "window_pair": null,
+    "general_u_v_a_b": [
+     2,
+     8,
+     131,
+     258
+    ]
+   },
+   {
+    "p": 397,
+    "window_pair": [
+     156,
+     239
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     156,
+     239
+    ]
+   },
+   {
+    "p": 401,
+    "window_pair": [
+     23,
+     167
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     383,
+     18
+    ]
+   },
+   {
+    "p": 409,
+    "window_pair": [
+     127,
+     280
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     359,
+     49
+    ]
+   },
+   {
+    "p": 419,
+    "window_pair": [
+     105,
+     134
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     105,
+     134
+    ]
+   },
+   {
+    "p": 421,
+    "window_pair": [
+     200,
+     221
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     200,
+     221
+    ]
+   },
+   {
+    "p": 431,
+    "window_pair": null,
+    "general_u_v_a_b": [
+     2,
+     21,
+     110,
+     320
+    ]
+   },
+   {
+    "p": 433,
+    "window_pair": [
+     155,
+     271
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     155,
+     271
+    ]
+   },
+   {
+    "p": 439,
+    "window_pair": [
+     27,
+     407
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     407,
+     27
+    ]
+   },
+   {
+    "p": 443,
+    "window_pair": null,
+    "general_u_v_a_b": [
+     2,
+     27,
+     122,
+     320
+    ]
+   },
+   {
+    "p": 449,
+    "window_pair": [
+     45,
+     404
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     406,
+     42
+    ]
+   },
+   {
+    "p": 457,
+    "window_pair": [
+     207,
+     245
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     207,
+     245
+    ]
+   },
+   {
+    "p": 461,
+    "window_pair": [
+     220,
+     241
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     220,
+     241
+    ]
+   },
+   {
+    "p": 463,
+    "window_pair": [
+     182,
+     280
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     182,
+     280
+    ]
+   },
+   {
+    "p": 467,
+    "window_pair": [
+     81,
+     349
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     349,
+     81
+    ]
+   },
+   {
+    "p": 479,
+    "window_pair": [
+     32,
+     180
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     32,
+     180
+    ]
+   },
+   {
+    "p": 487,
+    "window_pair": null,
+    "general_u_v_a_b": [
+     2,
+     22,
+     188,
+     298
+    ]
+   },
+   {
+    "p": 491,
+    "window_pair": [
+     109,
+     258
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     109,
+     258
+    ]
+   },
+   {
+    "p": 499,
+    "window_pair": null,
+    "general_u_v_a_b": [
+     2,
+     27,
+     172,
+     326
+    ]
+   },
+   {
+    "p": 503,
+    "window_pair": null,
+    "general_u_v_a_b": [
+     2,
+     11,
+     200,
+     293
+    ]
+   },
+   {
+    "p": 509,
+    "window_pair": [
+     55,
+     453
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     453,
+     55
+    ]
+   },
+   {
+    "p": 521,
+    "window_pair": [
+     198,
+     321
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     470,
+     51
+    ]
+   },
+   {
+    "p": 523,
+    "window_pair": null,
+    "general_u_v_a_b": [
+     2,
+     42,
+     432,
+     33
+    ]
+   },
+   {
+    "p": 541,
+    "window_pair": [
+     20,
+     134
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     107,
+     177
+    ]
+   },
+   {
+    "p": 547,
+    "window_pair": [
+     259,
+     285
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     259,
+     285
+    ]
+   },
+   {
+    "p": 557,
+    "window_pair": [
+     125,
+     428
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     512,
+     37
+    ]
+   },
+   {
+    "p": 563,
+    "window_pair": null,
+    "general_u_v_a_b": [
+     2,
+     38,
+     167,
+     358
+    ]
+   },
+   {
+    "p": 569,
+    "window_pair": [
+     241,
+     327
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     241,
+     327
+    ]
+   },
+   {
+    "p": 571,
+    "window_pair": [
+     25,
+     275
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     25,
+     275
+    ]
+   },
+   {
+    "p": 577,
+    "window_pair": [
+     266,
+     308
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     266,
+     308
+    ]
+   },
+   {
+    "p": 587,
+    "window_pair": [
+     167,
+     411
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     451,
+     25
+    ]
+   },
+   {
+    "p": 593,
+    "window_pair": [
+     282,
+     309
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     282,
+     309
+    ]
+   },
+   {
+    "p": 599,
+    "window_pair": [
+     215,
+     383
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     215,
+     383
+    ]
+   },
+   {
+    "p": 601,
+    "window_pair": [
+     94,
+     505
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     575,
+     24
+    ]
+   },
+   {
+    "p": 607,
+    "window_pair": [
+     108,
+     331
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     108,
+     331
+    ]
+   },
+   {
+    "p": 613,
+    "window_pair": [
+     295,
+     318
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     295,
+     318
+    ]
+   },
+   {
+    "p": 617,
+    "window_pair": [
+     127,
+     490
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     535,
+     82
+    ]
+   },
+   {
+    "p": 619,
+    "window_pair": [
+     295,
+     321
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     295,
+     321
+    ]
+   },
+   {
+    "p": 631,
+    "window_pair": [
+     56,
+     296
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     566,
+     62
+    ]
+   },
+   {
+    "p": 641,
+    "window_pair": [
+     288,
+     352
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     632,
+     9
+    ]
+   },
+   {
+    "p": 643,
+    "window_pair": [
+     33,
+     448
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     541,
+     101
+    ]
+   },
+   {
+    "p": 647,
+    "window_pair": [
+     139,
+     177
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     207,
+     241
+    ]
+   },
+   {
+    "p": 653,
+    "window_pair": [
+     175,
+     474
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     575,
+     77
+    ]
+   },
+   {
+    "p": 659,
+    "window_pair": null,
+    "general_u_v_a_b": [
+     2,
+     58,
+     312,
+     346
+    ]
+   },
+   {
+    "p": 661,
+    "window_pair": [
+     165,
+     226
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     316,
+     345
+    ]
+   },
+   {
+    "p": 673,
+    "window_pair": [
+     190,
+     255
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     190,
+     255
+    ]
+   },
+   {
+    "p": 677,
+    "window_pair": [
+     235,
+     383
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     235,
+     383
+    ]
+   },
+   {
+    "p": 683,
+    "window_pair": null,
+    "general_u_v_a_b": [
+     2,
+     10,
+     312,
+     361
+    ]
+   },
+   {
+    "p": 691,
+    "window_pair": [
+     201,
+     489
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     668,
+     20
+    ]
+   },
+   {
+    "p": 701,
+    "window_pair": [
+     57,
+     434
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     601,
+     97
+    ]
+   },
+   {
+    "p": 709,
+    "window_pair": [
+     224,
+     393
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     681,
+     26
+    ]
+   },
+   {
+    "p": 719,
+    "window_pair": [
+     34,
+     247
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     34,
+     247
+    ]
+   },
+   {
+    "p": 727,
+    "window_pair": [
+     352,
+     374
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     352,
+     374
+    ]
+   },
+   {
+    "p": 733,
+    "window_pair": [
+     237,
+     495
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     693,
+     37
+    ]
+   },
+   {
+    "p": 739,
+    "window_pair": [
+     363,
+     375
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     363,
+     375
+    ]
+   },
+   {
+    "p": 743,
+    "window_pair": [
+     146,
+     394
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     146,
+     394
+    ]
+   },
+   {
+    "p": 751,
+    "window_pair": [
+     40,
+     608
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     608,
+     40
+    ]
+   },
+   {
+    "p": 757,
+    "window_pair": [
+     375,
+     380
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     375,
+     380
+    ]
+   },
+   {
+    "p": 761,
+    "window_pair": [
+     345,
+     408
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     345,
+     408
+    ]
+   },
+   {
+    "p": 769,
+    "window_pair": [
+     227,
+     542
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     227,
+     542
+    ]
+   },
+   {
+    "p": 773,
+    "window_pair": [
+     348,
+     422
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     348,
+     422
+    ]
+   },
+   {
+    "p": 787,
+    "window_pair": null,
+    "general_u_v_a_b": [
+     2,
+     22,
+     672,
+     92
+    ]
+   },
+   {
+    "p": 797,
+    "window_pair": [
+     39,
+     180
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     767,
+     30
+    ]
+   },
+   {
+    "p": 809,
+    "window_pair": [
+     387,
+     421
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     387,
+     421
+    ]
+   },
+   {
+    "p": 811,
+    "window_pair": [
+     9,
+     405
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     277,
+     533
+    ]
+   },
+   {
+    "p": 821,
+    "window_pair": [
+     47,
+     227
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     226,
+     338
+    ]
+   },
+   {
+    "p": 823,
+    "window_pair": [
+     336,
+     480
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     336,
+     480
+    ]
+   },
+   {
+    "p": 827,
+    "window_pair": [
+     124,
+     702
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     702,
+     124
+    ]
+   },
+   {
+    "p": 829,
+    "window_pair": [
+     86,
+     405
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     777,
+     48
+    ]
+   },
+   {
+    "p": 839,
+    "window_pair": [
+     82,
+     272
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     253,
+     314
+    ]
+   },
+   {
+    "p": 853,
+    "window_pair": [
+     391,
+     462
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     391,
+     462
+    ]
+   },
+   {
+    "p": 857,
+    "window_pair": [
+     34,
+     391
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     848,
+     8
+    ]
+   },
+   {
+    "p": 859,
+    "window_pair": [
+     233,
+     623
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     702,
+     154
+    ]
+   },
+   {
+    "p": 863,
+    "window_pair": [
+     391,
+     471
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     391,
+     471
+    ]
+   },
+   {
+    "p": 877,
+    "window_pair": [
+     22,
+     160
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     199,
+     210
+    ]
+   },
+   {
+    "p": 881,
+    "window_pair": [
+     230,
+     427
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     823,
+     58
+    ]
+   },
+   {
+    "p": 883,
+    "window_pair": [
+     175,
+     358
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     175,
+     358
+    ]
+   },
+   {
+    "p": 887,
+    "window_pair": [
+     391,
+     493
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     391,
+     493
+    ]
+   },
+   {
+    "p": 907,
+    "window_pair": [
+     32,
+     425
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     842,
+     56
+    ]
+   },
+   {
+    "p": 911,
+    "window_pair": [
+     177,
+     546
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     177,
+     546
+    ]
+   },
+   {
+    "p": 919,
+    "window_pair": null,
+    "general_u_v_a_b": [
+     2,
+     22,
+     544,
+     40
+    ]
+   },
+   {
+    "p": 929,
+    "window_pair": [
+     391,
+     538
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     908,
+     20
+    ]
+   },
+   {
+    "p": 937,
+    "window_pair": [
+     383,
+     521
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     891,
+     41
+    ]
+   },
+   {
+    "p": 941,
+    "window_pair": [
+     72,
+     386
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     463,
+     478
+    ]
+   },
+   {
+    "p": 947,
+    "window_pair": [
+     93,
+     107
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     93,
+     107
+    ]
+   },
+   {
+    "p": 953,
+    "window_pair": [
+     459,
+     492
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     459,
+     492
+    ]
+   },
+   {
+    "p": 967,
+    "window_pair": [
+     54,
+     92
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     54,
+     92
+    ]
+   },
+   {
+    "p": 971,
+    "window_pair": [
+     51,
+     313
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     299,
+     501
+    ]
+   },
+   {
+    "p": 977,
+    "window_pair": [
+     66,
+     125
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     66,
+     125
+    ]
+   },
+   {
+    "p": 983,
+    "window_pair": [
+     44,
+     559
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     559,
+     44
+    ]
+   },
+   {
+    "p": 991,
+    "window_pair": [
+     64,
+     160
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     64,
+     160
+    ]
+   },
+   {
+    "p": 997,
+    "window_pair": [
+     69,
+     201
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     451,
+     546
+    ]
+   },
+   {
+    "p": 1009,
+    "window_pair": [
+     474,
+     530
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     474,
+     530
+    ]
+   },
+   {
+    "p": 1013,
+    "window_pair": [
+     160,
+     353
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     498,
+     515
+    ]
+   },
+   {
+    "p": 1019,
+    "window_pair": [
+     140,
+     202
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     260,
+     290
+    ]
+   },
+   {
+    "p": 1021,
+    "window_pair": [
+     15,
+     205
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     491,
+     528
+    ]
+   },
+   {
+    "p": 1031,
+    "window_pair": [
+     277,
+     753
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     951,
+     77
+    ]
+   },
+   {
+    "p": 1033,
+    "window_pair": [
+     222,
+     363
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     358,
+     422
+    ]
+   },
+   {
+    "p": 1039,
+    "window_pair": [
+     484,
+     554
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     484,
+     554
+    ]
+   },
+   {
+    "p": 1049,
+    "window_pair": [
+     133,
+     347
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     274,
+     451
+    ]
+   },
+   {
+    "p": 1051,
+    "window_pair": [
+     433,
+     449
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     433,
+     449
+    ]
+   },
+   {
+    "p": 1061,
+    "window_pair": [
+     25,
+     36
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     25,
+     36
+    ]
+   },
+   {
+    "p": 1063,
+    "window_pair": [
+     401,
+     442
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     461,
+     492
+    ]
+   },
+   {
+    "p": 1069,
+    "window_pair": [
+     104,
+     370
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     454,
+     526
+    ]
+   },
+   {
+    "p": 1087,
+    "window_pair": [
+     196,
+     235
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     418,
+     433
+    ]
+   },
+   {
+    "p": 1091,
+    "window_pair": [
+     145,
+     197
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     145,
+     197
+    ]
+   },
+   {
+    "p": 1093,
+    "window_pair": [
+     131,
+     652
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     1045,
+     48
+    ]
+   },
+   {
+    "p": 1097,
+    "window_pair": [
+     38,
+     97
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     346,
+     352
+    ]
+   },
+   {
+    "p": 1103,
+    "window_pair": [
+     301,
+     354
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     301,
+     354
+    ]
+   },
+   {
+    "p": 1109,
+    "window_pair": [
+     547,
+     562
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     547,
+     562
+    ]
+   },
+   {
+    "p": 1117,
+    "window_pair": [
+     132,
+     419
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     1059,
+     58
+    ]
+   },
+   {
+    "p": 1123,
+    "window_pair": [
+     92,
+     389
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     92,
+     389
+    ]
+   },
+   {
+    "p": 1129,
+    "window_pair": [
+     546,
+     581
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     546,
+     581
+    ]
+   },
+   {
+    "p": 1151,
+    "window_pair": [
+     223,
+     422
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     223,
+     422
+    ]
+   },
+   {
+    "p": 1153,
+    "window_pair": [
+     462,
+     608
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     1119,
+     34
+    ]
+   },
+   {
+    "p": 1163,
+    "window_pair": [
+     113,
+     595
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     536,
+     620
+    ]
+   },
+   {
+    "p": 1171,
+    "window_pair": [
+     171,
+     473
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     584,
+     586
+    ]
+   },
+   {
+    "p": 1181,
+    "window_pair": [
+     575,
+     606
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     575,
+     606
+    ]
+   },
+   {
+    "p": 1187,
+    "window_pair": [
+     462,
+     724
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     1171,
+     15
+    ]
+   },
+   {
+    "p": 1193,
+    "window_pair": [
+     166,
+     230
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     439,
+     464
+    ]
+   },
+   {
+    "p": 1201,
+    "window_pair": [
+     382,
+     574
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     583,
+     618
+    ]
+   },
+   {
+    "p": 1213,
+    "window_pair": [
+     296,
+     372
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     296,
+     372
+    ]
+   },
+   {
+    "p": 1217,
+    "window_pair": [
+     90,
+     106
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     355,
+     365
+    ]
+   },
+   {
+    "p": 1223,
+    "window_pair": [
+     251,
+     538
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     251,
+     538
+    ]
+   },
+   {
+    "p": 1229,
+    "window_pair": [
+     94,
+     118
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     94,
+     118
+    ]
+   },
+   {
+    "p": 1231,
+    "window_pair": [
+     180,
+     342
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     180,
+     342
+    ]
+   },
+   {
+    "p": 1237,
+    "window_pair": [
+     269,
+     326
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     269,
+     326
+    ]
+   },
+   {
+    "p": 1249,
+    "window_pair": [
+     154,
+     249
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     584,
+     663
+    ]
+   },
+   {
+    "p": 1259,
+    "window_pair": [
+     162,
+     277
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     225,
+     282
+    ]
+   },
+   {
+    "p": 1277,
+    "window_pair": [
+     113,
+     173
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     611,
+     659
+    ]
+   },
+   {
+    "p": 1279,
+    "window_pair": [
+     35,
+     81
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     35,
+     81
+    ]
+   },
+   {
+    "p": 1283,
+    "window_pair": [
+     278,
+     715
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     278,
+     715
+    ]
+   },
+   {
+    "p": 1289,
+    "window_pair": [
+     226,
+     362
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     628,
+     660
+    ]
+   },
+   {
+    "p": 1291,
+    "window_pair": [
+     222,
+     401
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     1264,
+     24
+    ]
+   },
+   {
+    "p": 1297,
+    "window_pair": [
+     256,
+     351
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     256,
+     351
+    ]
+   },
+   {
+    "p": 1301,
+    "window_pair": [
+     531,
+     649
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     590,
+     675
+    ]
+   },
+   {
+    "p": 1303,
+    "window_pair": [
+     137,
+     231
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     637,
+     663
+    ]
+   },
+   {
+    "p": 1307,
+    "window_pair": [
+     78,
+     103
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     78,
+     103
+    ]
+   },
+   {
+    "p": 1319,
+    "window_pair": [
+     104,
+     138
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     104,
+     138
+    ]
+   },
+   {
+    "p": 1321,
+    "window_pair": [
+     153,
+     505
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     1272,
+     49
+    ]
+   },
+   {
+    "p": 1327,
+    "window_pair": [
+     100,
+     201
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     100,
+     201
+    ]
+   },
+   {
+    "p": 1361,
+    "window_pair": [
+     619,
+     677
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     619,
+     677
+    ]
+   },
+   {
+    "p": 1367,
+    "window_pair": [
+     138,
+     298
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     393,
+     457
+    ]
+   },
+   {
+    "p": 1373,
+    "window_pair": [
+     479,
+     653
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     1304,
+     38
+    ]
+   },
+   {
+    "p": 1381,
+    "window_pair": [
+     618,
+     762
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     1344,
+     37
+    ]
+   },
+   {
+    "p": 1399,
+    "window_pair": [
+     407,
+     447
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     407,
+     447
+    ]
+   },
+   {
+    "p": 1409,
+    "window_pair": [
+     34,
+     642
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     654,
+     754
+    ]
+   },
+   {
+    "p": 1423,
+    "window_pair": [
+     301,
+     434
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     301,
+     434
+    ]
+   },
+   {
+    "p": 1427,
+    "window_pair": [
+     20,
+     352
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     498,
+     767
+    ]
+   },
+   {
+    "p": 1429,
+    "window_pair": [
+     96,
+     176
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     708,
+     719
+    ]
+   },
+   {
+    "p": 1433,
+    "window_pair": [
+     141,
+     165
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     417,
+     428
+    ]
+   },
+   {
+    "p": 1439,
+    "window_pair": [
+     259,
+     422
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     277,
+     439
+    ]
+   },
+   {
+    "p": 1447,
+    "window_pair": [
+     257,
+     366
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     1392,
+     52
+    ]
+   },
+   {
+    "p": 1451,
+    "window_pair": [
+     142,
+     459
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     709,
+     741
+    ]
+   },
+   {
+    "p": 1453,
+    "window_pair": [
+     56,
+     611
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     722,
+     727
+    ]
+   },
+   {
+    "p": 1459,
+    "window_pair": [
+     89,
+     164
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     499,
+     523
+    ]
+   },
+   {
+    "p": 1471,
+    "window_pair": [
+     48,
+     155
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     469,
+     506
+    ]
+   },
+   {
+    "p": 1481,
+    "window_pair": [
+     64,
+     81
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     64,
+     81
+    ]
+   },
+   {
+    "p": 1483,
+    "window_pair": [
+     704,
+     778
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     704,
+     778
+    ]
+   },
+   {
+    "p": 1487,
+    "window_pair": [
+     233,
+     402
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     233,
+     402
+    ]
+   },
+   {
+    "p": 1489,
+    "window_pair": [
+     269,
+     371
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     699,
+     786
+    ]
+   },
+   {
+    "p": 1493,
+    "window_pair": [
+     87,
+     196
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     612,
+     638
+    ]
+   },
+   {
+    "p": 1499,
+    "window_pair": [
+     112,
+     487
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     1447,
+     51
+    ]
+   },
+   {
+    "p": 1511,
+    "window_pair": [
+     100,
+     252
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     686,
+     824
+    ]
+   },
+   {
+    "p": 1523,
+    "window_pair": [
+     303,
+     747
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     510,
+     814
+    ]
+   },
+   {
+    "p": 1531,
+    "window_pair": [
+     88,
+     193
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     469,
+     501
+    ]
+   },
+   {
+    "p": 1543,
+    "window_pair": [
+     242,
+     307
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     1524,
+     18
+    ]
+   },
+   {
+    "p": 1549,
+    "window_pair": [
+     129,
+     400
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     407,
+     426
+    ]
+   },
+   {
+    "p": 1553,
+    "window_pair": [
+     121,
+     443
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     570,
+     614
+    ]
+   },
+   {
+    "p": 1559,
+    "window_pair": [
+     8,
+     9
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     8,
+     9
+    ]
+   },
+   {
+    "p": 1567,
+    "window_pair": [
+     346,
+     437
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     346,
+     437
+    ]
+   },
+   {
+    "p": 1571,
+    "window_pair": [
+     95,
+     271
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     759,
+     809
+    ]
+   },
+   {
+    "p": 1579,
+    "window_pair": [
+     102,
+     127
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     102,
+     127
+    ]
+   },
+   {
+    "p": 1583,
+    "window_pair": [
+     156,
+     300
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     701,
+     744
+    ]
+   },
+   {
+    "p": 1597,
+    "window_pair": [
+     52,
+     380
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     580,
+     623
+    ]
+   },
+   {
+    "p": 1601,
+    "window_pair": [
+     136,
+     468
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     761,
+     840
+    ]
+   },
+   {
+    "p": 1607,
+    "window_pair": [
+     224,
+     278
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     224,
+     278
+    ]
+   },
+   {
+    "p": 1609,
+    "window_pair": [
+     170,
+     477
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     451,
+     484
+    ]
+   },
+   {
+    "p": 1613,
+    "window_pair": [
+     71,
+     607
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     1593,
+     18
+    ]
+   },
+   {
+    "p": 1619,
+    "window_pair": [
+     444,
+     589
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     444,
+     589
+    ]
+   },
+   {
+    "p": 1621,
+    "window_pair": [
+     354,
+     577
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     810,
+     811
+    ]
+   },
+   {
+    "p": 1627,
+    "window_pair": [
+     582,
+     771
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     1591,
+     33
+    ]
+   },
+   {
+    "p": 1637,
+    "window_pair": [
+     146,
+     210
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     778,
+     785
+    ]
+   },
+   {
+    "p": 1657,
+    "window_pair": [
+     84,
+     628
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     570,
+     690
+    ]
+   },
+   {
+    "p": 1663,
+    "window_pair": [
+     105,
+     245
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     188,
+     317
+    ]
+   },
+   {
+    "p": 1667,
+    "window_pair": [
+     65,
+     311
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     675,
+     836
+    ]
+   },
+   {
+    "p": 1669,
+    "window_pair": [
+     114,
+     311
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     711,
+     788
+    ]
+   },
+   {
+    "p": 1693,
+    "window_pair": [
+     97,
+     310
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     827,
+     864
+    ]
+   },
+   {
+    "p": 1697,
+    "window_pair": [
+     253,
+     361
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     423,
+     471
+    ]
+   },
+   {
+    "p": 1699,
+    "window_pair": [
+     250,
+     439
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     1524,
+     8
+    ]
+   },
+   {
+    "p": 1709,
+    "window_pair": [
+     318,
+     345
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     318,
+     345
+    ]
+   },
+   {
+    "p": 1721,
+    "window_pair": [
+     555,
+     888
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     1638,
+     83
+    ]
+   },
+   {
+    "p": 1723,
+    "window_pair": [
+     242,
+     287
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     394,
+     411
+    ]
+   },
+   {
+    "p": 1733,
+    "window_pair": [
+     132,
+     249
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     1717,
+     16
+    ]
+   },
+   {
+    "p": 1741,
+    "window_pair": [
+     18,
+     282
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     414,
+     506
+    ]
+   },
+   {
+    "p": 1747,
+    "window_pair": [
+     14,
+     350
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     583,
+     695
+    ]
+   },
+   {
+    "p": 1753,
+    "window_pair": [
+     114,
+     121
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     114,
+     121
+    ]
+   },
+   {
+    "p": 1759,
+    "window_pair": [
+     136,
+     265
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     136,
+     265
+    ]
+   },
+   {
+    "p": 1777,
+    "window_pair": [
+     75,
+     210
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     882,
+     895
+    ]
+   },
+   {
+    "p": 1783,
+    "window_pair": [
+     464,
+     486
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     464,
+     486
+    ]
+   },
+   {
+    "p": 1787,
+    "window_pair": [
+     77,
+     90
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     77,
+     90
+    ]
+   },
+   {
+    "p": 1789,
+    "window_pair": [
+     15,
+     103
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     769,
+     787
+    ]
+   },
+   {
+    "p": 1801,
+    "window_pair": [
+     62,
+     191
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     411,
+     493
+    ]
+   },
+   {
+    "p": 1811,
+    "window_pair": [
+     42,
+     259
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     287,
+     416
+    ]
+   },
+   {
+    "p": 1823,
+    "window_pair": [
+     8,
+     13
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     8,
+     13
+    ]
+   },
+   {
+    "p": 1831,
+    "window_pair": [
+     471,
+     483
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     471,
+     483
+    ]
+   },
+   {
+    "p": 1847,
+    "window_pair": [
+     31,
+     102
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     31,
+     102
+    ]
+   },
+   {
+    "p": 1861,
+    "window_pair": [
+     219,
+     225
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     219,
+     225
+    ]
+   },
+   {
+    "p": 1867,
+    "window_pair": [
+     129,
+     315
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     1779,
+     85
+    ]
+   },
+   {
+    "p": 1871,
+    "window_pair": [
+     81,
+     131
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     518,
+     553
+    ]
+   },
+   {
+    "p": 1873,
+    "window_pair": [
+     194,
+     221
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     194,
+     221
+    ]
+   },
+   {
+    "p": 1877,
+    "window_pair": [
+     57,
+     231
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     1852,
+     25
+    ]
+   },
+   {
+    "p": 1879,
+    "window_pair": [
+     19,
+     255
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     1833,
+     45
+    ]
+   },
+   {
+    "p": 1889,
+    "window_pair": [
+     118,
+     292
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     556,
+     606
+    ]
+   },
+   {
+    "p": 1901,
+    "window_pair": [
+     118,
+     210
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     926,
+     975
+    ]
+   },
+   {
+    "p": 1907,
+    "window_pair": [
+     184,
+     440
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     902,
+     1000
+    ]
+   },
+   {
+    "p": 1913,
+    "window_pair": [
+     310,
+     492
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     950,
+     954
+    ]
+   },
+   {
+    "p": 1931,
+    "window_pair": [
+     46,
+     194
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     850,
+     858
+    ]
+   },
+   {
+    "p": 1933,
+    "window_pair": [
+     180,
+     541
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     773,
+     815
+    ]
+   },
+   {
+    "p": 1949,
+    "window_pair": [
+     211,
+     436
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     618,
+     677
+    ]
+   },
+   {
+    "p": 1951,
+    "window_pair": [
+     68,
+     130
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     655,
+     671
+    ]
+   },
+   {
+    "p": 1973,
+    "window_pair": [
+     28,
+     282
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     1942,
+     29
+    ]
+   },
+   {
+    "p": 1979,
+    "window_pair": [
+     441,
+     714
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     745,
+     859
+    ]
+   },
+   {
+    "p": 1987,
+    "window_pair": [
+     104,
+     254
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     104,
+     254
+    ]
+   },
+   {
+    "p": 1993,
+    "window_pair": [
+     49,
+     577
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     985,
+     1007
+    ]
+   },
+   {
+    "p": 1997,
+    "window_pair": [
+     330,
+     457
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     995,
+     999
+    ]
+   },
+   {
+    "p": 1999,
+    "window_pair": [
+     205,
+     407
+    ],
+    "general_u_v_a_b": [
+     2,
+     4,
+     878,
+     891
+    ]
+   }
+  ],
+  "no_length_15_pair": [
+   17,
+   19,
+   23,
+   29,
+   31,
+   37,
+   41,
+   43,
+   47,
+   53,
+   59,
+   61,
+   67,
+   71,
+   73,
+   79,
+   83,
+   89,
+   97,
+   101,
+   103,
+   107,
+   109,
+   113,
+   127,
+   131,
+   137,
+   149,
+   151,
+   157,
+   163,
+   167,
+   173,
+   179,
+   181,
+   191,
+   193,
+   199,
+   211,
+   223,
+   227,
+   229,
+   233,
+   239,
+   241,
+   251,
+   257,
+   263,
+   271,
+   307,
+   311,
+   331,
+   337,
+   347,
+   349,
+   359,
+   367,
+   379,
+   389,
+   431,
+   443,
+   487,
+   499,
+   503,
+   523,
+   563,
+   659,
+   683,
+   787,
+   919
+  ],
+  "no_admissible_coefficient_pair_with_collision": [
+   17,
+   19,
+   23,
+   29,
+   31,
+   37,
+   41,
+   43,
+   47,
+   53,
+   59,
+   61,
+   67,
+   71,
+   73,
+   79,
+   83,
+   89,
+   97,
+   101,
+   103,
+   107,
+   113,
+   127,
+   131,
+   137,
+   149,
+   179,
+   191,
+   199,
+   211,
+   223,
+   239
+  ],
+  "sanity_checks": "Synthetic positive control, independent signed exhaustive comparison at 17 when in range, direct verification of every witness, and comparison of the two searches."
+ }
+}

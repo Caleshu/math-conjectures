@@ -1,0 +1,450 @@
+{
+ "status": "succeeded",
+ "runtime_seconds": 3.53,
+ "result": {
+  "summary": "All noncollinear orbit minima reconciled against independent labelled counts at every first point. Every noncollinear orbit is excluded.",
+  "complete": true,
+  "shards": [
+   {
+    "root_index": 0,
+    "first_point": 531,
+    "labelled": 186764,
+    "orbit_weighted": 1734624,
+    "rules_labelled": {
+     "capacity": 1734624
+    },
+    "rules_orbits": {
+     "capacity": 72276
+    },
+    "G_histogram": {
+     "6": 177000,
+     "7": 87336,
+     "5": 289848,
+     "8": 34536,
+     "10": 3408,
+     "9": 11664,
+     "4": 377784,
+     "3": 367536,
+     "2": 250848,
+     "0": 22272,
+     "1": 111432,
+     "11": 696,
+     "12": 240,
+     "14": 24
+    },
+    "images_by_first_point": {
+     "531": 186764,
+     "550": 186764,
+     "541": 186764,
+     "540": 186764,
+     "533": 70880,
+     "548": 70880,
+     "535": 70880,
+     "546": 70880,
+     "532": 45442,
+     "549": 45442,
+     "537": 45442,
+     "544": 45442,
+     "534": 78082,
+     "547": 78082,
+     "543": 78082,
+     "538": 78082,
+     "536": 52488,
+     "545": 52488,
+     "539": 52488,
+     "542": 52488
+    },
+    "collinear_control_weight": 168,
+    "unexcluded": []
+   },
+   {
+    "root_index": 1,
+    "first_point": 532,
+    "labelled": 73284,
+    "orbit_weighted": 289320,
+    "rules_labelled": {
+     "capacity": 289320
+    },
+    "rules_orbits": {
+     "capacity": 12055
+    },
+    "G_histogram": {
+     "3": 67608,
+     "5": 39024,
+     "2": 54840,
+     "4": 58560,
+     "1": 28224,
+     "0": 7032,
+     "6": 20040,
+     "7": 8952,
+     "8": 3360,
+     "10": 336,
+     "9": 1272,
+     "11": 48,
+     "12": 24
+    },
+    "images_by_first_point": {
+     "532": 27842,
+     "549": 27842,
+     "537": 27842,
+     "544": 27842,
+     "534": 14350,
+     "547": 14350,
+     "543": 14350,
+     "538": 14350,
+     "533": 17782,
+     "548": 17782,
+     "535": 17782,
+     "546": 17782,
+     "539": 12356,
+     "542": 12356,
+     "536": 12356,
+     "545": 12356
+    },
+    "collinear_control_weight": 72,
+    "unexcluded": []
+   },
+   {
+    "root_index": 2,
+    "first_point": 533,
+    "labelled": 103914,
+    "orbit_weighted": 142344,
+    "rules_labelled": {
+     "capacity": 142344
+    },
+    "rules_orbits": {
+     "capacity": 5931
+    },
+    "G_histogram": {
+     "6": 10920,
+     "5": 20472,
+     "4": 29856,
+     "2": 24264,
+     "3": 32592,
+     "1": 11760,
+     "7": 6072,
+     "10": 336,
+     "8": 2280,
+     "9": 576,
+     "0": 3120,
+     "11": 72,
+     "12": 24
+    },
+    "images_by_first_point": {
+     "533": 15252,
+     "548": 15252,
+     "535": 15252,
+     "546": 15252,
+     "539": 12224,
+     "542": 12224,
+     "536": 12224,
+     "545": 12224,
+     "538": 8110,
+     "543": 8110,
+     "547": 8110,
+     "534": 8110
+    },
+    "collinear_control_weight": 48,
+    "unexcluded": []
+   },
+   {
+    "root_index": 3,
+    "first_point": 534,
+    "labelled": 125556,
+    "orbit_weighted": 160536,
+    "rules_labelled": {
+     "capacity": 160536
+    },
+    "rules_orbits": {
+     "capacity": 6689
+    },
+    "G_histogram": {
+     "4": 32400,
+     "2": 34368,
+     "3": 38904,
+     "5": 18552,
+     "6": 9240,
+     "9": 288,
+     "7": 3312,
+     "1": 18240,
+     "8": 1104,
+     "0": 4056,
+     "10": 72
+    },
+    "images_by_first_point": {
+     "534": 25014,
+     "547": 25014,
+     "543": 25014,
+     "538": 25014,
+     "536": 15120,
+     "545": 15120,
+     "539": 15120,
+     "542": 15120
+    },
+    "collinear_control_weight": 0,
+    "unexcluded": []
+   },
+   {
+    "root_index": 4,
+    "first_point": 535,
+    "labelled": 103914,
+    "orbit_weighted": 0,
+    "rules_labelled": {},
+    "rules_orbits": {},
+    "G_histogram": {},
+    "images_by_first_point": {},
+    "collinear_control_weight": 0,
+    "unexcluded": []
+   },
+   {
+    "root_index": 5,
+    "first_point": 536,
+    "labelled": 92818,
+    "orbit_weighted": 2520,
+    "rules_labelled": {
+     "capacity": 2520
+    },
+    "rules_orbits": {
+     "capacity": 105
+    },
+    "G_histogram": {
+     "3": 768,
+     "2": 528,
+     "4": 432,
+     "5": 336,
+     "8": 24,
+     "1": 240,
+     "6": 120,
+     "7": 48,
+     "0": 24
+    },
+    "images_by_first_point": {
+     "536": 630,
+     "545": 630,
+     "539": 630,
+     "542": 630
+    },
+    "collinear_control_weight": 0,
+    "unexcluded": []
+   },
+   {
+    "root_index": 6,
+    "first_point": 537,
+    "labelled": 73284,
+    "orbit_weighted": 0,
+    "rules_labelled": {},
+    "rules_orbits": {},
+    "G_histogram": {},
+    "images_by_first_point": {},
+    "collinear_control_weight": 0,
+    "unexcluded": []
+   },
+   {
+    "root_index": 7,
+    "first_point": 538,
+    "labelled": 125556,
+    "orbit_weighted": 0,
+    "rules_labelled": {},
+    "rules_orbits": {},
+    "G_histogram": {},
+    "images_by_first_point": {},
+    "collinear_control_weight": 0,
+    "unexcluded": []
+   },
+   {
+    "root_index": 8,
+    "first_point": 539,
+    "labelled": 92818,
+    "orbit_weighted": 0,
+    "rules_labelled": {},
+    "rules_orbits": {},
+    "G_histogram": {},
+    "images_by_first_point": {},
+    "collinear_control_weight": 0,
+    "unexcluded": []
+   },
+   {
+    "root_index": 9,
+    "first_point": 540,
+    "labelled": 186764,
+    "orbit_weighted": 0,
+    "rules_labelled": {},
+    "rules_orbits": {},
+    "G_histogram": {},
+    "images_by_first_point": {},
+    "collinear_control_weight": 0,
+    "unexcluded": []
+   },
+   {
+    "root_index": 10,
+    "first_point": 541,
+    "labelled": 186764,
+    "orbit_weighted": 0,
+    "rules_labelled": {},
+    "rules_orbits": {},
+    "G_histogram": {},
+    "images_by_first_point": {},
+    "collinear_control_weight": 0,
+    "unexcluded": []
+   },
+   {
+    "root_index": 11,
+    "first_point": 542,
+    "labelled": 92818,
+    "orbit_weighted": 0,
+    "rules_labelled": {},
+    "rules_orbits": {},
+    "G_histogram": {},
+    "images_by_first_point": {},
+    "collinear_control_weight": 0,
+    "unexcluded": []
+   },
+   {
+    "root_index": 12,
+    "first_point": 543,
+    "labelled": 125556,
+    "orbit_weighted": 0,
+    "rules_labelled": {},
+    "rules_orbits": {},
+    "G_histogram": {},
+    "images_by_first_point": {},
+    "collinear_control_weight": 0,
+    "unexcluded": []
+   },
+   {
+    "root_index": 13,
+    "first_point": 544,
+    "labelled": 73284,
+    "orbit_weighted": 0,
+    "rules_labelled": {},
+    "rules_orbits": {},
+    "G_histogram": {},
+    "images_by_first_point": {},
+    "collinear_control_weight": 0,
+    "unexcluded": []
+   },
+   {
+    "root_index": 14,
+    "first_point": 545,
+    "labelled": 92818,
+    "orbit_weighted": 0,
+    "rules_labelled": {},
+    "rules_orbits": {},
+    "G_histogram": {},
+    "images_by_first_point": {},
+    "collinear_control_weight": 0,
+    "unexcluded": []
+   },
+   {
+    "root_index": 15,
+    "first_point": 546,
+    "labelled": 103914,
+    "orbit_weighted": 0,
+    "rules_labelled": {},
+    "rules_orbits": {},
+    "G_histogram": {},
+    "images_by_first_point": {},
+    "collinear_control_weight": 0,
+    "unexcluded": []
+   },
+   {
+    "root_index": 16,
+    "first_point": 547,
+    "labelled": 125556,
+    "orbit_weighted": 0,
+    "rules_labelled": {},
+    "rules_orbits": {},
+    "G_histogram": {},
+    "images_by_first_point": {},
+    "collinear_control_weight": 0,
+    "unexcluded": []
+   },
+   {
+    "root_index": 17,
+    "first_point": 548,
+    "labelled": 103914,
+    "orbit_weighted": 0,
+    "rules_labelled": {},
+    "rules_orbits": {},
+    "G_histogram": {},
+    "images_by_first_point": {},
+    "collinear_control_weight": 0,
+    "unexcluded": []
+   },
+   {
+    "root_index": 18,
+    "first_point": 549,
+    "labelled": 73284,
+    "orbit_weighted": 0,
+    "rules_labelled": {},
+    "rules_orbits": {},
+    "G_histogram": {},
+    "images_by_first_point": {},
+    "collinear_control_weight": 0,
+    "unexcluded": []
+   },
+   {
+    "root_index": 19,
+    "first_point": 550,
+    "labelled": 186764,
+    "orbit_weighted": 0,
+    "rules_labelled": {},
+    "rules_orbits": {},
+    "G_histogram": {},
+    "images_by_first_point": {},
+    "collinear_control_weight": 0,
+    "unexcluded": []
+   }
+  ],
+  "point_ids": "zero-based (1,i,j) in lexicographic order, then (0,1,j), then (0,0,1)",
+  "root_order": [
+   531,
+   532,
+   533,
+   534,
+   535,
+   536,
+   537,
+   538,
+   539,
+   540,
+   541,
+   542,
+   543,
+   544,
+   545,
+   546,
+   547,
+   548,
+   549,
+   550
+  ],
+  "N_noncollinear": 2329344,
+  "N_including_collinear": 2329632,
+  "completed_labelled": 2329344,
+  "completed_orbit_weight": 2329344,
+  "G_histogram": {
+   "6": 217320,
+   "7": 105720,
+   "5": 368232,
+   "8": 41304,
+   "10": 4152,
+   "9": 13800,
+   "4": 499032,
+   "3": 507408,
+   "2": 364848,
+   "0": 36504,
+   "1": 169896,
+   "11": 816,
+   "12": 288,
+   "14": 24
+  },
+  "rules_labelled": {
+   "capacity": 2329344
+  },
+  "rules_orbits": {
+   "capacity": 97056
+  },
+  "collinear_control_weight": 288
+ }
+}

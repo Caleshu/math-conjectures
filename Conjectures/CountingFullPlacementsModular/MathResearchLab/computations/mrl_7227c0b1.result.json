@@ -1,0 +1,6068 @@
+{
+ "status": "succeeded",
+ "runtime_seconds": 39.387,
+ "result": {
+  "summary": "All seed orbits exhausted for the nonlinear-section count",
+  "p": 23,
+  "mode": "decide",
+  "status": "COMPLETE",
+  "shards": [
+   {
+    "orbit": 0,
+    "weight": 4,
+    "complete": true,
+    "nine": {
+     "all_linear": 186780,
+     "nonlinear": 132,
+     "examples": [
+      [
+       [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22
+       ],
+       [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22
+       ],
+       [
+        17,
+        11,
+        5,
+        22,
+        16,
+        10,
+        4,
+        21,
+        15,
+        9,
+        3
+       ],
+       [
+        9,
+        18,
+        4,
+        13,
+        22,
+        8,
+        17,
+        3,
+        12,
+        21,
+        7
+       ],
+       [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22
+       ],
+       [
+        20,
+        17,
+        14,
+        11,
+        8,
+        5,
+        2,
+        22,
+        19,
+        16,
+        13
+       ],
+       [
+        8,
+        16,
+        1,
+        9,
+        17,
+        2,
+        10,
+        18,
+        3,
+        11,
+        19
+       ],
+       [
+        10,
+        20,
+        7,
+        17,
+        4,
+        14,
+        1,
+        11,
+        21,
+        8,
+        18
+       ],
+       [
+        6,
+        9,
+        11,
+        1,
+        3,
+        16,
+        18,
+        2,
+        10,
+        19,
+        15
+       ]
+      ],
+      [
+       [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22
+       ],
+       [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22
+       ],
+       [
+        17,
+        11,
+        5,
+        22,
+        16,
+        10,
+        4,
+        21,
+        15,
+        9,
+        3
+       ],
+       [
+        9,
+        18,
+        4,
+        13,
+        22,
+        8,
+        17,
+        3,
+        12,
+        21,
+        7
+       ],
+       [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22
+       ],
+       [
+        20,
+        17,
+        14,
+        11,
+        8,
+        5,
+        2,
+        22,
+        19,
+        16,
+        13
+       ],
+       [
+        8,
+        16,
+        1,
+        9,
+        17,
+        2,
+        10,
+        18,
+        3,
+        11,
+        19
+       ],
+       [
+        10,
+        20,
+        7,
+        17,
+        4,
+        14,
+        1,
+        11,
+        21,
+        8,
+        18
+       ],
+       [
+        6,
+        12,
+        2,
+        7,
+        3,
+        13,
+        18,
+        14,
+        1,
+        19,
+        15
+       ]
+      ],
+      [
+       [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22
+       ],
+       [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22
+       ],
+       [
+        17,
+        11,
+        5,
+        22,
+        16,
+        10,
+        4,
+        21,
+        15,
+        9,
+        3
+       ],
+       [
+        9,
+        18,
+        4,
+        13,
+        22,
+        8,
+        17,
+        3,
+        12,
+        21,
+        7
+       ],
+       [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22
+       ],
+       [
+        20,
+        17,
+        14,
+        11,
+        8,
+        5,
+        2,
+        22,
+        19,
+        16,
+        13
+       ],
+       [
+        8,
+        16,
+        1,
+        9,
+        17,
+        2,
+        10,
+        18,
+        3,
+        11,
+        19
+       ],
+       [
+        10,
+        20,
+        7,
+        17,
+        4,
+        14,
+        1,
+        11,
+        21,
+        8,
+        18
+       ],
+       [
+        6,
+        15,
+        18,
+        7,
+        21,
+        4,
+        11,
+        14,
+        10,
+        22,
+        20
+       ]
+      ],
+      [
+       [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22
+       ],
+       [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22
+       ],
+       [
+        17,
+        11,
+        5,
+        22,
+        16,
+        10,
+        4,
+        21,
+        15,
+        9,
+        3
+       ],
+       [
+        9,
+        18,
+        4,
+        13,
+        22,
+        8,
+        17,
+        3,
+        12,
+        21,
+        7
+       ],
+       [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22
+       ],
+       [
+        20,
+        17,
+        14,
+        11,
+        8,
+        5,
+        2,
+        22,
+        19,
+        16,
+        13
+       ],
+       [
+        8,
+        16,
+        1,
+        9,
+        17,
+        2,
+        10,
+        18,
+        3,
+        11,
+        19
+       ],
+       [
+        10,
+        20,
+        7,
+        17,
+        4,
+        14,
+        1,
+        11,
+        21,
+        8,
+        18
+       ],
+       [
+        16,
+        12,
+        8,
+        1,
+        21,
+        4,
+        18,
+        14,
+        10,
+        6,
+        20
+       ]
+      ],
+      [
+       [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22
+       ],
+       [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22
+       ],
+       [
+        17,
+        11,
+        5,
+        22,
+        16,
+        10,
+        4,
+        21,
+        15,
+        9,
+        3
+       ],
+       [
+        9,
+        18,
+        4,
+        13,
+        22,
+        8,
+        17,
+        3,
+        12,
+        21,
+        7
+       ],
+       [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22
+       ],
+       [
+        20,
+        17,
+        14,
+        11,
+        8,
+        5,
+        2,
+        22,
+        19,
+        16,
+        13
+       ],
+       [
+        8,
+        16,
+        1,
+        9,
+        17,
+        2,
+        10,
+        18,
+        3,
+        11,
+        19
+       ],
+       [
+        10,
+        20,
+        7,
+        17,
+        4,
+        14,
+        1,
+        11,
+        21,
+        8,
+        18
+       ],
+       [
+        16,
+        12,
+        8,
+        18,
+        3,
+        22,
+        19,
+        2,
+        10,
+        6,
+        14
+       ]
+      ]
+     ],
+     "complete": true,
+     "weighted_all_linear": 747120,
+     "weighted_nonlinear": 528
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 132,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 1,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 2,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 3,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 4,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 5,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 6,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 7,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 8,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 9,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 10,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 11,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 12,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 13,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 14,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 15,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 16,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 17,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 18,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 19,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 20,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 21,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 22,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 23,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 24,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 25,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 26,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 27,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 28,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 29,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 30,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 31,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 32,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 33,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 34,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 35,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 36,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 37,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 38,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 39,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 40,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 41,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 42,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 43,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 44,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 45,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 46,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 47,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 48,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 49,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 50,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 51,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 52,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 53,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 54,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 55,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 56,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 57,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 58,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 59,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 60,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 61,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 62,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 63,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 64,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 65,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 66,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 67,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 68,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 69,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 70,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 71,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 72,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 73,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 74,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 75,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 76,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 77,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 78,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 79,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 80,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 81,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 82,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 83,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 84,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 85,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 86,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 87,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 88,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 89,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 90,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 91,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 92,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 93,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 94,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 95,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 96,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 97,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 98,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 99,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 100,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 101,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 102,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 103,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 104,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 105,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 106,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 107,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 108,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 109,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 110,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 111,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 112,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 113,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 114,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 115,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 116,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 117,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 118,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 119,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 120,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 121,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 122,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 123,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 124,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 125,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 126,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 127,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 128,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 129,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 130,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 131,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 132,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 133,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 134,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 135,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 136,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 137,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 138,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 139,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 140,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 141,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 142,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 143,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 144,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 145,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 146,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 147,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 148,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 149,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 150,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 151,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 152,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 153,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 154,
+    "weight": 4,
+    "complete": true,
+    "nine": {
+     "all_linear": 73298,
+     "nonlinear": 88,
+     "examples": [
+      [
+       [
+        3,
+        6,
+        9,
+        12,
+        15,
+        18,
+        21,
+        1,
+        4,
+        7,
+        10
+       ],
+       [
+        4,
+        8,
+        12,
+        16,
+        20,
+        1,
+        5,
+        9,
+        13,
+        17,
+        21
+       ],
+       [
+        8,
+        16,
+        1,
+        9,
+        17,
+        2,
+        10,
+        18,
+        3,
+        11,
+        19
+       ],
+       [
+        6,
+        12,
+        7,
+        1,
+        3,
+        15,
+        19,
+        14,
+        10,
+        2,
+        18
+       ],
+       [
+        3,
+        6,
+        9,
+        12,
+        15,
+        18,
+        21,
+        1,
+        4,
+        7,
+        10
+       ],
+       [
+        18,
+        13,
+        8,
+        3,
+        21,
+        16,
+        11,
+        6,
+        1,
+        19,
+        14
+       ],
+       [
+        15,
+        7,
+        22,
+        14,
+        6,
+        21,
+        13,
+        5,
+        20,
+        12,
+        4
+       ],
+       [
+        12,
+        1,
+        13,
+        2,
+        14,
+        3,
+        15,
+        4,
+        16,
+        5,
+        17
+       ],
+       [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22
+       ]
+      ],
+      [
+       [
+        3,
+        6,
+        9,
+        12,
+        15,
+        18,
+        21,
+        1,
+        4,
+        7,
+        10
+       ],
+       [
+        4,
+        8,
+        12,
+        16,
+        20,
+        1,
+        5,
+        9,
+        13,
+        17,
+        21
+       ],
+       [
+        8,
+        16,
+        1,
+        9,
+        17,
+        2,
+        10,
+        18,
+        3,
+        11,
+        19
+       ],
+       [
+        6,
+        12,
+        19,
+        7,
+        1,
+        14,
+        18,
+        2,
+        10,
+        8,
+        20
+       ],
+       [
+        3,
+        6,
+        9,
+        12,
+        15,
+        18,
+        21,
+        1,
+        4,
+        7,
+        10
+       ],
+       [
+        18,
+        13,
+        8,
+        3,
+        21,
+        16,
+        11,
+        6,
+        1,
+        19,
+        14
+       ],
+       [
+        15,
+        7,
+        22,
+        14,
+        6,
+        21,
+        13,
+        5,
+        20,
+        12,
+        4
+       ],
+       [
+        12,
+        1,
+        13,
+        2,
+        14,
+        3,
+        15,
+        4,
+        16,
+        5,
+        17
+       ],
+       [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22
+       ]
+      ],
+      [
+       [
+        3,
+        6,
+        9,
+        12,
+        15,
+        18,
+        21,
+        1,
+        4,
+        7,
+        10
+       ],
+       [
+        4,
+        8,
+        12,
+        16,
+        20,
+        1,
+        5,
+        9,
+        13,
+        17,
+        21
+       ],
+       [
+        8,
+        16,
+        1,
+        9,
+        17,
+        2,
+        10,
+        18,
+        3,
+        11,
+        19
+       ],
+       [
+        6,
+        15,
+        7,
+        1,
+        4,
+        13,
+        18,
+        14,
+        11,
+        2,
+        20
+       ],
+       [
+        3,
+        6,
+        9,
+        12,
+        15,
+        18,
+        21,
+        1,
+        4,
+        7,
+        10
+       ],
+       [
+        18,
+        13,
+        8,
+        3,
+        21,
+        16,
+        11,
+        6,
+        1,
+        19,
+        14
+       ],
+       [
+        15,
+        7,
+        22,
+        14,
+        6,
+        21,
+        13,
+        5,
+        20,
+        12,
+        4
+       ],
+       [
+        12,
+        1,
+        13,
+        2,
+        14,
+        3,
+        15,
+        4,
+        16,
+        5,
+        17
+       ],
+       [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22
+       ]
+      ],
+      [
+       [
+        3,
+        6,
+        9,
+        12,
+        15,
+        18,
+        21,
+        1,
+        4,
+        7,
+        10
+       ],
+       [
+        4,
+        8,
+        12,
+        16,
+        20,
+        1,
+        5,
+        9,
+        13,
+        17,
+        21
+       ],
+       [
+        8,
+        16,
+        1,
+        9,
+        17,
+        2,
+        10,
+        18,
+        3,
+        11,
+        19
+       ],
+       [
+        6,
+        15,
+        18,
+        7,
+        4,
+        13,
+        1,
+        20,
+        11,
+        14,
+        2
+       ],
+       [
+        3,
+        6,
+        9,
+        12,
+        15,
+        18,
+        21,
+        1,
+        4,
+        7,
+        10
+       ],
+       [
+        18,
+        13,
+        8,
+        3,
+        21,
+        16,
+        11,
+        6,
+        1,
+        19,
+        14
+       ],
+       [
+        15,
+        7,
+        22,
+        14,
+        6,
+        21,
+        13,
+        5,
+        20,
+        12,
+        4
+       ],
+       [
+        12,
+        1,
+        13,
+        2,
+        14,
+        3,
+        15,
+        4,
+        16,
+        5,
+        17
+       ],
+       [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22
+       ]
+      ],
+      [
+       [
+        3,
+        6,
+        9,
+        12,
+        15,
+        18,
+        21,
+        1,
+        4,
+        7,
+        10
+       ],
+       [
+        4,
+        8,
+        12,
+        16,
+        20,
+        1,
+        5,
+        9,
+        13,
+        17,
+        21
+       ],
+       [
+        8,
+        16,
+        1,
+        9,
+        17,
+        2,
+        10,
+        18,
+        3,
+        11,
+        19
+       ],
+       [
+        10,
+        5,
+        11,
+        17,
+        3,
+        22,
+        19,
+        2,
+        8,
+        14,
+        16
+       ],
+       [
+        3,
+        6,
+        9,
+        12,
+        15,
+        18,
+        21,
+        1,
+        4,
+        7,
+        10
+       ],
+       [
+        18,
+        13,
+        8,
+        3,
+        21,
+        16,
+        11,
+        6,
+        1,
+        19,
+        14
+       ],
+       [
+        15,
+        7,
+        22,
+        14,
+        6,
+        21,
+        13,
+        5,
+        20,
+        12,
+        4
+       ],
+       [
+        12,
+        1,
+        13,
+        2,
+        14,
+        3,
+        15,
+        4,
+        16,
+        5,
+        17
+       ],
+       [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22
+       ]
+      ]
+     ],
+     "complete": true,
+     "weighted_all_linear": 293192,
+     "weighted_nonlinear": 352
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 88,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 155,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 156,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 157,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 158,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 159,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 160,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 161,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 162,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 163,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 164,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 165,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 166,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 167,
+    "weight": 4,
+    "complete": true,
+    "nine": {
+     "all_linear": 103928,
+     "nonlinear": 110,
+     "examples": [
+      [
+       [
+        4,
+        8,
+        12,
+        16,
+        20,
+        1,
+        5,
+        9,
+        13,
+        17,
+        21
+       ],
+       [
+        11,
+        22,
+        10,
+        21,
+        9,
+        20,
+        8,
+        19,
+        7,
+        18,
+        6
+       ],
+       [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22
+       ],
+       [
+        15,
+        7,
+        22,
+        14,
+        6,
+        21,
+        13,
+        5,
+        20,
+        12,
+        4
+       ],
+       [
+        20,
+        17,
+        14,
+        11,
+        8,
+        5,
+        2,
+        22,
+        19,
+        16,
+        13
+       ],
+       [
+        13,
+        3,
+        16,
+        6,
+        19,
+        9,
+        22,
+        12,
+        2,
+        15,
+        5
+       ],
+       [
+        6,
+        9,
+        11,
+        1,
+        3,
+        16,
+        18,
+        2,
+        10,
+        19,
+        15
+       ],
+       [
+        21,
+        19,
+        17,
+        15,
+        13,
+        11,
+        9,
+        7,
+        5,
+        3,
+        1
+       ],
+       [
+        14,
+        5,
+        19,
+        10,
+        1,
+        15,
+        6,
+        20,
+        11,
+        2,
+        16
+       ]
+      ],
+      [
+       [
+        4,
+        8,
+        12,
+        16,
+        20,
+        1,
+        5,
+        9,
+        13,
+        17,
+        21
+       ],
+       [
+        11,
+        22,
+        10,
+        21,
+        9,
+        20,
+        8,
+        19,
+        7,
+        18,
+        6
+       ],
+       [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22
+       ],
+       [
+        15,
+        7,
+        22,
+        14,
+        6,
+        21,
+        13,
+        5,
+        20,
+        12,
+        4
+       ],
+       [
+        20,
+        17,
+        14,
+        11,
+        8,
+        5,
+        2,
+        22,
+        19,
+        16,
+        13
+       ],
+       [
+        13,
+        3,
+        16,
+        6,
+        19,
+        9,
+        22,
+        12,
+        2,
+        15,
+        5
+       ],
+       [
+        6,
+        12,
+        2,
+        7,
+        3,
+        13,
+        18,
+        14,
+        1,
+        19,
+        15
+       ],
+       [
+        21,
+        19,
+        17,
+        15,
+        13,
+        11,
+        9,
+        7,
+        5,
+        3,
+        1
+       ],
+       [
+        14,
+        5,
+        19,
+        10,
+        1,
+        15,
+        6,
+        20,
+        11,
+        2,
+        16
+       ]
+      ],
+      [
+       [
+        4,
+        8,
+        12,
+        16,
+        20,
+        1,
+        5,
+        9,
+        13,
+        17,
+        21
+       ],
+       [
+        11,
+        22,
+        10,
+        21,
+        9,
+        20,
+        8,
+        19,
+        7,
+        18,
+        6
+       ],
+       [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22
+       ],
+       [
+        15,
+        7,
+        22,
+        14,
+        6,
+        21,
+        13,
+        5,
+        20,
+        12,
+        4
+       ],
+       [
+        20,
+        17,
+        14,
+        11,
+        8,
+        5,
+        2,
+        22,
+        19,
+        16,
+        13
+       ],
+       [
+        13,
+        3,
+        16,
+        6,
+        19,
+        9,
+        22,
+        12,
+        2,
+        15,
+        5
+       ],
+       [
+        6,
+        15,
+        18,
+        7,
+        21,
+        4,
+        11,
+        14,
+        10,
+        22,
+        20
+       ],
+       [
+        21,
+        19,
+        17,
+        15,
+        13,
+        11,
+        9,
+        7,
+        5,
+        3,
+        1
+       ],
+       [
+        14,
+        5,
+        19,
+        10,
+        1,
+        15,
+        6,
+        20,
+        11,
+        2,
+        16
+       ]
+      ],
+      [
+       [
+        4,
+        8,
+        12,
+        16,
+        20,
+        1,
+        5,
+        9,
+        13,
+        17,
+        21
+       ],
+       [
+        11,
+        22,
+        10,
+        21,
+        9,
+        20,
+        8,
+        19,
+        7,
+        18,
+        6
+       ],
+       [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22
+       ],
+       [
+        15,
+        7,
+        22,
+        14,
+        6,
+        21,
+        13,
+        5,
+        20,
+        12,
+        4
+       ],
+       [
+        20,
+        17,
+        14,
+        11,
+        8,
+        5,
+        2,
+        22,
+        19,
+        16,
+        13
+       ],
+       [
+        13,
+        3,
+        16,
+        6,
+        19,
+        9,
+        22,
+        12,
+        2,
+        15,
+        5
+       ],
+       [
+        16,
+        12,
+        8,
+        1,
+        21,
+        4,
+        18,
+        14,
+        10,
+        6,
+        20
+       ],
+       [
+        21,
+        19,
+        17,
+        15,
+        13,
+        11,
+        9,
+        7,
+        5,
+        3,
+        1
+       ],
+       [
+        14,
+        5,
+        19,
+        10,
+        1,
+        15,
+        6,
+        20,
+        11,
+        2,
+        16
+       ]
+      ],
+      [
+       [
+        4,
+        8,
+        12,
+        16,
+        20,
+        1,
+        5,
+        9,
+        13,
+        17,
+        21
+       ],
+       [
+        11,
+        22,
+        10,
+        21,
+        9,
+        20,
+        8,
+        19,
+        7,
+        18,
+        6
+       ],
+       [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22
+       ],
+       [
+        15,
+        7,
+        22,
+        14,
+        6,
+        21,
+        13,
+        5,
+        20,
+        12,
+        4
+       ],
+       [
+        20,
+        17,
+        14,
+        11,
+        8,
+        5,
+        2,
+        22,
+        19,
+        16,
+        13
+       ],
+       [
+        13,
+        3,
+        16,
+        6,
+        19,
+        9,
+        22,
+        12,
+        2,
+        15,
+        5
+       ],
+       [
+        16,
+        12,
+        8,
+        18,
+        3,
+        22,
+        19,
+        2,
+        10,
+        6,
+        14
+       ],
+       [
+        21,
+        19,
+        17,
+        15,
+        13,
+        11,
+        9,
+        7,
+        5,
+        3,
+        1
+       ],
+       [
+        14,
+        5,
+        19,
+        10,
+        1,
+        15,
+        6,
+        20,
+        11,
+        2,
+        16
+       ]
+      ]
+     ],
+     "complete": true,
+     "weighted_all_linear": 415712,
+     "weighted_nonlinear": 440
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 110,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 168,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 169,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 170,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 171,
+    "weight": 44,
+    "complete": true,
+    "nine": {
+     "all_linear": 0,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 0,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 172,
+    "weight": 4,
+    "complete": true,
+    "nine": {
+     "all_linear": 125570,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 502280,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   },
+   {
+    "orbit": 173,
+    "weight": 4,
+    "complete": true,
+    "nine": {
+     "all_linear": 92832,
+     "nonlinear": 0,
+     "examples": [],
+     "complete": true,
+     "weighted_all_linear": 371328,
+     "weighted_nonlinear": 0
+    },
+    "slice": {
+     "A": 0,
+     "B": 0,
+     "planes": 0,
+     "completions": 0,
+     "profiles": {},
+     "examples": []
+    },
+    "pinned_tuples_complete": 0,
+    "weighted_A": 0,
+    "weighted_B": 0
+   }
+  ],
+  "census": {
+   "seeds": 7456,
+   "linear": 20,
+   "orbits": 174,
+   "orbit_weight_sum": 7456,
+   "orbit_sizes": {
+    "linear": {
+     "4": 5
+    },
+    "nonlinear": {
+     "44": 169
+    }
+   },
+   "labelled_ray_counts": {
+    "1": 20,
+    "7": 968,
+    "9": 2024,
+    "8": 2244,
+    "10": 924,
+    "6": 1056,
+    "11": 132,
+    "4": 88
+   },
+   "by_first_value": {
+    "2": 350,
+    "3": 350,
+    "4": 424,
+    "5": 370,
+    "6": 424,
+    "7": 370,
+    "8": 350,
+    "9": 370,
+    "10": 370,
+    "11": 350,
+    "12": 350,
+    "13": 370,
+    "14": 370,
+    "15": 350,
+    "16": 370,
+    "17": 424,
+    "18": 370,
+    "19": 424,
+    "20": 350,
+    "21": 350
+   },
+   "sha256": "0fdc5d6660211cc08c324a7fcfa16b23db849aedafae380fc4fb70b44638598b",
+   "serialization": "SHA-256 of compact ASCII JSON array of sorted positive-half arrays, zero-based orbit indices"
+  },
+  "interval": [
+   0,
+   174
+  ],
+  "planned_weight": 7456,
+  "section_order": [
+   "z=0",
+   "x=0",
+   "y=0",
+   "y=x",
+   "y=-x",
+   "z=x",
+   "z=-x",
+   "z=y",
+   "z=-y"
+  ],
+  "completed_interval": [
+   0,
+   174
+  ],
+  "completed_weight": 7456,
+  "unresolved_interval_weight": 0,
+  "nine_totals": {
+   "completed_interval": [
+    0,
+    174
+   ],
+   "weight": 7456,
+   "weighted_all_linear": 2329632,
+   "weighted_nonlinear": 1320
+  },
+  "contributions": {
+   "A": 0,
+   "B": 0
+  },
+  "unpinned_totals": {
+   "empty_height_orbits": 0,
+   "empty_height_weight": 0,
+   "completed_orbits": 0,
+   "weight": 0,
+   "weighted_planes": 0,
+   "weighted_completions": 0
+  },
+  "c0": 0
+ }
+}
