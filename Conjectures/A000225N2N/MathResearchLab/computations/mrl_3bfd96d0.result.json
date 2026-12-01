@@ -1,0 +1,13 @@
+{
+ "status": "succeeded",
+ "runtime_seconds": 0.184,
+ "result": {
+  "toolchain": "toolchain",
+  "library_dirs": [
+   "."
+  ],
+  "module_matches": [],
+  "status": "environment_unavailable",
+  "summary": "The configured workspace-local Lean executable or compiled problem module is missing. The named proposition has no verdict from this run."
+ }
+}

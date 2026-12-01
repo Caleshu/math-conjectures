@@ -53,6 +53,8 @@ Run in the MathResearchLab sandbox. Code and results are in `computations/`.
   - [Computational Mathematician] The run tested $m=3\cdot2^s-1$ for $s\in\{7,8,9,10\}$ with an 18-second limit per index. It reached a prime witness after visiting $61,28,38,110$ pairs, respectively. One prime suffices to disprove the all-composite condition at its index, so early termination leaves all four verdicts exact. Each witness passed the direct polynomial congruence check, and the sanity checks passed. The run gives no verdict at any other index.
 - **Check the coincident endpoints at exponent zero** [succeeded, finite computation]: Degree zero witnesses the polynomial test at exponent zero. The interior test has no witness. ([code](MathResearchLab/computations/mrl_721038fb.py), [result](MathResearchLab/computations/mrl_721038fb.result.json))
   - [Computational Mathematician] The run exhaustively checked coefficients at exactly $t\in\{0,3,4\}$, using all degrees $0\le r\le t$ for the polynomial test and all indices $1\le r<t$ for the interior test. At $t=0$, the two endpoint subtractions act on the same constant coefficient, giving $1-1-1=-1$. The polynomial witness list is $[(0,-1)]$ and the interior list is empty. Both sanity controls passed. At $t=3$ both lists are empty, and at $t=4$ both consist of $(2,6)$. The run supplies no evaluation of $\mathrm{AllComposite}(1)$.
+- **Kernel replay of a witness for the named declaration** [succeeded, heuristic search]: The configured workspace-local Lean executable or compiled problem module is missing. The named proposition has no verdict from this run. ([code](MathResearchLab/computations/mrl_3bfd96d0.py), [result](MathResearchLab/computations/mrl_3bfd96d0.result.json))
+  - [Computational Mathematician] The driver exited normally with `environment_unavailable`. Its only configured library directory was `.`, and `module_matches` was empty. It returned before invoking Lean. The set of indices checked was empty, including the requested index $m=1$. Neither kernel replay nor the dependency audit ran. This gives no evidence for either verdict at $m=1$.  (marked UNTRUSTWORTHY by the agent)
 
 ## AI research runs
 
@@ -94,5 +96,6 @@ Reports from the six-agent research team. Everything in them is AI-generated and
 - [2026-12-01 run 68ee4120](MathResearchLab/research/2026-12-01-run-68ee4120.md): completed. focused round complete
 - [2026-12-01 run 52913f34](MathResearchLab/research/2026-12-01-run-52913f34.md): completed. focused round complete
 - [2026-12-01 run 3d90c9be](MathResearchLab/research/2026-12-01-run-3d90c9be.md): completed. focused round complete
-- [2026-12-01 run ca1698d7](MathResearchLab/research/2026-12-01-run-ca1698d7.md): running. 
+- [2026-12-01 run ca1698d7](MathResearchLab/research/2026-12-01-run-ca1698d7.md): completed. focused round complete
+- [2026-12-01 run 665fd64d](MathResearchLab/research/2026-12-01-run-665fd64d.md): running. 
 
