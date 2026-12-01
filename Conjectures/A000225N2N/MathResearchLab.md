@@ -83,7 +83,8 @@ Reports from the six-agent research team. Everything in them is AI-generated and
 - [2026-11-30 run d605f93f](MathResearchLab/research/2026-11-30-run-d605f93f.md): failed. all agents failed: strategist: Codex call failed: workspace routing discovery failed
 - [2026-11-30 run b7de717a](MathResearchLab/research/2026-11-30-run-b7de717a.md): failed. all agents failed: strategist: Codex call failed: Reconnecting... 2/5 (stream disconnected before completion: Transport error: network error: error decoding response body)
 - [2026-12-01 run 7cf045e7](MathResearchLab/research/2026-12-01-run-7cf045e7.md): failed. all agents failed: strategist: Codex call failed: Reconnecting... 4/5 (stream disconnected before completion: IO error: Connection reset by peer (os error 54))
-- [2026-12-01 run 1ea5515b](MathResearchLab/research/2026-12-01-run-1ea5515b.md): failed. all agents failed: strategist: Codex call failed: Reconnecting... waiting for network (Connection failed: error sending request)
+- [2026-12-01 run 1ea5515b](MathResearchLab/research/2026-12-01-run-1ea5515b.md): failed. all agents failed: strategist: Codex call failed: Reconnecting... 1/5 (stream disconnected before completion: Transport error: network error: error decoding response body)
 - [2026-12-01 run 0d789def](MathResearchLab/research/2026-12-01-run-0d789def.md): failed. all agents failed: strategist: Codex call failed: workspace routing discovery failed
-- [2026-12-01 run 309b28a9](MathResearchLab/research/2026-12-01-run-309b28a9.md): running. 
+- [2026-12-01 run 309b28a9](MathResearchLab/research/2026-12-01-run-309b28a9.md): completed. focused round complete
+- [2026-12-01 run 6d607ab1](MathResearchLab/research/2026-12-01-run-6d607ab1.md): running. 
 
