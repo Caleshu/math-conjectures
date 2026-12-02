@@ -61,6 +61,8 @@ Run in the MathResearchLab sandbox. Code and results are in `computations/`.
   - [Computational Mathematician] The Git parser passed its three sanity checks. The historical search stopped before inventory because `.git/objects` was unavailable. It inspected zero commits and tested neither candidate path in any revision. The existence of a historical source remains open.  (marked UNTRUSTWORTHY by the agent)
 - **Check both polarities against the compiled Lean declaration** [succeeded, heuristic search]: no checked verdict: workspace-local Lean executable unavailable ([code](MathResearchLab/computations/mrl_7e240f13.py), [result](MathResearchLab/computations/mrl_7e240f13.result.json))
   - [Computational Mathematician] The workspace-local Lean executable was unavailable. The run stopped before checking for the target module or calibrating the checker. It attempted zero proofs and obtained no verdict at the sole requested index $m=1$.  (marked UNTRUSTWORTHY by the agent)
+- **Recover the boundary verdict from an exported declaration value** [succeeded, exploratory]: No recognized declaration value in the inspected records. The formal verdict remains unresolved. ([code](MathResearchLab/computations/mrl_932e5a6c.py), [result](MathResearchLab/computations/mrl_932e5a6c.result.json))
+  - [Computational Mathematician] The export search completed and its sanity checks passed. Its actual coverage was exactly $0$ files and $0$ declaration rows. The configured bounds were $45$ seconds, $200$ files, $100000$ rows, and $8$ MiB per file, with a $2$ MiB cap for monolithic JSON and a stopping threshold of $30$ findings. The sanity checks exercised synthetic definitions giving both verdicts at $m=1$. Neither verdict was linked to the named declaration.
 
 ## AI research runs
 
@@ -118,5 +120,6 @@ Reports from the six-agent research team. Everything in them is AI-generated and
 - [2026-12-02 run 9495fdce](MathResearchLab/research/2026-12-02-run-9495fdce.md): completed. focused round complete
 - [2026-12-02 run 5aff0852](MathResearchLab/research/2026-12-02-run-5aff0852.md): completed. focused round complete
 - [2026-12-02 run 829c532e](MathResearchLab/research/2026-12-02-run-829c532e.md): completed. focused round complete
-- [2026-12-02 run 7c326c6b](MathResearchLab/research/2026-12-02-run-7c326c6b.md): running. 
+- [2026-12-02 run 7c326c6b](MathResearchLab/research/2026-12-02-run-7c326c6b.md): completed. focused round complete
+- [2026-12-02 run b9e46621](MathResearchLab/research/2026-12-02-run-b9e46621.md): running. 
 

@@ -1,0 +1,24 @@
+{
+ "status": "succeeded",
+ "runtime_seconds": 0.166,
+ "result": {
+  "summary": "No recognized declaration value in the inspected records. The formal verdict remains unresolved.",
+  "counts": {
+   "files_opened": 0,
+   "rows_examined": 0,
+   "exact_name_rows": 0,
+   "recognized": 0
+  },
+  "findings": [],
+  "errors": [],
+  "limits": [],
+  "bounds": {
+   "seconds": 45,
+   "max_rows": 100000,
+   "max_files": 200,
+   "max_file_bytes": 8388608,
+   "max_findings_before_next_row": 30
+  },
+  "scope": "Working-directory declaration records only. Matching is syntactic, restricted to the listed fields, binders, guards, candidate expressions, and arithmetic tests. SQLite inspection uses the main database image only."
+ }
+}
