@@ -74,6 +74,7 @@ Run in the MathResearchLab sandbox. Code and results are in `computations/`.
 - **Extract a checked proof from the specialization at $m=1$** [succeeded, finite computation]: No staged Lean executable. Neither polarity was checked. ([code](MathResearchLab/computations/mrl_4e209175.py), [result](MathResearchLab/computations/mrl_4e209175.result.json))
   - [Computational Mathematician] The requested index set was $\{1\}$ and the checked index set was $\varnothing$. The empty attempts record and null certificate identify the branch where the Python driver found no staged Lean executable. Exit code zero records the driver's completion. Neither query reached Lean, so no partial unfolding occurred and neither sanity check ran.  (marked UNTRUSTWORTHY by the agent)
 - **Recover the boundary rule from a serialized Lean syntax tree** [succeeded, exploratory]: Recovered 0 AllComposite declaration command(s) from 0 readable matching trace(s). The search supplies no declaration-linked boundary verdict. ([code](MathResearchLab/computations/mrl_c3cd2206.py), [result](MathResearchLab/computations/mrl_c3cd2206.result.json))
+  - [Computational Mathematician] The exploratory run visited two directories under the workspace root and looked for the exact filename `s_oeis_a000225.ast.json`, ignoring case. It found zero matching traces, skipped zero files, and reported no limit reached. The caps were 12,000 directories, four traces, 4,000,000 bytes per trace, and 12 seconds. The synthetic controls passed. The run inspected zero actual declaration commands and checked zero values of the named predicate.
 
 ## AI research runs
 
@@ -140,5 +141,6 @@ Reports from the six-agent research team. Everything in them is AI-generated and
 - [2026-12-02 run b083cf9d](MathResearchLab/research/2026-12-02-run-b083cf9d.md): failed. Codex call failed: Reconnecting... 2/5 (Selected model is at capacity. Please try a different model.)
 - [2026-12-02 run 583dae28](MathResearchLab/research/2026-12-02-run-583dae28.md): completed. focused round complete
 - [2026-12-02 run 4b080364](MathResearchLab/research/2026-12-02-run-4b080364.md): completed. focused round complete
-- [2026-12-02 run 11f25063](MathResearchLab/research/2026-12-02-run-11f25063.md): running. 
+- [2026-12-02 run 11f25063](MathResearchLab/research/2026-12-02-run-11f25063.md): completed. focused round complete
+- [2026-12-02 run 7c327a2a](MathResearchLab/research/2026-12-02-run-7c327a2a.md): running. 
 
