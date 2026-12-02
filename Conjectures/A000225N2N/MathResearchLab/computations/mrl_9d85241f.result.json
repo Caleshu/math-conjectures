@@ -1,0 +1,11 @@
+{
+ "status": "succeeded",
+ "runtime_seconds": 0.195,
+ "result": {
+  "summary": "No runnable local Lean toolchain with Init.olean was found. No boundary proposition was inspected.",
+  "module": "OMAStatements.S_oeis_a000225",
+  "target": "\u00ac OMA.S_oeis_a000225.AllComposite 1",
+  "kernel_calls": 0,
+  "status": "unavailable"
+ }
+}
