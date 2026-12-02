@@ -1,0 +1,27 @@
+{
+ "status": "succeeded",
+ "runtime_seconds": 0.099,
+ "result": {
+  "summary": "No recognized defining source was recovered within the search limits. The formal verdict remains undetermined.",
+  "matches": [],
+  "unrecognized_records": [],
+  "counts": {
+   "directory_entries": 3,
+   "files_read": 0,
+   "bytes_read": 0,
+   "candidate_records": 0,
+   "oversize_or_budget_skips": 0,
+   "read_or_decode_errors": 0
+  },
+  "limits": {
+   "max_entries": 20000,
+   "max_file_bytes": 4000000,
+   "max_record_chars": 100000,
+   "max_seconds": 50,
+   "max_total_bytes": 32000000
+  },
+  "early_stop": null,
+  "sanity_checks_passed": true,
+  "kernel_checked": false
+ }
+}
