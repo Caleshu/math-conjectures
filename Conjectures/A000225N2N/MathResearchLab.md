@@ -107,5 +107,5 @@ Reports from the six-agent research team. Everything in them is AI-generated and
 - [2026-12-01 run 3e70ac47](MathResearchLab/research/2026-12-01-run-3e70ac47.md): completed. focused round complete
 - [2026-12-01 run c0109d99](MathResearchLab/research/2026-12-01-run-c0109d99.md): completed. focused round complete
 - [2026-12-01 run 0413a885](MathResearchLab/research/2026-12-01-run-0413a885.md): completed. focused round complete
-- [2026-12-01 run a2b03875](MathResearchLab/research/2026-12-01-run-a2b03875.md): running. 
+- [2026-12-01 run a2b03875](MathResearchLab/research/2026-12-01-run-a2b03875.md): failed. usage limit: computational: usage limit: no other AI provider can take 'research:computational' right now
 
