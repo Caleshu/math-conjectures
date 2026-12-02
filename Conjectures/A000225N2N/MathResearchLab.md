@@ -63,6 +63,8 @@ Run in the MathResearchLab sandbox. Code and results are in `computations/`.
   - [Computational Mathematician] The workspace-local Lean executable was unavailable. The run stopped before checking for the target module or calibrating the checker. It attempted zero proofs and obtained no verdict at the sole requested index $m=1$.  (marked UNTRUSTWORTHY by the agent)
 - **Recover the boundary verdict from an exported declaration value** [succeeded, exploratory]: No recognized declaration value in the inspected records. The formal verdict remains unresolved. ([code](MathResearchLab/computations/mrl_932e5a6c.py), [result](MathResearchLab/computations/mrl_932e5a6c.result.json))
   - [Computational Mathematician] The export search completed and its sanity checks passed. Its actual coverage was exactly $0$ files and $0$ declaration rows. The configured bounds were $45$ seconds, $200$ files, $100000$ rows, and $8$ MiB per file, with a $2$ MiB cap for monolithic JSON and a stopping threshold of $30$ findings. The sanity checks exercised synthetic definitions giving both verdicts at $m=1$. Neither verdict was linked to the named declaration.
+- **Recover the defining Lean module from a source-distribution archive** [succeeded, exploratory]: directory traversal complete ([code](MathResearchLab/computations/mrl_0c484b23.py), [result](MathResearchLab/computations/mrl_0c484b23.result.json))
+  - [Computational Mathematician] The traversal examined all 3 entries reachable from the working directory without following symlinks. It reported no traversal errors and found 0 regular files ending in `.tar`, `.tar.gz`, or `.tgz`, so it inspected 0 archive members from the workspace. The separate synthetic fixture passed its path-selection and content checks. The run gives no verdict on $\mathrm{AllComposite}(1)$.
 
 ## AI research runs
 
@@ -122,5 +124,6 @@ Reports from the six-agent research team. Everything in them is AI-generated and
 - [2026-12-02 run 829c532e](MathResearchLab/research/2026-12-02-run-829c532e.md): completed. focused round complete
 - [2026-12-02 run 7c326c6b](MathResearchLab/research/2026-12-02-run-7c326c6b.md): completed. focused round complete
 - [2026-12-02 run b9e46621](MathResearchLab/research/2026-12-02-run-b9e46621.md): completed. focused round complete
-- [2026-12-02 run eeead9a4](MathResearchLab/research/2026-12-02-run-eeead9a4.md): running. 
+- [2026-12-02 run eeead9a4](MathResearchLab/research/2026-12-02-run-eeead9a4.md): completed. focused round complete
+- [2026-12-02 run b67718aa](MathResearchLab/research/2026-12-02-run-b67718aa.md): running. 
 

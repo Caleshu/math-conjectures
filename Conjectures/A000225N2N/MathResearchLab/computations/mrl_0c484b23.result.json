@@ -1,0 +1,22 @@
+{
+ "status": "succeeded",
+ "runtime_seconds": 0.15,
+ "result": {
+  "summary": "directory traversal complete",
+  "directory_entries_examined": 3,
+  "archives": [],
+  "walk_errors": [],
+  "sanity_check": "archive fixture passed",
+  "limits": {
+   "directory_entries": 20000,
+   "archives": 32,
+   "archive_bytes": 33554432,
+   "expanded_bytes_per_archive": 33554432,
+   "members_per_archive": 40000,
+   "bytes_per_source": 262144,
+   "matching_members_per_archive": 4,
+   "soft_seconds": 65
+  },
+  "formal_verdict": "unchecked"
+ }
+}
