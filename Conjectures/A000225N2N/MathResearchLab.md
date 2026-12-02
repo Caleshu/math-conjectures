@@ -132,5 +132,6 @@ Reports from the six-agent research team. Everything in them is AI-generated and
 - [2026-12-02 run b67718aa](MathResearchLab/research/2026-12-02-run-b67718aa.md): completed. focused round complete
 - [2026-12-02 run 97a9dff6](MathResearchLab/research/2026-12-02-run-97a9dff6.md): completed. focused round complete
 - [2026-12-02 run bdcb683d](MathResearchLab/research/2026-12-02-run-bdcb683d.md): failed. usage limit: strategist: usage limit: every AI provider is resting; first one back at 2026-12-02T07:05:12.215848+00:00
-- [2026-12-02 run b083cf9d](MathResearchLab/research/2026-12-02-run-b083cf9d.md): running. 
+- [2026-12-02 run b083cf9d](MathResearchLab/research/2026-12-02-run-b083cf9d.md): failed. Codex call failed: Reconnecting... 2/5 (Selected model is at capacity. Please try a different model.)
+- [2026-12-02 run 583dae28](MathResearchLab/research/2026-12-02-run-583dae28.md): failed. usage limit: strategist: usage limit: every AI provider is resting; first one back at 2026-12-02T07:05:12.215848+00:00
 
