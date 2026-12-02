@@ -68,5 +68,6 @@ Reports from the six-agent research team. Everything in them is AI-generated and
 - [2026-12-02 run cdd7dd2a](research/2026-12-02-run-cdd7dd2a.md): completed. focused round complete
 - [2026-12-02 run ed3b1487](research/2026-12-02-run-ed3b1487.md): completed. focused round complete
 - [2026-12-02 run 68139e5d](research/2026-12-02-run-68139e5d.md): completed. focused round complete
-- [2026-12-02 run 0f7d3399](research/2026-12-02-run-0f7d3399.md): running. 
+- [2026-12-02 run 0f7d3399](research/2026-12-02-run-0f7d3399.md): completed. focused round complete
+- [2026-12-02 run 2e07bfdc](research/2026-12-02-run-2e07bfdc.md): running. 
 
