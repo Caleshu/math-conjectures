@@ -65,6 +65,7 @@ Run in the MathResearchLab sandbox. Code and results are in `computations/`.
   - [Computational Mathematician] The export search completed and its sanity checks passed. Its actual coverage was exactly $0$ files and $0$ declaration rows. The configured bounds were $45$ seconds, $200$ files, $100000$ rows, and $8$ MiB per file, with a $2$ MiB cap for monolithic JSON and a stopping threshold of $30$ findings. The sanity checks exercised synthetic definitions giving both verdicts at $m=1$. Neither verdict was linked to the named declaration.
 - **Recover the defining Lean module from a source-distribution archive** [succeeded, exploratory]: directory traversal complete ([code](MathResearchLab/computations/mrl_0c484b23.py), [result](MathResearchLab/computations/mrl_0c484b23.result.json))
   - [Computational Mathematician] The traversal examined all 3 entries reachable from the working directory without following symlinks. It reported no traversal errors and found 0 regular files ending in `.tar`, `.tar.gz`, or `.tgz`, so it inspected 0 archive members from the workspace. The separate synthetic fixture passed its path-selection and content checks. The run gives no verdict on $\mathrm{AllComposite}(1)$.
+- **Find lemmas that use the named Lean predicate** [succeeded, exploratory]: Inspected 0 HTML files and retained 0 declaration records. A rendered statement is a lead for proof checking. ([code](MathResearchLab/computations/mrl_cddb6dcd.py), [result](MathResearchLab/computations/mrl_cddb6dcd.result.json))
 
 ## AI research runs
 
