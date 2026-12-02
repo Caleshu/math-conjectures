@@ -19,7 +19,17 @@ theorem main : ∀ m : ℕ, AllComposite m ↔ (∃ n : ℕ, m = 2 ^ n - 1) ∧ 
 
 Normalized:
 
-Conjecture: except for a(2)=3, numbers m such that 2^(m+1) - 2^j - 2^k - 1 is composite for all 0 <= j < k <= m.
+For each natural number m, AllComposite(m) holds if and only if m = 2^a − 1 for some natural number a and m ≠ 3. AllComposite means every candidate is nonprime, not literally composite. The original wording is retained for provenance.
+
+## Definitions
+
+- **AllComposite(m), pinned Lean predicate**: ∀ j k : ℕ, j < k → k ≤ m → ¬ (2 ^ (m + 1) - 2 ^ j - 2 ^ k - 1).Prime. Source: https://github.com/lefttosolve2/open-math-agents/blob/4cb0811e6d29982e2f1f7b1d24947ea2468caf2e/statements/oeis-a000225.lean
+
+## Known results
+
+- At m=0 the quantifier is vacuous. At m=1 the sole candidate is zero, which is nonprime, so the formal equivalence holds there. This is settled. *(https://github.com/lefttosolve2/open-math-agents/blob/4cb0811e6d29982e2f1f7b1d24947ea2468caf2e/statements/oeis-a000225.lean)*
+- The power-of-two direction is already proved (except the excluded L=4). Full equivalence is checked through m=1599 by 1,590 exact prime certificates and the proved positive direction. *(https://github.com/Caleshu/math-conjectures/blob/main/ResearchNotes/WuA000225VerifiedRange.md; computational; reproduced: True)*
+- For L≥6 a prime witness must have g=k−j divisible by 2^v₂(L). Thus L=3·2^s, s≥1, has only the two admissible gaps 2^s and 2^(s+1). *(https://github.com/Caleshu/math-conjectures/blob/main/ResearchNotes/WuA000225VerifiedRange.md)*
 
 ## Novelty pre-check
 

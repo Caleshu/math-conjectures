@@ -1,0 +1,114 @@
+{
+ "status": "succeeded",
+ "runtime_seconds": 2.137,
+ "result": {
+  "summary": "Exact rational curvature and exponential checks, with a separate floating-point diagnostic of the specified clockwise contour.",
+  "curvature": {
+   "author_support": "proved_here",
+   "justification": "The Bessel recurrence gives the positive continued fraction. Odd truncation bounds R below. Monotonicity extends the right endpoint bound across each cell. The tested inequality R^2>1+1/x+1/(2*x^2) is equivalent to the curvature lemma.",
+   "cells": 4992,
+   "all_positive": true,
+   "failed_left_numerators": [],
+   "uniform_slack_lower_numerator": 250546265694,
+   "slack_denominator": 1000000000000,
+   "least_rounded_slack_cell_numerators": [
+    5039,
+    5040
+   ],
+   "cell_endpoint_denominator": 4
+  },
+  "constant": {
+   "author_support": "proved_here",
+   "justification": "An even alternating partial sum bounds arctan(1/5) below and an odd one bounds arctan(1/239) above. The exponential series has a positive tail.",
+   "strict_inequality": true,
+   "exp_lower_numerator": 53549165552,
+   "exp_lower_denominator": 100000000
+  },
+  "quadrature": {
+   "author_support": "heuristic",
+   "justification": "Two Gaussian orders and an independent positive Bessel series check the numerical values. Analytically the residue of exp(2*pi*i*(1/z-n*z)) is 2*pi*i times the series for M/(4*pi^2), giving the positive sign after clockwise integration.",
+   "rows": [
+    {
+     "n": 1,
+     "M": 196550.66513211332,
+     "quadratures": [
+      {
+       "order": 96,
+       "T1": [
+        191255.88380959793,
+        4.907185768843192e-13
+       ],
+       "V": [
+        5294.782347493048,
+        0.0
+       ],
+       "sum_minus_M": [
+        0.0010249776532873511,
+        4.907185768843192e-13
+       ],
+       "relative_discrepancy": 5.214826683992156e-09
+      },
+      {
+       "order": 192,
+       "T1": [
+        191255.88380959662,
+        1.0678125050844756e-12
+       ],
+       "V": [
+        5294.781322511059,
+        0.0
+       ],
+       "sum_minus_M": [
+        -5.6461431086063385e-09,
+        1.0678125050844756e-12
+       ],
+       "relative_discrepancy": 2.872614654234265e-14
+      }
+     ],
+     "analytic_bottom_bound_expression": "exp(-2*pi*n*8)",
+     "within_numeric_tolerance": true
+    },
+    {
+     "n": 5,
+     "M": 333202457990.7007,
+     "quadratures": [
+      {
+       "order": 96,
+       "T1": [
+        333233742718.1599,
+        6.4363848650828e-07
+       ],
+       "V": [
+        -31284727.459012706,
+        -9.313225746154785e-10
+       ],
+       "sum_minus_M": [
+        0.000244140625,
+        6.427071639336646e-07
+       ],
+       "relative_discrepancy": 7.327120947523896e-16
+      },
+      {
+       "order": 192,
+       "T1": [
+        333233742718.15674,
+        -7.587459549540654e-08
+       ],
+       "V": [
+        -31284727.459052056,
+        1.862645149230957e-09
+       ],
+       "sum_minus_M": [
+        -0.00299072265625,
+        -7.401195034617558e-08
+       ],
+       "relative_discrepancy": 8.975692061819248e-15
+      }
+     ],
+     "analytic_bottom_bound_expression": "exp(-2*pi*n*8)",
+     "within_numeric_tolerance": true
+    }
+   ]
+  }
+ }
+}
