@@ -57,6 +57,10 @@ Run in the MathResearchLab sandbox. Code and results are in `computations/`.
   - [Computational Mathematician] The driver exited normally with `environment_unavailable`. Its only configured library directory was `.`, and `module_matches` was empty. It returned before invoking Lean. The set of indices checked was empty, including the requested index $m=1$. Neither kernel replay nor the dependency audit ran. This gives no evidence for either verdict at $m=1$.  (marked UNTRUSTWORTHY by the agent)
 - **Recover the declaration from a superseded Git revision** [succeeded, exploratory]: Historical evidence unavailable under the specified bounds. ([code](MathResearchLab/computations/mrl_c04a60eb.py), [result](MathResearchLab/computations/mrl_c04a60eb.result.json))
   - [Computational Mathematician] The in-memory controls passed. The first lookup of the local HEAD reflog returned “local regular file unavailable,” so the exact set of historical commits inspected was $\varnothing$. The configured limits were $32$ prior commits, $65{,}536$ reflog bytes, and $2{,}097{,}152$ bytes per loose object. The reported zero eligible revisions was an initialized field: the program never reached the step that counts revisions. The output gives no evidence about the module’s presence in Git history or its definition of compositeness.
+- **Recover the declaration from historical Git trees without a reflog** [succeeded, exploratory]: object directory unavailable: .git/objects ([code](MathResearchLab/computations/mrl_e097b641.py), [result](MathResearchLab/computations/mrl_e097b641.result.json))
+  - [Computational Mathematician] The Git parser passed its three sanity checks. The historical search stopped before inventory because `.git/objects` was unavailable. It inspected zero commits and tested neither candidate path in any revision. The existence of a historical source remains open.  (marked UNTRUSTWORTHY by the agent)
+- **Check both polarities against the compiled Lean declaration** [succeeded, heuristic search]: no checked verdict: workspace-local Lean executable unavailable ([code](MathResearchLab/computations/mrl_7e240f13.py), [result](MathResearchLab/computations/mrl_7e240f13.result.json))
+  - [Computational Mathematician] The workspace-local Lean executable was unavailable. The run stopped before checking for the target module or calibrating the checker. It attempted zero proofs and obtained no verdict at the sole requested index $m=1$.  (marked UNTRUSTWORTHY by the agent)
 
 ## AI research runs
 
@@ -113,5 +117,6 @@ Reports from the six-agent research team. Everything in them is AI-generated and
 - [2026-12-02 run cc120843](MathResearchLab/research/2026-12-02-run-cc120843.md): completed. focused round complete
 - [2026-12-02 run 9495fdce](MathResearchLab/research/2026-12-02-run-9495fdce.md): completed. focused round complete
 - [2026-12-02 run 5aff0852](MathResearchLab/research/2026-12-02-run-5aff0852.md): completed. focused round complete
-- [2026-12-02 run 829c532e](MathResearchLab/research/2026-12-02-run-829c532e.md): running. 
+- [2026-12-02 run 829c532e](MathResearchLab/research/2026-12-02-run-829c532e.md): completed. focused round complete
+- [2026-12-02 run 7c326c6b](MathResearchLab/research/2026-12-02-run-7c326c6b.md): running. 
 

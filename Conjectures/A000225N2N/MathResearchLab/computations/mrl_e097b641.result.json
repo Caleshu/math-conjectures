@@ -1,0 +1,24 @@
+{
+ "status": "succeeded",
+ "runtime_seconds": 0.319,
+ "result": {
+  "summary": "object directory unavailable: .git/objects",
+  "sanity": "empty-blob ID, tree entry and copy-plus-insert delta checked",
+  "objects_dir": ".git/objects",
+  "paths": [
+   "OMAStatements/S_oeis_a000225.lean",
+   "FormalConjectures/OMAStatements/S_oeis_a000225.lean"
+  ],
+  "loose_objects_indexed": 0,
+  "packed_objects_indexed": 0,
+  "limits": {
+   "object_bytes": 2097152,
+   "max_inventory": 60000,
+   "max_delta_depth": 64,
+   "max_distinct_sources": 8
+  },
+  "stats": {},
+  "errors": [],
+  "sources_by_git_blob_sha1": {}
+ }
+}

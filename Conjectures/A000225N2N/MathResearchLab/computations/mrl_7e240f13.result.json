@@ -1,0 +1,9 @@
+{
+ "status": "succeeded",
+ "runtime_seconds": 0.045,
+ "result": {
+  "summary": "no checked verdict: workspace-local Lean executable unavailable",
+  "attempts": [],
+  "sanity": "not run"
+ }
+}
