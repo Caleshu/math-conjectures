@@ -179,6 +179,13 @@ API cannot read the tables). For auth, set `SUPABASE_URL` and `REQUIRE_AUTH=true
 `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_ANON_KEY` on the frontend. Users then sign in on the Settings
 page, and the backend verifies tokens via the project's JWKS (or `SUPABASE_JWT_SECRET` for HS256 projects).
 
+**Focused Autopilot.** The scheduler works one shortlisted problem at a time. After a stalled research
+round it needs a concrete, different method to continue; two consecutive rounds without a checked
+mathematical advance park the problem as *Tried and failed* and let the next problem start. A larger
+finite search alone does not reset this budget. Repeated provider or budget interruptions are tracked
+separately. A full solution candidate needs a reviewed proof or exact counterexample and two follow-up
+audits before it is parked for human sign-off; research completion alone never changes theorem status.
+
 **Separate worker.** Set `RUN_EMBEDDED_WORKER=false` and run `.venv/bin/python -m app.jobs.worker` (one or more).
 
 ## Workflows

@@ -8,7 +8,7 @@ from sqlalchemy.pool import StaticPool
 
 from app import autopilot
 from app.db import Base
-from app.models import Claim, Conjecture, Experiment, ResearchRun
+from app.models import Claim, Conjecture, Experiment, ProofAttempt, ResearchRun
 from app.research import focus
 from tests.test_research import setup  # noqa: F401 - reused scripted-provider fixture
 
@@ -124,7 +124,13 @@ def test_handoff_requires_current_reviewed_evidence_and_deduplicates(db_factory)
         cl.verification_status = "no_issues_found"
         db.flush()
         result = focus.handoff(db, run, proposal)
-        assert result["refs"] == [ref] and result["review_solution"]
+        assert result["refs"] == [ref] and result["narrowed"] and not result["review_solution"]
+        proof = ProofAttempt(conjecture_id=cid, research_run_id=run.id, strategy="cuts",
+                             argument="A complete cut proof.", status="review_passed", created_by="test")
+        db.add(proof)
+        db.flush()
+        checked = focus.handoff(db, run, {**proposal, "refs": [f"P-{proof.id[:6]}"]})
+        assert checked["review_solution"]
         run.checkpoint = {"attack": {"history": [result]}}
         assert not focus.handoff(db, run, proposal)["progress"]
 
@@ -201,6 +207,7 @@ def test_api_exposes_focus_and_requeues_only_an_interrupted_attack(db_factory, m
     monkeypatch.setattr(routes, "load_state", lambda: {})
     with TestClient(app) as client:
         data = client.get("/api/autopilot").json()
+        assert data["focus_policy"] == {"max_stalls": 2, "audit_passes": 2, "distinct_route_required": True}
         assert data["focus"]["id"] == active_id
         assert data["focus"]["target"] == "Prove Active at n=6"
         assert data["parked"][0]["parked"]["reason"] == "Need a sharper lemma."
@@ -232,6 +239,7 @@ def test_prior_round_carries_real_source_and_ignores_foreign_evidence(db_factory
         out = focus.handoff(db, run, {"progress": "Search complete", "refs": [f"E-{exp.id[:6]}"]})
         context = focus.carried_evidence(db, cid, {"history": [out]})
         assert out["completed_target"] == "Original case"
+        assert out["progress"] and not out["narrowed"]
         assert proof_code in context and "complete stored source" in context
         assert not focus.carried_evidence(db, other, {"history": [out]})
         assert "EXCERPT ONLY" in focus.experiment_block(exp, 1500)
@@ -291,18 +299,74 @@ def test_no_route_stops_without_manufacturing_a_retry():
     assert follow is None and "repeats the failed route" in reason
 
 
-def test_in_reach_problem_is_never_parked_for_stalls_and_gaps_reopen_solving():
+def test_in_reach_problem_parks_after_two_stalls_and_switches(db_factory):
+    with db_factory() as db:
+        a = add(db, "A", 3)
+        b = add(db, "B", 2)
+        c = db.get(Conjecture, a)
+        precheck = focus.metadata(c)["precheck"]
+        c.extraction_details = {"autopilot": {"precheck": {
+            **precheck, "attack": {**precheck["attack"], "goal": "close_proof"},
+        }}}
+    autopilot._tick({})
+    with db_factory() as db:
+        first = focus.pending_round(db)
+        assert first.conjecture_id == a and first.checkpoint["attack"]["in_reach"]
+        complete(first, {"blocker": "Missing definition", "next_target": "Prove the combinatorial reduction",
+                         "route_change": "Avoid the missing definition by reducing directly to independent sets."})
+    autopilot._tick({})
+    with db_factory() as db:
+        second = focus.pending_round(db)
+        assert second.conjecture_id == a and second.checkpoint["attack"]["stalls"] == 1
+        complete(second, {"blocker": "Reduction fails on isolated vertices",
+                          "progress": "Extended search", "refs": ["E-search"], "narrowed": False,
+                          "next_target": "Extend search again"})
+    autopilot._tick({})
+    autopilot._tick({})
+    with db_factory() as db:
+        parked = focus.metadata(db.get(Conjecture, a))["parked"]
+        assert parked["outcome"] == "tried_failed" and "isolated vertices" in parked["reason"]
+        assert focus.pending_round(db).conjecture_id == b
+
+
+def test_repeated_interruptions_park_separately_without_resetting_math_progress(db_factory):
+    with db_factory() as db:
+        cid = add(db, "Interrupted", 3)
+    autopilot._tick({})
+    with db_factory() as db:
+        run = focus.pending_round(db)
+        run.status, run.error = "failed", "provider disconnected"
+    autopilot._tick({})
+    with db_factory() as db:
+        run = focus.pending_round(db)
+        assert run.checkpoint["attack"]["interruptions"] == 1
+        assert run.checkpoint["attack"]["stalls"] == 0
+        complete(run)
+        run.checkpoint = {**run.checkpoint, "stop_reason": "runtime limit reached"}
+    autopilot._tick({})
+    with db_factory() as db:
+        assert focus.pending_round(db) is None
+        parked = focus.metadata(db.get(Conjecture, cid))["parked"]
+        assert parked["outcome"] == "interrupted"
+        assert "2 consecutive interruptions" in parked["reason"]
+
+
+def test_audit_gap_reopens_once_and_exact_repeat_is_not_a_distinct_route():
     attack = {"round": 1, "stalls": 0, "target": "Close the last case", "goal": "close_proof", "history": []}
-    for _ in range(focus.FOCUS_MAX_STALLS - 1):
-        attack, reason = focus.next_round(attack, {"blocker": "Stuck on case 3"}, "completed", None)
-        assert attack and not reason and "different method" in attack["target"]
-    attack, reason = focus.next_round(attack, {"blocker": "x"}, "failed", "runtime limit")
-    assert attack and attack["target"].startswith("Attack the same obstacle")  # interruption: same target again
     attack, _ = focus.next_round(attack, {"progress": "Claims proof", "refs": ["P-1"], "review_solution": True},
                                  "completed", None)
     assert attack["phase"] == "verify" and attack["passes"] == 0
-    attack, _ = focus.next_round(attack, {"next_target": "Lemma 2 fails for n=5"}, "completed", None)
-    assert attack["phase"] is None and "Lemma 2 fails" in attack["target"]
+    attack, _ = focus.next_round(attack, {"next_target": "Lemma 2 fails for n=5",
+                                          "route_change": "Replace the false lemma by a direct bijection."},
+                                 "completed", None)
+    assert attack["phase"] is None and attack["stalls"] == 1 and "Lemma 2 fails" in attack["target"]
+
+    attack = {"round": 3, "stalls": 0, "target": "new", "history": [{"completed_target": "Try induction"}]}
+    follow, reason = focus.next_round(attack, {"next_target": "Try induction!"}, "completed", None)
+    assert follow is None and "previously attempted" in reason
+    follow, reason = focus.next_round(attack, {"next_target": "Try induction a new way", "route_change": ""},
+                                      "completed", None)
+    assert follow is None and "No different method" in reason
 
 
 def test_out_of_reach_candidate_solution_is_also_verified():
@@ -310,3 +374,18 @@ def test_out_of_reach_candidate_solution_is_also_verified():
                                       {"progress": "Found witness", "refs": ["E-1"], "review_solution": True},
                                       "completed", None)
     assert follow["phase"] == "verify" and follow["in_reach"] and not reason
+
+
+def test_usage_resumption_cap_cannot_spawn_a_new_campaign_round(db_factory):
+    with db_factory() as db:
+        cid = add(db, "Usage", 3)
+    autopilot._tick({})
+    with db_factory() as db:
+        run = focus.pending_round(db)
+        run.status, run.error = "failed", "HTTP 429"
+        run.checkpoint = {**run.checkpoint, "autopilot_resumes": focus.MAX_STALLS}
+    autopilot._tick({})
+    with db_factory() as db:
+        assert focus.pending_round(db) is None
+        assert focus.metadata(db.get(Conjecture, cid))["parked"]["outcome"] == "interrupted"
+        assert len(db.scalars(select(ResearchRun)).all()) == 1

@@ -523,7 +523,7 @@ def _tick(st: dict) -> None:
 
         last = next((r for r in pool if is_rate_limit(r.error) and resumable(r)
                      and (r.checkpoint or {}).get("launched_by") == "autopilot"
-                     and (r.checkpoint or {}).get("autopilot_resumes", 0) < 20), None)
+                     and (r.checkpoint or {}).get("autopilot_resumes", 0) < focus.MAX_STALLS), None)
         if last:
             t = next_available_at()
             if t is not None:
@@ -548,18 +548,21 @@ def _tick(st: dict) -> None:
             c = db.get(Conjecture, pending.conjecture_id)
             pending.checkpoint = {**cp, "attack_open": False}
             if c and c.status in ELIGIBLE and not focus.metadata(c).get("parked"):
-                plan, reason = focus.next_round(
-                    cp["attack"], cp.get("attack_handoff") or {}, pending.status, cp.get("stop_reason") or pending.error,
-                )
+                if (pending.status == "failed" and is_rate_limit(pending.error)
+                        and cp.get("autopilot_resumes", 0) >= focus.MAX_STALLS):
+                    plan, reason = None, "Provider usage limit stopped this attack after two resumptions."
+                else:
+                    plan, reason = focus.next_round(
+                        cp["attack"], cp.get("attack_handoff") or {}, pending.status, cp.get("stop_reason") or pending.error,
+                    )
                 if plan:
                     _launch(db, c.id, st, plan)
                     note(st, f"continuing {c.title[:75]} (round {plan['round']}): {plan['target'][:150]}")
                 else:
-                    handoff = cp.get("attack_handoff") or {}
-                    if handoff.get("review_solution") and pending.status == "completed":
+                    if focus.disposition({"reason": reason}) == "candidate_review":
                         outcome, label = "candidate_review", "Candidate for review"
                     elif pending.status != "completed" or (cp.get("stop_reason") or "").startswith(
-                            ("runtime limit", "model-call limit", "token limit")):
+                            focus.BUDGET_STOPS):
                         outcome, label = "interrupted", "Interrupted"
                     else:
                         outcome, label = "tried_failed", "Tried and failed"

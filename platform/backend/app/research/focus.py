@@ -12,11 +12,6 @@ from app.models import Claim, Conjecture, Experiment, ProofAttempt, ResearchRun
 ELIGIBLE = ("UNVERIFIED", "LIKELY_OPEN", "VERIFIED_OPEN")
 SHORTLIST_SIZE = 3
 MAX_STALLS = 2
-# A problem "in reach" (its plan aims to finish it: a counterexample or closing a proof) is hyperfocused until it is
-# actually done. Stalls change the approach instead of parking. A candidate solution is re-audited by independent
-# rounds (the team swaps models each round) until VERIFY_PASSES clean audits in a row. Only then is it parked for
-# human sign-off. FOCUS_ROUND_CAP is a safety net against a runaway loop, not a research budget.
-FOCUS_MAX_STALLS = 8
 VERIFY_PASSES = 2
 FOCUS_ROUND_CAP = 80
 
@@ -169,6 +164,8 @@ def handoff(db, run: ResearchRun, proposal: dict) -> dict:
     previous = (run.checkpoint or {}).get("attack", {}).get("history") or []
     seen = {x for round in previous for x in round.get("fingerprints", [])}
     valid: dict[str, tuple[str, dict]] = {}
+    solution_refs: set[str] = set()
+    narrowing_refs: set[str] = set()
     trusted_experiments: set[str] = set()
     for c in db.scalars(select(Claim).where(Claim.research_run_id == run.id)):
         if c.verification_status == "no_issues_found":
@@ -179,10 +176,26 @@ def handoff(db, run: ResearchRun, proposal: dict) -> dict:
                 and c.claim_type in {"lemma", "bound", "reduction", "equivalent_formulation",
                                      "construction", "counterexample_candidate", "observation"}
                 and (c.details or {}).get("author_support") == "proved_here"):
-            valid[f"C-{c.id[:6]}"] = ("claim:" + _key(c.statement), {"kind": "C", "id": c.id})
+            ref = f"C-{c.id[:6]}"
+            counterexample = c.claim_type == "counterexample_candidate"
+            # An audit is expected to reach the same conclusion. Its reviewer still checks
+            # a fresh, current-run artifact; key the rebuild, not just the conclusion.
+            proof_text = next((e.get("text", "") for e in c.evidence or []
+                               if e.get("type") == "author_justification"), "")
+            payload = c.statement
+            if counterexample and (run.checkpoint or {}).get("attack", {}).get("phase") == "verify":
+                payload += " " + proof_text
+            valid[ref] = ("claim:" + _key(payload), {"kind": "C", "id": c.id})
+            if c.claim_type != "observation":
+                narrowing_refs.add(ref)
+            if counterexample and proof_text.strip():
+                solution_refs.add(ref)
     for p in db.scalars(select(ProofAttempt).where(ProofAttempt.research_run_id == run.id)):
         if p.status == "review_passed" and not p.known_gaps:
-            valid[f"P-{p.id[:6]}"] = ("proof:" + _key(p.argument), {"kind": "P", "id": p.id})
+            ref = f"P-{p.id[:6]}"
+            valid[ref] = ("proof:" + _key(p.argument), {"kind": "P", "id": p.id})
+            solution_refs.add(ref)
+            narrowing_refs.add(ref)
     for e in db.scalars(select(Experiment).where(Experiment.research_run_id == run.id)):
         if (e.id in trusted_experiments and e.status == "succeeded" and e.result_kind == "finite_computation"
                 and isinstance(e.result, dict) and e.result.get("summary")):
@@ -198,10 +211,13 @@ def handoff(db, run: ResearchRun, proposal: dict) -> dict:
         "run_id": run.id,
         "completed_target": (run.checkpoint or {}).get("attack", {}).get("target", ""),
         "next_target": str(proposal.get("next_target") or "").strip()[:1200],
+        "route_change": str(proposal.get("route_change") or "").strip()[:600],
+        # Keep finite computations for reuse, but a bigger search is not a new proof step.
+        "narrowed": bool(progress and narrowing_refs.intersection(refs)),
         "blocker": str(proposal.get("blocker") or "").strip()[:1200],
         "failed_paths": [str(x)[:350] for x in (proposal.get("failed_paths") or [])[:4]],
         # This only stops spend and flags review. It does not solve the conjecture in the database.
-        "review_solution": bool(outcome == "review_solution" and refs and progress),
+        "review_solution": bool(outcome == "review_solution" and progress and solution_refs.intersection(refs)),
     }
 
 
@@ -211,63 +227,60 @@ def in_reach(attack: dict) -> bool:
     return attack.get("goal") in FINISH_GOALS
 
 
-def _focus_next(attack: dict, result: dict, status: str, stop_reason: str | None) -> tuple[dict | None, str]:
-    """Hyperfocus on a problem in reach: never park for lack of progress, only on a verified solution."""
-    blocker = result.get("blocker") or stop_reason or "No checkable narrowing was recorded."
-    base = {"round": attack["round"] + 1, "goal": attack.get("goal"), "mode": "hyperfocus", "in_reach": True,
-            "history": [*attack.get("history", []), result] if status == "completed" else attack.get("history", [])}
+BUDGET_STOPS = ("runtime limit", "model-call limit", "token limit")
+
+
+def next_round(attack: dict, result: dict, status: str, stop_reason: str | None) -> tuple[dict | None, str]:
+    """Schedule only grounded progress, a distinct route, or one bounded interruption retry."""
+    stop = stop_reason or ""
+    blocker = result.get("blocker") or stop or "No checkable narrowing was recorded."
+    if status == "cancelled":
+        return None, f"Round cancelled: {blocker}"
     if attack["round"] >= FOCUS_ROUND_CAP:
-        return None, f"Safety cap of {FOCUS_ROUND_CAP} focused rounds reached; resume manually. Last blocker: {blocker}"
-    if status != "completed":  # runtime or model-call limit: same target, fresh round
-        return {**base, "stalls": attack.get("stalls", 0), "target": attack["target"],
-                "phase": attack.get("phase"), "passes": attack.get("passes", 0)}, ""
-    progress = bool(result.get("progress") and result.get("refs"))
-    if result.get("review_solution"):
+        return None, f"Safety cap of {FOCUS_ROUND_CAP} focused rounds reached. Last blocker: {blocker}"
+
+    interrupted = status != "completed" or stop.startswith(BUDGET_STOPS)
+    if interrupted:
+        # Don't retry forever, and don't call a provider or runtime failure a mathematical failure.
+        count = attack.get("interruptions", 0) + 1
+        if count >= MAX_STALLS:
+            return None, f"{count} consecutive interruptions without completing a round: {stop or blocker}"
+        return {**attack, "round": attack["round"] + 1, "interruptions": count}, ""
+
+    history = attack.get("history", [])
+    base = {"round": attack["round"] + 1, "goal": attack.get("goal"), "mode": "hyperfocus",
+            "in_reach": in_reach(attack), "history": [*history, result], "interruptions": 0}
+    progress = bool(result.get("progress") and result.get("refs") and result.get("narrowed", True))
+    if result.get("review_solution") and progress:
         passes = attack.get("passes", 0) + 1 if attack.get("phase") == "verify" else 0
         if passes >= VERIFY_PASSES:
             return None, (f"Candidate solution needs human verification: passed {passes} independent audits. "
                           + result["progress"])
-        return {**base, "stalls": 0, "phase": "verify", "passes": passes,
+        return {**base, "in_reach": True, "stalls": 0, "phase": "verify", "passes": passes,
                 "solution": result["progress"][:1200],
                 "target": f"VERIFY (audit {passes + 1} of {VERIFY_PASSES}): " + result["progress"][:1100]}, ""
-    if attack.get("phase") == "verify":  # the audit found a gap: go back to solving, aimed at that gap
-        gap = result.get("next_target") or blocker
-        return {**base, "stalls": 0, "phase": None, "passes": 0,
-                "target": f"Repair this gap in the candidate solution: {gap}"[:1200]}, ""
+
+    # A failed or inconclusive verification is not evidence that the problem got closer to solved.
+    if attack.get("phase") == "verify":
+        progress = False
     stalls = 0 if progress else attack.get("stalls", 0) + 1
-    if stalls >= FOCUS_MAX_STALLS:
-        return None, f"{stalls} focused rounds in a row without checkable progress: {blocker}"
-    target = result.get("next_target") or ""
-    tried = [*(t.get("completed_target", "") for t in attack.get("history", [])), attack["target"]]
-    if not target or _key(target) in {_key(t) for t in tried if t}:
-        failed = "; ".join((result.get("failed_paths") or [])[:4]) or "the previous approach"
-        target = (f"Attack the same obstacle by a genuinely different method (failed so far: {failed}). "
-                  f"Obstacle: {blocker}")
-    return {**base, "stalls": stalls, "phase": None, "passes": 0, "target": target[:1200]}, ""
-
-
-def next_round(attack: dict, result: dict, status: str, stop_reason: str | None) -> tuple[dict | None, str]:
-    if in_reach(attack) or (status == "completed" and result.get("review_solution")):
-        return _focus_next(attack, result, status, stop_reason)
-    blocker = result.get("blocker") or stop_reason or "No checkable narrowing or follow-up was recorded."
-    if status != "completed":
-        return None, f"Round {status}: {stop_reason or blocker}"
-    if result.get("review_solution"):
-        return None, "Candidate solution needs human verification: " + result["progress"]
-    stalls = 0 if result.get("progress") and result.get("refs") else attack["stalls"] + 1
     if stalls >= MAX_STALLS:
         return None, f"Two rounds without demonstrated progress: {blocker}"
-    target = result.get("next_target")
+
+    target = (result.get("next_target") or "").strip()
     if not target:
-        return None, "No concrete next route: " + blocker
-    if not (result.get("progress") and result.get("refs")) and _key(target) == _key(attack["target"]):
-        return None, "The retry repeats the failed route without a new approach: " + blocker
-    old_targets = {_key(t["completed_target"]) for t in [*attack.get("history", []), result]
-                   if t.get("completed_target") and t.get("progress") and t.get("refs")}
-    if _key(target) in old_targets:
-        return None, "Proposed follow-up repeats a covered target. Pick an unresolved gap: " + blocker
-    return {
-        "round": attack["round"] + 1, "stalls": stalls, "target": target[:1200],
-        "history": [*attack.get("history", []), result],
-        "goal": attack.get("goal"), "mode": "hyperfocus",
-    }, ""
+        return None, f"No concrete next route: {blocker}"
+    key = _key(target)
+    for item in history:
+        earlier = item.get("completed_target")
+        if earlier and key == _key(earlier):
+            label = "covered target" if item.get("progress") and item.get("refs") else "previously attempted route"
+            return None, f"Proposed follow-up repeats a {label}: {blocker}"
+    if key == _key(attack["target"]):
+        return None, f"The retry repeats the failed route without a new approach: {blocker}"
+    # Legacy checkpoints have no route_change. New handoffs must explain their change of method.
+    if not progress and "route_change" in result and not result["route_change"]:
+        return None, f"No different method identified for the next route: {blocker}"
+    if attack.get("phase") == "verify":
+        target = f"Repair this gap in the candidate solution: {target}"
+    return {**base, "stalls": stalls, "phase": None, "passes": 0, "target": target[:1200]}, ""

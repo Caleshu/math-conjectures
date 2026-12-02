@@ -67,6 +67,8 @@ def status(db: Session = Depends(get_db), _: dict = Depends(current_user)):
     from app.llm.registry import provider_status
     return {"enabled": bool(st.get("enabled")), "cooldown_until": st.get("cooldown_until"), "blocked": st.get("blocked"),
             "providers": provider_status(), "parallel_runs": 1, "focus": active,
+            "focus_policy": {"max_stalls": focus.MAX_STALLS, "audit_passes": focus.VERIFY_PASSES,
+                             "distinct_route_required": True},
             "discover_when_empty": bool(st.get("discover_when_empty")),
             "last_action": st.get("last_action"), "last_error": st.get("last_error"), "current": st.get("current"),
             "waiting": st.get("waiting"), "limits": st.get("limits") or {}, "log": list(reversed(st.get("log", [])))[:40],
