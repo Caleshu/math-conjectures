@@ -25,3 +25,18 @@ Ramanujan asserted that the ratio of consecutive superior highly composite numbe
 
 Verdict: **likely_open**. The supplied note makes Ramanujan’s argument conditional on an unproved transcendence statement. R10 studies superior highly composite numbers, but its title gives no indication that it settles the prime-ratio claim. The supplied evidence supports a likely-open verdict without proving openness.
 
+## Computations
+
+Run in the MathResearchLab sandbox. Code and results are in `computations/`.
+
+- **Certify every possible collision using only the larger exponent index** [succeeded, finite computation]: Certified integer-interval collision checks. Each cutoff has its own completion and uniqueness flags. ([code](computations/mrl_fb9b4eb5.py), [result](computations/mrl_fb9b4eb5.result.json))
+  - [Computational Mathematician] This is an exhaustive finite certificate for each $d\in\{20,30,40\}$. The run checked every triple with $p$ prime, $1\le l<k$, and $pk^d\le(k+1)^d$. Its checked counts equal its expected counts, and its sanity checks passed. It used outward-rounded integer intervals, with a bounded Taylor remainder for the accelerated $k=2$ row. At every cutoff, the winning distance interval has positive lower endpoint and upper endpoint strictly below every competing lower bound. Thus each reported minimizer is unique, and no tested enclosure contains an integer, prime or composite.
+- **Independently sort all breakpoints at the $1/20$ cutoff** [succeeded, finite computation]: Direct breakpoint enumeration. Each listed row gives the prime, exponent index, and breakpoint in increasing order when the order certificate succeeds. ([code](computations/mrl_2d5e54cd.py), [result](computations/mrl_2d5e54cd.result.json))
+  - [Computational Mathematician] The independent sort covered every prime $p$ and integer $k\ge1$ satisfying $pk^{20}\le(k+1)^{20}$. It reports $82{,}644$ expected and listed entries, strictly separated adjacent enclosures, and certified rounding to 50 significant digits for every entry. Its sanity checks passed. Only a prefix of the list is visible. The fields giving the minimum cross-prime adjacent gap, its pair, its uniqueness flag, and the Lean lookup occur after the truncation. Their values cannot be quoted from the supplied output.
+
+## AI research runs
+
+Reports from the six-agent research team. Everything in them is AI-generated and unverified unless the report lists it under *Established facts*.
+
+- [2026-12-02 run 6d372dfb](research/2026-12-02-run-6d372dfb.md): completed. focused round complete
+

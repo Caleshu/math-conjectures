@@ -1,0 +1,84 @@
+{
+ "status": "succeeded",
+ "runtime_seconds": 13.456,
+ "result": {
+  "summary": "Certified integer-interval collision checks. Each cutoff has its own completion and uniqueness flags.",
+  "author_support": "proved_here",
+  "justification": "Integer cutoff tests enumerate the full indicated scope. Outward interval operations enclose each power and its distance from the integers. Every enclosed prime is retained. A winning upper bound strictly below all competing lower bounds certifies a unique minimizer.",
+  "sanity_checks_passed": true,
+  "cutoffs": [
+   {
+    "d": 20,
+    "max_k": 28,
+    "expected_triples": 1312,
+    "checked_triples": 1312,
+    "complete": true,
+    "prime_enclosure_hits": [],
+    "distinctness_certified": true,
+    "minimum_distance_enclosure_over_checked": [
+     "0.00023833989206379197879405518208713494769712584241626090680874005059",
+     "0.00023833989206379197879405518208713494769712584241626090680874062285"
+    ],
+    "best_triple_p_k_l": [
+     17,
+     5,
+     2
+    ],
+    "best_x": [
+     "545.00023833989206379197879405518208713494769712584241626090680874005059",
+     "545.00023833989206379197879405518208713494769712584241626090680874062285"
+    ],
+    "unique_minimizer_certified": true,
+    "lower_bound_for_every_other_checked_distance": "0.00036958459934633453850803619606117195762144198134486413340722914595"
+   },
+   {
+    "d": 30,
+    "max_k": 42,
+    "expected_triples": 21124,
+    "checked_triples": 21124,
+    "complete": true,
+    "prime_enclosure_hits": [],
+    "distinctness_certified": true,
+    "minimum_distance_enclosure_over_checked": [
+     "0.00004306573162362599365870970165726062949512258706126800728579375132",
+     "0.00004306573162362599365870970165726062949512258706126800729844960540"
+    ],
+    "best_triple_p_k_l": [
+     13721,
+     2,
+     1
+    ],
+    "best_x": [
+     "11827900.99995693426837637400634129029834273937050487741293873199270155039460",
+     "11827900.99995693426837637400634129029834273937050487741293873199271420624868"
+    ],
+    "unique_minimizer_certified": true,
+    "lower_bound_for_every_other_checked_distance": "0.00006343645892299403440483410167428082879855432225217795289756328100"
+   },
+   {
+    "d": 40,
+    "max_k": 57,
+    "expected_triples": 756852,
+    "checked_triples": 756852,
+    "complete": true,
+    "prime_enclosure_hits": [],
+    "distinctness_certified": true,
+    "minimum_distance_enclosure_over_checked": [
+     "0.00000125017364461896366387762823860208510090774910019833186613636750",
+     "0.00000125017364461896366387762823860208510090774910019844028402775010"
+    ],
+    "best_triple_p_k_l": [
+     2142883,
+     2,
+     1
+    ],
+    "best_x": [
+     "66514043793.00000125017364461896366387762823860208510090774910019833186613636750",
+     "66514043793.00000125017364461896366387762823860208510090774910019844028402775010"
+    ],
+    "unique_minimizer_certified": true,
+    "lower_bound_for_every_other_checked_distance": "0.00000156789213918588041405445139797649219167304300954802616348452769"
+   }
+  ]
+ }
+}
