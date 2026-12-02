@@ -67,6 +67,8 @@ Run in the MathResearchLab sandbox. Code and results are in `computations/`.
   - [Computational Mathematician] The traversal examined all 3 entries reachable from the working directory without following symlinks. It reported no traversal errors and found 0 regular files ending in `.tar`, `.tar.gz`, or `.tgz`, so it inspected 0 archive members from the workspace. The separate synthetic fixture passed its path-selection and content checks. The run gives no verdict on $\mathrm{AllComposite}(1)$.
 - **Find lemmas that use the named Lean predicate** [succeeded, exploratory]: Inspected 0 HTML files and retained 0 declaration records. A rendered statement is a lead for proof checking. ([code](MathResearchLab/computations/mrl_cddb6dcd.py), [result](MathResearchLab/computations/mrl_cddb6dcd.result.json))
   - [Computational Mathematician] The workspace walk finished after encountering exactly 0 eligible HTML files. It read 0 bytes and inspected 0 declaration records. The parser passed its synthetic hyperlink check. With no actual declarations examined, the run gives no evidence for either verdict at $m=1$.
+- **Extract the constructor payload at $m=1$** [succeeded, finite computation]: Import probe unavailable at the configured local paths. No formal verdict. ([code](MathResearchLab/computations/mrl_f23636c6.py), [result](MathResearchLab/computations/mrl_f23636c6.result.json))
+  - [Computational Mathematician] The intended index set was $\{1\}$. The set of indices actually checked was $\varnothing$. The probe found no `OMAStatements/S_oeis_a000225.olean` under `.lake/build/lib/lean`, `.`, or `toolchain/lib/lean` and exited before invoking Lean. Neither the import controls nor instance synthesis ran. The output therefore leaves both constructor polarities open.  (marked UNTRUSTWORTHY by the agent)
 
 ## AI research runs
 
@@ -129,6 +131,6 @@ Reports from the six-agent research team. Everything in them is AI-generated and
 - [2026-12-02 run eeead9a4](MathResearchLab/research/2026-12-02-run-eeead9a4.md): completed. focused round complete
 - [2026-12-02 run b67718aa](MathResearchLab/research/2026-12-02-run-b67718aa.md): completed. focused round complete
 - [2026-12-02 run 97a9dff6](MathResearchLab/research/2026-12-02-run-97a9dff6.md): completed. focused round complete
-- [2026-12-02 run bdcb683d](MathResearchLab/research/2026-12-02-run-bdcb683d.md): completed. focused round complete
+- [2026-12-02 run bdcb683d](MathResearchLab/research/2026-12-02-run-bdcb683d.md): failed. usage limit: strategist: usage limit: every AI provider is resting; first one back at 2026-12-02T07:05:12.215848+00:00
 - [2026-12-02 run b083cf9d](MathResearchLab/research/2026-12-02-run-b083cf9d.md): running. 
 

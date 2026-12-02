@@ -1,0 +1,19 @@
+{
+ "status": "succeeded",
+ "runtime_seconds": 0.235,
+ "result": {
+  "summary": "Import probe unavailable at the configured local paths. No formal verdict.",
+  "module": "OMAStatements.S_oeis_a000225",
+  "index": 1,
+  "seconds_limit": 85,
+  "attempts": [],
+  "verdict": null,
+  "library_paths": [
+   ".lake/build/lib/lean",
+   ".",
+   "toolchain/lib/lean"
+  ],
+  "matching_imports": [],
+  "lean_executable": "toolchain/bin/lean"
+ }
+}
