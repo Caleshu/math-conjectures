@@ -1,0 +1,32 @@
+{
+ "status": "succeeded",
+ "runtime_seconds": 13.75,
+ "result": {
+  "summary": "Completed all n=1 through 200 for k=1 through 5000. Exact maximum on this rectangle is 1.",
+  "requested_k_max": 5000,
+  "completed_k_max": 5000,
+  "n_range": [
+   1,
+   200
+  ],
+  "complete": true,
+  "pairs_checked": 1000000,
+  "maximum_on_completed_rectangle": "1",
+  "exact_witness": {
+   "k": 1,
+   "n": 1,
+   "A": 1,
+   "tau": 1
+  },
+  "scale": 17592186044416,
+  "exception_fields": [
+   "k",
+   "n",
+   "scaled_center",
+   "scaled_radius",
+   "tau"
+  ],
+  "violations": [],
+  "unresolved": []
+ }
+}
