@@ -36,7 +36,9 @@ Run in the MathResearchLab sandbox. Code and results are in `computations/`.
 - **Independent integer enclosures for the Weil–Estermann check** [succeeded, finite computation]: Completed all n=1 through 200 for k=1 through 5000. Exact maximum on this rectangle is 1. ([code](computations/mrl_35561368.py), [result](computations/mrl_35561368.result.json))
   - [Computational Mathematician] On the full rectangle $1\le k\le5000$, $1\le n\le200$, the exact maximum of $|A_k(n)|/(\tau(k)\sqrt{k})$ is $1$. The integer enclosures certified the upper bound with no unresolved pair, and $(k,n)=(1,1)$ attains it exactly. This covers all $1{,}000{,}000$ requested pairs, including the powers of two. The proof for unrestricted moduli below invokes the classical Weil–Estermann theorem.
 - **Certified Bessel curvature, tail constants, and signed second-term comparison** [succeeded, finite computation]: Enclosed 12 discrete curvatures and signed relative errors through index 200. Boolean fields report the outcome of each check. ([code](computations/mrl_d6061b95.py), [result](computations/mrl_d6061b95.result.json))
+  - [Computational Mathematician] The run completed all $200$ indices. It encloses the twelve requested curvatures and verifies both scalar inequalities. The source uses outward-rounded interval operations, a geometric bound on each positive-series remainder, and integral bounds on the zeta tail. Its signed-diagnostics output is clipped during the first row. The aggregate sign and envelope conclusions below follow independently from inequalities. The erf envelope used here is the one explicitly defined in the supplied code.
 - **Parity of a quadratic representation count and first curvature failure of the numerator** [succeeded, finite computation]: Tested both congruences through coefficient index 1001, all odd m through 100000, and all numerator centers from 1 through 256. ([code](computations/mrl_a6883b19.py), [result](computations/mrl_a6883b19.result.json))
+  - [Computational Mathematician] The visible output certifies zero congruence failures for $0\le m\le250$ modulo $4$ and $0\le m\le334$ modulo $3$. Both ranges include $c(-1)$. The run also completed the odd-index enumeration through $10^5$ and the numerator scan through center $256$. The excerpt ends inside the odd-index list, before its counts, mismatch field, and numerator witnesses. The theta criterion and first numerator failure below have independent derivations.
 
 ## AI research runs
 
@@ -44,5 +46,6 @@ Reports from the six-agent research team. Everything in them is AI-generated and
 
 - [2026-12-02 run a37969ce](research/2026-12-02-run-a37969ce.md): completed. focused round complete
 - [2026-12-02 run b6943b53](research/2026-12-02-run-b6943b53.md): failed. Codex call failed: Reconnecting... 2/5 (stream disconnected before completion: idle timeout waiting for websocket)
-- [2026-12-02 run 39c26bd1](research/2026-12-02-run-39c26bd1.md): running. 
+- [2026-12-02 run 39c26bd1](research/2026-12-02-run-39c26bd1.md): completed. focused round complete
+- [2026-12-02 run 9870d8fa](research/2026-12-02-run-9870d8fa.md): running. 
 
