@@ -1,0 +1,125 @@
+{
+ "status": "succeeded",
+ "runtime_seconds": 0.118,
+ "result": {
+  "summary": "All boundary comparisons agree.",
+  "rows": [
+   {
+    "m": 0,
+    "triples": [],
+    "ordinary": true,
+    "rhs": true,
+    "prime_values": []
+   },
+   {
+    "m": 1,
+    "triples": [
+     [
+      0,
+      1,
+      0
+     ]
+    ],
+    "ordinary": false,
+    "rhs": true,
+    "prime_values": []
+   },
+   {
+    "m": 2,
+    "triples": [
+     [
+      0,
+      1,
+      4
+     ],
+     [
+      0,
+      2,
+      2
+     ],
+     [
+      1,
+      2,
+      1
+     ]
+    ],
+    "ordinary": false,
+    "rhs": false,
+    "prime_values": [
+     2
+    ]
+   },
+   {
+    "m": 3,
+    "triples": [
+     [
+      0,
+      1,
+      12
+     ],
+     [
+      0,
+      2,
+      10
+     ],
+     [
+      0,
+      3,
+      6
+     ],
+     [
+      1,
+      2,
+      9
+     ],
+     [
+      1,
+      3,
+      5
+     ],
+     [
+      2,
+      3,
+      3
+     ]
+    ],
+    "ordinary": false,
+    "rhs": false,
+    "prime_values": [
+     5,
+     3
+    ]
+   }
+  ],
+  "ordinary_failure_rows": [
+   1
+  ],
+  "wrappers": [
+   {
+    "c0": false,
+    "c1": false,
+    "failure_rows": [
+     1
+    ]
+   },
+   {
+    "c0": true,
+    "c1": false,
+    "failure_rows": []
+   },
+   {
+    "c0": false,
+    "c1": true,
+    "failure_rows": [
+     1
+    ]
+   },
+   {
+    "c0": true,
+    "c1": true,
+    "failure_rows": []
+   }
+  ],
+  "all_match": true
+ }
+}

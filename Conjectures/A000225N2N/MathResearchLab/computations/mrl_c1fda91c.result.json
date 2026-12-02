@@ -1,0 +1,73 @@
+{
+ "status": "succeeded",
+ "runtime_seconds": 0.238,
+ "result": {
+  "summary": "Every tested pair has the stated proper divisor.",
+  "all_match": true,
+  "rows": [
+   {
+    "a": 3,
+    "width": 8,
+    "pairs_tested": 28,
+    "nondivisions": 0,
+    "failed_properness_inequalities": 0,
+    "least_exact_quotient": 7,
+    "first_failure": null
+   },
+   {
+    "a": 4,
+    "width": 16,
+    "pairs_tested": 120,
+    "nondivisions": 0,
+    "failed_properness_inequalities": 0,
+    "least_exact_quotient": 127,
+    "first_failure": null
+   },
+   {
+    "a": 5,
+    "width": 32,
+    "pairs_tested": 496,
+    "nondivisions": 0,
+    "failed_properness_inequalities": 0,
+    "least_exact_quotient": 32767,
+    "first_failure": null
+   },
+   {
+    "a": 6,
+    "width": 64,
+    "pairs_tested": 2016,
+    "nondivisions": 0,
+    "failed_properness_inequalities": 0,
+    "least_exact_quotient": 2147483647,
+    "first_failure": null
+   },
+   {
+    "a": 7,
+    "width": 128,
+    "pairs_tested": 8128,
+    "nondivisions": 0,
+    "failed_properness_inequalities": 0,
+    "least_exact_quotient": 9223372036854775807,
+    "first_failure": null
+   },
+   {
+    "a": 8,
+    "width": 256,
+    "pairs_tested": 32640,
+    "nondivisions": 0,
+    "failed_properness_inequalities": 0,
+    "least_exact_quotient": 170141183460469231731687303715884105727,
+    "first_failure": null
+   },
+   {
+    "a": 9,
+    "width": 512,
+    "pairs_tested": 130816,
+    "nondivisions": 0,
+    "failed_properness_inequalities": 0,
+    "least_exact_quotient": 57896044618658097711785492504343953926634992332820282019728792003956564819967,
+    "first_failure": null
+   }
+  ]
+ }
+}

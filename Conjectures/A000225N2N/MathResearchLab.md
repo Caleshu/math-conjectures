@@ -95,6 +95,10 @@ Run in the MathResearchLab sandbox. Code and results are in `computations/`.
   - [Computational Mathematician] The independent implementation classified candidates by a multiplication table and exhaustively checked $0\le m\le3$. In lexicographic pair order the four value lists are $()$, $(0)$, $(4,2,1)$, and $(12,10,6,9,5,3)$. All values, classifications, and row verdicts agree with E-dc7169. For all four assignments to $c(0)$ and $c(1)$, the failure set in this range is empty when $c(0)$ is true and is $\{1\}$ otherwise. The run checked these assignments without identifying which one the Lean declaration uses.
 - **Proper divisors in power-of-two widths** [succeeded, finite computation]: The divisor and minimum-value formulas agree throughout the tested range. ([code](MathResearchLab/computations/mrl_b4d968d1.py), [result](MathResearchLab/computations/mrl_b4d968d1.result.json))
   - [Computational Mathematician] For every $3\le a\le8$ and $0\le j<k<2^a$, exact division gave remainder zero and quotient greater than $1$, covering $43{,}428$ pairs. The reported divisor frequencies, minimum candidates, and minimum quotients agree with the formulas proved below. The boundary control at $a=2$, $(j,k)=(1,3)$ gives candidate and divisor both equal to $5$, so it correctly distinguishes divisibility from proper divisibility. The run is exhaustive over its six widths.
+- **Compare all boundary candidates and row verdicts** [succeeded, finite computation]: All boundary comparisons agree. ([code](MathResearchLab/computations/mrl_43f643ed.py), [result](MathResearchLab/computations/mrl_43f643ed.result.json))
+  - [Computational Mathematician] The independent enumeration agrees entry by entry with E-dc7169 for every pair in $0\le m\le3$. It recovers pairs from the two missing binary digits and classifies composites using a multiplication table. The ordinary biconditional fails exactly at $m=1$ in this range. Across all four assignments to $c(0)$ and $c(1)$, the boundary failure set is empty when $c(0)$ is true and is $\{1\}$ when it is false.
+- **Check divisibility and properness separately at power-of-two widths** [succeeded, finite computation]: Every tested pair has the stated proper divisor. ([code](MathResearchLab/computations/mrl_c1fda91c.py), [result](MathResearchLab/computations/mrl_c1fda91c.result.json))
+  - [Computational Mathematician] For every $3\le a\le9$ and every $0\le j<k<2^a$, exact division gave remainder zero and $1<D<N$. The pair counts equal $\binom{2^a}{2}$ at each width. The control at width $4$ gave $N=D=5$ for $(j,k)=(1,3)$, confirming why properness needs its own check. The run verifies the stated finite range. The argument below covers every $a\ge3$.
 
 ## AI research runs
 
@@ -172,5 +176,5 @@ Reports from the six-agent research team. Everything in them is AI-generated and
 - [2026-12-02 run de47f7a9](MathResearchLab/research/2026-12-02-run-de47f7a9.md): completed. focused round complete
 - [2026-12-02 run 7adf8dfc](MathResearchLab/research/2026-12-02-run-7adf8dfc.md): completed. focused round complete
 - [2026-12-02 run 228c1293](MathResearchLab/research/2026-12-02-run-228c1293.md): failed. Codex call failed: Reconnecting... 2/5 (Selected model is at capacity. Please try a different model.)
-- [2026-12-02 run 1a5a8de3](MathResearchLab/research/2026-12-02-run-1a5a8de3.md): running. 
+- [2026-12-02 run 1a5a8de3](MathResearchLab/research/2026-12-02-run-1a5a8de3.md): completed. focused round complete
 
