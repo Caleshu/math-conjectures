@@ -14,7 +14,7 @@ See also the [complete classification of two-digit anomaly fractions](ResearchNo
 
 | ✅ Proved (true) | ❌ Disproved (false) | ⏳ Open |
 |:-:|:-:|:-:|
-| **27** | **12** | **29** |
+| **27** | **12** | **30** |
 
 *Verification* says how a result is known. **Lean-verified**: checked by the Lean kernel. **Computer-assisted / computer-checked**: an exact computation, reproducible from the folder. **AI research**: produced by MathResearchLab's AI agents and not yet checked by a human. Treat it as a lead, not a theorem. Problems marked 🤖 were found and researched by MathResearchLab (`platform/`). New folders are picked up automatically. To change a problem's category or summary, edit `problems.toml`.
 
@@ -82,6 +82,7 @@ See also the [complete classification of two-digit anomaly fractions](ResearchNo
 | [A000215: Fermat numbers: a(n) = 2^(2^n) + 1.](Conjectures/A000215FermatNumbersN/) 🤖 | AI research run finished; see the folder's report. | AI research (not human-reviewed) |
 | [A000225: Wu’s Mersenne prime-pair criterion](Conjectures/A000225N2N/) | Power-of-two direction proved; 1,590 prime certificates verify the converse through m=1599. The unrestricted converse remains open. | Attributed Lean direction and exact finite certificates |
 | [A000330: Square pyramidal numbers: a(n) = 0^2 + 1^2 + 2^2 + ... + n^2 = n*(n+1)*(2*n+1)/6.](Conjectures/A000330SquarePyramidalNumbers/) | Six terms suffice whenever 8 does not divide r−2, and for all 3 ≤ r ≤ 121. The three-term conjecture remains open. | Affine identities and exact checks |
+| [A000705: n-th superior highly composite number A002201(n) is product of first n terms of this sequence.](Conjectures/A000705NThSuperior/) 🤖 | Novelty pre-check: likely open. | AI research (not human-reviewed) |
 | [Additive colouring of bipartite graphs](Conjectures/AdditiveColouring/) | η ≤ 2 in every order if one bipartition side has maximum degree ≤ 3; verified for all connected bipartite graphs on ≤ 15 vertices. | Partial proof and exact computation |
 | [Can holonomic equations for Feynman diagrams be derived from the underlying functional integral?](Conjectures/CanHolonomicEquationsFeynman/) 🤖 | AI research run finished; see the folder's report. | AI research (not human-reviewed) |
 | [Chromatic vectors of Hamiltonian cycles of Qₙ (Sagols–Morales-Luna)](Conjectures/ChromaticVectors/) 🤖 | New necessary condition $\sum_{i\in S}c_i\ge 2^{\lvert S\rvert}$; with evenness it characterises chromatic vectors for $n\le 4$ (exhaustive) and $n=5$ (CP-SAT). Open for $n\ge 6$ | AI research + computation (not human-reviewed) |
