@@ -156,5 +156,6 @@ Reports from the six-agent research team. Everything in them is AI-generated and
 - [2026-12-02 run 16e179ef](MathResearchLab/research/2026-12-02-run-16e179ef.md): completed. focused round complete
 - [2026-12-02 run 44b491c3](MathResearchLab/research/2026-12-02-run-44b491c3.md): completed. focused round complete
 - [2026-12-02 run 7c19b109](MathResearchLab/research/2026-12-02-run-7c19b109.md): completed. runtime limit reached (5400s)
-- [2026-12-02 run 359ff1e4](MathResearchLab/research/2026-12-02-run-359ff1e4.md): running. 
+- [2026-12-02 run 359ff1e4](MathResearchLab/research/2026-12-02-run-359ff1e4.md): failed. Codex call failed: Reconnecting... waiting for network (Connection failed: error sending request)
+- [2026-12-02 run de47f7a9](MathResearchLab/research/2026-12-02-run-de47f7a9.md): running. 
 
