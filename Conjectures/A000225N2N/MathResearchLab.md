@@ -79,6 +79,8 @@ Run in the MathResearchLab sandbox. Code and results are in `computations/`.
   - [Computational Mathematician] The search finished normally and its synthetic sanity checks passed. It visited exactly 3 directory entries, read 0 files and 0 bytes, and inspected 0 candidate source records. The exact set of indices checked against the named declaration was empty. The configured limits were 20,000 entries, 4,000,000 bytes per file, 100,000 characters per record, 32,000,000 total bytes and 50 seconds. No limit caused an early stop. Neither verdict at $m=1$ received a kernel check.
 - **Lexicographically first prime candidates and exact certificates for the four power-of-two lengths** [queued, heuristic search] ([code](MathResearchLab/computations/mrl_537300e2.py), [result](MathResearchLab/computations/mrl_537300e2.result.json))
 - **Conditional kernel check of both polarities against the staged declaration** [queued, finite computation] ([code](MathResearchLab/computations/mrl_a996abac.py), [result](MathResearchLab/computations/mrl_a996abac.result.json))
+- **Check both boundary verdicts against the actual OMA declaration** [succeeded, finite computation]: No compilation attempted. The configured staged Lean executable is unavailable. ([code](MathResearchLab/computations/mrl_ac4010d2.py), [result](MathResearchLab/computations/mrl_ac4010d2.result.json))
+- **Lexicographically first probable primes and an exhaustive Fermat-divisor check** [running, heuristic search] ([code](MathResearchLab/computations/mrl_87e43ac5.py), [result](MathResearchLab/computations/mrl_87e43ac5.result.json))
 
 ## AI research runs
 

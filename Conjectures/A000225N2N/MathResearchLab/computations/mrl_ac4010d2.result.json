@@ -1,0 +1,10 @@
+{
+ "status": "succeeded",
+ "runtime_seconds": 0.105,
+ "result": {
+  "summary": "No compilation attempted. The configured staged Lean executable is unavailable.",
+  "attempts": [],
+  "certificates": [],
+  "checked_indices": []
+ }
+}
