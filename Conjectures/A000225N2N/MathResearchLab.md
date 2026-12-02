@@ -73,6 +73,7 @@ Run in the MathResearchLab sandbox. Code and results are in `computations/`.
   - [Computational Mathematician] The script found no runnable Lean toolchain with the required Init.olean in its workspace-local search. It returned before importing the module or running the sanity check. The intended index set was $\{1\}$, the checked index set was $\varnothing$, and there were zero kernel calls. Neither polarity was tested.  (marked UNTRUSTWORTHY by the agent)
 - **Extract a checked proof from the specialization at $m=1$** [succeeded, finite computation]: No staged Lean executable. Neither polarity was checked. ([code](MathResearchLab/computations/mrl_4e209175.py), [result](MathResearchLab/computations/mrl_4e209175.result.json))
   - [Computational Mathematician] The requested index set was $\{1\}$ and the checked index set was $\varnothing$. The empty attempts record and null certificate identify the branch where the Python driver found no staged Lean executable. Exit code zero records the driver's completion. Neither query reached Lean, so no partial unfolding occurred and neither sanity check ran.  (marked UNTRUSTWORTHY by the agent)
+- **Recover the boundary rule from a serialized Lean syntax tree** [succeeded, exploratory]: Recovered 0 AllComposite declaration command(s) from 0 readable matching trace(s). The search supplies no declaration-linked boundary verdict. ([code](MathResearchLab/computations/mrl_c3cd2206.py), [result](MathResearchLab/computations/mrl_c3cd2206.result.json))
 
 ## AI research runs
 

@@ -1,0 +1,18 @@
+{
+ "status": "succeeded",
+ "runtime_seconds": 0.072,
+ "result": {
+  "summary": "Recovered 0 AllComposite declaration command(s) from 0 readable matching trace(s). The search supplies no declaration-linked boundary verdict.",
+  "sanity_checks_passed": true,
+  "directories_visited": 2,
+  "limits": {
+   "max_directories": 12000,
+   "max_trace_bytes": 4000000,
+   "max_traces": 4,
+   "seconds": 12
+  },
+  "stop_reason": null,
+  "traces": [],
+  "skipped": []
+ }
+}
