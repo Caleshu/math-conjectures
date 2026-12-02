@@ -80,7 +80,7 @@ Run in the MathResearchLab sandbox. Code and results are in `computations/`.
 - **Lexicographically first prime candidates and exact certificates for the four power-of-two lengths** [queued, heuristic search] ([code](MathResearchLab/computations/mrl_537300e2.py), [result](MathResearchLab/computations/mrl_537300e2.result.json))
 - **Conditional kernel check of both polarities against the staged declaration** [queued, finite computation] ([code](MathResearchLab/computations/mrl_a996abac.py), [result](MathResearchLab/computations/mrl_a996abac.result.json))
 - **Check both boundary verdicts against the actual OMA declaration** [succeeded, finite computation]: No compilation attempted. The configured staged Lean executable is unavailable. ([code](MathResearchLab/computations/mrl_ac4010d2.py), [result](MathResearchLab/computations/mrl_ac4010d2.result.json))
-- **Lexicographically first probable primes and an exhaustive Fermat-divisor check** [running, heuristic search] ([code](MathResearchLab/computations/mrl_87e43ac5.py), [result](MathResearchLab/computations/mrl_87e43ac5.result.json))
+- **Lexicographically first probable primes and an exhaustive Fermat-divisor check** [succeeded, heuristic search]: Fermat-factor check for a=3 through 11: 0 failed gaps. Completed 1130 of 2988 eligible rows. Maximum k among reported witnesses: 1052. Rows without a passing pair: 0. The maximum is for the completed prefix only. ([code](MathResearchLab/computations/mrl_87e43ac5.py), [result](MathResearchLab/computations/mrl_87e43ac5.result.json))
 
 ## AI research runs
 
