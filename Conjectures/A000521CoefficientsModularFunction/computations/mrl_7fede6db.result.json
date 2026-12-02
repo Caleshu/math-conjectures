@@ -1,0 +1,897 @@
+{
+ "status": "succeeded",
+ "runtime_seconds": 1.009,
+ "result": {
+  "summary": "Checked 175 indices; 0 mismatches.",
+  "range": [
+   1001,
+   2400
+  ],
+  "family_rows": [
+   {
+    "n": 1875,
+    "coefficient_mod_4": 2,
+    "positive_odd_pairs": 1
+   }
+  ],
+  "mismatches": [],
+  "rows": [
+   {
+    "n": 1003,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 2
+   },
+   {
+    "n": 1011,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 2
+   },
+   {
+    "n": 1019,
+    "coefficient_mod_4": 2,
+    "positive_odd_pairs": 1
+   },
+   {
+    "n": 1027,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 0
+   },
+   {
+    "n": 1035,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 0
+   },
+   {
+    "n": 1043,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 0
+   },
+   {
+    "n": 1051,
+    "coefficient_mod_4": 2,
+    "positive_odd_pairs": 1
+   },
+   {
+    "n": 1059,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 2
+   },
+   {
+    "n": 1067,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 2
+   },
+   {
+    "n": 1075,
+    "coefficient_mod_4": 2,
+    "positive_odd_pairs": 1
+   },
+   {
+    "n": 1083,
+    "coefficient_mod_4": 2,
+    "positive_odd_pairs": 3
+   },
+   {
+    "n": 1091,
+    "coefficient_mod_4": 2,
+    "positive_odd_pairs": 1
+   },
+   {
+    "n": 1099,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 0
+   },
+   {
+    "n": 1107,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 4
+   },
+   {
+    "n": 1115,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 0
+   },
+   {
+    "n": 1123,
+    "coefficient_mod_4": 2,
+    "positive_odd_pairs": 1
+   },
+   {
+    "n": 1131,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 0
+   },
+   {
+    "n": 1139,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 2
+   },
+   {
+    "n": 1147,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 0
+   },
+   {
+    "n": 1155,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 0
+   },
+   {
+    "n": 1163,
+    "coefficient_mod_4": 2,
+    "positive_odd_pairs": 1
+   },
+   {
+    "n": 1171,
+    "coefficient_mod_4": 2,
+    "positive_odd_pairs": 1
+   },
+   {
+    "n": 1179,
+    "coefficient_mod_4": 2,
+    "positive_odd_pairs": 3
+   },
+   {
+    "n": 1187,
+    "coefficient_mod_4": 2,
+    "positive_odd_pairs": 1
+   },
+   {
+    "n": 1195,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 0
+   },
+   {
+    "n": 1203,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 2
+   },
+   {
+    "n": 1211,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 0
+   },
+   {
+    "n": 1219,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 0
+   },
+   {
+    "n": 1227,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 2
+   },
+   {
+    "n": 1235,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 0
+   },
+   {
+    "n": 1243,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 2
+   },
+   {
+    "n": 1251,
+    "coefficient_mod_4": 2,
+    "positive_odd_pairs": 3
+   },
+   {
+    "n": 1259,
+    "coefficient_mod_4": 2,
+    "positive_odd_pairs": 1
+   },
+   {
+    "n": 1267,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 0
+   },
+   {
+    "n": 1275,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 2
+   },
+   {
+    "n": 1283,
+    "coefficient_mod_4": 2,
+    "positive_odd_pairs": 1
+   },
+   {
+    "n": 1291,
+    "coefficient_mod_4": 2,
+    "positive_odd_pairs": 1
+   },
+   {
+    "n": 1299,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 2
+   },
+   {
+    "n": 1307,
+    "coefficient_mod_4": 2,
+    "positive_odd_pairs": 1
+   },
+   {
+    "n": 1315,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 0
+   },
+   {
+    "n": 1323,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 2
+   },
+   {
+    "n": 1331,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 2
+   },
+   {
+    "n": 1339,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 0
+   },
+   {
+    "n": 1347,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 2
+   },
+   {
+    "n": 1355,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 0
+   },
+   {
+    "n": 1363,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 0
+   },
+   {
+    "n": 1371,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 2
+   },
+   {
+    "n": 1379,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 0
+   },
+   {
+    "n": 1387,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 2
+   },
+   {
+    "n": 1395,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 0
+   },
+   {
+    "n": 1403,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 0
+   },
+   {
+    "n": 1411,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 2
+   },
+   {
+    "n": 1419,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 4
+   },
+   {
+    "n": 1427,
+    "coefficient_mod_4": 2,
+    "positive_odd_pairs": 1
+   },
+   {
+    "n": 1435,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 0
+   },
+   {
+    "n": 1443,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 0
+   },
+   {
+    "n": 1451,
+    "coefficient_mod_4": 2,
+    "positive_odd_pairs": 1
+   },
+   {
+    "n": 1459,
+    "coefficient_mod_4": 2,
+    "positive_odd_pairs": 1
+   },
+   {
+    "n": 1467,
+    "coefficient_mod_4": 2,
+    "positive_odd_pairs": 3
+   },
+   {
+    "n": 1475,
+    "coefficient_mod_4": 2,
+    "positive_odd_pairs": 1
+   },
+   {
+    "n": 1483,
+    "coefficient_mod_4": 2,
+    "positive_odd_pairs": 1
+   },
+   {
+    "n": 1491,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 0
+   },
+   {
+    "n": 1499,
+    "coefficient_mod_4": 2,
+    "positive_odd_pairs": 1
+   },
+   {
+    "n": 1507,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 2
+   },
+   {
+    "n": 1515,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 0
+   },
+   {
+    "n": 1523,
+    "coefficient_mod_4": 2,
+    "positive_odd_pairs": 1
+   },
+   {
+    "n": 1531,
+    "coefficient_mod_4": 2,
+    "positive_odd_pairs": 1
+   },
+   {
+    "n": 1539,
+    "coefficient_mod_4": 2,
+    "positive_odd_pairs": 5
+   },
+   {
+    "n": 1547,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 0
+   },
+   {
+    "n": 1555,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 0
+   },
+   {
+    "n": 1563,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 2
+   },
+   {
+    "n": 1571,
+    "coefficient_mod_4": 2,
+    "positive_odd_pairs": 1
+   },
+   {
+    "n": 1579,
+    "coefficient_mod_4": 2,
+    "positive_odd_pairs": 1
+   },
+   {
+    "n": 1587,
+    "coefficient_mod_4": 2,
+    "positive_odd_pairs": 1
+   },
+   {
+    "n": 1595,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 0
+   },
+   {
+    "n": 1603,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 0
+   },
+   {
+    "n": 1611,
+    "coefficient_mod_4": 2,
+    "positive_odd_pairs": 3
+   },
+   {
+    "n": 1619,
+    "coefficient_mod_4": 2,
+    "positive_odd_pairs": 1
+   },
+   {
+    "n": 1627,
+    "coefficient_mod_4": 2,
+    "positive_odd_pairs": 1
+   },
+   {
+    "n": 1635,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 0
+   },
+   {
+    "n": 1643,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 0
+   },
+   {
+    "n": 1651,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 0
+   },
+   {
+    "n": 1659,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 0
+   },
+   {
+    "n": 1667,
+    "coefficient_mod_4": 2,
+    "positive_odd_pairs": 1
+   },
+   {
+    "n": 1675,
+    "coefficient_mod_4": 2,
+    "positive_odd_pairs": 1
+   },
+   {
+    "n": 1683,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 6
+   },
+   {
+    "n": 1691,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 2
+   },
+   {
+    "n": 1699,
+    "coefficient_mod_4": 2,
+    "positive_odd_pairs": 1
+   },
+   {
+    "n": 1707,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 2
+   },
+   {
+    "n": 1715,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 0
+   },
+   {
+    "n": 1723,
+    "coefficient_mod_4": 2,
+    "positive_odd_pairs": 1
+   },
+   {
+    "n": 1731,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 2
+   },
+   {
+    "n": 1739,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 0
+   },
+   {
+    "n": 1747,
+    "coefficient_mod_4": 2,
+    "positive_odd_pairs": 1
+   },
+   {
+    "n": 1755,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 0
+   },
+   {
+    "n": 1763,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 2
+   },
+   {
+    "n": 1771,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 0
+   },
+   {
+    "n": 1779,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 2
+   },
+   {
+    "n": 1787,
+    "coefficient_mod_4": 2,
+    "positive_odd_pairs": 1
+   },
+   {
+    "n": 1795,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 0
+   },
+   {
+    "n": 1803,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 2
+   },
+   {
+    "n": 1811,
+    "coefficient_mod_4": 2,
+    "positive_odd_pairs": 1
+   },
+   {
+    "n": 1819,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 2
+   },
+   {
+    "n": 1827,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 0
+   },
+   {
+    "n": 1835,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 0
+   },
+   {
+    "n": 1843,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 2
+   },
+   {
+    "n": 1851,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 2
+   },
+   {
+    "n": 1859,
+    "coefficient_mod_4": 2,
+    "positive_odd_pairs": 1
+   },
+   {
+    "n": 1867,
+    "coefficient_mod_4": 2,
+    "positive_odd_pairs": 1
+   },
+   {
+    "n": 1875,
+    "coefficient_mod_4": 2,
+    "positive_odd_pairs": 1
+   },
+   {
+    "n": 1883,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 0
+   },
+   {
+    "n": 1891,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 0
+   },
+   {
+    "n": 1899,
+    "coefficient_mod_4": 2,
+    "positive_odd_pairs": 3
+   },
+   {
+    "n": 1907,
+    "coefficient_mod_4": 2,
+    "positive_odd_pairs": 1
+   },
+   {
+    "n": 1915,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 0
+   },
+   {
+    "n": 1923,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 2
+   },
+   {
+    "n": 1931,
+    "coefficient_mod_4": 2,
+    "positive_odd_pairs": 1
+   },
+   {
+    "n": 1939,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 0
+   },
+   {
+    "n": 1947,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 4
+   },
+   {
+    "n": 1955,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 0
+   },
+   {
+    "n": 1963,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 0
+   },
+   {
+    "n": 1971,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 4
+   },
+   {
+    "n": 1979,
+    "coefficient_mod_4": 2,
+    "positive_odd_pairs": 1
+   },
+   {
+    "n": 1987,
+    "coefficient_mod_4": 2,
+    "positive_odd_pairs": 1
+   },
+   {
+    "n": 1995,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 0
+   },
+   {
+    "n": 2003,
+    "coefficient_mod_4": 2,
+    "positive_odd_pairs": 1
+   },
+   {
+    "n": 2011,
+    "coefficient_mod_4": 2,
+    "positive_odd_pairs": 1
+   },
+   {
+    "n": 2019,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 2
+   },
+   {
+    "n": 2027,
+    "coefficient_mod_4": 2,
+    "positive_odd_pairs": 1
+   },
+   {
+    "n": 2035,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 0
+   },
+   {
+    "n": 2043,
+    "coefficient_mod_4": 2,
+    "positive_odd_pairs": 3
+   },
+   {
+    "n": 2051,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 0
+   },
+   {
+    "n": 2059,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 0
+   },
+   {
+    "n": 2067,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 0
+   },
+   {
+    "n": 2075,
+    "coefficient_mod_4": 2,
+    "positive_odd_pairs": 1
+   },
+   {
+    "n": 2083,
+    "coefficient_mod_4": 2,
+    "positive_odd_pairs": 1
+   },
+   {
+    "n": 2091,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 4
+   },
+   {
+    "n": 2099,
+    "coefficient_mod_4": 2,
+    "positive_odd_pairs": 1
+   },
+   {
+    "n": 2107,
+    "coefficient_mod_4": 2,
+    "positive_odd_pairs": 1
+   },
+   {
+    "n": 2115,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 0
+   },
+   {
+    "n": 2123,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 2
+   },
+   {
+    "n": 2131,
+    "coefficient_mod_4": 2,
+    "positive_odd_pairs": 1
+   },
+   {
+    "n": 2139,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 0
+   },
+   {
+    "n": 2147,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 2
+   },
+   {
+    "n": 2155,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 0
+   },
+   {
+    "n": 2163,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 0
+   },
+   {
+    "n": 2171,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 0
+   },
+   {
+    "n": 2179,
+    "coefficient_mod_4": 2,
+    "positive_odd_pairs": 1
+   },
+   {
+    "n": 2187,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 4
+   },
+   {
+    "n": 2195,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 0
+   },
+   {
+    "n": 2203,
+    "coefficient_mod_4": 2,
+    "positive_odd_pairs": 1
+   },
+   {
+    "n": 2211,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 4
+   },
+   {
+    "n": 2219,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 0
+   },
+   {
+    "n": 2227,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 2
+   },
+   {
+    "n": 2235,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 0
+   },
+   {
+    "n": 2243,
+    "coefficient_mod_4": 2,
+    "positive_odd_pairs": 1
+   },
+   {
+    "n": 2251,
+    "coefficient_mod_4": 2,
+    "positive_odd_pairs": 1
+   },
+   {
+    "n": 2259,
+    "coefficient_mod_4": 2,
+    "positive_odd_pairs": 3
+   },
+   {
+    "n": 2267,
+    "coefficient_mod_4": 2,
+    "positive_odd_pairs": 1
+   },
+   {
+    "n": 2275,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 0
+   },
+   {
+    "n": 2283,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 2
+   },
+   {
+    "n": 2291,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 0
+   },
+   {
+    "n": 2299,
+    "coefficient_mod_4": 2,
+    "positive_odd_pairs": 3
+   },
+   {
+    "n": 2307,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 2
+   },
+   {
+    "n": 2315,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 0
+   },
+   {
+    "n": 2323,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 0
+   },
+   {
+    "n": 2331,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 0
+   },
+   {
+    "n": 2339,
+    "coefficient_mod_4": 2,
+    "positive_odd_pairs": 1
+   },
+   {
+    "n": 2347,
+    "coefficient_mod_4": 2,
+    "positive_odd_pairs": 1
+   },
+   {
+    "n": 2355,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 0
+   },
+   {
+    "n": 2363,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 2
+   },
+   {
+    "n": 2371,
+    "coefficient_mod_4": 2,
+    "positive_odd_pairs": 1
+   },
+   {
+    "n": 2379,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 0
+   },
+   {
+    "n": 2387,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 0
+   },
+   {
+    "n": 2395,
+    "coefficient_mod_4": 0,
+    "positive_odd_pairs": 0
+   }
+  ],
+  "sanity_checks_passed": true
+ }
+}
