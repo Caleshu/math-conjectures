@@ -1,0 +1,24 @@
+{
+ "status": "succeeded",
+ "runtime_seconds": 0.477,
+ "result": {
+  "module": "OMAStatements.S_oeis_a000521",
+  "declaration": "OMA.S_oeis_a000521.a",
+  "tested_triple": [
+   0,
+   1,
+   2
+  ],
+  "allowed_axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "runs": [],
+  "directories_visited": 2,
+  "discovery_completed": true,
+  "module_roots": [],
+  "toolchains": [],
+  "summary": "Undecided. Local discovery did not identify a unique compiled copy of the requested module."
+ }
+}

@@ -51,6 +51,8 @@ Run in the MathResearchLab sandbox. Code and results are in `computations/`.
   - [Computational Mathematician] The scan completed without reported errors. It searched for the exact path suffix `OMAStatements/S_oeis_a000521.lean` under the working directory, excluding `.git` and symlinked directories. It returned zero source records and zero kernel checks. The declared type and domain of `a`, any index subtraction or $qj$ construction, and the values $a(0),a(1),a(2)$ all remain unknown. The binder `n : ℕ` specifies the theorem’s quantifier, but a coercion could occur when `a` is applied.
 - **Count coefficients excluded by a valuation of exactly one** [succeeded, finite computation]: 436 of 1001 coefficients have valuation exactly one at 2, 3, or 5. The exact proportion is 436/1001. ([code](computations/mrl_2af4ee1d.py), [result](computations/mrl_2af4ee1d.result.json))
   - [Computational Mathematician] This was an exact, exhaustive valuation check for $0\le n\le1000$. The program computed $qj$ through degree $1001$ and read $c(n)$ at degree $n+1$. Its checks on the initial coefficients, exact recurrence divisions, and equivalence $v_2(c(n))=1\iff c(n)\equiv2\pmod4$ passed. The reported union count covers all $1001$ indices even though the displayed row listing is truncated. The indexing in this program defines $c$, independently of the missing Lean declaration.
+- **Kernel-check the zero coefficient and the witness in the originating Lean module** [succeeded, finite computation]: Undecided. Local discovery did not identify a unique compiled copy of the requested module. ([code](computations/mrl_5723bbc1.py), [result](computations/mrl_5723bbc1.result.json))
+  - [Computational Mathematician] Discovery visited two directories and returned zero candidate module roots and zero toolchains. Exit code 0 records completion of the discovery script. There were zero Lean invocations, so the import, proof attempts, and axiom-audit controls never ran. The set of coefficient indices checked was empty.  (marked UNTRUSTWORTHY by the agent)
 
 ## AI research runs
 
@@ -63,5 +65,6 @@ Reports from the six-agent research team. Everything in them is AI-generated and
 - [2026-12-02 run 7a0c6948](research/2026-12-02-run-7a0c6948.md): completed. focused round complete
 - [2026-12-02 run cdd7dd2a](research/2026-12-02-run-cdd7dd2a.md): completed. focused round complete
 - [2026-12-02 run ed3b1487](research/2026-12-02-run-ed3b1487.md): completed. focused round complete
-- [2026-12-02 run 68139e5d](research/2026-12-02-run-68139e5d.md): running. 
+- [2026-12-02 run 68139e5d](research/2026-12-02-run-68139e5d.md): completed. focused round complete
+- [2026-12-02 run 0f7d3399](research/2026-12-02-run-0f7d3399.md): running. 
 
