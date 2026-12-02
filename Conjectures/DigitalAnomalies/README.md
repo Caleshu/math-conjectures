@@ -67,3 +67,5 @@ The same idea ($x = B^k/2$) needs $B^k = y(2y + 1)$ with coprime factors, so
 $y = a^k$ and $2a^k + 1 = b^k$. [Bennett's theorem](https://personal.math.ubc.ca/~bennett/B-Crelle2.pdf) rules out that equation for every $k \ge 3$: the absolute-value equation already has the positive solution $(1,1)$ with sign $-1$. So the fraction $1/2$ cannot occur at any longer length. The existence of a longer anomaly with a different fraction remains open.
 
 **Further results:** [Complete classification in base ten](../../ResearchNotes/DecimalDigitalAnomalies.md), [denominator restrictions and fixed-fraction bounds](../../ResearchNotes/DigitalAnomalyDenominatorAndThue.md), and [verified exclusions for longer lengths](../../ResearchNotes/DigitalAnomalyAbc.md). The unrestricted existence question at length three or more remains open.
+
+The [complete classification for bases 2 through 100](../../ResearchNotes/DigitalAnomaliesBasesThrough100.md) contains exactly eight base-specific examples, only two with two digits and none longer.

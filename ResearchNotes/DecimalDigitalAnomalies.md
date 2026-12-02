@@ -19,3 +19,5 @@ Moreover log 2>2/3, so |u/v−log(5)/log(2)|<3·10^(−v/2)/v<1/(2v²), using 6v
     0 < q log 5−p log 2 ≤ Λ < 2·10^(−max(4,q)/2).
 
 The [checker](./check-decimal-digital-anomalies.cjs) excludes all these convergents. It computes certified intervals for log 2 and log(5/4) with 80 terms of the positive series 2 Σ x^(2j+1)/(2j+1), at x=1/3 and 1/9 respectively. Each integer-floor error is less than one unit of scale 10^(−65), and the geometric bound on the remaining tail is less than another such unit. The checker certifies the two ratio endpoints have a common continued-fraction prefix through the first denominator exceeding 10^15. The 32 convergents within the range are each on the wrong side or have certified error greater than 2·10^(−min(50,⌊max(4,q)/2⌋)), which is at least the right side of the displayed inequality. There is thus no candidate with v≥4.
+
+The [complete classification for bases 2 through 100](./DigitalAnomaliesBasesThrough100.md) contains exactly eight base-specific examples, only two with two digits and none longer.
