@@ -1,0 +1,9 @@
+{
+ "status": "succeeded",
+ "runtime_seconds": 0.311,
+ "result": {
+  "summary": "Skipped. This run needs a staged Lean executable and the actual OMA module in the configured local import paths.",
+  "checked_indices": [],
+  "attempts": []
+ }
+}
