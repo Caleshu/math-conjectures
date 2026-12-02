@@ -70,6 +70,7 @@ Run in the MathResearchLab sandbox. Code and results are in `computations/`.
 - **Extract the constructor payload at $m=1$** [succeeded, finite computation]: Import probe unavailable at the configured local paths. No formal verdict. ([code](MathResearchLab/computations/mrl_f23636c6.py), [result](MathResearchLab/computations/mrl_f23636c6.result.json))
   - [Computational Mathematician] The intended index set was $\{1\}$. The set of indices actually checked was $\varnothing$. The probe found no `OMAStatements/S_oeis_a000225.olean` under `.lake/build/lib/lean`, `.`, or `toolchain/lib/lean` and exited before invoking Lean. Neither the import controls nor instance synthesis ran. The output therefore leaves both constructor polarities open.  (marked UNTRUSTWORTHY by the agent)
 - **Unfold the imported boundary proposition and audit a closed negative witness** [succeeded, heuristic search]: No runnable local Lean toolchain with Init.olean was found. No boundary proposition was inspected. ([code](MathResearchLab/computations/mrl_9d85241f.py), [result](MathResearchLab/computations/mrl_9d85241f.result.json))
+  - [Computational Mathematician] The script found no runnable Lean toolchain with the required Init.olean in its workspace-local search. It returned before importing the module or running the sanity check. The intended index set was $\{1\}$, the checked index set was $\varnothing$, and there were zero kernel calls. Neither polarity was tested.  (marked UNTRUSTWORTHY by the agent)
 
 ## AI research runs
 
@@ -134,5 +135,6 @@ Reports from the six-agent research team. Everything in them is AI-generated and
 - [2026-12-02 run 97a9dff6](MathResearchLab/research/2026-12-02-run-97a9dff6.md): completed. focused round complete
 - [2026-12-02 run bdcb683d](MathResearchLab/research/2026-12-02-run-bdcb683d.md): failed. usage limit: strategist: usage limit: every AI provider is resting; first one back at 2026-12-02T07:05:12.215848+00:00
 - [2026-12-02 run b083cf9d](MathResearchLab/research/2026-12-02-run-b083cf9d.md): failed. Codex call failed: Reconnecting... 2/5 (Selected model is at capacity. Please try a different model.)
-- [2026-12-02 run 583dae28](MathResearchLab/research/2026-12-02-run-583dae28.md): running. 
+- [2026-12-02 run 583dae28](MathResearchLab/research/2026-12-02-run-583dae28.md): completed. focused round complete
+- [2026-12-02 run 4b080364](MathResearchLab/research/2026-12-02-run-4b080364.md): running. 
 
