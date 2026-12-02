@@ -77,6 +77,8 @@ Run in the MathResearchLab sandbox. Code and results are in `computations/`.
   - [Computational Mathematician] The exploratory run visited two directories under the workspace root and looked for the exact filename `s_oeis_a000225.ast.json`, ignoring case. It found zero matching traces, skipped zero files, and reported no limit reached. The caps were 12,000 directories, four traces, 4,000,000 bytes per trace, and 12 seconds. The synthetic controls passed. The run inspected zero actual declaration commands and checked zero values of the named predicate.
 - **Recover and check the definition from a bundled Lean statement** [succeeded, finite computation]: No recognized defining source was recovered within the search limits. The formal verdict remains undetermined. ([code](MathResearchLab/computations/mrl_65fb1e57.py), [result](MathResearchLab/computations/mrl_65fb1e57.result.json))
   - [Computational Mathematician] The search finished normally and its synthetic sanity checks passed. It visited exactly 3 directory entries, read 0 files and 0 bytes, and inspected 0 candidate source records. The exact set of indices checked against the named declaration was empty. The configured limits were 20,000 entries, 4,000,000 bytes per file, 100,000 characters per record, 32,000,000 total bytes and 50 seconds. No limit caused an early stop. Neither verdict at $m=1$ received a kernel check.
+- **Lexicographically first prime candidates and exact certificates for the four power-of-two lengths** [queued, heuristic search] ([code](MathResearchLab/computations/mrl_537300e2.py), [result](MathResearchLab/computations/mrl_537300e2.result.json))
+- **Conditional kernel check of both polarities against the staged declaration** [queued, finite computation] ([code](MathResearchLab/computations/mrl_a996abac.py), [result](MathResearchLab/computations/mrl_a996abac.result.json))
 
 ## AI research runs
 
@@ -149,5 +151,6 @@ Reports from the six-agent research team. Everything in them is AI-generated and
 - [2026-12-02 run d4206c93](MathResearchLab/research/2026-12-02-run-d4206c93.md): completed. focused round complete
 - [2026-12-02 run 16e179ef](MathResearchLab/research/2026-12-02-run-16e179ef.md): completed. focused round complete
 - [2026-12-02 run 44b491c3](MathResearchLab/research/2026-12-02-run-44b491c3.md): completed. focused round complete
-- [2026-12-02 run 7c19b109](MathResearchLab/research/2026-12-02-run-7c19b109.md): running. 
+- [2026-12-02 run 7c19b109](MathResearchLab/research/2026-12-02-run-7c19b109.md): completed. runtime limit reached (5400s)
+- [2026-12-02 run 359ff1e4](MathResearchLab/research/2026-12-02-run-359ff1e4.md): running. 
 
