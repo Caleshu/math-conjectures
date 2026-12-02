@@ -1,0 +1,186 @@
+{
+ "status": "succeeded",
+ "runtime_seconds": 0.19,
+ "result": {
+  "summary": "All boundary comparisons agree.",
+  "rows": [
+   {
+    "m": 0,
+    "entries": [],
+    "rhs": true,
+    "ordinary_all_composite": true
+   },
+   {
+    "m": 1,
+    "entries": [
+     {
+      "pair": [
+       0,
+       1
+      ],
+      "value": 0,
+      "class": "neither"
+     }
+    ],
+    "rhs": true,
+    "ordinary_all_composite": false
+   },
+   {
+    "m": 2,
+    "entries": [
+     {
+      "pair": [
+       0,
+       1
+      ],
+      "value": 4,
+      "class": "composite"
+     },
+     {
+      "pair": [
+       0,
+       2
+      ],
+      "value": 2,
+      "class": "prime"
+     },
+     {
+      "pair": [
+       1,
+       2
+      ],
+      "value": 1,
+      "class": "neither"
+     }
+    ],
+    "rhs": false,
+    "ordinary_all_composite": false
+   },
+   {
+    "m": 3,
+    "entries": [
+     {
+      "pair": [
+       0,
+       1
+      ],
+      "value": 12,
+      "class": "composite"
+     },
+     {
+      "pair": [
+       0,
+       2
+      ],
+      "value": 10,
+      "class": "composite"
+     },
+     {
+      "pair": [
+       0,
+       3
+      ],
+      "value": 6,
+      "class": "composite"
+     },
+     {
+      "pair": [
+       1,
+       2
+      ],
+      "value": 9,
+      "class": "composite"
+     },
+     {
+      "pair": [
+       1,
+       3
+      ],
+      "value": 5,
+      "class": "prime"
+     },
+     {
+      "pair": [
+       2,
+       3
+      ],
+      "value": 3,
+      "class": "prime"
+     }
+    ],
+    "rhs": false,
+    "ordinary_all_composite": false
+   }
+  ],
+  "witnesses": [
+   {
+    "m": 1,
+    "pair": [
+     0,
+     1
+    ],
+    "value": 0,
+    "class": "neither",
+    "matches": true
+   },
+   {
+    "m": 2,
+    "pair": [
+     0,
+     2
+    ],
+    "value": 2,
+    "class": "prime",
+    "matches": true
+   },
+   {
+    "m": 3,
+    "pair": [
+     1,
+     3
+    ],
+    "value": 5,
+    "class": "prime",
+    "matches": true
+   }
+  ],
+  "ordinary_failure_rows": [
+   1
+  ],
+  "wrappers": [
+   {
+    "c0": false,
+    "c1": false,
+    "failures": [
+     1
+    ],
+    "expected": [
+     1
+    ]
+   },
+   {
+    "c0": false,
+    "c1": true,
+    "failures": [
+     1
+    ],
+    "expected": [
+     1
+    ]
+   },
+   {
+    "c0": true,
+    "c1": false,
+    "failures": [],
+    "expected": []
+   },
+   {
+    "c0": true,
+    "c1": true,
+    "failures": [],
+    "expected": []
+   }
+  ],
+  "differences": []
+ }
+}

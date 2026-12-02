@@ -1,0 +1,109 @@
+{
+ "status": "succeeded",
+ "runtime_seconds": 0.083,
+ "result": {
+  "summary": "The divisor and minimum-value formulas agree throughout the tested range.",
+  "rows": [
+   {
+    "a": 3,
+    "m": 7,
+    "pairs": 28,
+    "divisor_frequencies": {
+     "3": 16,
+     "5": 8,
+     "17": 4
+    },
+    "minimum_quotient": 7,
+    "minimum_value": 63,
+    "expected_minimum_value": 63,
+    "factor_failures": 0
+   },
+   {
+    "a": 4,
+    "m": 15,
+    "pairs": 120,
+    "divisor_frequencies": {
+     "3": 64,
+     "5": 32,
+     "17": 16,
+     "257": 8
+    },
+    "minimum_quotient": 127,
+    "minimum_value": 16383,
+    "expected_minimum_value": 16383,
+    "factor_failures": 0
+   },
+   {
+    "a": 5,
+    "m": 31,
+    "pairs": 496,
+    "divisor_frequencies": {
+     "3": 256,
+     "5": 128,
+     "17": 64,
+     "257": 32,
+     "65537": 16
+    },
+    "minimum_quotient": 32767,
+    "minimum_value": 1073741823,
+    "expected_minimum_value": 1073741823,
+    "factor_failures": 0
+   },
+   {
+    "a": 6,
+    "m": 63,
+    "pairs": 2016,
+    "divisor_frequencies": {
+     "3": 1024,
+     "5": 512,
+     "17": 256,
+     "257": 128,
+     "65537": 64,
+     "4294967297": 32
+    },
+    "minimum_quotient": 2147483647,
+    "minimum_value": 4611686018427387903,
+    "expected_minimum_value": 4611686018427387903,
+    "factor_failures": 0
+   },
+   {
+    "a": 7,
+    "m": 127,
+    "pairs": 8128,
+    "divisor_frequencies": {
+     "3": 4096,
+     "5": 2048,
+     "17": 1024,
+     "257": 512,
+     "65537": 256,
+     "4294967297": 128,
+     "18446744073709551617": 64
+    },
+    "minimum_quotient": 9223372036854775807,
+    "minimum_value": 85070591730234615865843651857942052863,
+    "expected_minimum_value": 85070591730234615865843651857942052863,
+    "factor_failures": 0
+   },
+   {
+    "a": 8,
+    "m": 255,
+    "pairs": 32640,
+    "divisor_frequencies": {
+     "3": 16384,
+     "5": 8192,
+     "17": 4096,
+     "257": 2048,
+     "65537": 1024,
+     "4294967297": 512,
+     "18446744073709551617": 256,
+     "340282366920938463463374607431768211457": 128
+    },
+    "minimum_quotient": 170141183460469231731687303715884105727,
+    "minimum_value": 28948022309329048855892746252171976963317496166410141009864396001978282409983,
+    "expected_minimum_value": 28948022309329048855892746252171976963317496166410141009864396001978282409983,
+    "factor_failures": 0
+   }
+  ],
+  "first_factor_failure": null
+ }
+}
