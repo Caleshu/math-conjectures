@@ -25,3 +25,17 @@ Conjecture: a(n) with n >= 0 can never be a perfect power. Also, the sequence (a
 
 Verdict: **likely_open**. “The above conjecture is correct” refers to the sum identity, which the supplied text settles using j(i/2) = j(2i) = 66³. The two coefficient claims in the Lean statement remain unresolved on the supplied evidence. R1 and R15 concern congruences, and R14 describes how to generate coefficients. None of the supplied records reports a resolution of either claim. This absence is not proof of openness.
 
+## Computations
+
+Run in the MathResearchLab sandbox. Code and results are in `computations/`.
+
+- **Exact perfect-power search through index 1000 and strict log-concavity check through index 999** [succeeded, finite computation]: Checked every prime exponent for 1001 consecutive coefficients starting at index 0 and found 0 prime-exponent equalities. Checked 1000 log-concavity inequalities and found 0 nonpositive gaps. ([code](computations/mrl_bb0bbc81.py), [result](computations/mrl_bb0bbc81.result.json))
+  - [Computational Mathematician] The run completed through power-test index $1000$, and its coefficient and integer-root sanity checks passed. Three exact coefficient arrays agreed through $c(1001)$. The run verified $73{,}647$ integer-root brackets and compared all $1000$ relative log-concavity margins as exact fractions. This certifies the stated finite ranges. The universal claims and the ratio limit remain open on this evidence. The run found no Lean definition in its working directory, and the supplied material does not identify which recurrence is labeled R14.
+
+## AI research runs
+
+Reports from the six-agent research team. Everything in them is AI-generated and unverified unless the report lists it under *Established facts*.
+
+- [2026-12-02 run a37969ce](research/2026-12-02-run-a37969ce.md): completed. focused round complete
+- [2026-12-02 run b6943b53](research/2026-12-02-run-b6943b53.md): running. 
+
