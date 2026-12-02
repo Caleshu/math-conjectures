@@ -1,0 +1,11 @@
+{
+ "status": "succeeded",
+ "runtime_seconds": 0.426,
+ "result": {
+  "source_records": [],
+  "scan_errors": [],
+  "search_scope": "Exact module path suffix under cwd, excluding .git and symlinked directories. No network or archive search.",
+  "kernel_checks": [],
+  "summary": "No matching source was found within the search scope. The offset is unresolved."
+ }
+}
