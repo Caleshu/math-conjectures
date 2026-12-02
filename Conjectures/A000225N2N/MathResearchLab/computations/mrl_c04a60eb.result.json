@@ -1,0 +1,16 @@
+{
+ "status": "succeeded",
+ "runtime_seconds": 0.171,
+ "result": {
+  "sanity_check": "passed",
+  "module_path": "OMAStatements/S_oeis_a000225.lean",
+  "commit_limit": 32,
+  "reflog_byte_limit": 65536,
+  "object_byte_limit": 2097152,
+  "eligible_revisions_in_tail": 0,
+  "attempts": [],
+  "sources": {},
+  "summary": "Historical evidence unavailable under the specified bounds.",
+  "reason": "local regular file unavailable"
+ }
+}
