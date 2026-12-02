@@ -121,5 +121,6 @@ Reports from the six-agent research team. Everything in them is AI-generated and
 - [2026-12-02 run 5aff0852](MathResearchLab/research/2026-12-02-run-5aff0852.md): completed. focused round complete
 - [2026-12-02 run 829c532e](MathResearchLab/research/2026-12-02-run-829c532e.md): completed. focused round complete
 - [2026-12-02 run 7c326c6b](MathResearchLab/research/2026-12-02-run-7c326c6b.md): completed. focused round complete
-- [2026-12-02 run b9e46621](MathResearchLab/research/2026-12-02-run-b9e46621.md): running. 
+- [2026-12-02 run b9e46621](MathResearchLab/research/2026-12-02-run-b9e46621.md): completed. focused round complete
+- [2026-12-02 run eeead9a4](MathResearchLab/research/2026-12-02-run-eeead9a4.md): running. 
 
