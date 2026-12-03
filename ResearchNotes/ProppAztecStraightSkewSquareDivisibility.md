@@ -43,3 +43,5 @@ The fraction-free Pfaffian checker verifies both reduced-graph formulas through 
 It independently checks the reduced mod-two nullities through order 80. The scoped literature search located Propp’s proposed use of the earlier lemma. It did not establish priority for the complete application and does not support a first claim. [Checker](check-propp-straight-skew-square-reduction.cjs)
 
 Run `node ResearchNotes/check-propp-straight-skew-square-reduction.cjs` from the repository root.
+
+**Follow-up:** The [all-order sharpness classification](ProppAztecThreeTetrominoSharpness.md) proves the three exceptional classes observed above. The higher exponents in those classes remain open.

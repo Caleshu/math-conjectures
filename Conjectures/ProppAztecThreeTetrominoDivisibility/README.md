@@ -10,3 +10,5 @@ distinct from Propp’s numbered exact-valuation conjecture.
 [Full proof, original sources, and exact checker](../../ResearchNotes/ProppAztecThreeTetrominoDivisibility.md)
 
 [Independent reflection proof and sharpness criterion](../../ResearchNotes/ProppAztecStraightSkewSquareDivisibility.md)
+
+[Sharpness proof](../../ResearchNotes/ProppAztecThreeTetrominoSharpness.md): the lower bound is attained exactly outside orders congruent to 6, 7 or 8 modulo 12.

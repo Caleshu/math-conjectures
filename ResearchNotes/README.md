@@ -25,3 +25,5 @@ These write-ups record scoped results and obstructions separately from the repos
 - [Propp’s domino-and-square Conjectures 1 and 2](ProppAztecConjectures1And2ModuloThirtyTwo.md): both fail at modulus 32; the exact period is 96.
 
 - [A356514 by reflection](ProppAztecStraightSkewSquareDivisibility.md): reduced-graph count and exact criterion for sharpness.
+
+- [Exact sharpness classes for A356514](ProppAztecThreeTetrominoSharpness.md): the lower bound is attained outside 6, 7 and 8 modulo twelve.
