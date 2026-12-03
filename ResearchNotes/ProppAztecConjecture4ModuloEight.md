@@ -63,3 +63,5 @@ When m is increased by eight the old factors are unchanged. For the new factors 
 ## Verification
 
 The standalone checker computes the normalized determinants directly at orders 1 through 320, validates the two formulas, and verifies 338,120 transformed even Gram off-diagonal entries against the congruences proved above. Run `node ResearchNotes/check-propp-conjecture-4-mod-eight.cjs` from the repository root. [Checker](./check-propp-conjecture-4-mod-eight.cjs)
+
+The [modulo-sixteen follow-up](./ProppAztecConjecture4ModuloSixteen.md) proves that both normalized sequences have exact period sixteen modulo sixteen at every order. The all-powers conjecture remains open.
