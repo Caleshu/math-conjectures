@@ -27,3 +27,5 @@ For the last inequality, (n+3)^2 e^(−3π√n/2) decreases for n≥25 by the lo
 The code generates qj = E₄³∏_{d≥1}(1−q^d)^−24. Logarithmic differentiation gives n p₂₄(n)=24Σ_{j=1}^n σ₁(j)p₂₄(n−j). The first five terms match standard reference values and the 1,000 finite inequalities all pass using BigInt. Run `node ResearchNotes/check-a000521-ratios.cjs` from the repository root.
 
 The remaining research question for the correctly indexed Laurent coefficients asks whether any c(n), n≥0, is a perfect power. The Lab reported exact exclusion through n=1000 and the round-9 report gives a reviewed infinite v₂=1 family. The formal Lean snippet uses a separate declaration which the supplied research report does not include. Its index offset remains unverified. Any future formal claim should quote the authenticated upstream definition before applying the proven statement or using the polar coefficient 1.
+
+A direct consequence is the complete answer to [Sun’s separate conjecture on truncated j-series](A000521TruncationLogConcavity.md). The [perfect-power search through index 20,000](A000521PerfectPowersThrough20000.md) is finite evidence for the separate open question.

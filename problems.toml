@@ -319,3 +319,9 @@ title = "Counting full placements of modular queens"
 category = "open"
 result = "Exact unrestricted toroidal counts for sides 11, 13, 17 and 19; exact periodic subclasses and an all-dimension asymptotic for minimum-direction quotients. General count open."
 verification = "Exact enumeration and mathematical proofs"
+
+[SunJTruncationLogConcavity]
+title = "Sun’s Conjecture 3: truncated j-series"
+category = "proved"
+result = "Both truncation families have strictly positive log-concavity differences on their exact degree supports, for every order."
+verification = "Coefficient identity using Li’s ratio theorem; independent exact checks"

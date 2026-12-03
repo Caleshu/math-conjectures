@@ -17,3 +17,6 @@ These write-ups record scoped results and obstructions separately from the repos
 | [Exact-length fourth powers](FourthPowerExactLength.md) | Eventual threshold of sixteen positive terms, with a certified bounded check of exceptions. |
 | [Dorward’s Conjecture 4.1](Dorward112Unimodality.md) | Full proof of unimodality for the statistic on words containing 112 exactly once. |
 | [Dorward’s Question 5.2: all-multiplicity Wilf equivalence](DorwardAllKWilf.md) | Full affirmative answer, with an infinite family of strongly equivalent pairs. |
+| [A000521 coefficient ratios](A000521StrictRatios.md) | Strict ratio decrease to 1, with prior attribution and an independent proof. |
+| [Sun’s truncated j-series](A000521TruncationLogConcavity.md) | Both coefficientwise nonnegativity assertions hold at every order, with exact positive support. |
+| [A000521 perfect powers](A000521PerfectPowersThrough20000.md) | Exact exclusion through index 20,000; [all-index valuation tests](A000521StructuralValuations.md) exclude additional infinite families. The general conjecture remains open. |

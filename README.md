@@ -14,7 +14,7 @@ See also the [complete classification of two-digit anomaly fractions](ResearchNo
 
 | ✅ Proved (true) | ❌ Disproved (false) | ⏳ Open |
 |:-:|:-:|:-:|
-| **27** | **12** | **31** |
+| **28** | **12** | **31** |
 
 *Verification* says how a result is known. **Lean-verified**: checked by the Lean kernel. **Computer-assisted / computer-checked**: an exact computation, reproducible from the folder. **AI research**: produced by MathResearchLab's AI agents and not yet checked by a human. Treat it as a lead, not a theorem. Problems marked 🤖 were found and researched by MathResearchLab (`platform/`). New folders are picked up automatically. To change a problem's category or summary, edit `problems.toml`.
 
@@ -49,6 +49,7 @@ See also the [complete classification of two-digit anomaly fractions](ResearchNo
 | [Raney numbers: exact families of zero-run lengths](Conjectures/RaneyZeroRunFamilies/) | The lengths modulo each prime form computable exponential families plus finitely many individual lengths. | Mathematical proof |
 | [Side-five modular queens: affine packings in dimensions 4 and 6](Conjectures/ModularQueensAffine54And6/) | Exactly 2,700 and 9,975,000 affine maximum subsets, respectively; does not classify nonlinear packings. | Proof in dimension 4; exact enumeration in dimension 6 |
 | [Square-free Hamiltonian cycles in every hypercube of dimension at least eight](Conjectures/HypercubeSquareFreeAllDimensions/) | Every Q_n for n ≥ 8 has a Hamiltonian cycle containing no opposite edge pair of any square. | Combinatorial induction with exact finite base checks |
+| [Sun’s Conjecture 3: truncated j-series](Conjectures/SunJTruncationLogConcavity/) | Both truncation families have strictly positive log-concavity differences on their exact degree supports, for every order. | Coefficient identity using Li’s ratio theorem; independent exact checks |
 
 ## ❌ Disproved — false
 
