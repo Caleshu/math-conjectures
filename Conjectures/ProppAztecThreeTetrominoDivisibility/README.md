@@ -8,3 +8,5 @@ horizontal skew tetrominoes. This is the A356514 claim in §6 and is
 distinct from Propp’s numbered exact-valuation conjecture.
 
 [Full proof, original sources, and exact checker](../../ResearchNotes/ProppAztecThreeTetrominoDivisibility.md)
+
+[Independent reflection proof and sharpness criterion](../../ResearchNotes/ProppAztecStraightSkewSquareDivisibility.md)

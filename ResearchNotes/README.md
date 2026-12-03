@@ -23,3 +23,5 @@ These write-ups record scoped results and obstructions separately from the repos
 
 - [Propp’s Aztec-diamond Conjecture 4](ProppAztecConjecture4FullProof.md): exact periods at every power of two, starting at the first board.
 - [Propp’s domino-and-square Conjectures 1 and 2](ProppAztecConjectures1And2ModuloThirtyTwo.md): both fail at modulus 32; the exact period is 96.
+
+- [A356514 by reflection](ProppAztecStraightSkewSquareDivisibility.md): reduced-graph count and exact criterion for sharpness.

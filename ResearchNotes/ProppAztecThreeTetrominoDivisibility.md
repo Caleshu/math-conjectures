@@ -35,3 +35,5 @@ The [standalone checker](./check-propp-three-tetromino-divisibility.cjs), run wi
 - Barkley and Liu, Theorem 3.5: https://www.combinatorics.org/ojs/index.php/eljc/article/view/v28i2p51
 
 The separate [proof of Propp’s Conjecture 3](./ProppAztecConjecture3.md) now determines the exact valuation for the square-and-horizontal-skew palette.
+
+An [independent reflection proof](ProppAztecStraightSkewSquareDivisibility.md) gives exact reduced-graph counting identities and an all-order criterion for when the bound is sharp.
