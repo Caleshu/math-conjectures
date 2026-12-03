@@ -56,3 +56,5 @@ The previously proved half-shift congruence of the compatible tail polynomials n
 ## Verification and scope
 
 The revised even births and odd paired kernels were checked against the original signed boundary recurrence in exact integers for 1,640 seed rows through order 80, including their center entries at odd orders. A separate replay from direct Gram determinants through board order 602 checked 4,000 vanishing forward differences, starting at the first index of each parity, through precision k=8. The technical ingredients are the published graph determinant, the audited linear degree bound and exact eventual-period lift, and the ordered-block proof above. Priority for this solution has not been independently established. [Boundary recurrence checker](check-propp-full-period-boundary.cjs) · [Direct determinant and finite-difference checker](check-propp-full-period-initial-values.cjs)
+
+For the separate domino-and-square model, see the [counterexamples to Conjectures 1 and 2](ProppAztecConjectures1And2ModuloThirtyTwo.md).

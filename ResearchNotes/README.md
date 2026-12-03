@@ -22,3 +22,4 @@ These write-ups record scoped results and obstructions separately from the repos
 | [A000521 perfect powers](A000521PerfectPowersThrough20000.md) | Exact exclusion through index 20,000; [all-index valuation tests](A000521StructuralValuations.md) exclude additional infinite families. The general conjecture remains open. |
 
 - [Propp’s Aztec-diamond Conjecture 4](ProppAztecConjecture4FullProof.md): exact periods at every power of two, starting at the first board.
+- [Propp’s domino-and-square Conjectures 1 and 2](ProppAztecConjectures1And2ModuloThirtyTwo.md): both fail at modulus 32; the exact period is 96.

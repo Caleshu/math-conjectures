@@ -14,7 +14,7 @@ See also the [complete classification of two-digit anomaly fractions](ResearchNo
 
 | ✅ Proved (true) | ❌ Disproved (false) | ⏳ Open |
 |:-:|:-:|:-:|
-| **29** | **12** | **31** |
+| **29** | **14** | **31** |
 
 *Verification* says how a result is known. **Lean-verified**: checked by the Lean kernel. **Computer-assisted / computer-checked**: an exact computation, reproducible from the folder. **AI research**: produced by MathResearchLab's AI agents and not yet checked by a human. Treat it as a lead, not a theorem. Problems marked 🤖 were found and researched by MathResearchLab (`platform/`). New folders are picked up automatically. To change a problem's category or summary, edit `problems.toml`.
 
@@ -67,6 +67,8 @@ See also the [complete classification of two-digit anomaly fractions](ResearchNo
 | [Order sequences of equal-order simple groups (Cameron–Dey Q8.5)](Conjectures/OrderSequenceSimple/) | **Answered: no**; PSp(6,5) and Ω(7,5) (also PSp(8,3), Ω(9,3)) have incomparable order sequences | Computer-assisted (GAP, cross-checked) |
 | [Parity vectors of Hamiltonian cycles of Qₙ are the balanced vectors (Sagols–Morales-Luna)](Conjectures/ParityVectors/) 🤖 | The 'if' direction is false: in $Q_3$ with $k=4$ the balanced vector 0011 is never a parity vector (for $k=2^{n-1}$ every parity vector alternates) | Elementary proof + exhaustive computer check (n ≤ 4) |
 | [Propp’s 110001 tiling pattern modulo four (all-order extension)](Conjectures/ProppAztec110001ModuloFour/) | Orders 1–8 are 2 modulo 4 as observed in §5, but order 9 is 0 modulo 4. | Symmetry reduction and independently cross-checked exact enumeration |
+| [Propp’s Conjecture 1: domino-and-square Aztec periodicity](Conjectures/ProppAztecConjecture1/) | Modulo 32, the order-1 and order-33 counts are 3 and 19; the exact least period is 96. | Antichain proof and exact counterexample check |
+| [Propp’s Conjecture 2: domino-and-square Aztec reflection](Conjectures/ProppAztecConjecture2/) | Modulo 32, orders 3 and 26 sum to −3, but their tiling counts sum to 16, not 0. | Antichain proof and exact counterexample check |
 | [Tightness of the bound α₌(Qₙ) ≥ 2ⁿ⁻² for even n (Sagols–Morales-Luna)](Conjectures/AlphaEqLowerBoundTightness/) 🤖 | False at $n=6$: an explicit balanced independent set of size 20 in $Q_6$ gives $\alpha_=(Q_6)\ge 20>16$ | Explicit witness, computer-checked |
 
 ## ⏳ Open

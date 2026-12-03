@@ -331,3 +331,15 @@ title = "Sun’s Conjecture 3: truncated j-series"
 category = "proved"
 result = "Both truncation families have strictly positive log-concavity differences on their exact degree supports, for every order."
 verification = "Coefficient identity using Li’s ratio theorem; independent exact checks"
+
+[ProppAztecConjecture1]
+title = "Propp’s Conjecture 1: domino-and-square Aztec periodicity"
+category = "disproved"
+result = "Modulo 32, the order-1 and order-33 counts are 3 and 19; the exact least period is 96."
+verification = "Antichain proof and exact counterexample check"
+
+[ProppAztecConjecture2]
+title = "Propp’s Conjecture 2: domino-and-square Aztec reflection"
+category = "disproved"
+result = "Modulo 32, orders 3 and 26 sum to −3, but their tiling counts sum to 16, not 0."
+verification = "Antichain proof and exact counterexample check"
