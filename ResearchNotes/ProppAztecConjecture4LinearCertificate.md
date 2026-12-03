@@ -50,6 +50,8 @@ The Newton representation also proves eventual periodicity at every precision. F
 
 ## 5. Exact periods through modulo 32,768
 
-The checker passed the stronger half-shift congruence for both sequences for every k from 5 through 15. The respective numbers of comparisons for each sequence were 175, 217, 259, 301, 343, 385, 427, 469, 511, 553 and 595. In total 8,470 comparisons passed. It used direct determinants for orders 1 through 1,190. A separate exact run modulo 512 for orders 1 through 1,198 matched all 599 values of each sequence evaluated by the finite-difference routine, including its extrapolated values. Separate direct Gram runs modulo 32 and 128 and a separate base run modulo 1,024 matched on their overlapping ranges. Together with the published lower moduli, the two sequences have exact period 2^k for 2≤k≤15. The all-precision conjecture remains open.
+The checker passed the stronger half-shift congruence for both sequences for every k from 5 through 15. The respective numbers of comparisons for each sequence were 175, 217, 259, 301, 343, 385, 427, 469, 511, 553 and 595. In total 8,470 comparisons passed. It used direct determinants for orders 1 through 1,190. A separate exact run modulo 512 for orders 1 through 1,198 matched all 599 values of each sequence evaluated by the finite-difference routine, including its extrapolated values. Separate direct Gram runs modulo 32 and 128 and a separate base run modulo 1,024 matched on their overlapping ranges. Together with the published lower moduli, the two sequences have exact period 2^k for 2≤k≤15.
 
 The [exact eventual-period theorem](ProppAztecConjecture4ExactEventualPeriods.md) sharpens the tail bound to the predicted period at every precision.
+
+**Follow-up:** The [full proof](ProppAztecConjecture4FullProof.md) establishes periodicity from the first board at every power of two.

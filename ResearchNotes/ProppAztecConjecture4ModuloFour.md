@@ -38,3 +38,5 @@ The [standalone checker](./check-propp-conjecture-4-residues.cjs) computes the n
 - [Proof of Conjecture 3 and the boundary Gram formula](./ProppAztecConjecture3.md)
 
 The [modulo-eight follow-up](./ProppAztecConjecture4ModuloEight.md) proves both sequences modulo eight at all orders. Checks above eight remain finite evidence.
+
+**Follow-up:** The [full proof](ProppAztecConjecture4FullProof.md) establishes periodicity from the first board at every power of two.

@@ -61,3 +61,5 @@ Run the supplemental checker from the repository root:
 ```sh
 node ResearchNotes/check-propp-tail-period.cjs
 ```
+
+**Follow-up:** The [full proof](ProppAztecConjecture4FullProof.md) establishes periodicity from the first board at every power of two.

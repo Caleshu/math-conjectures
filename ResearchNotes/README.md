@@ -20,3 +20,5 @@ These write-ups record scoped results and obstructions separately from the repos
 | [A000521 coefficient ratios](A000521StrictRatios.md) | Strict ratio decrease to 1, with prior attribution and an independent proof. |
 | [Sun’s truncated j-series](A000521TruncationLogConcavity.md) | Both coefficientwise nonnegativity assertions hold at every order, with exact positive support. |
 | [A000521 perfect powers](A000521PerfectPowersThrough20000.md) | Exact exclusion through index 20,000; [all-index valuation tests](A000521StructuralValuations.md) exclude additional infinite families. The general conjecture remains open. |
+
+- [Propp’s Aztec-diamond Conjecture 4](ProppAztecConjecture4FullProof.md): exact periods at every power of two, starting at the first board.

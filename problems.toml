@@ -206,6 +206,12 @@ category = "proved"
 result = "With square and horizontal skew tetrominoes, the exact exponent of 2 is n−1 for even n and (n−1)/2 for odd n, at every positive order."
 verification = "Signed planar matching determinant and exact Gram matrix congruences"
 
+[ProppAztecConjecture4]
+title = "Propp’s Conjecture 4: periodicity of normalized Aztec-diamond tiling counts"
+category = "proved"
+result = "Both normalized sequences have exact period 2^k modulo 2^k for k ≥ 2, from the first board."
+verification = "Mathematical proof with exact finite base checks"
+
 [ProppAztecSquareContainingParity]
 title = "Propp’s Aztec-diamond parity observations (four square-containing palettes)"
 category = "proved"
