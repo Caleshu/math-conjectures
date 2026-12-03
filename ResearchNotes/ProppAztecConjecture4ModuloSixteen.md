@@ -68,3 +68,5 @@ On increasing m by 16 the old factors and the bracket remain unchanged. Among th
 ## Verification
 
 Run `node ResearchNotes/check-propp-conjecture-4-mod-sixteen.cjs` from the repository root. Direct normalized Gram determinants and the formulas agree for board orders 1–320. This replay checks the formulas, not the unbounded range on its own. At higher moduli, additional off-diagonal terms can survive; the proof does not claim a uniform lifting step.
+
+See also the [linear certificate and the exact periods through modulo 32,768](ProppAztecConjecture4LinearCertificate.md) and the [exact eventual periods at every precision](ProppAztecConjecture4ExactEventualPeriods.md).
