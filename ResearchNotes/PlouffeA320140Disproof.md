@@ -50,3 +50,5 @@ where sin(π/5)=√(10−2s)/4. For this identity first use reflection to replac
 A separate three-entry family also has a short exact derivation. For θ(t)=φ(e^(−πt)), Poisson summation gives θ(t)=t^(−1/2)θ(1/t). Differentiate at t=1 to get θ′(1)=−θ(1)/4. Thus Σ_(j≥1) j² q^(j²)=T/(8π), and for every positive m its m-th power evaluates to 1/[8^m π^(3m/4)g^m]. In particular this proves m=2, 3, 4 in A347801, A347802, A347803, including the linked constants A389057, A389058, A389059. [Theta inversion](https://dlmf.nist.gov/20.7.E32) · [Plouffe’s paper, PDF page 22](https://arxiv.org/pdf/2509.15609#page=22)
 
 The exact discrepancy is in the source itself. The paper prints the same 0.916868576871… value as A389050. Priority for identifying the discrepancy and the separate combined derivations is unverified. [Exact checker](./check-plouffe-theta-audit.cjs)
+
+A separate group of [seven indexing errata](./PlouffeLaurentIndexCorrections.md) has a different cause: the published constants are correct for the reindexed coefficient lists, not for the literal sums.
