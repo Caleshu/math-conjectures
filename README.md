@@ -5,6 +5,8 @@ Conjectures I'm working on, each with an informal write-up and a formal statemen
 
 See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and reproducible checks.
 
+For Lionel Levine’s 2024 MIT conference problem, see the [nonfreezing theorem for random maximal matchings](ResearchNotes/ProppAztecRandomMaximalMatching.md). The limiting density is estimated numerically; its exact value remains open.
+
 For the ordinary queens questions, see the [exact affine classification](ResearchNotes/OrdinaryAffineQueens.md). The unrestricted questions remain open.
 See also the [complete classification of two-digit anomaly fractions](ResearchNotes/DigitalAnomalyFractions.md).
 

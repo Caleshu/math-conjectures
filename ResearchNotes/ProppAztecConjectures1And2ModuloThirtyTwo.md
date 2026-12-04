@@ -8,6 +8,8 @@ Thus the shift by 32 fails at n=1. The reflection test fails for n=3 and n′=26
 
 [Propp’s Conjectures 1 and 2](https://math.colgate.edu/~integers/x30/x30.pdf#page=5) · [A356512](https://oeis.org/A356512)
 
+Jim Propp also asked about 2-adic continuity for this same count at the June 2024 MIT conference, as recorded in [Sam Hopkins’s problem notes, pp. 6–7](https://www.samuelfhopkins.com/docs/jim_problems.pdf#page=7). The formula below answers that question: the count is nowhere 2-adically continuous on the nonnegative integers.
+
 ## Domino tilings and antichains
 
 Propp’s hot-square classes each have one all-domino representative, obtained by choosing the hot domino orientation at every square tile. A domino tiling with r hot squares represents 2^r tilings by the two allowed tile shapes. In the domino height lattice, the hot orientations are the local downward flips, with the all-horizontal tiling minimal. The lattice is the lattice of order ideals of the interleaved tetrahedral poset P_n of Elkies, Kuperberg, Larsen and Propp. Its downward flips remove maximal elements of an ideal. An ideal is determined by its maximal antichain, and every antichain arises this way. If A_r counts the antichains of size r, then
