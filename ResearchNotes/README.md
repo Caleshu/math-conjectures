@@ -27,3 +27,5 @@ These write-ups record scoped results and obstructions separately from the repos
 - [A356514 by reflection](ProppAztecStraightSkewSquareDivisibility.md): reduced-graph count and exact criterion for sharpness.
 
 - [Exact sharpness classes for A356514](ProppAztecThreeTetrominoSharpness.md): the lower bound is attained outside 6, 7 and 8 modulo twelve.
+
+- [A356514 second lift](ProppAztecThreeTetrominoSecondLift.md): exact exponents in eleven of the twelve residue classes.

@@ -12,3 +12,5 @@ distinct from Propp’s numbered exact-valuation conjecture.
 [Independent reflection proof and sharpness criterion](../../ResearchNotes/ProppAztecStraightSkewSquareDivisibility.md)
 
 [Sharpness proof](../../ResearchNotes/ProppAztecThreeTetrominoSharpness.md): the lower bound is attained exactly outside orders congruent to 6, 7 or 8 modulo 12.
+
+[Second lift](../../ResearchNotes/ProppAztecThreeTetrominoSecondLift.md): the exact exponent is one above the bound in classes 7 and 8 modulo 12. Only class 6 still lacks an exact formula.
