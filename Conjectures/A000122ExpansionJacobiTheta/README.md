@@ -4,6 +4,9 @@
 
 [Proof and source reconciliation](../../ResearchNotes/LucasAndThetaResolvedClaims.md)
 
+[Companion: three related Plouffe evaluations from classical theta identities](../../ResearchNotes/PlouffeThetaSpecialValues.md). [Fried’s Theorem 40](https://arxiv.org/html/2607.24832v1#S3.SS1) concerns Bala’s separate generating-function identity.
+
+
 ## Statement
 
 Original wording (verbatim from the source):
