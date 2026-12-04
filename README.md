@@ -16,7 +16,7 @@ See also the [complete classification of two-digit anomaly fractions](ResearchNo
 
 | ✅ Proved (true) | ❌ Disproved (false) | ⏳ Open |
 |:-:|:-:|:-:|
-| **29** | **14** | **31** |
+| **29** | **15** | **31** |
 
 *Verification* says how a result is known. **Lean-verified**: checked by the Lean kernel. **Computer-assisted / computer-checked**: an exact computation, reproducible from the folder. **AI research**: produced by MathResearchLab's AI agents and not yet checked by a human. Treat it as a lead, not a theorem. Problems marked 🤖 were found and researched by MathResearchLab (`platform/`). New folders are picked up automatically. To change a problem's category or summary, edit `problems.toml`.
 
@@ -59,6 +59,7 @@ See also the [complete classification of two-digit anomaly fractions](ResearchNo
 | Problem | Result | Verification |
 |---|---|---|
 | [A000364: Bala’s pure periodicity conjecture for secant numbers](Conjectures/A000364EulerOrSecant/) | Modulo 27, a(1) ≡ 1 and a(19) ≡ 10, although φ(27)=18. Pure periodicity holds exactly when no odd prime cube divides the modulus. | Prior formal refutation; checked independently |
+| [A320140: Plouffe’s weighted theta evaluation](Conjectures/A320140PlouffeThetaValue/) | The printed Gamma expression equals the reciprocal of the weighted sum; the sequence itself is correct. | Exact theta and Gamma identities; independent algebraic checker |
 | [Altitude of the hypercube](Conjectures/AltitudeQ4/) | **f(Q_d) = d fails for every d ≥ 4**: f(Q_d) ≤ d − ⌊d/4⌋ for all d (product bound + explicit Q_4 ordering); f(Q_3) = f(Q_4) = 3 | Lean-verified |
 | [Calkin–Wilf: unrestricted coordinate criterion](Conjectures/CalkinWilfUnrestrictedCoordinateRule/) | False as an unrestricted extension; binary digits {0,1,2,3,4,5,7,10} are monotone although the coordinate test rejects them. | Proof; exact check of binary minimality |
 | [Digital anomalies (Seraj)](Conjectures/DigitalAnomalies/) | **Conjecture 4.6 false; infinitely many two-digit anomalies** (Pell family x = B²/2) | Lean-verified |

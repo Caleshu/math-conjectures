@@ -343,3 +343,9 @@ title = "Propp’s Conjecture 2: domino-and-square Aztec reflection"
 category = "disproved"
 result = "Modulo 32, orders 3 and 26 sum to −3, but their tiling counts sum to 16, not 0."
 verification = "Antichain proof and exact counterexample check"
+
+[A320140PlouffeThetaValue]
+title = "A320140: Plouffe’s weighted theta evaluation"
+category = "disproved"
+result = "The printed Gamma expression equals the reciprocal of the weighted sum; the sequence itself is correct."
+verification = "Exact theta and Gamma identities; independent algebraic checker"
