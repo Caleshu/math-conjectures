@@ -36,4 +36,4 @@ Augmentation matches both endpoints and never exposes a previously matched site.
 
 These facts distinguish shortest-path rules from unrestricted rules on a finite diamond and rule out uniformly bounded repair lengths in large diamonds. The conference description does not specify a path-selection or tie-breaking rule, so it does not define a single upgraded law. The limiting distribution and freezing behavior for specific rules remain open here. A targeted search did not settle priority for these conclusions.
 
-See also the [exact order-three extension](./ProppAztecOrderThreeUpgrades.md).
+See also the [exact order-three extension](./ProppAztecOrderThreeUpgrades.md). The [nearest-endpoint refinement](./ProppAztecLongRepairScale.md) proves a matching order-of-magnitude upper bound for the initial distance statistic and improves the required-repair lower-bound constant.
