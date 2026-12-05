@@ -44,3 +44,5 @@ Place this gadget and its three rotations on a fixed sufficiently spaced even gr
 The checker verifies the shield geometry and exhausts the 1,152 combinations of central priorities' relative order and the two preference permutations. It gives 864 two-west outcomes and 288 one-east outcomes. Replay with `node ResearchNotes/check-propp-aztec-greedy-fluctuations.cjs`. [Exact checker](./check-propp-aztec-greedy-fluctuations.cjs)
 
 The [boundary-mean companion](./ProppAztecGreedyBoundaryMean.md) derives the linear and constant terms of the expectation, so the Gaussian theorem can instead use the bulk mean and an explicit linear correction.
+
+The [local-limit companion](./ProppAztecGreedyLocalLimit.md) gives uniform Gaussian approximations for exact integer counts, including when conditioning on a fixed total.
