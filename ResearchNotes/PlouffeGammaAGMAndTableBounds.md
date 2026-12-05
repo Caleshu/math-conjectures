@@ -8,7 +8,7 @@ $$
 $$
 Indeed θ₃(e^(-π))²=2K(1/√2)/π=1/M(1,1/√2). In the first equality the self-complementary elliptic modulus has theta nome e^(-π). The second equality is Gauss's AGM formula. Combine this with the classical θ₃(e^(-π))=π^(1/4)/Γ(3/4). FLINT documents the equivalent AGM formula for Γ(1/4), which converts to this one by homogeneity and reflection. [Plouffe, PDF pp. 5–6](https://arxiv.org/pdf/2509.15609#page=5) · [NIST DLMF, elliptic integral and theta](https://dlmf.nist.gov/20.9) · [Gauss's AGM](https://dlmf.nist.gov/19.8) · [FLINT](https://flintlib.org/doc/algorithms/special-functions/gamma.html)
 
-The included integer-interval check certifies the first 5,000 digits after the decimal point in 12 AGM iterations. For 1,000 digits, 10 iterations suffice. These counts describe the enclosed AGM phase. The demonstration computes π by Machin's alternating series. A high-performance implementation can supply a certified π enclosure from a faster routine. This demonstrates a classical alternative and leaves the identity and minimal degree of the published m=289 polynomial unevaluated.
+The included integer-interval check certifies the first 5,000 digits after the decimal point in 12 AGM iterations. For 1,000 digits, 10 iterations suffice. These counts describe the enclosed AGM phase. The demonstration computes π by Machin's alternating series. A high-performance implementation can supply a certified π enclosure from a faster routine. The AGM computation does not depend on that polynomial. A [separate proof](PlouffeTheta289MinimalPolynomial.md) verifies the printed polynomial and proves its minimality.
 
 ## Error terms for the two tables
 

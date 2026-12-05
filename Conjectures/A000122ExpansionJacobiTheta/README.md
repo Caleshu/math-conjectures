@@ -6,6 +6,7 @@
 
 [Companion: three related Plouffe evaluations from classical theta identities](../../ResearchNotes/PlouffeThetaSpecialValues.md). [Fried’s Theorem 40](https://arxiv.org/html/2607.24832v1#S3.SS1) concerns Bala’s separate generating-function identity.
 
+[Separate result from the same paper: exact minimal polynomial of the theta ratio at 289i](../../ResearchNotes/PlouffeTheta289MinimalPolynomial.md).
 
 ## Statement
 

@@ -10,6 +10,8 @@ For Lionel Levine’s 2024 MIT conference problem, see the [nonfreezing theorem 
 For the ordinary queens questions, see the [exact affine classification](ResearchNotes/OrdinaryAffineQueens.md). The unrestricted questions remain open.
 See also the [complete classification of two-digit anomaly fractions](ResearchNotes/DigitalAnomalyFractions.md).
 
+Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved exact and minimal, of degree 136](ResearchNotes/PlouffeTheta289MinimalPolynomial.md). This is separate from the classical A000122 evaluation.
+
 <!-- problems:begin (generated from problems.toml and MathResearchLab; edit problems.toml, not this block) -->
 
 ## Status at a glance
