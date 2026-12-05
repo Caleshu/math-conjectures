@@ -2,6 +2,8 @@
 
 Let Θ(τ)=Σ_(k∈Z) exp(πiτk²), A=Θ(289i)/Θ(i), and U=17A. Simon Plouffe's paper reports a degree-136 numerical fit for A. The polynomial printed on PDF pages 2–9 of his coefficient supplement is exactly the primitive polynomial of A over Q. In particular [Q(A):Q]=136. The method combines a known integral modular polynomial with a fixed-point computation whose errors are bounded before rounding. [Paper, PDF pp. 5–6](https://arxiv.org/pdf/2509.15609#page=5) · [Printed polynomial](https://plouffe.fr/articles/polynomials%20for%20%20theta_3.pdf#page=2)
 
+A [companion theorem](PlouffeOddThetaFactorization.md) explains the square factors at every odd index and certifies all five other odd-index polynomials in the supplement.
+
 ## Integral polynomial and factor certificate
 
 Use Nesterenko's polynomial P_n(X,Y) in the explicit product form described by Elsner, Luca and Tachiya in §2, equations (2)–(5). At τ=i, the lambda value is 1/2 by the modular inversion formula λ(−1/τ)=1−λ(τ). Hence B(X)=P_289(X,8) is a monic integer polynomial of degree 306. Its factors over C are X−x_(u,v,w) for uw=289, 0≤v<w and gcd(u,v,w)=1, with x_(u,v,w)=u² Θ((ui+2v)/w)^4 / Θ(i)^4. The choices are (u,w)=(289,1), (17,17) and (1,289). The middle choice omits v=0. The factor from (289,0,1) has root U⁴, so B(U⁴)=0. [Nesterenko's product as reproduced in §2](https://msp.org/cnt/2019/8-1/moscow-v8-n1-p07-p.pdf#page=5) · [Modular inversion of lambda](https://dlmf.nist.gov/23.18.E1)
