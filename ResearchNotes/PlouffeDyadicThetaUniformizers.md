@@ -31,3 +31,5 @@ For odd k≥3, N_k has four real embeddings by pairing the two real embeddings o
 ## Exact check of the local integral bases
 
 The checker uses the recurrence on t_k and characteristic polynomials in Q(t_k) to compute the minimal polynomial of the monomial uniformizer. It verifies Eisenstein divisibility and then uses an exact Sylvester determinant to compute its local field discriminant, because Eisenstein gives an integral basis at 2. The first five dimensions are 2, 4, 8, 16, 32 and the computed discriminant exponents are 3, 11, 31, 79, 191. This independently tests field discriminants, unlike an index calculation from the original theta polynomial. The first two uniformizer polynomials are X²−2 and X⁴−280X²−2. The monomial formulas are for local power bases at 2. No global monogenicity assertion is needed. [Checker](check-plouffe-dyadic-theta-uniformizers.cjs). Run `node ResearchNotes/check-plouffe-dyadic-theta-uniformizers.cjs`.
+
+The [common-index-prime classification](PlouffeDyadicThetaCommonIndex.md) distinguishes these local bases from global monogeneity and gives a global basis for the 8i field.
