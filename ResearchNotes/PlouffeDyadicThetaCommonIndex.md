@@ -42,3 +42,5 @@ It is Eisenstein at the only prime of Q(u) over 2. Its relative discriminant is 
 Run both checkers from the repository root with Node.js. The common-index classification is an all-level proof, and the residue permutation checks are illustrative. No priority claim is made.
 
 The [recursive global integral bases](PlouffeDyadicThetaGlobalBases.md) give explicit multi-generator bases at all levels without implying global monogeneity.
+
+The [exact common-index companion](./PlouffeDyadicThetaExactCommonIndex.md) computes the prime exponents and gives the asymptotic growth of the index in each tower.
