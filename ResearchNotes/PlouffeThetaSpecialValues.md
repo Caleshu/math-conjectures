@@ -49,3 +49,5 @@ A double-precision calculation from finite series and a Gamma evaluation provide
 Fried’s 2026 preprint is linked from A000122, but Section 3.1, Theorem 40 is explicitly about Bala’s different formal generating-function identity, A(x)=exp(2Σ_{n≥0} x^(2n+1)/((2n+1)(1+x^(2n+1)))). The reference for Plouffe’s q=e^(−π) Gamma value remains the classical theta evaluation. [Fried, Section 3.1](https://arxiv.org/html/2607.24832v1#S3.SS1) · [A000122](https://oeis.org/A000122)
 
 In contrast, [the printed A320140 equality is false](./PlouffeA320140Disproof.md): its Gamma expression is the exact reciprocal of the intended sum.
+
+The [AGM and table-bounds companion](./PlouffeGammaAGMAndTableBounds.md) uses classical identities to compute the Gamma value without an exponential and rigorously explains the two convergence tables.
