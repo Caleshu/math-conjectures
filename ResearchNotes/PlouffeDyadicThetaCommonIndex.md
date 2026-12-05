@@ -40,3 +40,5 @@ w²+(u²+u⁴+u⁷)w+(u+u³+u⁶)=0.
 It is Eisenstein at the only prime of Q(u) over 2. Its relative discriminant is u⁴(1+u⁴), a unit away from 2 since 1+√2 has norm −1 in Q(√2). The order from w is therefore maximal at every prime of Q(u). The powers of u are a global integral basis for Q(u), because X⁸−2 is Eisenstein at 2 and its polynomial discriminant has no odd prime divisor. This proves the displayed global basis. Moreover the relative discriminant exponent over Q(u) is 4, independently giving v₂(disc(M₃))=2·31+4=66. An exact characteristic-polynomial computation in this basis gives a degree-16 Eisenstein polynomial for w, with discriminant valuation 66 and a nontrivial odd index. That generator's index does not decide global monogeneity of M₃. [Basis checker](check-plouffe-dyadic-theta-level-eight-basis.cjs)
 
 Run both checkers from the repository root with Node.js. The common-index classification is an all-level proof, and the residue permutation checks are illustrative. No priority claim is made.
+
+The [recursive global integral bases](PlouffeDyadicThetaGlobalBases.md) give explicit multi-generator bases at all levels without implying global monogeneity.
