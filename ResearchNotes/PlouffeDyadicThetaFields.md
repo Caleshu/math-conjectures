@@ -41,3 +41,5 @@ At k=3 set V=4r₃ and let u=2B₀, v=2B₁ and w=2B₂. The exact relations are
 X¹⁶ − 16X¹⁴ + 104X¹² − 992X¹⁰ + 1688X⁸ − 13504X⁶ − 42592X⁴ − 84608X² + 16.
 
 The checker compared 368 squarefree reductions against the splitting formula for the ratios at 2i, 4i, 8i and 16i and all odd primes ≤499. Eight reductions were nonsquarefree. Their exclusion matters because field ramification and repeated reductions of a particular generator's polynomial are different. The primary class field inputs are standard and priority for this application to the theta multipliers is unverified. [Checker](check-plouffe-dyadic-theta-splitting.cjs). Run `node ResearchNotes/check-plouffe-dyadic-theta-splitting.cjs`. · [Plouffe’s 16i row](https://plouffe.fr/articles/polynomials%20for%20%20theta_3.pdf#page=9)
+
+See the [discriminant formulas](PlouffeDyadicThetaDiscriminants.md) and [explicit local integral bases](PlouffeDyadicThetaUniformizers.md).
