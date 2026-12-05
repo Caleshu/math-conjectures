@@ -17,3 +17,5 @@ For $j=2,3$, let $F_j$ be Plouffe's polynomial and normalize $F_j(T/2^{j+1})$ to
 Both $Q_j$ reduce to irreducible polynomials modulo 5 by the finite-field Frobenius test. It follows that their degrees are minimal over the rationals. The printed polynomials have constant 1, so both are primitive. This certifies two more even-index rows; the [36 and 100 certificates](PlouffeTheta36And100MinimalPolynomials.md) complete the audit of the remaining even rows. The duplication formulas are classical. No priority claim is made for the specific certificates.
 
 [Standalone checker](check-plouffe-theta-duplication.cjs). Run `node ResearchNotes/check-plouffe-theta-duplication.cjs` from the repository root.
+
+For a uniform description, see the [power-of-two degree theorem](PlouffeDyadicThetaDegrees.md).

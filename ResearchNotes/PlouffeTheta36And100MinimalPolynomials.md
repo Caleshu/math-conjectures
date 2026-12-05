@@ -50,3 +50,5 @@ For each row lift all four factors simultaneously by Hensel's lemma. At each pow
 | 289 | 136 | [Degree-136 certificate](PlouffeTheta289MinimalPolynomial.md) |
 
 These results concern the explicit multipliers in the supplement, not a new proof of the classical A000122 evaluation. Prior radical evaluations of some of the individual values are credited in the companion notes.
+
+The [power-of-two degree theorem](PlouffeDyadicThetaDegrees.md) extends the 16 and 64 rows to every dyadic level.
