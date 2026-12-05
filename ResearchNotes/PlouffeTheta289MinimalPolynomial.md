@@ -2,7 +2,7 @@
 
 Let Θ(τ)=Σ_(k∈Z) exp(πiτk²), A=Θ(289i)/Θ(i), and U=17A. Simon Plouffe's paper reports a degree-136 numerical fit for A. The polynomial printed on PDF pages 2–9 of his coefficient supplement is exactly the primitive polynomial of A over Q. In particular [Q(A):Q]=136. The method combines a known integral modular polynomial with a fixed-point computation whose errors are bounded before rounding. [Paper, PDF pp. 5–6](https://arxiv.org/pdf/2509.15609#page=5) · [Printed polynomial](https://plouffe.fr/articles/polynomials%20for%20%20theta_3.pdf#page=2)
 
-A [companion theorem](PlouffeOddThetaFactorization.md) explains the square factors at every odd index and certifies all five other odd-index polynomials in the supplement.
+A [companion theorem](PlouffeOddThetaFactorization.md) explains the square factors at every odd index and certifies all five other odd-index polynomials in the supplement. The [complete appendix index](PlouffeTheta36And100MinimalPolynomials.md#complete-appendix-index) links exact certificates for all ten printed polynomials.
 
 ## Integral polynomial and factor certificate
 
