@@ -40,3 +40,5 @@ For the first identity, truncate the entire history of each black site's partner
 In particular, if Σ h_j is finite, then W_n/N converges in probability to the expected total number of updates at the lattice origin. If Σ h_j diverges, then B_(J_n) tends to infinity by the nonnegative tail identity with J=0, and W_n/N tends to infinity in probability.
 
 If the one-third bound is asymptotically sharp on any subsequence with nonvanishing probability, finite Σ h_j would contradict the uniform strict gap proved above. Therefore that sharpness forces divergent normalized work. The condition to test is a direct single-vertex estimate on the defect tail, for example h_j=O(j^(−1−ε)) for any ε>0. The general O(1/j) estimate alone leaves the alternative unresolved.
+
+[Static obstruction to faster hole decay](./ProppAztecHoleTailSnapshotObstruction.md): the dynamics matter even when all directions mix and diagonal disagreement stays positive.
