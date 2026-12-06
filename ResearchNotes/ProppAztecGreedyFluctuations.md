@@ -46,3 +46,5 @@ The checker verifies the shield geometry and exhausts the 1,152 combinations of 
 The [boundary-mean companion](./ProppAztecGreedyBoundaryMean.md) derives the linear and constant terms of the expectation, so the Gaussian theorem can instead use the bulk mean and an explicit linear correction.
 
 The [local-limit companion](./ProppAztecGreedyLocalLimit.md) gives uniform Gaussian approximations for exact integer counts, including when conditioning on a fixed total.
+
+The [time-process companion](./ProppAztecGreedyTimeProcess.md) proves a Gaussian process limit throughout the matching, with an explicit correction for the random arrival clock.
