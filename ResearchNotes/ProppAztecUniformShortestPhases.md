@@ -61,3 +61,5 @@ Replay with `node ResearchNotes/check-propp-aztec-uniform-shortest-phases.cjs`. 
 The local approximation framework has prior literature. Priority for these specific Aztec-diamond conclusions is unverified.
 
 [Deterministic bound on the last shortest repairs](./ProppAztecShortestLateRepair.md)
+
+[Completion obstruction: every perfect tiling replaces at least an asymptotic quarter of the matched dominoes at the mixed cutoff](./ProppAztecCompletionFlux.md)

@@ -59,3 +59,5 @@ In the same torus trials, the shortest initial alternating-path length summed pe
 For destroyed initial dimers specifically, |M_n∖P|=(|M_n△P|−U_n)/2. The strict geometric hierarchy therefore proves a positive-density gap above U_n destroyed initial dimers for every completion. Equivalently, with high probability the maximum retained count divided by the number of black sites lies below 2p−1 by a fixed positive amount. This conclusion uses the local certificates and the bulk laws alone.
 
 [Shortest-path tie effects](./ProppAztecLengthThreeTies.md) · [Uniform tie behavior before the final repairs](./ProppAztecUniformShortestPhases.md) · [Deterministic bound on the last shortest repairs](./ProppAztecShortestLateRepair.md)
+
+[Completion obstruction: every perfect tiling replaces at least an asymptotic quarter of the matched dominoes at the mixed cutoff](./ProppAztecCompletionFlux.md)

@@ -83,3 +83,5 @@ proves the edge-flip bound. The symmetric difference with the starting configura
 For comparison, a linear worst-case lower bound already holds with one hole of each color. Pair horizontally in all rows of the diamond. In a longest row of 2n cells, instead pair the consecutive positions (2,3),(4,5),…,(2n−2,2n−1), leaving the two endpoints free. The endpoints have graph distance 2n−1 and the straight segment joining them is alternating. Thus the shortest augmenting path has length 2n−1 in this example. The worst-case path length on the diamond is between linear and O(n log n).
 
 The integer checker verifies the weight support, row and column sums, and canonical-route load bounds through order 8. It verifies the exact cut inequalities on all 4,158 nontrivial black subsets through order 3. The proof uses Motwani's general expansion-to-augmentation approach. Priority for this Aztec specialization is unverified. [Exact checker](./check-propp-aztec-shortest-late-repair.cjs)
+
+[Completion obstruction: every perfect tiling replaces at least an asymptotic quarter of the matched dominoes at the mixed cutoff](./ProppAztecCompletionFlux.md)
