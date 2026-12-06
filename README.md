@@ -5,7 +5,7 @@ Conjectures I'm working on, each with an informal write-up and a formal statemen
 
 See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and reproducible checks.
 
-For Lionel Levine’s 2024 MIT conference problem, see the [nonfreezing theorem for random maximal matchings](ResearchNotes/ProppAztecRandomMaximalMatching.md). The limiting density is estimated numerically; its exact value remains open. After completing to a perfect matching, [one path-selection rule freezes](ResearchNotes/ProppAztecFrozenCompletion.md) and [another does not](ResearchNotes/ProppAztecUnfrozenCompletion.md). The globally shortest-path case remains open asymptotically.
+For Lionel Levine’s 2024 MIT conference problem, see the [nonfreezing theorem for random maximal matchings](ResearchNotes/ProppAztecRandomMaximalMatching.md). An [exact certificate proves the limiting matched fraction exceeds 90%](ResearchNotes/ProppAztecCoverageAboveNinety.md); the exact density remains open. After completing to a perfect matching, [one path-selection rule freezes](ResearchNotes/ProppAztecFrozenCompletion.md) and [another does not](ResearchNotes/ProppAztecUnfrozenCompletion.md). The globally shortest-path case remains open asymptotically.
 
 For the ordinary queens questions, see the [exact affine classification](ResearchNotes/OrdinaryAffineQueens.md). The unrestricted questions remain open.
 See also the [complete classification of two-digit anomaly fractions](ResearchNotes/DigitalAnomalyFractions.md).

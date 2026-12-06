@@ -28,3 +28,5 @@ For efficiency, discard occupied white sites that are no longer adjacent to any 
 The stand-alone integer checker visits 265,429 memoized states for the 12-black lower patch and 402,788 for the 13-black upper patch. It checks both fractions in reduced form. The underlying recurrence and coupling prove the reported interval without approximating a choice probability or sampling an order. These two patches do not determine which side of 90% the limit lies on. Replay with `node ResearchNotes/check-propp-aztec-coverage-bounds.cjs`. [Checker](./check-propp-aztec-coverage-bounds.cjs)
 
 A [larger exact finite-patch certificate](./ProppAztecCoverageComponentBounds.md) raises the lower bound to 89.253%.
+
+The [90% threshold certificate](./ProppAztecCoverageAboveNinety.md) improves this lower bound to 90.072741%.
