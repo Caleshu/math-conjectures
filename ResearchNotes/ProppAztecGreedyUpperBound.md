@@ -21,3 +21,5 @@ Adjoin the four sites (−2,−1), (−2,1), (2,−1), (2,1) to the 13-site cros
 `p ≤ 253661485 / 268435456 = 0.9449626691639423… .`
 
 The finite patch's blocking probability lies between 14773971/268435456 and 14773987/268435456. Only the lower blocking endpoint transfers to a bound on p. Together with the published strict lower bound above 90%, this gives the interval 90.072741% ≤ p ≤ 94.496267%, rounded outward to the stated precision. Replay with `node ResearchNotes/check-propp-aztec-greedy-upper.cjs 0,1,2,3 24`. The `control` argument replays the original 13-site bound. [Checker](./check-propp-aztec-greedy-upper.cjs)
+
+The [priority-selected patch](./ProppAztecGreedyPriorityUpperBound.md) lowers the upper endpoint further.

@@ -28,3 +28,5 @@ Every radius-L ball centered at a black site in the order-n diamond, including n
 ## Cross-check
 
 The [standalone replay](./check-propp-aztec-long-repair-scale.cjs) uses an exact first-empty-cell enumeration that gave square tiling counts 2, 36, 6,728 and 12,988,816 for sides 2, 4, 6 and 8. The same replay verifies 251,136 designated targets and 26,488 fully covered four-by-four replacement blocks for radii 4–90. The sharp prefactor and the tail of actual repair lengths remain open. Priority of this application has not been established.
+
+The [repair-cost theorem](./ProppAztecRepairTransport.md) turns competition among initial holes into a lower bound for the total cost of every perfect completion.

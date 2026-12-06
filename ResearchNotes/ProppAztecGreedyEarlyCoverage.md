@@ -29,3 +29,5 @@ For real analyticity in the open interval, use time s=−log(1−t). Each unproc
 The series method is related to lattice adsorption expansions, but the process here uses one arrival per black site and makes a fresh uniform choice from its available white neighbors. [Related adsorption series literature](https://journals.aps.org/pra/abstract/10.1103/PhysRevA.44.5099)
 
 Replay with `node ResearchNotes/check-propp-aztec-greedy-early-coverage.cjs 7`. [Integer coefficient checker](./check-propp-aztec-greedy-early-coverage.cjs)
+
+The [biregular-tree companion](./BlackFirstGreedyBiregularTree.md) compares the same process on trees, proving strict degree ordering and a high-degree expansion.
