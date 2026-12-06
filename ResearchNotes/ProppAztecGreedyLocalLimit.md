@@ -49,3 +49,5 @@ There is also a conditional local limit. Write s=(m−E M_n)/√B_n and x=(k−(
 As a consequence, one can also fix the total in the weak limit. If m_n is integer and (m_n−E M_n)/√B_n → s, the conditional law of (C_n−μ_n)/√B_n given M_n=m_n converges to the Gaussian of covariance Γ conditioned on 1ᵀZ=s. To see this, sum the conditional local limit on bounded regions to obtain the corresponding Gaussian Riemann sums in the first three coordinates. The ratio of limiting Gaussian densities integrates to one, giving tightness and hence conditional weak convergence. By direction symmetry the conditional mean is (s/4)1, and the conditional covariance on the hyperplane is Γ−Γ11ᵀΓ/(1ᵀΓ1).
 
 Priority for this specialization and the joint orientation statement is unverified. Replay with `node ResearchNotes/check-propp-aztec-greedy-local-limit.cjs`. [Exact shield and lattice checker](./check-propp-aztec-greedy-local-limit.cjs)
+
+[Sharper Gaussian approximation with a skewness correction](./ProppAztecGreedyEdgeworth.md)
