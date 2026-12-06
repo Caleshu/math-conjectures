@@ -35,3 +35,5 @@ The individual direction means are exactly E M_n/4. In the rotated coordinates t
 ## Reproducible geometry and approximation
 
 The checker independently starts from unit cells in the standard diamond, confirms their rotated parity and row widths, and verifies the canonical corner coordinates. It covers 96 orders, 304,192 black sites and 1,216,768 corner mappings. The coefficients can in principle be enclosed to arbitrary precision by truncating the half-plane and corner series and evaluating each local probability with a finite decreasing-path cutoff. The error for every probability is at most b_r for cutoff r, and the omitted series are bounded as above. Replay with `node ResearchNotes/check-propp-aztec-greedy-boundary.cjs`. [Exact geometry checker](./check-propp-aztec-greedy-boundary.cjs)
+
+The [variance companion](./ProppAztecGreedyBoundaryVariance.md) derives the side and corner corrections to the variance of the total matched count.

@@ -48,3 +48,5 @@ The [boundary-mean companion](./ProppAztecGreedyBoundaryMean.md) derives the lin
 The [local-limit companion](./ProppAztecGreedyLocalLimit.md) gives uniform Gaussian approximations for exact integer counts, including when conditioning on a fixed total.
 
 The [time-process companion](./ProppAztecGreedyTimeProcess.md) proves a Gaussian process limit throughout the matching, with an explicit correction for the random arrival clock.
+
+The [variance companion](./ProppAztecGreedyBoundaryVariance.md) derives the side and corner corrections to the variance of the total matched count.
