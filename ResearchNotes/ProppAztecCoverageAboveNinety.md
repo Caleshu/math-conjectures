@@ -41,3 +41,5 @@ For each of the 256 equally likely activity masks retain the contained certified
 ## Replaying the certificate
 
 Run `node ResearchNotes/check-propp-aztec-coverage-ninety.cjs --sum` to enumerate the mask selection and verify both integer comparisons against the listed bounds. To reproduce the expensive underlying orbit bounds, pass a decimal mask instead, for example `node ResearchNotes/check-propp-aztec-coverage-ninety.cjs 22`. The three-site exterior pattern at mask 22 used 86,958,674 memoized states. It can take several minutes and use roughly 2 GB of memory. For the four-mask proof, replay masks 0, 1, 6 and 22. For the stronger bound, replay all nine listed masks. [Checker](./check-propp-aztec-coverage-ninety.cjs)
+
+The [enlarged blocking patch](./ProppAztecGreedyUpperBound.md) bounds p above by 94.496267%.

@@ -4,7 +4,7 @@ Let p be the limiting covered proportion in the black-first random-order greedy 
 
 19224149747291921431 / 22243887398309068800 ≤ p ≤ 552506602786438359089 / 578341072356035788800.
 
-In decimals, 0.86424 < p < 0.95534. The proof has no sampling error. The interval contains 90% and the earlier simulation near 91.9%. It does not establish p>0.9 or determine the exact density. [Bulk theorem](https://github.com/Caleshu/math-conjectures/blob/main/ResearchNotes/ProppAztecRandomMaximalMatching.md) · [Levine's question, page 4](https://www.samuelfhopkins.com/docs/jim_problems.pdf#page=4)
+These were the original bounds. The current rigorous interval is **90.072741% ≤ p ≤ 94.496267%**, with outward rounding, by the [threshold certificate](./ProppAztecCoverageAboveNinety.md) and the [enlarged blocking patch](./ProppAztecGreedyUpperBound.md). The exact density remains open. [Bulk theorem](https://github.com/Caleshu/math-conjectures/blob/main/ResearchNotes/ProppAztecRandomMaximalMatching.md) · [Levine's question, page 4](https://www.samuelfhopkins.com/docs/jim_problems.pdf#page=4)
 
 ## Compare occupied white sets when retaining fewer black sites
 
