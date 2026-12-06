@@ -62,4 +62,4 @@ The local approximation framework has prior literature. Priority for these speci
 
 [Deterministic bound on the last shortest repairs](./ProppAztecShortestLateRepair.md)
 
-[Completion obstruction: every perfect tiling replaces at least an asymptotic quarter of the matched dominoes at the mixed cutoff](./ProppAztecCompletionFlux.md)
+[Improved bound: at least one third of the existing dominoes must be replaced asymptotically](./ProppAztecCompletionOneThird.md).

@@ -60,4 +60,4 @@ For destroyed initial dimers specifically, |M_n∖P|=(|M_n△P|−U_n)/2. The st
 
 [Shortest-path tie effects](./ProppAztecLengthThreeTies.md) · [Uniform tie behavior before the final repairs](./ProppAztecUniformShortestPhases.md) · [Deterministic bound on the last shortest repairs](./ProppAztecShortestLateRepair.md)
 
-[Completion obstruction: every perfect tiling replaces at least an asymptotic quarter of the matched dominoes at the mixed cutoff](./ProppAztecCompletionFlux.md)
+[Improved bound: at least one third of the existing dominoes must be replaced asymptotically](./ProppAztecCompletionOneThird.md).

@@ -84,4 +84,4 @@ For comparison, a linear worst-case lower bound already holds with one hole of e
 
 The integer checker verifies the weight support, row and column sums, and canonical-route load bounds through order 8. It verifies the exact cut inequalities on all 4,158 nontrivial black subsets through order 3. The proof uses Motwani's general expansion-to-augmentation approach. Priority for this Aztec specialization is unverified. [Exact checker](./check-propp-aztec-shortest-late-repair.cjs)
 
-[Completion obstruction: every perfect tiling replaces at least an asymptotic quarter of the matched dominoes at the mixed cutoff](./ProppAztecCompletionFlux.md)
+[Improved bound: at least one third of the existing dominoes must be replaced asymptotically](./ProppAztecCompletionOneThird.md).

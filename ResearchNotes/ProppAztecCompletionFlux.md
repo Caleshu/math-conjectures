@@ -1,5 +1,7 @@
 # Completing the mixed Aztec matching must replace at least a quarter of its dominoes
 
+**Update:** [Improved bound: at least one third of the existing dominoes must be replaced asymptotically](./ProppAztecCompletionOneThird.md). The original proof below gives exact row and hole identities.
+
 Start with Levine's black-cell-first greedy matching and choose uniformly among currently shortest augmenting paths. Let M_n be the nearly perfect intermediate matching at the logarithmic cutoff in the [published uniform-phase theorem](https://github.com/Caleshu/math-conjectures/blob/main/ResearchNotes/ProppAztecUniformShortestPhases.md), and write N=n(n+1). With probability tending to one, simultaneously for every perfect matching P of the same diamond,
 
 ```text
