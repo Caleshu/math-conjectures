@@ -36,6 +36,6 @@ The replayable pseudorandom sample gave 7,707,268 matches for 8,388,608 black si
 
 This addresses the first conference question in terms of a precise bulk limit and an estimate of its value. The exact value of p remains open. For the separately posed perfect-upgrade question, two explicit augmentation rules give [opposite](./ProppAztecFrozenCompletion.md) [freezing outcomes](./ProppAztecUnfrozenCompletion.md); the globally shortest-path case remains open asymptotically, with exact optimal bias known at [orders two](./ProppAztecMatchingUpgrades.md) and [three](./ProppAztecOrderThreeUpgrades.md). A targeted literature check found the general RANDOM-VERTEX model and standard methods for related deposition processes. No priority claim is made for this square-lattice specialization. [Arnosti, Greedy Matching in Bipartite Random Graphs](https://doi.org/10.1287/stsy.2021.0082)
 
-The [exact finite-patch bounds](./ProppAztecRigorousCoverageBounds.md) improve the rigorous interval to 86.424% < p < 95.534%. The exact density and the 90% threshold are still open.
+The [original bounds](./ProppAztecRigorousCoverageBounds.md) and the [larger-patch certificate](./ProppAztecCoverageComponentBounds.md) improve the rigorous interval to 89.253% < p < 95.534%. The exact density and the 90% threshold are still open.
 
 The [fluctuations theorem](./ProppAztecGreedyFluctuations.md) proves a joint nondegenerate Gaussian limit for the four direction counts, centered at their finite-board expectations.
