@@ -23,3 +23,5 @@ The exact checker verified 32 representative odd cutoffs through 63 and checked 
 
 
 [Finite torus simulations for the actual process](./ProppAztecHoleTailLateSimulation.md) are separate evidence, not part of the proof.
+
+[Stronger obstruction: retain only holes of the actual greedy matching](./ProppAztecHoleTailInitialMaskObstruction.md)

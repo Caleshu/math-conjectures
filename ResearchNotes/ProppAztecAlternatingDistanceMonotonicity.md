@@ -1,0 +1,12 @@
+# Both alternating distance fields increase under shortest repairs
+
+Orient a bipartite graph's unmatched edges from black to white and matched edges from white to black. Write f for directed distance from the current black holes, and g for directed distance to the current white holes. Distances to or from an empty or unreachable set are infinite.
+
+Under a globally shortest augmentation, both fields are pointwise nondecreasing. Along a shortest black-to-white augmenting path of length ℓ, the labels are exactly f(v_k)=k and g(v_k)=ℓ−k. A shorter prefix or suffix would give a shorter augmenting walk and hence path. Flipping the path reverses only arcs going up one f layer. Their reversals still satisfy the old inequality f(head)≤f(tail)+1, and all other arcs keep it. Both ends of a reversed arc were reached, so there is also no newly entering arc into the set of vertices with old label ∞. The black source set only loses one source, and all remaining sources have old label zero. The old labels therefore lower-bound all new distances. Reverse the digraph and exchange colors to get the same result for g. This extends the [shortest-phase layering argument](./ProppAztecUniformShortestPhases.md).
+
+In particular an initial black hole with g₀(b)>L survives every repair of length through L, regardless of ties. The same statement holds for white holes using f₀. More generally, **no vertex with f₀(v)+g₀(v)>L can change its partner through cutoff L**. Every vertex touched by a path of length ℓ has current label sum ℓ; both current labels lower-bound their starting values. Thus an infinite starting label even prevents a vertex from ever participating in a finite globally shortest augmentation. The assertions concern shortest-path dynamics, not arbitrary augmentations.
+
+On the ordinary 4×4 square grid, exact enumeration of 364 imperfect maximal matchings and all 884 shortest single augmentations confirmed both monotonicities. In one greedy-realizable state the only holes are black (0,0) and white (0,3) with lattice distance 3 but alternating distance 5. Its black-to-white matched edges are (2,0)→(1,0), (1,1)→(0,1), (3,1)→(3,0), (0,2)→(1,2), (2,2)→(2,1), (1,3)→(2,3), (3,3)→(3,2). Have these seven black sites act before (0,0) and choose their listed partners first. The survival certificate can therefore be stricter than nearest lattice distance. No quantitative infinite-lattice tail estimate follows from these checks.
+
+
+[Finite torus tests of the initial and refreshed certificates](./ProppAztecAlternatingDistanceFiniteEvidence.md)

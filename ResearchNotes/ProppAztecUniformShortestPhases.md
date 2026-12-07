@@ -63,3 +63,5 @@ The local approximation framework has prior literature. Priority for these speci
 [Deterministic bound on the last shortest repairs](./ProppAztecShortestLateRepair.md)
 
 [Improved bound: at least one third of the existing dominoes must be replaced asymptotically](./ProppAztecCompletionOneThird.md).
+
+[Monotone alternating distances across all shortest repair phases](./ProppAztecAlternatingDistanceMonotonicity.md)
