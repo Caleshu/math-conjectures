@@ -5,8 +5,8 @@
 [GonalityQ6]
 title = "Gonality of Q_6"
 category = "proved"
-result = "**gon(Q_6) = 32** (computer-assisted proof; computations re-run independently)"
-verification = "Computer-assisted; Lean formalization of the finite lemmas in progress"
+result = "**gon(Q_6) = 32** (written proof using Huang’s signed matrix)"
+verification = "Written proof; original computational proof retained"
 
 [KucaV25]
 title = "Kuca's conjecture, V(2,5)"

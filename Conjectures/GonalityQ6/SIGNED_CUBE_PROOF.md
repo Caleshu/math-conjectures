@@ -1,0 +1,46 @@
+# A proof of gon(Q6) = 32 using Huang’s signed cube
+
+This note gives a proof without exhaustive search of Andrew Caleshu’s existing result. The same firing-cut argument gives the result once the hitting-set lemma and exceptional divisors are dealt with. The proofs below replace both searches with mathematics. The independent finite replay was used for checking the written argument. [Original computer-assisted proof](./PROOF.md)
+
+## 1. A majority of the cube contains an egg
+
+For this proof call W cheap if it has at most 10 vertices, its edge boundary is at most 30, and it is different from every closed neighborhood. An egg is a connected vertex set contained in no cheap set.
+
+Let A be Huang’s signed adjacency matrix of the six-cube. On the edge from x to x with coordinate i flipped, use the sign (−1) raised to the sum of the coordinates before i. The sign is symmetric and every two-coordinate square has sign product −1, so the diagonal entries of A² are 6 and the off-diagonal contributions cancel. Thus A²=6I. The zero trace gives a 32-dimensional eigenspace for each of ±√6. [Huang, Annals of Mathematics 190 (2019), Lemmas 2.2–2.3](https://annals.math.princeton.edu/2019/190-3/p06)
+
+If Y has at least 33 vertices, the coordinate subspace supported on Y intersects the +√6 eigenspace nontrivially. For a nonzero vector in that intersection, its restriction to any connected component C of the induced graph on Y is either zero or is a +√6 eigenvector of the principal submatrix A[C]. Choose a component where the restriction is nonzero. Extend this restriction by zero to the whole cube. Its Rayleigh quotient is √6, the largest eigenvalue of A, so the extension is itself a +√6 eigenvector. Let S⊆C be its support. The claim follows if S lies in no cheap set.
+
+Suppose that S is contained in a cheap set W. Then |S|≤10. Both parities occur in S since A exchanges the two parity classes and √6≠0. Let U be the smaller parity part of S, of size a≤5. Let t be the number of vertices of the opposite parity with exactly one neighbor in U. Every such vertex belongs to S, by the eigenvector equation with one nonzero summand. Here are the lower bounds for t.
+
+| a | 1 | 2 | 3 | 4 | 5 |
+|---|---:|---:|---:|---:|---:|
+| Lower bound for t | 6 | 8 | 9 | 8 | 5 |
+
+To prove the bounds, make a graph on U by joining pairs at Hamming distance two. Write e for its edge count and T for its triangle count. Each pair at distance two has exactly two common cube neighbors, and other distinct pairs have none. Each triangle has exactly one common cube neighbor: the two common neighbors of the first pair are distinguished by adjacency to the third. Indeed, translate one vertex to zero. The other two have weight two, and their supports intersect in exactly one coordinate. Any three distinct vertices of U have at most one common neighbor. Write Q and R for the numbers of four- and five-element subsets of U with a common neighbor. Counting vertices with exactly one neighbor by inclusion-exclusion gives t=6a−4e+3T−4Q+5R. A vertex adjacent to j members of U contributes j−2·binom(j,2)+3·binom(j,3)−4·binom(j,4)+5·binom(j,5), which is 1 for j=1 and 0 otherwise.
+
+- For a=1, all six neighbors count. For a=2, e≤1 gives t≥8.
+- For a=3, e≤2 gives t≥10. If e=3, T=1 gives t=9.
+- For a=4 and e≤4, Q=0 and t≥8. For e=5, T=2 and Q=0. For e=6, T=4 and Q≤1, again giving t≥8.
+- For a=5 and e≤6, Q≤1 and, if Q=1, T≥4. This gives t≥6. For e=7, Q≤1 and T≥1 because the three missing edges can destroy at most nine of the ten triangles. If Q=1, use T≥4 again. Thus t≥5. For e=8, Q≤1 and T≥4, giving t≥6. The bound Q≤1 in all these cases follows because two distinct four-cliques together require at least nine edges. For e=9, T=7 and Q≤2, giving t≥7. For e=10, T=10. If Q≤1 then t≥16. If Q≥2, two four-subsets of a five-set share a triple, and that triple has a unique common neighbor. The two four-subsets therefore have the same common neighbor. All five vertices share it, giving Q=5 and R=1, hence t=5.
+
+For a=3 or 4 the table forces |S|>10. For a=2 or 5, t≥10−a forces W=S and exactly those t opposite-parity vertices occur. Every one of them has just one neighbor in U. Thus W has t internal edges and edge boundary 60−2t≥44, contradicting cheapness.
+
+For a=1, S contains the closed neighborhood N[v] of its unique vertex of that parity. The only size-seven possibility for W is the closed neighborhood itself, which is excluded. Adding 1≤r≤3 vertices to N[v] increases its boundary by at least 2r. To see this, translate v to zero. Each added vertex of weight two has exactly two edges to the old set, and the other added vertices have none. If there are p added vertices of weight two, the remaining r−p include all odd added vertices. Every internal edge among the added vertices has one odd endpoint, and each such vertex has at most r−1≤2 neighbors among the added vertices. There are therefore at most 2p+2(r−p)=2r new internal edges. In a 6-regular graph the boundary increases by at least 6r−2·2r=2r. Since N[v] has boundary 30, no such W is cheap.
+
+So C is an egg. In particular a set of at most 31 vertices cannot meet all eggs.
+
+## 2. Cuts separating eggs and their exceptional divisors
+
+Harper’s edge-isoperimetric bound gives at least 6m−2h(m) boundary edges for m vertices, with h(m) the sum of binary weights of 0 through m−1. For m=11,…,15 the values are 32, 32, 34, 34, 34. For m=16+r, 0≤r≤16, the bound is 32+4r−2h(r)≥32. Here h(16+r)=32+r+h(r) and 2h(r)≤4r since h(r) counts the internal edges on the first r vertices in a 4-cube. Symmetry covers m=33,…,53. Thus any cut containing an egg on each side either has at least 32 edges or has a closed neighborhood as its smaller side. For a smaller side of size at most ten, this follows directly from the definition of an egg and the fact that every boundary has even size. [Andrew’s proof and formulation of Harper’s bound](https://github.com/Caleshu/math-conjectures/blob/e11e2d0345b32ff83cbbfdbb5b249daa62d9caff/Conjectures/GonalityQ6/PROOF.md)
+
+The two possible firings across a closed-neighborhood cut require one of two base divisors, plus at most one chip, at total degree at most 31. Write A0 for five chips per weight-one vertex, and B0 for two chips per weight-two vertex after translating the center to zero. Firing N[0] carries A0+R to B0+R, because each weight-one vertex sends out five chips and each weight-two vertex receives two.
+
+Run Dhar burning for B0+R from all-ones, unless R places a chip there, in which case start at any weight-five vertex. If the all-ones vertex is empty, every empty vertex of weight at least three connects to it by an increasing path avoiding the extra chip. From weights three and four there is a choice of upward neighbor, while at weight five the next vertex is the empty sink. If all-ones has the extra chip, the other vertices of weight at least three are connected. Every one can reach weight five along an increasing path, and any two weight-five vertices have a common weight-four neighbor. In either case, all empty vertices of weight at least three burn. An extra chip within those layers then burns because its vertex has at least two neighbors in those layers. Every weight-two vertex now has four burned neighbors and at most three chips. The weight-one layer and zero then burn in succession. The sink is empty and the whole graph burns, so both divisors have rank zero. [Dhar criterion exposition](https://arxiv.org/html/2407.05158)
+
+## 3. Gonality
+
+Suppose there were a positive-rank divisor of degree at most 31. Choose an effective representative meeting as many eggs as possible. It misses an egg E by Section 1. Choose q in E and use the nested legal firing sequence toward the q-reduced representative, as in Theorem 4.1 of Harp–Jackson–Jensen–Speeter. Eventually E is hit, so some initially hit egg must be lost. At the first such loss, E has not been hit before that firing, by maximality, and the lost egg lies in the fired set. Consider when E first gains a chip, possibly at the same firing. By reversing that move, connectedness of E implies E lies in that move’s unfired set. The firing sets are nested increasingly, so E also lies outside the fired set at the first loss. This gives an egg on each side of a legal cut. The chip budget bounds its edge boundary by 31. Section 2 forces a closed-neighborhood cut, which yields a rank-zero equivalent divisor, a contradiction. The matching upper bound follows by placing one chip on each member of a parity class and, to reach a vertex of the other class, firing the complement of the target vertex. Hence gon(Q6)=32. [Theorem 4.1](https://arxiv.org/pdf/2006.01020#page=3)
+
+## Independent verification
+
+Exact code verified all 4,096 entries of A² and directly counted unique neighbors in all 36,457 sets U of sizes one through five anchored at zero in one parity class. The observed minima were 6, 8, 9, 8 and 5, and inclusion-exclusion agreed on every set. The earlier audit independently checked all 65 extra-chip choices on each paired divisor family and the strict-superset boundary arithmetic. These checks supplement the proof. The mathematical argument does not require their execution. Discovery priority for the new route has not been established.
