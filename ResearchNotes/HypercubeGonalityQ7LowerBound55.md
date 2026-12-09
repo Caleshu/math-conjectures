@@ -4,7 +4,7 @@ A computer-assisted proof gives **55 ≤ gon(Q₇) ≤ 64**. This strengthens th
 
 ## Cut classification at degree 54
 
-Use the signed-eigenvector eggs and the nested legal firing argument from the lower bound of 53. Any effective positive-rank divisor of degree at most 54 would produce a legal cut of at most 54 edges with an egg on each side. By the binary edge-isoperimetric bound, the smaller side W has at most 17 vertices: the bounds at sizes 18, 19, and 20 are 56, 59, and 60, at 21–32 they are at least 48+m−16, and at 33–64 at least 64.
+Use the signed-eigenvector eggs and the nested legal firing argument from the lower bound of 53. Any effective positive-rank divisor of degree at most 54 would produce a legal cut of at most 54 edges with an egg on each side. By the binary edge-isoperimetric bound, the smaller side W has at most 17 vertices: for each 18 ≤ m ≤ 64, the edge-isoperimetric boundary 7m − 2Σ_{i=0}^{m−1} popcount(i) is at least 56. In particular, the values at sizes 18–22 are 56, 59, 60, 63, and 64.
 
 The component C containing an egg has boundary at most 54, and direction-preserving compression gives a downset containing all seven singletons, as in the previous proof. With r=|C|−8 in 5,…,9, at most 1,1,2,2,3 triples fit respectively. A four-set needs eleven nonsingleton sets; two triples need at least five pairs, three need at least six, and four also need at least six. Consequently the boundary is at least 42+3r minus twice the number of triples, which exceeds 54. Thus |C|≤12. The unique-neighbor argument from the lower bound of 53 then shows C contains a closed neighborhood. Translate so W=N[0]∪T.
 
