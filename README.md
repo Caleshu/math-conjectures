@@ -5,6 +5,8 @@ Conjectures I'm working on, each with an informal write-up and a formal statemen
 
 See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and reproducible checks.
 
+Three OEIS-linked cycle conjectures are proved: [nested cycle partitions have mean component count asymptotic to e^(−γ/2) √n](ResearchNotes/NestedCyclePartitionMean.md), while [distinct and total cycle counts both average asymptotically √(2n) when all cycle sizes up to the largest are required](ResearchNotes/InitialCycleSizeMeans.md).
+
 For hypercube chip-firing, [a written proof using Huang’s signed matrix](Conjectures/GonalityQ6/SIGNED_CUBE_PROOF.md) shows **gon(Q₆) = 32** without exhaustive searches. The method also yields [**56 ≤ gon(Q₇) ≤ 64**](ResearchNotes/HypercubeGonalityQ7LowerBound56.md) (computer-assisted lower bound); the exact Q₇ value is not resolved here.
 
 For Lionel Levine’s 2024 MIT conference problem, see the [nonfreezing theorem for random maximal matchings](ResearchNotes/ProppAztecRandomMaximalMatching.md). An [exact certificate proves the limiting matched fraction exceeds 90%](ResearchNotes/ProppAztecCoverageAboveNinety.md); the exact density remains open. After completing to a perfect matching, [one path-selection rule freezes](ResearchNotes/ProppAztecFrozenCompletion.md) and [another does not](ResearchNotes/ProppAztecUnfrozenCompletion.md). Outcome counts can [depend on how shortest paths are chosen](ResearchNotes/ProppAztecLengthThreeTies.md), and with uniform tie-breaking, the bulk stays mixed [until all but a vanishing fraction of cells are covered](ResearchNotes/ProppAztecUniformShortestPhases.md). Even from that nearly full state, [every perfect completion must replace at least an asymptotic third of its dominoes](ResearchNotes/ProppAztecCompletionOneThird.md). Whether the final perfect tiling freezes remains open for globally shortest-path completion.
@@ -20,7 +22,7 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 
 | ✅ Proved (true) | ❌ Disproved (false) | ⏳ Open |
 |:-:|:-:|:-:|
-| **29** | **15** | **31** |
+| **32** | **15** | **31** |
 
 *Verification* says how a result is known. **Lean-verified**: checked by the Lean kernel. **Computer-assisted / computer-checked**: an exact computation, reproducible from the folder. **AI research**: produced by MathResearchLab's AI agents and not yet checked by a human. Treat it as a lead, not a theorem. Problems marked 🤖 were found and researched by MathResearchLab (`platform/`). New folders are picked up automatically. To change a problem's category or summary, edit `problems.toml`.
 
@@ -32,6 +34,9 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 | [A000122: Plouffe’s Jacobi theta special value](Conjectures/A000122ExpansionJacobiTheta/) | The exact sum equals π^(1/4)/Γ(3/4), a classical theta value cited in Romik’s paper. | Classical evaluation (Romik, equations (1) and (3)); Euler reflection |
 | [A000188: Yanev’s square-multiple identity](Conjectures/A0001881NumberSolutions/) | For every positive n, the number of roots of x² ≡ 0 mod n equals the number of squares among n, 2n, …, n². | Published proof (Fried, Theorem 1) |
 | [A000254: Detlefs’s four Stirling-number congruences](Conjectures/A000254UnsignedStirlingNumbers/) | Sela Fried proves all four congruences, with n=4 excluded from the first. | Published proof (Fried, Theorem 1) |
+| [A392215: Riedel’s total cycle-count mean](Conjectures/A392215InitialCycleCount/) | Mean total cycle count is asymptotic to √(2n) under the initial-interval condition. | Written asymptotic proof; exact recurrence spot checks |
+| [A392471: Riedel’s nested cycle partition mean](Conjectures/A392471NestedCyclePartitionMean/) | Mean component count is asymptotic to e^(−γ/2) √n. | Written asymptotic proof; exact recurrence spot checks |
+| [A393036: Riedel’s distinct cycle-size mean](Conjectures/A393036DistinctInitialCycleSizes/) | Mean number of distinct cycle sizes is asymptotic to √(2n) under the initial-interval condition. | Written asymptotic proof; exact recurrence spot checks |
 | [Blum’s right-triangle matching divisibility (Propp Problem 30)](Conjectures/ProppRightTriangleProblem30/) | Matching count divisible by 3; exact 2-adic exponent n/4 at n ≡ 0 (mod 4), and 0 at n ≡ 3 (mod 4). | Binary adjacency proof for the remaining case; other cases by Dunkelberg |
 | [Calkin–Wilf CW7: digit sets below 4b](Conjectures/CalkinWilfSmallDigitMonotonicity/) | Exact monotonicity criterion for nontrivial digit sets containing zero and with all digits below 4b in base b. Arbitrary sets are not classified. | Mathematical proof |
 | [Dorward’s Conjecture 4.1: unimodality for exactly one 112 pattern](Conjectures/Dorward112Unimodality/) | The coefficient sequence is unimodal at every length, proving Conjecture 4.1 as stated. The stronger Sperner claim is separate. | Mathematical proof via the isotropic Grassmannian and hard Lefschetz |

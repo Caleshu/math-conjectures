@@ -349,3 +349,21 @@ title = "A320140: Plouffe’s weighted theta evaluation"
 category = "disproved"
 result = "The printed Gamma expression equals the reciprocal of the weighted sum; the sequence itself is correct."
 verification = "Exact theta and Gamma identities; independent algebraic checker"
+
+[A392471NestedCyclePartitionMean]
+title = "A392471: Riedel’s nested cycle partition mean"
+category = "proved"
+result = "Mean component count is asymptotic to e^(−γ/2) √n."
+verification = "Written asymptotic proof; exact recurrence spot checks"
+
+[A393036DistinctInitialCycleSizes]
+title = "A393036: Riedel’s distinct cycle-size mean"
+category = "proved"
+result = "Mean number of distinct cycle sizes is asymptotic to √(2n) under the initial-interval condition."
+verification = "Written asymptotic proof; exact recurrence spot checks"
+
+[A392215InitialCycleCount]
+title = "A392215: Riedel’s total cycle-count mean"
+category = "proved"
+result = "Mean total cycle count is asymptotic to √(2n) under the initial-interval condition."
+verification = "Written asymptotic proof; exact recurrence spot checks"
