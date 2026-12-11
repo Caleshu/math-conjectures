@@ -251,3 +251,62 @@ def test_swarm_uses_distinct_routes_and_codex_only(setup, monkeypatch):
     before = len(script.calls)
     assert orchestrator.Orchestrator(rid).run()["status"] == "completed"
     assert len(script.calls) == before
+
+
+def test_adaptive_swarm_focuses_and_stops_early(setup, monkeypatch):
+    from app.research import orchestrator
+    rid, script = setup({"mode": "swarm", "policy": "adaptive", "max_model_calls": 50,
+                         "concurrency": 3, "focus": "One exact gap."})
+
+    def tracked(**kwargs):
+        assert kwargs.pop("allow_fallback") is False
+        role = kwargs["purpose"].split(":")[1]
+        if not role.startswith("gate-"):
+            return script(**kwargs)
+        script.calls.append((role, kwargs["prompt"]))
+        decision = {"decision": "pursue", "reason": "This input contains a concrete lemma.",
+                    "lead": "swarm-01", "gap": "Prove the integer boundary.",
+                    "checks": ["Try an exact boundary count.", "Try an injection.", "Do not queue a third."]}
+        if role == "gate-02":
+            assert "Prove the integer boundary." in kwargs["prompt"] or "prove the integer boundary" in kwargs["prompt"]
+            decision.update(lead="refine-01-1")  # same gap must now stop; no third wave
+        with session_scope() as db:
+            db.add(LLMUsage(provider="test", model="scripted", purpose=kwargs["purpose"],
+                            input_tokens=10, output_tokens=10, cost_usd=0, subject_id=rid, success=True))
+        return LLMResult(data=decision, provider="test", model="scripted")
+
+    monkeypatch.setattr(orchestrator, "tracked_json_call", tracked)
+    result = orchestrator.Orchestrator(rid).run()
+    assert result["status"] == "completed"
+    roles = [role for role, _ in script.calls]
+    assert len([r for r in roles if r.startswith("swarm-")]) == 8
+    assert sorted(r for r in roles if r.startswith("refine-")) == ["refine-01-1", "refine-01-2"]
+    assert sum(r.startswith("gate-") for r in roles) == 2
+    assert roles[-2:] == ["reviewer", "orchestrator"]
+    assert result["usage"]["model_calls"] == 14
+    with session_scope() as db:
+        run = db.get(ResearchRun, rid)
+        assert run.checkpoint["selected_route"] == "swarm-01"
+        assert run.checkpoint["allocation_stop"]
+    before = len(script.calls)
+    assert orchestrator.Orchestrator(rid).run()["status"] == "completed"
+    assert len(script.calls) == before
+
+
+def test_adaptive_swarm_leaves_unused_budget_on_no_lead(setup, monkeypatch):
+    from app.research import orchestrator
+    rid, script = setup({"mode": "swarm", "policy": "adaptive", "max_model_calls": 50})
+    def tracked(**kwargs):
+        kwargs.pop("allow_fallback")
+        if kwargs["purpose"] == "research:gate-01":
+            with session_scope() as db:
+                db.add(LLMUsage(provider="test", model="scripted", purpose=kwargs["purpose"],
+                                input_tokens=1, output_tokens=1, cost_usd=0, subject_id=rid, success=True))
+            return LLMResult(data={"decision":"stop","reason":"No fresh checkable lead.", "lead":"",
+                                   "gap":"", "checks":[]}, provider="test", model="scripted")
+        return script(**kwargs)
+    monkeypatch.setattr(orchestrator, "tracked_json_call", tracked)
+    result = orchestrator.Orchestrator(rid).run()
+    assert result["status"] == "completed"
+    assert result["usage"]["model_calls"] == 11
+    assert "No fresh checkable lead" in result["stop_reason"]

@@ -46,3 +46,24 @@ def proof_assignments(title: str, focus: str = "") -> list[tuple[str, str]]:
         for variation, deliverable in enumerate(DELIVERABLES)
         for index, route in enumerate(routes)
     ]
+
+ADAPTIVE_SCOUTS = 8
+ADAPTIVE_PASSES = 3
+GATE_SCHEMA = {
+    "type": "object",
+    "properties": {
+        "decision": {"type": "string", "enum": ["pursue", "stop"]},
+        "reason": {"type": "string"},
+        "lead": {"type": "string"},
+        "gap": {"type": "string"},
+        "checks": {"type": "array", "items": {"type": "string"}},
+    },
+    "required": ["decision", "reason", "lead", "gap", "checks"],
+    "additionalProperties": False,
+}
+GATE_SYSTEM = """You allocate research time, not certify proofs. Prefer stopping over repetitive or
+speculative calls. Pursue only one named route if its output contains a new exact result,
+explicit witness, or plausible step with a concrete remaining gap. Reject empty reports,
+a finite scan with no witness, unsupported broad claims, and gaps already pursued in this
+run. If pursuing, choose its exact route ID, state the narrow gap, and give at most two
+non-overlapping checks that could resolve it. If stopping, explain precisely why."""

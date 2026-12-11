@@ -45,7 +45,7 @@ function ResearchLab() {
   return (
     <>
       <PageHeader eyebrow="Research engine" title="Research Lab"
-        subtitle="One conjecture at a time. Use the standard team or a Codex-only Proof Swarm with up to 36 independent attempts, 12 targeted follow-ups, a blind review, and a synthesis." />
+        subtitle="One conjecture at a time. Use the standard team or a Codex-only Proof Swarm with eight initial routes, focused follow-ups, and an independent review." />
       <ErrorBox error={error || metaErr} onRetry={reload} />
       <div className="mb-6 grid gap-4 lg:grid-cols-[minmax(0,1.4fr)_minmax(0,1fr)]">
         <Card title="Current proof campaign" className="bg-accent-soft/25">
@@ -127,7 +127,7 @@ function Launch({ meta, onLaunched }: { meta: Meta; onLaunched: () => void }) {
   async function go() {
     setBusy(true); setErr(null);
     try {
-      const r = await api.post<Run>("/api/research/runs", { conjecture_id: cid, limits: swarm ? { mode: "swarm", focus, concurrency: limits.concurrency, max_runtime_s: limits.max_runtime_s } : limits });
+      const r = await api.post<Run>("/api/research/runs", { conjecture_id: cid, limits: swarm ? { mode: "swarm", policy: "adaptive", focus, concurrency: limits.concurrency, max_runtime_s: limits.max_runtime_s } : limits });
       onLaunched();
       router.push(`/research/${r.id}`);
     } catch (e) { setErr(e); setBusy(false); }
@@ -146,7 +146,7 @@ function Launch({ meta, onLaunched }: { meta: Meta; onLaunched: () => void }) {
           <Notice>This conjecture is recorded as <strong>{chosen.status}</strong>. The agents will see that, along with its known results. A run can still be useful, for example to find the exact range where it holds, a structural explanation, or an infinite counterexample family.</Notice>
         )}
         {chosen?.status === "UNVERIFIED" && <Notice>Its open/solved status has not been verified yet. Agents are told so, and the Literature Specialist will search for prior resolutions.</Notice>}
-        <label className="flex items-center gap-2 text-sm"><input type="checkbox" checked={swarm} onChange={(e) => setSwarm(e.target.checked)} /> Proof Swarm (50-call budget)</label>
+        <label className="flex items-center gap-2 text-sm"><input type="checkbox" checked={swarm} onChange={(e) => setSwarm(e.target.checked)} /> Adaptive Proof Swarm</label>
         {swarm && <label className="block"><Label>Shared proof target</Label><textarea className={inputCls} value={focus} maxLength={1800} onChange={(e) => setFocus(e.target.value)} placeholder="An exact lemma or obstruction for all routes to attack" /></label>}
         <div className="grid grid-cols-2 gap-2.5">
           {LIMIT_FIELDS.filter(([k]) => !swarm || ["max_runtime_s", "concurrency"].includes(k)).map(([k, label, hint]) => {
@@ -158,7 +158,7 @@ function Launch({ meta, onLaunched }: { meta: Meta; onLaunched: () => void }) {
             );
           })}
         </div>
-        {swarm ? <p className="text-xs text-ink-3">Codex subscription only. Up to 36 independent attempts, 12 targeted follow-ups, one independent review and one synthesis. The parallel cap keeps the rest queued.</p> : <div className="text-xs leading-relaxed text-ink-3">
+        {swarm ? <p className="text-xs text-ink-3">Codex subscription only. Starts with eight routes, then invests in one checkable lead at a time. Stops early if the evidence does not justify more calls.</p> : <div className="text-xs leading-relaxed text-ink-3">
           Provider: <strong className="text-ink-2">{meta.default_provider ?? "none"}</strong>
           {meta.default_provider === "claude_code" && <> (your Claude subscription: no per-call billing, but it counts against your plan&apos;s usage limits)</>}
           {meta.default_provider?.startsWith("team") && <> (Claude and GPT split the agent roles, swap them each iteration and review each other&apos;s work; if one hits a usage limit the other takes over. GPT through Codex uses your ChatGPT plan, with no per-call billing)</>}.

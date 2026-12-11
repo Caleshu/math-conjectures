@@ -12,8 +12,8 @@ type Task = {
 };
 type BoardRun = {
   tasks: Task[]; status: string;
-  limits: { max_model_calls: number; focus?: string; concurrency?: number };
-  checkpoint?: { phase?: string; reviewed_items?: number };
+  limits: { max_model_calls: number; policy?: string; focus?: string; concurrency?: number };
+  checkpoint?: { phase?: string; reviewed_items?: number; allocation_stop?: string; selected_gap?: string };
   job?: { heartbeat_at?: string; status?: string } | null;
   claims: { verification_status: string }[];
   proof_attempts: { status: string }[];
@@ -30,6 +30,7 @@ const shades: Record<string, string> = {
 };
 function workerName(role: string) {
   if (role.startsWith("swarm-")) return "Route " + role.slice(6);
+  if (role.startsWith("gate-")) return "Triage " + role.slice(5);
   if (role.startsWith("refine-")) return "Follow-up " + role.slice(7);
   if (role === "claude-reviewer") return "Claude Code cross-check";
   return role === "reviewer" ? "Blind review" : "Synthesis";
@@ -46,10 +47,11 @@ export function ProofSwarmBoard({ run }: { run: BoardRun }) {
     }
   }, []);
   const slots = Math.max(0, Math.min(48, run.limits.max_model_calls - 2));
+  const adaptive = run.limits.policy === "adaptive";
   const follow = slots >= 12 ? Math.min(12, Math.floor(slots / 4)) : 0;
   const lanes: Lane[] = [
-    { key: "routes", label: "Independent routes", roles: ids("swarm", slots - follow) },
-    { key: "follow", label: "Targeted follow-ups", roles: ids("refine", follow) },
+    { key: "routes", label: "Independent routes", roles: ids("swarm", adaptive ? Math.min(8, slots) : slots - follow) },
+    { key: "follow", label: "Targeted follow-ups", roles: adaptive ? run.tasks.filter((t) => /^(refine|gate)-/.test(t.agent_role)).map((t) => t.agent_role).sort() : ids("refine", follow) },
     { key: "review", label: "Review and synthesis", roles: ["reviewer", "orchestrator"] },
   ].filter((l) => l.roles.length);
   const external = run.tasks.filter((t) => t.agent_role === "claude-reviewer");
@@ -83,9 +85,11 @@ export function ProofSwarmBoard({ run }: { run: BoardRun }) {
       <div>
         <p className="mb-1 text-[11px] font-semibold uppercase tracking-[0.18em] text-accent">One conjecture · one shared target</p>
         <p className="mb-4 text-sm text-ink-2">{run.limits.focus || "Resolve the conjecture or isolate a checkable obstruction."}</p>
+        {adaptive && run.checkpoint?.selected_gap && <p className="mb-3 text-xs text-ink-2"><strong>Selected gap:</strong> {run.checkpoint.selected_gap}</p>}
+        {adaptive && run.checkpoint?.allocation_stop && <p className="mb-3 text-xs text-ink-2"><strong>Why work narrowed or stopped:</strong> {run.checkpoint.allocation_stop}</p>}
         {stale && <p role="status" className="mb-3 rounded bg-warn-soft p-2 text-xs text-warn">No recent worker signal. Running labels below may be stale.</p>}
         <div className="mb-4 grid grid-cols-2 gap-2 sm:grid-cols-4">
-          {[[inFlight, stale ? "Last seen running" : "Running"], [finished, "Finished tasks"], [waiting, active ? "Unstarted slots" : "Unused slots"], [held, "Stopped"]].map(([n, label]) =>
+          {[[inFlight, stale ? "Last seen running" : "Running"], [finished, "Finished tasks"], [waiting, adaptive ? "Budget not used" : active ? "Unstarted slots" : "Unused slots"], [held, "Stopped"]].map(([n, label]) =>
             <div key={label} className="rounded border border-rule bg-paper p-2.5"><div className="tabular text-xl font-semibold">{n}</div><div className="text-xs text-ink-3">{label}</div></div>)}
         </div>
         <div className="space-y-4">

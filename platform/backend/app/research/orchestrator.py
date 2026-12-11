@@ -76,6 +76,8 @@ def normalize_limits(raw: dict | None) -> dict:
         out.update(mode="swarm", provider="codex", max_iterations=1, max_experiments=0,
                    max_model_calls=50 if "max_model_calls" not in raw else min(50, out["max_model_calls"]))
         out["focus"] = str(raw.get("focus") or "")[:1800]
+        if raw.get("policy") == "adaptive":
+            out["policy"] = "adaptive"
     return out
 
 
@@ -573,7 +575,11 @@ class Orchestrator:
                                                            ProofAttempt.status == "awaiting_review")).all()
             if self.limits.get("mode") == "swarm":
                 # Give the blind reviewer complete arguments, rather than truncating all of them.
-                proofs.sort(key=lambda p: (len(p.known_gaps or []), -len(p.argument or ""), p.created_by))
+                run = db.get(ResearchRun, self.run_id)
+                selected = (run.checkpoint or {}).get("selected_route")
+                proofs.sort(key=lambda p: (not (p.created_by.startswith("agent:refine-") or
+                                               p.created_by == f"agent:{selected}"),
+                                           len(p.known_gaps or []), -len(p.argument or ""), p.created_by))
                 proofs = proofs[:8]
             claims = db.scalars(select(Claim).where(Claim.research_run_id == self.run_id)).all()
             unreviewed = [c for c in claims if not c.reviews and c.created_by != "agent:reviewer"]
@@ -664,14 +670,16 @@ class Orchestrator:
 
     def run_swarm(self) -> dict:
         """One conjecture, bounded independent routes, then a blind review and synthesis."""
-        from app.research.swarm import proof_assignments
+        from app.research.swarm import ADAPTIVE_PASSES, ADAPTIVE_SCOUTS, GATE_SCHEMA, GATE_SYSTEM, proof_assignments
         with session_scope() as db:
             run = db.get(ResearchRun, self.run_id)
             run.iteration = 1
             title = db.get(Conjecture, self.conjecture_id).title
         slots = self.limits["max_model_calls"] - 2  # reserve review and synthesis
-        followups = min(12, slots // 4) if slots >= 12 else 0
-        plan = proof_assignments(title, self.limits["focus"])[:slots - followups]
+        adaptive = self.limits.get("policy") == "adaptive"
+        followups = 0 if adaptive else (min(12, slots // 4) if slots >= 12 else 0)
+        n_scouts = min(ADAPTIVE_SCOUTS, slots) if adaptive else slots - followups
+        plan = proof_assignments(title, self.limits["focus"])[:n_scouts]
         self.checkpoint(phase="swarm: independent proof routes", planned_routes=len(plan),
                         parallel_limit=self.limits["concurrency"])
 
@@ -712,6 +720,78 @@ class Orchestrator:
             raise LLMError("usage limit: Codex paused; resume to continue incomplete routes")
         if len(errors) == len(plan):
             raise LLMError("all swarm routes failed: " + errors[0])
+        if adaptive:
+            previous_roles = [role for role, _ in plan]
+            asked, reason, follow_count = set(), "No follow-up budget after scouting.", 0
+            for round_no in range(1, ADAPTIVE_PASSES + 1):
+                gate_role = f"gate-{round_no:02}"
+                with session_scope() as db:
+                    tasks = db.scalars(select(AgentTask).where(AgentTask.research_run_id == self.run_id,
+                                        AgentTask.agent_role.in_(previous_roles),
+                                        AgentTask.status == "completed")).all()
+                    candidates = {t.agent_role: {k: (t.output or {}).get(k) for k in
+                                  ("summary", "claims", "proof_attempts", "failed_approaches")} for t in tasks}
+                if not any(t.get("proof_attempts") or t.get("claims") for t in candidates.values()):
+                    reason = "No route returned a mathematical artifact worth following."
+                    break
+                budget = self.limits["max_model_calls"] - self.usage()["model_calls"] - 2
+                with session_scope() as db:
+                    cached_gate = db.scalar(select(AgentTask.id).where(AgentTask.research_run_id == self.run_id,
+                                            AgentTask.agent_role == gate_role, AgentTask.status == "completed"))
+                if budget < 2 and not cached_gate:
+                    reason = "Only review and synthesis budget remains."
+                    break
+                self.checkpoint(phase="swarm: compare evidence and select one route")
+                tid, gate = self.task(gate_role, 1, "triage", "Choose one defensible lead or stop")
+                if gate is None:
+                    try:
+                        recap = "\n".join(f"{r}: " + json.dumps(candidates[r], ensure_ascii=False)[:5000]
+                                            for r in sorted(candidates))
+                        gate = self.call(gate_role, 1, GATE_SYSTEM, self.base_prompt(1, None) +
+                                         "\nPreviously pursued gaps: " + "; ".join(sorted(asked)) +
+                                         "\nFresh candidate artifacts:\n" + recap, GATE_SCHEMA)
+                        self.finish_task(tid, gate, gate.get("reason"))
+                        budget -= 1
+                    except (LLMError, LimitReached, Cancelled) as e:
+                        self.finish_task(tid, {}, status="failed", error=str(e))
+                        raise
+                gap = str(gate.get("gap") or "").strip()[:1600]
+                key = " ".join(re.findall(r"\w+", gap.casefold()))
+                lead = gate.get("lead")
+                if gate.get("decision") != "pursue":
+                    reason = str(gate.get("reason") or "No new exact gap justified another pass.")[:500]
+                    break
+                if lead not in candidates or not key:
+                    reason = "Triage did not identify a checkable lead and exact gap."
+                    break
+                if key in asked:
+                    reason = "The same gap had already been pursued; remaining budget left unused."
+                    break
+                checks = list(dict.fromkeys(str(c).strip()[:900] for c in gate.get("checks", []) if str(c).strip()))[:2]
+                # Persist the chosen slots so a resume neither expands nor silently skips a wave.
+                follow = [(f"refine-{round_no:02}-{i}", f"One selected UNVERIFIED lead from {lead}. "
+                           f"Exact gap: {gap}\nYour distinct check: {check}\n"
+                           + json.dumps(candidates[lead], ensure_ascii=False)[:7000])
+                          for i, check in enumerate(checks, 1)]
+                with session_scope() as db:
+                    taken = {t.agent_role for t in db.scalars(select(AgentTask).where(
+                        AgentTask.research_run_id == self.run_id, AgentTask.status == "completed",
+                        AgentTask.agent_role.in_([r for r, _ in follow])))}
+                selected = []
+                for r, description in follow:
+                    if r in taken or budget > 0:
+                        selected.append((r, description))
+                        budget -= int(r not in taken)
+                if not selected:
+                    reason = "No distinct follow-up remained within the reserved budget."
+                    break
+                asked.add(key)
+                self.checkpoint(selected_route=lead, selected_gap=gap)
+                dispatch(selected, "swarm: focused follow-up on one lead", len(plan) + follow_count)
+                follow_count += len(selected)
+                previous_roles = [role for role, _ in selected]
+                reason = "Focused exploration pass limit reached; remaining budget left unused."
+            self.checkpoint(allocation_stop=reason)
         if followups:
             with session_scope() as db:
                 first = db.scalars(select(AgentTask).where(AgentTask.research_run_id == self.run_id,
@@ -740,7 +820,10 @@ class Orchestrator:
             it = 1
             if self.limits.get("mode") == "swarm":
                 syn = self.run_swarm()
-                stop_reason = "swarm stopped after review; conjecture status unchanged"
+                with session_scope() as db:
+                    allocation = (db.get(ResearchRun, self.run_id).checkpoint or {}).get("allocation_stop")
+                stop_reason = ("swarm stopped after review; " + allocation
+                               if allocation else "swarm stopped after review; conjecture status unchanged")
             while not stop_reason and it <= self.limits["max_iterations"]:
                 with session_scope() as db:
                     db.get(ResearchRun, self.run_id).iteration = it
