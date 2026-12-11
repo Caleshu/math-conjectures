@@ -31,3 +31,5 @@ Also by the companion note, the projection from type-A affine permutations to ci
 The winding identity was developed in the first Bressoud–Goulden Proof Swarm. The nonnegative remainder and endpoint calculation give the higher-winding exclusion above. An independent direct calculation checked the identity and bound on 3,739 rooted directed orders with d=3,…,11; the proof does not depend on that sample. No priority claim. The [unrestricted conjecture](https://github.com/1337isnot1337/solved-conjectures/issues/1263) remains open.
 
 An independent Claude Code Opus 5.5 review checked the winding identity, including the cut counts and the block-index weights. It did not certify the full conjecture or substitute for the separate coefficient argument above.
+
+A subsequent [transitive-prefix argument](CarouselTransitivePrefixTails.md) proves monotonicity much farther into the tails, without an exact coefficient formula there.
