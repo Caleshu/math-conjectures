@@ -53,3 +53,5 @@ For 1≤|k−μ|/τ≤D′√log N, each shift by a typical Y gives the same fir
 ## An exact single-reversal example
 
 With all letters singleton, reverse one edge in a transitive tournament. The affected interval of n vertices factors from the transitive exterior by ordinal sum. An adjacent reversal is again transitive. For n≥3, hold the order of the interior n−2 vertices fixed and insert the ends at distance d, giving n−d positions in each endpoint order. Counting backward arrows incident to the two ends after reversal adds n−d or n−3+d, respectively. Thus the interval polynomial is [n−2]_q! times Σ_(d=1)^(n−1) (n−d)(q^(n−d)+q^(n−3+d)). The bracket is symmetric and increases linearly to two middle coefficients both equal to 2n−3, then decreases linearly. Multiplication by the symmetric unimodal factorial and interleaving factors preserves unimodality. This proof is all-size; the formula also matched direct enumeration for n=3,…,8.
+
+See also the [exact extreme-tail coefficients for odd carousels](CarouselTailCoefficients.md), where every letter occurs once.
