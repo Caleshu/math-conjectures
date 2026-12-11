@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { useParams } from "next/navigation";
 import { useState, type ReactNode } from "react";
+import { ProofSwarmBoard } from "@/components/ProofSwarmBoard";
 import { MathText } from "@/components/Math";
 import { ClaimItem, ProofItem, STATUS_HELP, TaskOutput, roleName } from "@/components/Research";
 import { A, Badge, Button, Card, Empty, ErrorBox, Loading, Notice, PageHeader, Spinner, StatusBadge, Tabs, fmtDate } from "@/components/ui";
@@ -50,7 +51,8 @@ export default function RunPage() {
       <ErrorBox error={err} />
       {r.error && <div className="mb-4"><Notice tone="warn"><strong>Run stopped with an error:</strong> {r.error}</Notice></div>}
 
-      <div className="mb-6 grid grid-cols-5 gap-3">
+      {L.mode === "swarm" && <ProofSwarmBoard run={r} />}
+      <div className="mb-6 grid grid-cols-2 gap-3 md:grid-cols-5">
         <Stat label="Phase" value={<span className="flex items-center gap-1.5">{active && <Spinner />}{cp.phase ?? r.status}</span>} />
         <Stat label="Iteration" value={`${r.iteration} / ${L.max_iterations}`} />
         <Stat label="Model calls" value={`${r.usage.model_calls} / ${L.max_model_calls}`} />

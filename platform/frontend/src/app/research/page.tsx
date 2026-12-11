@@ -38,12 +38,35 @@ function ResearchLab() {
   const { data, error, loading, reload } = useApi<{ items: Run[] }>("/api/research/runs", {
     pollMs: 5000, shouldPoll: (d) => d.items.some((r) => ["queued", "running", "cancelling"].includes(r.status)),
   });
+  const { data: world } = useApi<{ items: { status: string }[] }>("/api/conjectures");
+  const focus = data?.items.find((r) => r.limits.mode === "swarm" && ["running", "queued"].includes(r.status))
+    ?? data?.items.find((r) => r.limits.mode === "swarm");
+  const count = (status: string) => world?.items.filter((c) => c.status === status).length;
   return (
     <>
       <PageHeader eyebrow="Research engine" title="Research Lab"
         subtitle="One conjecture at a time. Use the standard team or a Codex-only Proof Swarm with up to 36 independent attempts, 12 targeted follow-ups, a blind review, and a synthesis." />
       <ErrorBox error={error || metaErr} onRetry={reload} />
-      <div className="grid grid-cols-[1fr_400px] gap-6">
+      <div className="mb-6 grid gap-4 lg:grid-cols-[minmax(0,1.4fr)_minmax(0,1fr)]">
+        <Card title="Current proof campaign" className="bg-accent-soft/25">
+          {!data && loading ? <Loading label="Loading campaigns" /> : focus ? <>
+            <div className="flex flex-wrap items-center gap-2"><StatusBadge status={focus.status} /><span className="text-xs text-ink-3">{focus.checkpoint?.phase ?? "Waiting to start"}</span></div>
+            <h2 className="mt-2 font-serif text-xl text-ink"><MathText text={focus.conjecture?.title ?? "Proof Swarm"} /></h2>
+            <p className="mt-2 text-sm text-ink-2">{focus.limits.focus || "One shared target, distinct proof routes."}</p>
+            <div className="mt-4 flex flex-wrap items-center gap-3">
+              <Link className="rounded bg-accent px-3 py-2 text-sm font-medium text-on-accent" href={`/research/${focus.id}`}>Open live agent board</Link>
+              <span className="text-xs text-ink-3">{focus.usage.model_calls}/{focus.limits.max_model_calls} calls recorded · {focus.claim_count} claims</span>
+            </div>
+          </> : <Empty title="No swarm run yet">Launch one conjecture to see its routes here.</Empty>}
+        </Card>
+        <Card title="Conjecture catalog">
+          <div className="grid grid-cols-3 gap-2">{[["SOLVED", "Proved"], ["DISPROVED", "Disproved"], ["VERIFIED_OPEN", "Verified open"]].map(([key, label]) =>
+            <div key={key} className="rounded border border-rule bg-paper px-3 py-2"><div className="tabular text-xl font-semibold">{count(key) ?? "…"}</div><div className="text-xs text-ink-3">{label}</div></div>)}</div>
+          <p className="mt-3 text-xs text-ink-3">{world ? `${count("LIKELY_OPEN") ?? 0} likely open · ${count("UNVERIFIED") ?? 0} unverified. ` : ""}Agent claims do not count as solutions.</p>
+          <a className="mt-2 inline-block text-sm text-accent" href="https://github.com/Caleshu/math-conjectures">Published results and proof notes ↗</a>
+        </Card>
+      </div>
+      <div className="grid gap-6 xl:grid-cols-[minmax(0,1fr)_400px]">
         <div className="space-y-6">
           <Card title="Research runs" pad={false}>
             {loading && !data ? <Loading /> : !data || data.items.length === 0 ? <div className="p-4"><Empty title="No research runs yet">Launch one with the form on the right.</Empty></div> : (
