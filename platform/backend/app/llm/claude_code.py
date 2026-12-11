@@ -32,7 +32,7 @@ class ClaudeCodeProvider:
         # registry uses to hand work to another provider before the limit is actually hit.
         cmd = [self.path, "-p", "--output-format", "stream-json", "--verbose", "--json-schema", json.dumps(schema),
                "--system-prompt", system, "--model", self.model, "--tools", "", "--strict-mcp-config",
-               "--no-session-persistence"]
+               "--no-session-persistence", "--disable-slash-commands", "--setting-sources", ""]
         if effort in _EFFORTS:
             cmd += ["--effort", effort]
         env = {k: v for k, v in os.environ.items()

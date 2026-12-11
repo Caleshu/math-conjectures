@@ -31,6 +31,7 @@ const shades: Record<string, string> = {
 function workerName(role: string) {
   if (role.startsWith("swarm-")) return "Route " + role.slice(6);
   if (role.startsWith("refine-")) return "Follow-up " + role.slice(7);
+  if (role === "claude-reviewer") return "Claude Code cross-check";
   return role === "reviewer" ? "Blind review" : "Synthesis";
 }
 const ids = (prefix: string, count: number) =>
@@ -45,6 +46,7 @@ export function ProofSwarmBoard({ run }: { run: BoardRun }) {
     { key: "follow", label: "Targeted follow-ups", roles: ids("refine", follow) },
     { key: "review", label: "Review and synthesis", roles: ["reviewer", "orchestrator"] },
   ].filter((l) => l.roles.length);
+  const external = run.tasks.filter((t) => t.agent_role === "claude-reviewer");
   const tasks = new Map(run.tasks.map((t) => [t.agent_role, t]));
   const existing = lanes.flatMap(({ roles }) => roles.map((role) => tasks.get(role))).filter((t): t is Task => !!t);
   const active = ["queued", "running", "cancelling"].includes(run.status);
@@ -87,6 +89,11 @@ export function ProofSwarmBoard({ run }: { run: BoardRun }) {
             <span key={key} className="inline-flex items-center gap-1"><span aria-hidden="true" className={`h-2.5 w-2.5 rounded-sm border ${shades[key]}`} />{label}</span>)}
         </div>
         <p className="mt-2 text-[11px] text-ink-3">Up to {run.limits.concurrency ?? 5} at once. Follow-ups run only when there is a candidate worth investigating. {beat && <>Last worker signal: {fmtDate(beat, true)}.</>}</p>
+        {external.length > 0 && <section className="mt-3 border-t border-rule pt-3" aria-label="Independent reviewer">
+          <h3 className="mb-1 text-xs font-semibold">Outside the Codex call budget</h3>
+          <button type="button" aria-pressed={current === "claude-reviewer"} className="rounded border border-rule-strong bg-paper px-2 py-1 text-xs text-ink-2"
+            onClick={() => select("claude-reviewer")}>Claude Code cross-check · {external[external.length - 1].status}</button>
+        </section>}
       </div>
       <div className="rounded border border-rule bg-paper p-4">
         <div className="flex items-center justify-between gap-2"><h3 className="text-sm font-semibold">{current ? workerName(current) : "Route details"}</h3>{current && <Badge>{statusOf(detail)}</Badge>}</div>
