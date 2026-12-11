@@ -5,6 +5,8 @@ Conjectures I'm working on, each with an informal write-up and a formal statemen
 
 See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and reproducible checks.
 
+For Bressoud–Goulden, [the tournamented major-index coefficients are eventually unimodal near the peak](ResearchNotes/BressoudGoulden/CentralUnimodality.md) for arbitrary tournaments and multiplicities. The tails and the full conjecture remain open.
+
 Three OEIS-linked cycle conjectures are proved: [nested cycle partitions have mean component count asymptotic to e^(−γ/2) √n](ResearchNotes/NestedCyclePartitionMean.md), while [distinct and total cycle counts both average asymptotically √(2n) when all cycle sizes up to the largest are required](ResearchNotes/InitialCycleSizeMeans.md).
 
 For hypercube chip-firing, [a written proof using Huang’s signed matrix](Conjectures/GonalityQ6/SIGNED_CUBE_PROOF.md) shows **gon(Q₆) = 32** without exhaustive searches. The method also yields [**56 ≤ gon(Q₇) ≤ 64**](ResearchNotes/HypercubeGonalityQ7LowerBound56.md) (computer-assisted lower bound); the exact Q₇ value is not resolved here.
