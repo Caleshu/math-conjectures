@@ -222,3 +222,9 @@ cd ../frontend && npm run typecheck && npm run build
 - Memory limits for experiments are not enforced on macOS.
 
 API reference: [`docs/API.md`](docs/API.md), plus interactive OpenAPI at `/docs`.
+
+### Proof Swarm
+
+Open **Research Lab**, select one conjecture, and leave **Proof Swarm** enabled. An optional shared proof target narrows the goal without making the first attempts see each other's output. A full run budgets up to 36 independent routes, 12 fresh follow-ups on their best available arguments, a blind review of a bounded selection, and a synthesis. The concurrency setting controls how many Codex processes run at once (up to five); the 50-call budget is not 50 simultaneous processes. Small API runs can set a smaller call cap.
+
+Swarm runs require the signed-in Codex CLI and refuse alternate providers, even if a paid API key or another provider is configured. A provider limit pauses the run for manual resume. Finished routes are checkpointed. Review does not change the conjecture's status or constitute formal verification. Launch with `POST /api/research/runs` and `limits: {"mode":"swarm","focus":"one exact gap","concurrency":5}`.

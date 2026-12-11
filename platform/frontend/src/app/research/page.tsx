@@ -41,7 +41,7 @@ function ResearchLab() {
   return (
     <>
       <PageHeader eyebrow="Research engine" title="Research Lab"
-        subtitle="Six AI agents investigate a conjecture under hard limits. Their first pass is independent, their programs run in the sandbox, literature searches hit real APIs, and an adversarial reviewer checks their work. Everything they produce stays unverified until it has been checked." />
+        subtitle="One conjecture at a time. Use the standard team or a Codex-only Proof Swarm with up to 36 independent attempts, 12 targeted follow-ups, a blind review, and a synthesis." />
       <ErrorBox error={error || metaErr} onRetry={reload} />
       <div className="grid grid-cols-[1fr_400px] gap-6">
         <div className="space-y-6">
@@ -55,7 +55,7 @@ function ResearchLab() {
                   </div>
                   <div className="mt-1 flex flex-wrap gap-x-3 text-xs text-ink-3 tabular">
                     <span>{fmtDate(r.created_at, true)}</span>
-                    <span>iteration {r.iteration}/{r.limits.max_iterations}</span>
+                    <span>{r.limits.mode === "swarm" ? "Proof Swarm" : `iteration ${r.iteration}/${r.limits.max_iterations}`}</span>
                     <span>{r.usage.model_calls}/{r.limits.max_model_calls} model calls</span>
                     <span>{r.usage.experiments} experiments</span>
                     <span>{r.claim_count} claims</span>
@@ -88,6 +88,8 @@ function Launch({ meta, onLaunched }: { meta: Meta; onLaunched: () => void }) {
   const items: any[] = cs ? (Array.isArray(cs) ? cs : cs.items) : [];
   const [cid, setCid] = useState<string>("");
   const [limits, setLimits] = useState<Record<string, number>>(() => Object.fromEntries(LIMIT_FIELDS.map(([k]) => [k, meta.default_limits[k]])));
+  const [swarm, setSwarm] = useState(true);
+  const [focus, setFocus] = useState("");
   const [err, setErr] = useState<unknown>(null);
   const [busy, setBusy] = useState(false);
   useEffect(() => {
@@ -96,12 +98,12 @@ function Launch({ meta, onLaunched }: { meta: Meta; onLaunched: () => void }) {
     setCid((items.find((c) => c.slug === pre || c.id === pre) ?? items[0]).id);
   }, [items, sp, cid]);
   const chosen = items.find((c) => c.id === cid);
-  const noProvider = meta.providers.length === 0;
+  const noProvider = swarm ? !meta.providers.includes("codex") : meta.providers.length === 0;
 
   async function go() {
     setBusy(true); setErr(null);
     try {
-      const r = await api.post<Run>("/api/research/runs", { conjecture_id: cid, limits });
+      const r = await api.post<Run>("/api/research/runs", { conjecture_id: cid, limits: swarm ? { mode: "swarm", focus, concurrency: limits.concurrency, max_runtime_s: limits.max_runtime_s } : limits });
       onLaunched();
       router.push(`/research/${r.id}`);
     } catch (e) { setErr(e); setBusy(false); }
@@ -109,7 +111,7 @@ function Launch({ meta, onLaunched }: { meta: Meta; onLaunched: () => void }) {
   return (
     <Card title="Launch a research run">
       <div className="space-y-3">
-        {noProvider && <Notice tone="warn">No AI provider is available. Install and log in to Claude Code (which uses your Claude subscription), or set <code>ANTHROPIC_API_KEY</code>, then restart the API.</Notice>}
+        {noProvider && <Notice tone="warn">{swarm ? "Proof Swarm needs a signed-in Codex CLI. It will not use a fallback provider." : "No AI provider is available."}</Notice>}
         <label className="block"><Label>Conjecture</Label>
           <select className={inputCls} value={cid} onChange={(e) => setCid(e.target.value)}>
             {items.map((c) => <option key={c.id} value={c.id}>{c.title} [{c.status}]</option>)}
@@ -120,8 +122,10 @@ function Launch({ meta, onLaunched }: { meta: Meta; onLaunched: () => void }) {
           <Notice>This conjecture is recorded as <strong>{chosen.status}</strong>. The agents will see that, along with its known results. A run can still be useful, for example to find the exact range where it holds, a structural explanation, or an infinite counterexample family.</Notice>
         )}
         {chosen?.status === "UNVERIFIED" && <Notice>Its open/solved status has not been verified yet. Agents are told so, and the Literature Specialist will search for prior resolutions.</Notice>}
+        <label className="flex items-center gap-2 text-sm"><input type="checkbox" checked={swarm} onChange={(e) => setSwarm(e.target.checked)} /> Proof Swarm (50-call budget)</label>
+        {swarm && <label className="block"><Label>Shared proof target</Label><textarea className={inputCls} value={focus} maxLength={1800} onChange={(e) => setFocus(e.target.value)} placeholder="An exact lemma or obstruction for all routes to attack" /></label>}
         <div className="grid grid-cols-2 gap-2.5">
-          {LIMIT_FIELDS.map(([k, label, hint]) => {
+          {LIMIT_FIELDS.filter(([k]) => !swarm || ["max_runtime_s", "concurrency"].includes(k)).map(([k, label, hint]) => {
             const [lo, hi] = meta.limit_bounds[k] ?? [0, 1e9];
             return (
               <label key={k} className="block"><Label hint={hint}>{label}</Label>
@@ -130,14 +134,14 @@ function Launch({ meta, onLaunched }: { meta: Meta; onLaunched: () => void }) {
             );
           })}
         </div>
-        <div className="text-xs leading-relaxed text-ink-3">
+        {swarm ? <p className="text-xs text-ink-3">Codex subscription only. Up to 36 independent attempts, 12 targeted follow-ups, one independent review and one synthesis. The parallel cap keeps the rest queued.</p> : <div className="text-xs leading-relaxed text-ink-3">
           Provider: <strong className="text-ink-2">{meta.default_provider ?? "none"}</strong>
           {meta.default_provider === "claude_code" && <> (your Claude subscription: no per-call billing, but it counts against your plan&apos;s usage limits)</>}
           {meta.default_provider?.startsWith("team") && <> (Claude and GPT split the agent roles, swap them each iteration and review each other&apos;s work; if one hits a usage limit the other takes over. GPT through Codex uses your ChatGPT plan, with no per-call billing)</>}.
           With the defaults, a run takes roughly 10–40 minutes and uses about 10–20 model calls.
-        </div>
+        </div>}
         <ErrorBox error={err} />
-        <Button variant="primary" className="w-full" onClick={go} disabled={!cid || busy || noProvider}>{busy ? "Launching…" : "Launch research run"}</Button>
+        <Button variant="primary" className="w-full" onClick={go} disabled={!cid || busy || noProvider}>{busy ? "Launching…" : swarm ? "Launch Proof Swarm" : "Launch research run"}</Button>
       </div>
     </Card>
   );

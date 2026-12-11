@@ -19,6 +19,7 @@ import json
 import re
 import logging
 import time
+from threading import Lock, Event
 from concurrent.futures import ThreadPoolExecutor
 from datetime import timedelta
 
@@ -71,6 +72,10 @@ def normalize_limits(raw: dict | None) -> dict:
             out[k] = max(lo, min(hi, int(v)))
         elif k in ("provider", "effort") and v:
             out[k] = str(v)
+    if (raw or {}).get("mode") == "swarm":
+        out.update(mode="swarm", provider="codex", max_iterations=1, max_experiments=0,
+                   max_model_calls=50 if "max_model_calls" not in raw else min(50, out["max_model_calls"]))
+        out["focus"] = str(raw.get("focus") or "")[:1800]
     return out
 
 
@@ -158,6 +163,9 @@ def team_context(db, run_id: str, *, upto_iteration: int) -> str:
 class Orchestrator:
     def __init__(self, run_id: str, job_id: str | None = None, progress=None):
         self.run_id = run_id
+        self._launch_lock = Lock()
+        self._inflight = 0
+        self._provider_paused = Event()
         self.job_id = job_id
         self.progress = progress or (lambda *a, **k: None)
         with session_scope() as db:
@@ -223,6 +231,26 @@ class Orchestrator:
     def call(self, role: str, iteration: int, system: str, prompt: str, schema: dict) -> dict:
         """One agent call. If the assigned model is resting (usage limit, or Claude past its hand-off threshold),
         the registry routes the call to the other model, so the run keeps going on whichever model has capacity."""
+        if self.limits.get("mode") == "swarm":
+            with self._launch_lock:
+                if self._provider_paused.is_set():
+                    raise LLMError("usage limit: Codex paused; this run can resume")
+                self.check()
+                if self.usage()["model_calls"] + self._inflight >= self.limits["max_model_calls"]:
+                    raise LimitReached("model-call limit reached (including in-flight swarm calls)")
+                self._inflight += 1
+            try:
+                return tracked_json_call(purpose=f"research:{role}", system=system, prompt=prompt, schema=schema,
+                                         provider="codex", allow_fallback=False, job_id=self.job_id,
+                                         subject_id=self.run_id, max_tokens=16000,
+                                         effort=self.limits["effort"]).data
+            except LLMError as e:
+                if re.search(r"429|usage limit|rate.?limit", str(e), re.I):
+                    self._provider_paused.set()
+                raise
+            finally:
+                with self._launch_lock:
+                    self._inflight -= 1
         self.check()
         return tracked_json_call(purpose=f"research:{role}", system=system, prompt=prompt, schema=schema,
                                  provider=self.provider_for(role, iteration), job_id=self.job_id,
@@ -543,6 +571,10 @@ class Orchestrator:
         with session_scope() as db:
             proofs = db.scalars(select(ProofAttempt).where(ProofAttempt.research_run_id == self.run_id,
                                                            ProofAttempt.status == "awaiting_review")).all()
+            if self.limits.get("mode") == "swarm":
+                # Give the blind reviewer complete arguments, rather than truncating all of them.
+                proofs.sort(key=lambda p: (len(p.known_gaps or []), -len(p.argument or ""), p.created_by))
+                proofs = proofs[:8]
             claims = db.scalars(select(Claim).where(Claim.research_run_id == self.run_id)).all()
             unreviewed = [c for c in claims if not c.reviews and c.created_by != "agent:reviewer"]
             prio = {"counterexample_candidate": 0, "lemma": 1, "bound": 1, "reduction": 2, "equivalent_formulation": 2,
@@ -630,13 +662,86 @@ class Orchestrator:
         self.finish_task(tid, data, data.get("overall_assessment"))
         return data
 
+    def run_swarm(self) -> dict:
+        """One conjecture, bounded independent routes, then a blind review and synthesis."""
+        from app.research.swarm import proof_assignments
+        with session_scope() as db:
+            run = db.get(ResearchRun, self.run_id)
+            run.iteration = 1
+            title = db.get(Conjecture, self.conjecture_id).title
+        slots = self.limits["max_model_calls"] - 2  # reserve review and synthesis
+        followups = min(12, slots // 4) if slots >= 12 else 0
+        plan = proof_assignments(title, self.limits["focus"])[:slots - followups]
+        self.checkpoint(phase="swarm: independent proof routes", planned_routes=len(plan),
+                        parallel_limit=self.limits["concurrency"])
+
+        def solve(assignment):
+            role, focus = assignment
+            tid, done = self.task(role, 1, "main", focus)
+            if done is not None:
+                return
+            try:
+                data = self.call(role, 1, A.AGENTS["strategist"]["system"],
+                                 self.base_prompt(1, focus), A.REASONING_SCHEMA)
+            except (LLMError, LimitReached, Cancelled) as e:
+                self.finish_task(tid, {}, status="failed", error=str(e))
+                raise
+            data["claims"] = data.get("claims", [])[:2]
+            data["proof_attempts"] = data.get("proof_attempts", [])[:1]
+            self.store_reasoning(tid, role, 1, data)
+
+        errors = []
+
+        def dispatch(assignments, phase, already=0):
+            with ThreadPoolExecutor(max_workers=self.limits["concurrency"]) as pool:
+                for offset in range(0, len(assignments), self.limits["concurrency"]):
+                    self.check()
+                    if self._provider_paused.is_set():
+                        raise LLMError("usage limit: Codex paused; resume to continue incomplete routes")
+                    batch = assignments[offset:offset + self.limits["concurrency"]]
+                    work = [(role, pool.submit(solve, (role, focus))) for role, focus in batch]
+                    for role, future in work:
+                        try:
+                            future.result()
+                        except (LLMError, LLMBudgetExceeded, LLMUnavailable) as e:
+                            errors.append(f"{role}: {str(e)[:250]}")
+                    self.checkpoint(phase=phase, routes_processed=already + offset + len(batch), agent_errors=errors)
+
+        dispatch(plan, "swarm: independent proof routes")
+        if self._provider_paused.is_set():
+            raise LLMError("usage limit: Codex paused; resume to continue incomplete routes")
+        if len(errors) == len(plan):
+            raise LLMError("all swarm routes failed: " + errors[0])
+        if followups:
+            with session_scope() as db:
+                first = db.scalars(select(AgentTask).where(AgentTask.research_run_id == self.run_id,
+                                    AgentTask.status == "completed", AgentTask.agent_role.like("swarm-%"))).all()
+                first = sorted((t for t in first if (t.output or {}).get("claims") or
+                                (t.output or {}).get("proof_attempts")),
+                               key=lambda t: (not bool(t.output.get("proof_attempts")), t.agent_role))
+                candidates = [(t.agent_role, {k: t.output.get(k) for k in ("claims", "proof_attempts")})
+                              for t in first[:followups]]
+            follow = [(f"refine-{i:02}", "Independently challenge and extend this UNVERIFIED earlier route. "
+                       "Try to close its first exact gap or produce a concrete obstruction. Do not just summarize. "
+                       f"Shared target: {self.limits['focus'] or 'the original conjecture'}. "
+                       f"From {role}: " + json.dumps(evidence, ensure_ascii=False)[:6500])
+                      for i, (role, evidence) in enumerate(candidates, 1)]
+            dispatch(follow, "swarm: targeted follow-ups", len(plan))
+        self.checkpoint(phase="swarm: independent adversarial review")
+        review = self.run_review(1)
+        self.checkpoint(phase="swarm: synthesis", reviewed_items=review.get("applied", 0))
+        return self.run_synthesis(1)
+
     # ---- main loop -----------------------------------------------------------------------------
     def run(self) -> dict:
         stop_reason = None
         syn = {}
         try:
             it = 1
-            while it <= self.limits["max_iterations"]:
+            if self.limits.get("mode") == "swarm":
+                syn = self.run_swarm()
+                stop_reason = "swarm stopped after review; conjecture status unchanged"
+            while not stop_reason and it <= self.limits["max_iterations"]:
                 with session_scope() as db:
                     db.get(ResearchRun, self.run_id).iteration = it
                 self.progress("iteration", {"iteration": it})
@@ -711,7 +816,7 @@ class Orchestrator:
                     break
                 it += 1
             else:
-                stop_reason = f"iteration limit reached ({self.limits['max_iterations']})"
+                stop_reason = stop_reason or f"iteration limit reached ({self.limits['max_iterations']})"
             final_status = "completed"
         except LimitReached as e:
             stop_reason, final_status = str(e), "completed"

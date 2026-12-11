@@ -213,7 +213,7 @@ def _record(provider: LLMProvider, purpose: str, res: LLMResult | None, job_id: 
 
 def tracked_json_call(*, purpose: str, system: str, prompt: str, schema: dict, provider: str | None = None,
                       job_id: str | None = None, subject_id: str | None = None, max_tokens: int = 16000,
-                      effort: str = "high") -> LLMResult:
+                      effort: str = "high", allow_fallback: bool = True) -> LLMResult:
     """The only entry point agents should use. Enforces budget, records usage, and hands off to another provider
     when the requested one is resting or hits its usage limit."""
     budget = get_settings().llm_budget_usd
@@ -223,9 +223,11 @@ def tracked_json_call(*, purpose: str, system: str, prompt: str, schema: dict, p
     name = provider or _preferred(purpose)
     if name is None:
         get_provider(None)  # raises LLMUnavailable with the setup hint
+    if not allow_fallback and resting(name)[0]:
+        raise LLMError(f"usage limit: {name} is resting; fallback disabled")
     tried: set[str] = set()
     while True:
-        actual = route(name) if name not in tried else next(
+        actual = name if not allow_fallback else route(name) if name not in tried else next(
             (p for p in available_providers() if p not in tried and not resting(p)[0]), None)
         if actual is None or actual in tried:
             raise LLMError(f"usage limit: no other AI provider can take '{purpose}' right now")
@@ -239,7 +241,8 @@ def tracked_json_call(*, purpose: str, system: str, prompt: str, schema: dict, p
                 record_rate_limit(actual, (e.result.meta or {}).get("rate_limit"))
             if _LIMIT_RE.search(str(e)) and len(tried) < 3:
                 mark_limited(actual, _limit_until(e), str(e))
-                continue  # hand off to the next provider that is not resting
+                if allow_fallback:
+                    continue  # hand off to the next provider that is not resting
             raise
         except Exception as e:
             _record(p, purpose, None, job_id, subject_id, f"{type(e).__name__}: {e}")

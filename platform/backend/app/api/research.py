@@ -76,6 +76,8 @@ def launch(body: LaunchIn, db: Session = Depends(get_db), user: dict = Depends(c
     if not available_providers():
         raise HTTPException(409, "No AI provider available. Install and log in to Claude Code, or set ANTHROPIC_API_KEY.")
     limits = normalize_limits(body.limits)
+    if limits.get("mode") == "swarm" and "codex" not in available_providers():
+        raise HTTPException(409, "Proof Swarm requires a signed-in Codex CLI. No alternate provider will be used.")
     if limits.get("provider") and limits["provider"] != "team" and limits["provider"] not in available_providers():
         raise HTTPException(409, f"provider {limits['provider']} is not configured")
     active = db.scalar(select(ResearchRun).where(ResearchRun.conjecture_id == c.id,

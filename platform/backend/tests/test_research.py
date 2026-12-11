@@ -217,3 +217,37 @@ def test_usage_limit_stops_run_resumably(setup):
     from app.autopilot import is_rate_limit
     with session_scope() as db:
         assert is_rate_limit(db.get(ResearchRun, rid).error)
+
+
+def test_swarm_uses_distinct_routes_and_codex_only(setup, monkeypatch):
+    from app.research import orchestrator
+    from app.research.swarm import proof_assignments
+
+    all_routes = proof_assignments("Bressoud–Goulden")
+    assert len(all_routes) == len(set(all_routes)) == 48
+    assert len({role for role, _ in all_routes}) == 48
+    assert "carousels" in all_routes[0][1]
+    rid, script = setup({"mode": "swarm", "max_model_calls": 6, "concurrency": 2,
+                         "provider": "anthropic", "focus": "Prove the next exact layer."})
+
+    def tracked(**kwargs):
+        assert kwargs.pop("allow_fallback") is False
+        assert kwargs["provider"] == "codex"
+        return script(**kwargs)
+
+    monkeypatch.setattr(orchestrator, "tracked_json_call", tracked)
+    result = orchestrator.Orchestrator(rid).run()
+    assert result["status"] == "completed"
+    routes = [(role, prompt) for role, prompt in script.calls if role.startswith("swarm-")]
+    assert len(routes) == 4
+    assert all("Prove the next exact layer." in prompt for _, prompt in routes)
+    assert len(set(prompt for _, prompt in routes)) == 4
+    assert all("Team results so far" not in prompt for _, prompt in routes)
+    assert [role for role, _ in script.calls][-2:] == ["reviewer", "orchestrator"]
+    with session_scope() as db:
+        run = db.get(ResearchRun, rid)
+        assert run.checkpoint["routes_processed"] == 4
+        assert not any(c.verification_status == "verified" for c in db.query(Claim).filter_by(research_run_id=rid))
+    before = len(script.calls)
+    assert orchestrator.Orchestrator(rid).run()["status"] == "completed"
+    assert len(script.calls) == before
