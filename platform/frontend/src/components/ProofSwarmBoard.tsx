@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { MathText } from "@/components/Math";
 import { Badge, Card, StatusBadge, fmtDate } from "@/components/ui";
 
@@ -40,6 +40,11 @@ const ids = (prefix: string, count: number) =>
 export function ProofSwarmBoard({ run }: { run: BoardRun }) {
   const [selected, select] = useState<string | null>(null);
   const [findingsOnly, setFindingsOnly] = useState(false);
+  useEffect(() => {
+    if (window.location.hash === "#live-research-feed") {
+      document.getElementById("live-research-feed")?.scrollIntoView({ block: "start" });
+    }
+  }, []);
   const slots = Math.max(0, Math.min(48, run.limits.max_model_calls - 2));
   const follow = slots >= 12 ? Math.min(12, Math.floor(slots / 4)) : 0;
   const lanes: Lane[] = [
@@ -127,7 +132,7 @@ export function ProofSwarmBoard({ run }: { run: BoardRun }) {
         </div>
       </div>
     </div>
-    <section className="mt-5 border-t border-rule pt-4" aria-label="Live research feed">
+    <section id="live-research-feed" className="mt-5 scroll-mt-5 border-t border-rule pt-4" aria-label="Live research feed">
       <div className="mb-2 flex flex-wrap items-baseline justify-between gap-2">
         <div><h3 className="font-semibold text-ink">Live research feed</h3>
           <p className="text-xs text-ink-3">Assignments, returned summaries, and errors. Refreshes with the run, not token by token.</p></div>

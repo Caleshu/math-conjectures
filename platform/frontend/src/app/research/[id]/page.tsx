@@ -44,6 +44,7 @@ export default function RunPage() {
           {r.conjecture && <Link className="text-accent" href={`/conjectures/${r.conjecture.slug}`}>open conjecture</Link>}</>}
         actions={<>
           <StatusBadge status={r.status} />
+          {L.mode === "swarm" && <a href="#live-research-feed" className="rounded border border-rule-strong px-3 py-1.5 text-sm text-accent">Live feed ↓</a>}
           {r.status === "running" || r.status === "queued" ? <Button variant="danger" onClick={() => act("cancel")}>Stop run</Button> : null}
           {["failed", "cancelled"].includes(r.status) && <Button onClick={() => act("resume")}>Resume</Button>}
           <Link href={`/research/${r.id}/report`}><Button variant="primary">Report</Button></Link>

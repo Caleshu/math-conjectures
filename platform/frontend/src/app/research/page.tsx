@@ -55,6 +55,7 @@ function ResearchLab() {
             <p className="mt-2 text-sm text-ink-2">{focus.limits.focus || "One shared target, distinct proof routes."}</p>
             <div className="mt-4 flex flex-wrap items-center gap-3">
               <Link className="rounded bg-accent px-3 py-2 text-sm font-medium text-on-accent" href={`/research/${focus.id}`}>Open live agent board</Link>
+              <Link className="text-sm font-medium text-accent underline underline-offset-2" href={`/research/${focus.id}#live-research-feed`}>Jump to live feed</Link>
               <span className="text-xs text-ink-3">{focus.usage.model_calls}/{focus.limits.max_model_calls} calls recorded · {focus.claim_count} claims</span>
             </div>
           </> : <Empty title="No swarm run yet">Launch one conjecture to see its routes here.</Empty>}
