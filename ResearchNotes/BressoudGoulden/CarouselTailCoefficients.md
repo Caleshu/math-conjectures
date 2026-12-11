@@ -1,5 +1,7 @@
 # Exact far-tail coefficients for odd carousels
 
+**Follow-up:** the [exact first transition](CarouselFirstTransition.md) closes the gap below excess d−1 and computes that coefficient for every odd order. The earlier estimates below are retained as separate arguments.
+
 Let R_n be the carousel on n=2d+1≥7 vertices, each beating the next d residues modulo n. For singleton multiplicities its tournamented major-index polynomial P(q) counts backward edges in linear orders. Set L=d(d+1)/2 and h=floor(d/2). Then
 [q^(L+k)]P(q) = n binom(n+k−1,k), for 0≤k≤h.
 The winding certificate below extends the exact formula to 5d/6−O(√d) for large d. Reversal supplies the corresponding upper tail. In particular these coefficients strictly increase. This is an exact all-size tail theorem, not a solution of carousel unimodality or the general Bressoud–Goulden conjecture.

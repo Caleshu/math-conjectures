@@ -8,7 +8,7 @@ type Task = {
   id: string; agent_role: string; status: string; current_task?: string; error?: string;
   input?: { focus?: string; provider?: string };
   output?: { claim_ids?: string[]; proof_attempt_ids?: string[] };
-  report_markdown?: string;
+  report_markdown?: string; created_at?: string; updated_at?: string;
 };
 type BoardRun = {
   tasks: Task[]; status: string;
@@ -39,6 +39,7 @@ const ids = (prefix: string, count: number) =>
 
 export function ProofSwarmBoard({ run }: { run: BoardRun }) {
   const [selected, select] = useState<string | null>(null);
+  const [findingsOnly, setFindingsOnly] = useState(false);
   const slots = Math.max(0, Math.min(48, run.limits.max_model_calls - 2));
   const follow = slots >= 12 ? Math.min(12, Math.floor(slots / 4)) : 0;
   const lanes: Lane[] = [
@@ -60,6 +61,18 @@ export function ProofSwarmBoard({ run }: { run: BoardRun }) {
   const held = existing.filter((t) => ["failed", "cancelled"].includes(t.status)).length;
   const statusOf = (t?: Task) => t?.status === "running" && stale ? "paused" : (t?.status ?? "waiting");
   const waiting = slots + 2 - finished - inFlight - held;
+  const stamp = (raw?: string) => raw ? Date.parse(/Z$|[+-]\d\d:\d\d$/.test(raw) ? raw : raw + "Z") : 0;
+  const events = run.tasks.flatMap((t) => {
+    const opened = { id: t.id + ":start", role: t.agent_role, at: t.created_at, kind: "Working",
+                     summary: t.input?.focus?.split("\n")[0] ?? t.current_task?.split("\n")[0] ?? "Task assigned." };
+    if (t.status === "running" || !t.updated_at) return [opened];
+    const kind = t.status === "completed" ? "Returned" : t.status === "failed" ? "Failed" : "Stopped";
+    const summary = t.error ?? t.report_markdown?.split("\n").filter(Boolean).slice(0, 2).join(" ") ??
+      (kind === "Returned" ? "Task returned a report." : "No result recorded.");
+    return [opened, { id: t.id + ":end", role: t.agent_role, at: t.updated_at, kind, summary }];
+  }).filter((e) => e.at && (!findingsOnly || e.kind !== "Working"))
+     .sort((a, b) => stamp(b.at) - stamp(a.at)).slice(0, 16);
+
   return <Card title="Proof Swarm · live board" className="mb-6" actions={<StatusBadge status={run.status} />}>
     <div className="grid gap-5 xl:grid-cols-[minmax(0,1.2fr)_minmax(240px,0.8fr)]">
       <div>
@@ -114,5 +127,23 @@ export function ProofSwarmBoard({ run }: { run: BoardRun }) {
         </div>
       </div>
     </div>
+    <section className="mt-5 border-t border-rule pt-4" aria-label="Live research feed">
+      <div className="mb-2 flex flex-wrap items-baseline justify-between gap-2">
+        <div><h3 className="font-semibold text-ink">Live research feed</h3>
+          <p className="text-xs text-ink-3">Assignments, returned summaries, and errors. Refreshes with the run, not token by token.</p></div>
+        <label className="flex items-center gap-2 text-xs text-ink-2"><input type="checkbox" checked={findingsOnly}
+          onChange={(e) => setFindingsOnly(e.target.checked)} /> Results and stops only</label>
+      </div>
+      {events.length ? <ol className="max-h-[24rem] divide-y divide-rule overflow-auto rounded border border-rule">
+        {events.map((e) => <li key={e.id} className="grid gap-1 px-3 py-2 sm:grid-cols-[7rem_minmax(0,1fr)]">
+          <div className="text-[11px] text-ink-3">{fmtDate(e.at!, true)}</div>
+          <div className="min-w-0">
+            <button type="button" onClick={() => select(e.role)} className="mr-2 text-xs font-semibold text-accent hover:underline">{workerName(e.role)}</button>
+            <span className={`text-[11px] ${e.kind === "Failed" ? "text-bad" : e.kind === "Returned" ? "text-ok" : "text-ink-3"}`}>{e.kind}</span>
+            <p className="mt-0.5 break-words text-xs text-ink-2">{e.summary.slice(0, 350)}</p>
+          </div>
+        </li>)}
+      </ol> : <p className="rounded border border-rule px-3 py-2 text-xs text-ink-3">No matching updates yet.</p>}
+    </section>
   </Card>;
 }
