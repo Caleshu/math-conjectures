@@ -5,7 +5,7 @@ Conjectures I'm working on, each with an informal write-up and a formal statemen
 
 See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and reproducible checks.
 
-For Bressoud–Goulden, [the tournamented major-index coefficients are eventually unimodal near the peak](ResearchNotes/BressoudGoulden/CentralUnimodality.md) for arbitrary tournaments and multiplicities. The tails and the full conjecture remain open.
+For Bressoud–Goulden, [the tournamented major-index coefficients are eventually unimodal near the peak](ResearchNotes/BressoudGoulden/CentralUnimodality.md) for arbitrary tournaments and multiplicities. [Full-support unimodality holds in several growing-alphabet regimes](ResearchNotes/BressoudGoulden/GrowingAlphabetUnimodality.md); the unrestricted conjecture remains open.
 
 Three OEIS-linked cycle conjectures are proved: [nested cycle partitions have mean component count asymptotic to e^(−γ/2) √n](ResearchNotes/NestedCyclePartitionMean.md), while [distinct and total cycle counts both average asymptotically √(2n) when all cycle sizes up to the largest are required](ResearchNotes/InitialCycleSizeMeans.md).
 
