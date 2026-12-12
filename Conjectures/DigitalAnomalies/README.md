@@ -69,3 +69,5 @@ $y = a^k$ and $2a^k + 1 = b^k$. [Bennett's theorem](https://personal.math.ubc.ca
 **Further results:** [Complete classification in base ten](../../ResearchNotes/DecimalDigitalAnomalies.md), [denominator restrictions and fixed-fraction bounds](../../ResearchNotes/DigitalAnomalyDenominatorAndThue.md), and [verified exclusions for longer lengths](../../ResearchNotes/DigitalAnomalyAbc.md). For bases that are products of two distinct primes, see the [exact three-digit test and numerical exclusion](../../ResearchNotes/DigitalAnomalySemiprimeBases.md). The unrestricted existence question at length three or more remains open.
 
 The [complete classification for bases 2 through 100](../../ResearchNotes/DigitalAnomaliesBasesThrough100.md) contains exactly eight base-specific examples, only two with two digits and none longer.
+
+For three digits, [no base with exactly two distinct prime factors and smaller prime-power part at most 183 can work](../../ResearchNotes/DigitalAnomaliesSmallPrimePowerPart.md). This includes all bases of the form 4q or 2q² with odd prime q; arbitrary bases remain open.
