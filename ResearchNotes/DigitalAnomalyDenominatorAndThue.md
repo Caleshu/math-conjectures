@@ -40,8 +40,26 @@ For k≥3, [Bennett’s Theorem 1.1](https://personal.math.ubc.ca/~bennett/B-Cre
 
 For a=1 the equation is V^k−b U^k=1. Let d≥3 divide k. If b=c^d−1 or c^d+1 for an integer c≥2, the positive pair (V',U')=(c,1) is already the sole solution of |V'^d−b U'^d|=1 by Bennett. Apply this to V'=V^(k/d) and U'=U^(k/d). The plus case has the wrong sign. The minus case forces U=1 and y=1, which is impossible for an anomaly since x/y would be an integer. For b=2 the same argument uses c=1 and b=c^d+1. If b=c^d, consecutive positive d-th powers cannot differ by one, which also excludes the fraction. For example at k=3 the exclusions include 1/7, 1/8, 1/9, 1/26, 1/27 and 1/28.
 
+For $b=4$, **the fraction $1/4$ is impossible at any even length or any length divisible by three**. At even length $k=2m$, the required equation $V^{2m}-4U^{2m}=1$ would put two positive squares at distance one. If $k=3m$, it would write $4=(V^m/U^m)^3+(-1/U^m)^3$, contrary to the classical theorem that 4 is not a sum of two rational cubes. Claude independently supplied the cubic descent below. The $1/9$ case was already covered by the preceding Bennett argument.
+
 ## Reduction of the existential search over lengths
 
 If an anomaly exists at length k≥3 and d≥3 divides k, use B'=B^(k/d). The equality has the same B'^d=B^k. Since aB'≥aB≥b, the digit lower bound holds as well. Thus the existence question for k≥3 reduces to length 4 and odd prime lengths. This also transfers the unit-fraction exclusions to all multiples of the stated exponents.
 
 Exact integer controls directly enumerated 14 one-digit anomalies through base 250 and four two-digit anomalies through base 500. All 18 obeyed the denominator restriction and all four two-digit cases replayed the squarefree factor splitting. The small comparison ranges at k=3 and k=4 had zero anomalies. These checks cover the indicated ranges and serve as controls for the algebra. The unrestricted existence question stays open.
+
+## Appendix: the classical descent for 4
+
+[Euler's exclusion](https://insa.nic.in/writereaddata/UpLoadedFiles/IJPAM/20011fa7_707.pdf#page=1) says that $a^3+b^3=4c^3$ has no integral solution with $c\ne0$. Here is a proof.
+
+A primitive solution with minimal $|c|>0$ would have both $a,b$ odd. Set $p=(a+b)/2$, $q=(a-b)/2$. They are coprime and $p(p^2+3q^2)=2c^3$, so $p$ is nonzero and even, and $q$ is odd.
+
+Use this fact: for coprime integers $h,j$ with $h^2+3j^2=v^3$ odd, there are coprime $r,s$ such that
+$$
+h=r(r-3s)(r+3s),\qquad j=3s(r-s)(r+s).
+$$
+Indeed, $3\nmid v$, since otherwise valuations force $3\mid h,j$. In the norm-Euclidean ring of Eisenstein integers the two factors $h\pm j\sqrt{-3}$ of $v^3$ are coprime: any common prime divides $2h$ and $2j\sqrt{-3}$, and primes above 2 or 3 cannot divide the odd norm prime to 3. Thus $h+j\sqrt{-3}$ is a unit times a cube. Modulo 2 the ring is $\mathbb F_4$, where every nonzero cube is 1. The factor is 1 modulo 2, so the unit is $\pm1$, which can be absorbed into the cube. Multiplying its cube root by a cube root of unity makes it 1 modulo 2; it is then $r+s\sqrt{-3}$ with integral $r,s$. Expansion gives the identities.
+
+If $3\nmid p$, the factors $p$ and $p^2+3q^2$ are coprime, so $p=2u^3$ and $p^2+3q^2=v^3$, with $c=uv$ and $v\ge2$. Apply the fact to $h=p,j=q$. Then $r$ is even and $s$ is odd, and $r,r-3s,r+3s$ are pairwise coprime since $3\nmid p$. Hence $r=2A^3,\ r-3s=D^3,\ r+3s=E^3$. Now $D^3+E^3=4A^3$ and $0<|A|\le |u|<|c|$.
+
+If $3\mid p$, put $p=3w,\ c=3c_1$. Then $w(q^2+3w^2)=6c_1^3$, and the odd factor $q^2+3w^2$ is prime to $6w$. Hence $w=6u^3$ and $q^2+3w^2=v^3$, with $c_1=uv$. Apply the fact to $h=q,j=w$, so $r$ is odd and $s$ even. The pairwise coprime factors $s,r-s,r+s$ multiply to $2u^3$, so $s=2A^3,\ r-s=D^3,\ r+s=E^3$. Now $E^3+(-D)^3=4A^3$ with $0<|A|\le |u|<|c|$. Both cases contradict minimality.
