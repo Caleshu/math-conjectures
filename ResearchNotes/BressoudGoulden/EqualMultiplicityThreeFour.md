@@ -3,6 +3,7 @@
 **Theorem.** For any finite tournament \(T\) on \(r\) letters, the tournamented major-index generating polynomial with exactly \(a\) copies of each letter is symmetric and unimodal when \(a=3\) or \(a=4\). This is an all-orders result for these two profiles. It does not settle the conjecture for arbitrary multiplicities.
 
 The statistic sums the binary major indices obtained by restricting the word to each pair of letters, with each pair ordered by the tournament. See [Bressoud–Goulden, §3](https://uwaterloo.ca/math/sites/default/files/uploads/documents/bresgtams1985.pdf#page=15). The opposite-orientation pairing used below also appears in [Cinna Davis's equal-multiplicity note](https://github.com/1337isnot1337/solved-conjectures/blob/bfc20a1c818b1006dc65426ec6e9e1e0dbd86c4a/research/bressoud-goulden/common-multiplicity.md), which gives the cases \(a=2\) and \(a\ge10\). The [unrestricted question](https://github.com/1337isnot1337/solved-conjectures/issues/1263) remains open.
+[Cinna Davis's earlier public proof](https://github.com/1337isnot1337/solved-conjectures/blob/0f6b4011112334b0585ec94b3427da9fb4ca5376/research/bressoud-goulden/repeated-common.md) also covers three and four copies as part of the all-equal-count theorem.
 
 ## The paired deletion formula
 

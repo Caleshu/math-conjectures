@@ -3,6 +3,7 @@
 **Theorem.** For every finite tournament, the Bressoud–Goulden tournamented major-index polynomial is symmetric and unimodal whenever all present letters have the same multiplicity \(m\ge2\).
 
 This note proves the missing common multiplicities \(6,7,8,9\), using a uniform analytic bound and an exact finite check. The other cases are [three and four](EqualMultiplicityThreeFour.md), [five](EqualMultiplicityFive.md), and [Cinna Davis's result for two and at least ten](https://github.com/1337isnot1337/solved-conjectures/blob/bfc20a1c818b1006dc65426ec6e9e1e0dbd86c4a/research/bressoud-goulden/common-multiplicity.md). Neither the arbitrary singleton case nor the arbitrary unequal case is settled by this theorem. The [unrestricted major-index question](https://github.com/1337isnot1337/solved-conjectures/issues/1263) remains open.
+[Cinna Davis's earlier public proof](https://github.com/1337isnot1337/solved-conjectures/blob/0f6b4011112334b0585ec94b3427da9fb4ca5376/research/bressoud-goulden/repeated-common.md) covers the same theorem, including counts three through nine, using a quasipolynomial certificate. It was posted earlier on December 12, 2026. The proof below gives a separate cycle-index bound for counts six through nine.
 
 ## Reduction
 

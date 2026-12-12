@@ -3,6 +3,7 @@
 **Theorem.** For every tournament \(T\) and every alphabet size, the Bressoud–Goulden tournamented major-index enumerator is symmetric and unimodal if each letter has multiplicity five. This proves the five-copy case at every size. The [unrestricted major-index question](https://github.com/1337isnot1337/solved-conjectures/issues/1263) remains open.
 
 Use the [paired deletion formula](EqualMultiplicityThreeFour.md#the-paired-deletion-formula), based on [Bressoud–Goulden, §3](https://uwaterloo.ca/math/sites/default/files/uploads/documents/bresgtams1985.pdf#page=15) and the opposite-orientation pairing in [Cinna Davis's note](https://github.com/1337isnot1337/solved-conjectures/blob/bfc20a1c818b1006dc65426ec6e9e1e0dbd86c4a/research/bressoud-goulden/common-multiplicity.md). The latter gives common multiplicities two and at least ten. This proof adds five to the [earlier three- and four-copy cases](EqualMultiplicityThreeFour.md).
+[Cinna Davis's earlier public proof](https://github.com/1337isnot1337/solved-conjectures/blob/0f6b4011112334b0585ec94b3427da9fb4ca5376/research/bressoud-goulden/repeated-common.md) also covers five copies as part of the all-equal-count theorem.
 
 ## A height-four Gaussian lemma
 
