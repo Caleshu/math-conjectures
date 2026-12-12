@@ -1,5 +1,7 @@
 const out=[];
-for(let r=0;r<=7;r++){
+const maxR=Number(process.argv[2]??7);
+if(!Number.isInteger(maxR)||maxR<0||maxR>7)throw new RangeError('ordinary order must be between 0 and 7');
+for(let r=0;r<=maxR;r++){
  const n=r+1, c=r*r, e=n*(n-1)/2;
  const ix=Array.from({length:n},()=>Array(n).fill(-1));let eno=0;
  for(let i=0;i<n;i++) for(let j=i+1;j<n;j++) ix[i][j]=ix[j][i]=eno++;
@@ -77,7 +79,7 @@ for(let r=0;r<=7;r++){
    }
    fail+=+bad;
    const minNeg=[Infinity,Infinity],maxPos=[-Infinity,-Infinity];
-   for(let s=1;s<=4*c;s+=2)for(let u=Math.min(0,s-2*c);2*u<s;u++){
+   for(let s=0;s<=4*c;s++)for(let u=Math.min(0,s-2*c);2*u<s;u++){
       const v=s-u; if(u<0&&v>2*c)continue;
       const d=(f[v]||0)-(f[u]||0),p=s%2;
       if(d<0)minNeg[p]=Math.min(minNeg[p],s);

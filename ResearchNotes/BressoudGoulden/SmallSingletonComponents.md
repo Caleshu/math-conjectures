@@ -25,3 +25,5 @@ To cover all rooted cores, first enumerate every labeled ordinary tournament (th
 For cores of order at most five the checker also directly enumerates the words and scores every two-letter projection, independent of the subset recurrence. A separate replay using the last-occurrence permutation sum agreed on the tests through order eight. This is an exact finite certificate joined to a proof for unrestricted exterior size, not a Lean formalization or a priority claim.
 
 Run `node ResearchNotes/BressoudGoulden/check-small-singleton-components.cjs` from the repository root.
+
+See the [nine-vertex extension](NineVertexSingletonComponents.md), which also removes the restriction on the center of the exterior multiplier.
