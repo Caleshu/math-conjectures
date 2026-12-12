@@ -1,0 +1,82 @@
+# Exact simultaneous envelope
+10 envelope PASS
+11 envelope PASS
+12 envelope PASS
+13 envelope PASS
+14 envelope PASS
+15 envelope PASS
+16 envelope PASS
+17 envelope PASS
+18 envelope PASS
+19 envelope PASS
+20 envelope PASS
+21 envelope PASS
+22 envelope PASS
+23 envelope PASS
+24 envelope PASS
+25 envelope PASS
+26 envelope PASS
+27 envelope PASS
+28 envelope PASS
+29 envelope PASS
+30 envelope PASS
+31 envelope PASS
+32 envelope PASS
+33 envelope PASS
+34 envelope PASS
+35 envelope PASS
+36 envelope PASS
+37 envelope PASS
+38 envelope PASS
+39 envelope PASS
+40 envelope PASS
+41 envelope PASS
+42 envelope PASS
+43 envelope PASS
+44 envelope PASS
+45 envelope PASS
+46 envelope PASS
+47 envelope PASS
+48 envelope PASS
+49 envelope PASS
+# Exact individual interpolation
+10 exact PASS 176
+11 exact PASS 232
+12 exact PASS 299
+13 exact PASS 378
+14 exact PASS 470
+15 exact PASS 576
+16 exact PASS 697
+17 exact PASS 834
+18 exact PASS 988
+19 exact PASS 1160
+20 exact PASS 1351
+21 exact PASS 1562
+22 exact PASS 1794
+23 exact PASS 2048
+24 exact PASS 2325
+25 exact PASS 2626
+26 exact PASS 2952
+27 exact PASS 3304
+28 exact PASS 3683
+29 exact PASS 4090
+30 exact PASS 4526
+31 exact PASS 4992
+32 exact PASS 5489
+33 exact PASS 6018
+34 exact PASS 6580
+35 exact PASS 7176
+36 exact PASS 7807
+37 exact PASS 8474
+38 exact PASS 9178
+39 exact PASS 9920
+40 exact PASS 10701
+41 exact PASS 11522
+42 exact PASS 12384
+43 exact PASS 13288
+44 exact PASS 14235
+45 exact PASS 15226
+46 exact PASS 16262
+47 exact PASS 17344
+48 exact PASS 18473
+49 exact PASS 19650
