@@ -107,3 +107,5 @@ The failure can occur even for a **transitive** tournament, not merely for an ov
 - Summing all possible singleton positions t does not rescue such an orbitwise argument in general. For r=4, take x as the source above the doubled letters 1→2→3→4 in transitive order. The mirrored orbit gives fixed gaps 10,2 for every t and base shift 2t. Its contribution summed over t=0,…,4 has coefficients at degrees 12 through 20 equal to 194,191,187,183,182,183,187,191,194. It is nonunimodal, despite the full tournament again being transitive.
 
 The examples were computed by exact integer convolution. They suggest the genuinely small-irregular regime will need grouping across different ordinary orbits or an argument not requiring every orbit to be unimodal separately.
+
+For several singleton letters, see the [mixed-profile extension](ManySingletonsDoubled.md).
