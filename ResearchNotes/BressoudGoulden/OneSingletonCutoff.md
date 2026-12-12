@@ -1,6 +1,6 @@
 # An explicit cutoff for one singleton
 
-**Theorem.** Let \(r\ge64\). In every tournament on \(r+1\) letters, the tournamented major-index polynomial is unimodal when one letter occurs once and all \(r\) other letters occur twice. No regularity or symmetry of the full polynomial is required.
+**Theorem.** Let \(r\ge50\). In every tournament on \(r+1\) letters, the tournamented major-index polynomial is unimodal when one letter occurs once and all \(r\) other letters occur twice. No regularity or symmetry of the full polynomial is required.
 
 This treats the large-order range of the one-singleton profile, complementing the [all-order regular-tournament proof](RegularOneSingleton.md). It does not settle all the small irregular tournaments or the [general conjecture](https://github.com/1337isnot1337/solved-conjectures/issues/1263). Compare the external [eventual theorem](https://github.com/1337isnot1337/solved-conjectures/blob/8360bb8f976c56f9083ef4798b5fa5d17529650c/research/bressoud-goulden/eventual.md), which does not state a numerical cutoff, and the separate sufficient conditions in [PR #1835](https://github.com/1337isnot1337/solved-conjectures/pull/1835).
 
@@ -20,7 +20,7 @@ r^2-r/2+|I|+\tfrac32\sum_v\epsilon_v p_v.
 \]
 Here the ordinary edge contribution has mean \(\binom r2\) and the interval product has degree \(r^2-t\). The centers therefore lie in a common interval of length \(3r/2\).
 
-## Curvature of the orbit products
+## Curvature of the orbit products: the original bound for 64 and above
 
 For any subset of the binomial factors, let \(H\) be their product with \(K_t\), and \(c\) its center. Its coefficients are strictly concave at all integer \(k\) with \(z=|k-c|\le2r\). To prove this, normalize by \(H(1)\). The centered characteristic function is
 \[
@@ -64,3 +64,46 @@ For the first term \(64\sqrt r\,2^{-r/4}\le1/128\) suffices; for the second use 
 The product \(K_t\) is symmetric unimodal by convolution of centered intervals. Induct over the binomial factors. Adding a gap \(s\) sums two translates of the earlier product. The first differences, indexed at comparison midpoints \(k-1/2\), are nonnegative left of both translate centers and nonpositive right of both. Between the centers they decrease by the curvature bound on the new product: the entire interval lies within \(s/2\le2r\) of its center. Thus each orbit product is unimodal.
 
 All translated orbit centers lie in the common interval of length \(3r/2\) found above. The same argument applies to the sum over orbits, since every summand is concave at every integer within that interval. This proves the theorem.
+
+## Sharpening the cutoff to 50
+
+The proof above gives the initial cutoff 64. The following bounds replace its numerical Fourier estimates, without changing the pairing of positions or the argument from curvature to unimodality. The [rational arithmetic checker](check-one-singleton-cutoff-50.mjs) verifies the numerical comparisons.
+
+### Retain the existing pairing
+
+Use the published note's notation: widths w_j are 2j-1 or 2j, gap frequencies s_i/2 ≤ 2(r-2i+2) ≤ 2r, and z=|k-c|≤2r. The normalized centered characteristic function is φ=U times a subset of the gap cosines. Write b=π/(4r), A=1801/100, α=r³/A. The original Euler-product derivative bound r(r²−1)/18 is at least α for r≥50. Also αb²≥4/3. Therefore the same paired-integral argument on [b/4,7b/4] is nonnegative: for partners b(1±u), 0≤u≤3/4, the cos factors on the lower-frequency partner are nonnegative and at least the absolute corresponding cos factors on the upper-frequency partner, and the positive weight ratio is ≤1. Only strict positive mass near zero and the two negative-tail bounds need replacing.
+
+### Low frequencies: use the product, rather than the variance bound on the whole product
+
+The variance satisfies
+    Var(H) ≤ r(r+1)(2r+1)/18 + (2/3)r(r+1)(r+2) < (411/500)r³.
+Indeed the interval variances sum to at most (1/3)∑j². For the binomial factors use 4∑(r-2i+2)² ≤ (2/3)r(r+1)(r+2), by summing squared positive integers of the parity of r up to r (possibly adding 1). The ratio of this total bound to r³ decreases in r and is less than 411/500 at r=50.
+
+Put v=r^(3/2)θ and v0=111/80. The interval [0,v0/r^(3/2)] lies in [0,b/4] for r≥50; the remainder of [0,b/4] has nonnegative integrand. For each factor call its centered variance V_i. Its characteristic function is real and at least 1-u_i, u_i=V_i θ²/2, by cos x≥1-x²/2. We have V_i≤4r² and hence u_i≤2v0²/r≤v0²/25<1. Therefore
+    log φ ≥ −∑u_i/(1−v0²/25) ≥ −a v²,
+where a=223/500 satisfies (411/1000)/(1−v0²/25) < a. This step works for every retained subset of gaps.
+Also cos(zθ)≥1−v²/25 and 1−cos θ≥(499/1000)θ² by Taylor (θ²≤12/1000). Thus the low integral, multiplied by r^(9/2), is bounded below by
+    (499/1000) ∫_0^v0 v² (1−v²/25) [1−a v²+(a v²)²/2−(a v²)³/6] dv > 258/1000.
+Taylor with positive fourth-derivative remainder gives the polynomial lower bound to e^(−a v²); all the other factors of the inequality are nonnegative. The displayed integral is rational.
+
+### Middle tail: use the larger derivative constant
+
+The original Gaussian integral bound now reads
+    (A^(3/2)/2)(y/2+1/(4y))e^(−y²),  y=(7π/16)√(r/A)≥229/100.
+The expression decreases in y. At y=229/100 the numerator is <48 using √A<4.244; the exponential denominator exceeds 189 by summing the terms through degree 13 of the Taylor series at 1311/250 < (229/100)². Hence this tail is <254/1000.
+
+### Far tail: use the extra wide intervals
+
+The existing bound on [π/r, π/2] used at least r/2 widths ≥r. Of those widths, at least floor(r/4) are in fact ≥3r/2, so the bound after multiplying by r^(9/2) improves to
+    π³ r^(3/2)/(r−6) · 2^(−r/4) · (2/3)^floor(r/4) < 9/10000.
+The last term is nonincreasing and the smooth part decreases for r≥50; check r=50 using π<22/7, √50<7.1, √2>7/5. The original [π/2,π] bound is at most 2πr^(9/2)32^(−r/2)<1/10000, also decreasing on this range.
+Thus the two tails together are <0.255, while the low-frequency contribution is >0.258. This proves strict central curvature in the same window, and the original two-stage summation over gaps and orbit centers proves unimodality.
+
+## Why small orders need a different argument
+
+The failure can occur even for a **transitive** tournament, not merely for an overly large abstract class of gap tuples.
+
+- For r=6, orient the doubled letters 1→2→…→6 transitively, with the singleton x placed between 1 and 2 in this transitive order. Use the ordinary base order 1,2,3,4,5,6, pair mirrored positions, and fix t=1. The last-occurrence shift is initially zero; the three independent flips add 21, 10, and 2, respectively. The intervals have lengths 1,4,6,8,10,12. The orbit polynomial has coefficients at degrees 31 through 37 equal to 4296,4269,4252,4246,4252,4269,4296, a strict central dip. The full polynomial is unimodal.
+- Summing all possible singleton positions t does not rescue such an orbitwise argument in general. For r=4, take x as the source above the doubled letters 1→2→3→4 in transitive order. The mirrored orbit gives fixed gaps 10,2 for every t and base shift 2t. Its contribution summed over t=0,…,4 has coefficients at degrees 12 through 20 equal to 194,191,187,183,182,183,187,191,194. It is nonunimodal, despite the full tournament again being transitive.
+
+The examples were computed by exact integer convolution. They suggest the genuinely small-irregular regime will need grouping across different ordinary orbits or an argument not requiring every orbit to be unimodal separately.
