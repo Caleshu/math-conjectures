@@ -87,9 +87,9 @@ result = "Kuca/Finch V(a,b), U(a,b) cases, Litt's game, knight sequence; unverif
 verification = ""
 
 [Erdos614ERSSBand]
-title = "Erdős #614: exact ERSS range"
-category = "proved"
-result = "Exact extremal value and equality cases for k+2 ≤ n ≤ 2k. The all-n problem remains open."
+title = "Erdős #614: ERSS-range research note"
+category = "notes"
+result = "Partial result on Erdős #614: exact value and equality cases for k+2 ≤ n ≤ 2k. The full problem remains open."
 verification = "Proof with exact finite checks; extension not Lean-formalized"
 
 [ModularQueensLineSums]

@@ -30,7 +30,7 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 
 | ✅ Proved (true) | ❌ Disproved (false) | ⏳ Open |
 |:-:|:-:|:-:|
-| **32** | **15** | **31** |
+| **31** | **15** | **31** |
 
 *Verification* says how a result is known. **Lean-verified**: checked by the Lean kernel. **Computer-assisted / computer-checked**: an exact computation, reproducible from the folder. **AI research**: produced by MathResearchLab's AI agents and not yet checked by a human. Treat it as a lead, not a theorem. Problems marked 🤖 were found and researched by MathResearchLab (`platform/`). New folders are picked up automatically. To change a problem's category or summary, edit `problems.toml`.
 
@@ -50,7 +50,6 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 | [Dorward’s Conjecture 4.1: unimodality for exactly one 112 pattern](Conjectures/Dorward112Unimodality/) | The coefficient sequence is unimodal at every length, proving Conjecture 4.1 as stated. The stronger Sperner claim is separate. | Mathematical proof via the isotropic Grassmannian and hard Lefschetz |
 | [Dorward’s Question 5.2: all-multiplicity Wilf equivalence](Conjectures/DorwardAllKWilf/) | Yes: the distinct patterns 1121 and 1211 have matching occurrence-count distributions at every length. More generally, reversing the two positive runs of 1 around a singleton 2 preserves all multiplicities. | Combinatorial proof by a length-preserving involution |
 | [Equi-independence number α₌(Qₙ) of the hypercube (Sagols–Morales-Luna)](Conjectures/EquiIndependenceNumberHypercube/) | Ben Barber’s Theorem 1 gives the exact maximum in every positive dimension. In particular Q₆ = 20 and Q₇ = 44. | Published proof (Barber, Theorem 1) |
-| [Erdős #614: exact ERSS range](Conjectures/Erdos614ERSSBand/) | Exact extremal value and equality cases for k+2 ≤ n ≤ 2k. The all-n problem remains open. | Proof with exact finite checks; extension not Lean-formalized |
 | [Exactly sixteen positive fourth powers: eventual threshold](Conjectures/FourthPowersExactSixteen/) | Every sufficiently large integer is a sum of exactly 16 positive fourth powers, but not every sufficiently large integer is a sum of 15. Complete small-exception lists are not claimed. | Corollary of Wang–Zhao; exact bounded checks |
 | [Gonality of Q_6](Conjectures/GonalityQ6/) | **gon(Q_6) = 32** (written proof using Huang’s signed matrix) | Written proof; original computational proof retained |
 | [Kuca's conjecture, V(2,5)](Conjectures/KucaV25/) | **Proved** for n = 5: even terms are 2, 10, 52 (period 694 from 2131) | Computer-assisted; Lean formalization in progress |
@@ -131,6 +130,7 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 
 - [A000247: Unit-primitive matrix identity](Conjectures/A000247N2N/): Resolved by a short walk count; listed as a reference identity, not as a new research result.
 - [A000332: Adamson’s generating-function product](Conjectures/A000332BinomialCoefficientBinomial/): Resolved by telescoping the finite geometric sums; listed as a reference identity.
+- [Erdős #614: ERSS-range research note](Conjectures/Erdos614ERSSBand/): Partial result on Erdős #614: exact value and equality cases for k+2 ≤ n ≤ 2k. The full problem remains open.
 - [Handoff from a parallel session](Conjectures/Handoff2026-11/): Kuca/Finch V(a,b), U(a,b) cases, Litt's game, knight sequence; unverified here
 
 <!-- problems:end -->
