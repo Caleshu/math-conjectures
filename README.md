@@ -30,7 +30,7 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 
 | ✅ Proved (true) | ❌ Disproved (false) | ⏳ Open |
 |:-:|:-:|:-:|
-| **31** | **15** | **31** |
+| **31** | **16** | **31** |
 
 *Verification* says how a result is known. **Lean-verified**: checked by the Lean kernel. **Computer-assisted / computer-checked**: an exact computation, reproducible from the folder. **AI research**: produced by MathResearchLab's AI agents and not yet checked by a human. Treat it as a lead, not a theorem. Problems marked 🤖 were found and researched by MathResearchLab (`platform/`). New folders are picked up automatically. To change a problem's category or summary, edit `problems.toml`.
 
@@ -89,6 +89,7 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 | [Propp’s Conjecture 1: domino-and-square Aztec periodicity](Conjectures/ProppAztecConjecture1/) | Modulo 32, the order-1 and order-33 counts are 3 and 19; the exact least period is 96. | Antichain proof and exact counterexample check |
 | [Propp’s Conjecture 2: domino-and-square Aztec reflection](Conjectures/ProppAztecConjecture2/) | Modulo 32, orders 3 and 26 sum to −3, but their tiling counts sum to 16, not 0. | Antichain proof and exact counterexample check |
 | [Tightness of the bound α₌(Qₙ) ≥ 2ⁿ⁻² for even n (Sagols–Morales-Luna)](Conjectures/AlphaEqLowerBoundTightness/) 🤖 | False at $n=6$: an explicit balanced independent set of size 20 in $Q_6$ gives $\alpha_=(Q_6)\ge 20>16$ | Explicit witness, computer-checked |
+| [Unimodality of the radial defect (Sinclair, Conjecture C)](Conjectures/SinclairDefectUnimodality/) | **False**: a simple binary rank-six matroid on 12 elements has defect (0, 1, 0, 5, 0, 0, 0). | Explicit witness; three exact reproducible checks |
 
 ## ⏳ Open
 

@@ -1,0 +1,547 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=0.94in,headheight=22.1pt,headsep=16pt,footskip=27pt]{geometry}
+\usepackage{amsmath,amsthm,amssymb,booktabs,array,xcolor,fancyhdr}
+\usepackage{newtxtext,newtxmath}
+\usepackage{microtype}
+\definecolor{ink}{HTML}{152D44}
+\definecolor{teal}{HTML}{00635F}
+\definecolor{slate}{HTML}{4A5D6F}
+\usepackage[colorlinks=true,linkcolor=teal,urlcolor=teal,citecolor=teal,
+  pdftitle={The defect of the radial derivative need not be unimodal}]{hyperref}
+\usepackage{titlesec}
+\titleformat{\section}{\large\bfseries\color{ink}}{\thesection.}{0.5em}{}
+\titlespacing*{\section}{0pt}{1.35ex plus .3ex}{.65ex}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{slate}MATROIDS \enspace / \enspace RESEARCH DRAFT}
+\fancyhead[R]{\sffamily\small\color{slate}13 DECEMBER 2026}
+\fancyfoot[L]{\sffamily\small\color{slate}The defect of the radial derivative}
+\fancyfoot[R]{\sffamily\small\color{teal}\thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{teal}\leaders\hrule height \headrulewidth\hfill}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{.48em plus .08em minus .06em}
+\setlength{\abovedisplayskip}{.45em plus .08em minus .06em}
+\setlength{\belowdisplayskip}{.45em plus .08em minus .06em}
+\setlength{\abovedisplayshortskip}{.25em}
+\setlength{\belowdisplayshortskip}{.35em}
+\setlength{\jot}{.35em}
+\setlength{\emergencystretch}{1em}
+\renewcommand{\arraystretch}{1.14}
+\raggedbottom
+\newcommand{\F}{\mathbb F}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\cl}{\operatorname{cl}}
+\newcommand{\rk}{\operatorname{rk}}
+\newcommand{\im}{\operatorname{im}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\C}{\mathcal C}
+\newcommand{\E}{\mathcal E}
+\newcommand{\up}{U}
+\newcommand{\T}{^{\mathsf T}}
+\newcommand{\wh}[1]{\widehat{#1}}
+\newcommand{\st}{\ast}
+\newcommand{\sym}{\Gamma}
+\newcommand{\hd}[1]{\textbf{\color{ink}#1}}
+\newcommand{\block}[1]{\par\smallskip{\color{teal}\bfseries #1}\enspace}
+\newcommand{\script}[1]{\texttt{\detokenize{#1}}}
+\begin{document}
+
+{\fontsize{23}{27}\selectfont\bfseries\color{ink}The defect of the radial derivative\\[1pt]need not be unimodal\par}
+\vspace{.35em}
+{\large\color{teal}A simple binary counterexample in every rank at least six\par}
+\vspace{.4em}
+
+Sinclair's Conjecture C in the second version of \cite{sin} asks whether allowing
+the radial derivative in addition to the coordinate derivatives increases the
+graded dimensions by a unimodal sequence. We construct a family in which
+the extra dimension in degree one disappears in degree two, then reappears
+with arbitrarily large multiplicity in degree three.
+
+\block{Theorem.}
+Let $m\ge5$. In $\F_2^m$ take $v_1,\ldots,v_{m-1}$ to be the first $m-1$
+unit vectors, $v_m=v_1+\cdots+v_{m-1}$, and $v_\st$ the last unit vector.
+Let $M_m$ be represented over $\F_2$ by the columns
+\[
+       (v_i,b),\qquad i\in I\cup\{\st\},\quad I=\{1,\ldots,m\},\quad b=0,1 .
+\]
+This is a simple matroid of rank $r=m+1$ on $2r$ elements. Its defect polynomial is
+\begin{equation}\label{eq:main}
+ \boxed{\displaystyle
+ H_{\beta,M_m}(q)-H^0_{M_m}(q)
+ =q+\sum_{\substack{2\le j<m/2}}\left[\binom mj-\binom m{j-1}\right]q^{j+1}.}
+\end{equation}
+In particular, $\delta_1=1>\delta_2=0<\delta_3=m(m-3)/2$.
+
+\block{The twelve-element example.}
+For $m=5$ the exact dimensions in differential degree are
+\[
+\begin{array}{c@{\quad}rrrrrrr}
+\toprule
+ k&0&1&2&3&4&5&6\\
+\midrule
+ h_k^0&1&12&61&100&61&12&1\\
+ h_k^\beta&1&13&61&105&61&12&1\\
+ \delta_k&0&\mathbf 1&\mathbf 0&\mathbf 5&0&0&0\\
+\bottomrule
+\end{array}
+\]
+These vectors also follow from two independent exact calculations in Section~\ref{sec:checks}.
+All operator ranks in this note are over $\Q$, hence agree with the real ranks.
+The finite field specifies just the matroid.
+
+\section{Flat coordinates}
+Write $\C_k^0,\C_k^\beta$ for the classical and enlarged spaces after $k$
+lowering steps. We use the rescaled basis $g_X=\beta_X e_X$ of
+\cite[Proposition 2.4]{sin}, where $\beta_X$ counts ordered bases of a flat.
+The initial vector is $1$ on the top flat. On functions in the preceding
+layer the coordinate map $L_a$ and the radial map $D$ act at an output flat
+$X$ of rank $r-k$ by
+\begin{equation}\label{eq:op}
+ (L_a f)(X)=
+ \begin{cases}f(\cl(X\cup\{a\}))& a\notin X,\\0&a\in X,\end{cases}
+ \qquad (Df)(X)=\frac{(Vf)(X)}{2r-|X|},\qquad V=\sum_a L_a .
+\end{equation}
+We suppress the common nonzero factor $r-k+1$ in the radial map.
+For a $k$-set of labels $T$ the corresponding classical column has entries
+$c_T(X)=\one_{\rk(X\cup T)=r}$. Indeed the rank must increase at every step.
+The space $\C^0_k$ is their span. For the enlarged space we take the span
+of the images of $\C^\beta_{k-1}$ under every $L_a$ and $D$.
+Thus $h_k^\circ=\dim\C_k^\circ$ for $\circ=0,\beta$, and
+$\delta_k=h^\beta_k-h^0_k$.
+
+\newpage
+\section{Pairs, bases and flats}
+Pair $i$ consists of the labels $i_b=(v_i,b)$ for $b=0,1$.
+Call the pairs in $I$ the first pairs and $\st$ the last pair.
+Projecting away the bit gives $U_{m-1,m}\oplus U_{1,1}$ after simplification.
+Our construction is Whittle's binary lift with its apex deleted, in the
+terminology of \cite[Section 3]{dllw}. The distinct nonzero columns imply
+simplicity. Their span contains the bit direction $p=(0,1)$ and projects
+onto $\F_2^m$, giving rank $m+1$.
+
+\block{Exact basis rule.}
+A set of $m+1$ columns is a basis precisely in one of two cases.
+\begin{itemize}
+\setlength\itemsep{.2em}\setlength\parskip{0pt}
+\item It misses one pair of $I$, doubles one of the other pairs (possibly
+$\st$), and chooses one label from each remaining pair.
+\item It chooses one label from every pair, and the sum of the bits in $I$
+is odd. The bit at $\st$ is unrestricted.
+\end{itemize}
+Indeed the projected columns must span. In the first case the double
+supplies $p$. In the second case the only projected relation is the sum over
+$I$, and it lifts to $p$ exactly for odd parity. This gives
+$m^2 2^{m-1}+2^m$ bases, including $432$ when $m=5$.
+
+\block{A series extension.}
+The last pair is a cocircuit, as its complement is the hyperplane of all
+first labels. Contracting $\st_0$ turns $\st_1$ into $p$. Choose an odd
+transversal $x_1,\ldots,x_m$ of the first pairs. It is a basis of the
+contraction and $\sum_i x_i=p$. The other first labels are $x_i+p$.
+Thus the contraction is the binary spike $Z_m$ with tip $p$
+\cite[before Lemma 4.10]{spike}, and $M_m$ extends its tip in series.
+
+\block{Two types of flats.}
+The projected flats have index sets $A$ with either $|A\cap I|\le m-2$
+or $I\subseteq A$. The index $\st$ is optional. If a flat spans $p$, it is
+$\wh A$, consisting of both labels at each index in a nonempty projected
+flat $A$. Its rank is $\rk(A)+1$ in terms of projected rank. Otherwise the
+span is the graph of a linear functional on the projected span. Its flat
+contains one label at each index of $A$ and has rank $\rk(A)$. All bit choices
+occur, subject only to even parity on $I$ when $I\subseteq A$. This list is
+exhaustive since projecting a subspace containing $p$ gives full fibers,
+while projection on a subspace avoiding $p$ is injective.
+
+For $2\le k\le m-1$ the flats of rank $r-k$ fall into four classes.
+Subscripts in the table are subsets of $I$. A graph row denotes the entire
+set of bit choices over the indicated indices.
+\[
+\begin{array}{clll}
+\toprule
+\text{row}&\text{type}&\text{projected indices}&\text{index size}\\
+\midrule
+ H_R&\text{both labels}&I\setminus R&|R|=k\\
+ K_S&\text{both labels}&(I\setminus S)\cup\{\st\}&|S|=k+1\\
+ X_Q&\text{graph}&I\setminus Q&|Q|=k-1\\
+ Y_R&\text{graph}&(I\setminus R)\cup\{\st\}&|R|=k\\
+\bottomrule
+\end{array}
+\]
+At $k=2$, replace $X_Q$ by a single graph type $X$ over all of $I$ with
+even parity. This occurs because $m-1$ projected circuit elements span $I$.
+
+\block{Degree one.}
+The hyperplanes are $\wh I$, the $K_S$ with $|S|=2$, and the graphs on
+all indices with even parity on $I$. Coordinate columns record absence of
+a label. A combination equal to $1$ would have total coefficient $1$ on
+pair $\st$ and $1/2$ on each first pair, since the totals on any two first
+pairs must add to one. Its average
+over graph hyperplanes would be $(1+m/2)/2\ne1$. So $D$ adds one dimension.
+In fact the extra line may be represented by $\one_{\wh I}$. Indeed, subtract
+from $1$ the coordinate columns with coefficient $1/4$ on every first
+label and $1-m/4$ on each last label. This gives $(m/2-1)\one_{\wh I}$.
+The coordinate columns are independent. In a zero combination the first
+two types force every pair total to vanish. On the graphs the individual
+bit signs are mutually orthogonal, forcing the differences to vanish too.
+
+\newpage
+\section{Classical columns on the four classes of flats}\label{sec:blocks}
+Let $W_l$ be the space of functions on the $l$-subsets of $I$. Define
+\[
+ (U_l f)(S)=\sum_{i\in S}f(S\setminus\{i\}),\qquad |S|=l+1 .
+\]
+Let $\sym$ be the group of bit flips with even parity on the first pairs
+and an independent flip on the last pair. These permutations preserve the basis rule, act transitively
+on the bits at each graph type, and fix each flat that contains whole pairs. Thus an invariant function is specified by one value per projected index set and flat type.
+An invariant vector in $\C_k^0$ is a combination of averaged classical
+columns, by averaging any expansion of that vector. For $2\le k\le m-1$
+the bits in a choice of $k$ different indices can be averaged independently,
+since some first index is unused.
+
+\block{Two independent blocks.}
+Order the rows as $(H,X)$ and $(K,Y)$. In the invariant part of $\C_k^0$
+these two blocks are independent, with respective parameters $l=k-1$ and
+$l=k$. Except for $l=1$, each block has the following description in
+$W_{l+1}\oplus W_l$.
+\begin{equation}\label{eq:block}
+  \left(U_l f,\ \tfrac12\big(U_{l-1}U_{l-1}\T+(1-l)\mathrm{Id}\big)f+
+                      U_{l-1}z\right),\qquad f\in W_l,\quad z\in W_{l-1}.
+\end{equation}
+For $l=1$ the block is simply $\im U_1$ on $H$ and an arbitrary scalar
+on $X$. The following cases establish this description.
+
+\hd{A doubled index.}
+Two doubled indices give a dependent set. With exactly one double, the
+chosen labels span $p$ and project to $k-1$ indices. They contribute
+only on graph rows. If the indices include $\st$, the other $k-2$ must be
+contained in the missing set $Q$ on $X_Q$. If they exclude $\st$, all
+$k-1$ must be in $R$ on $Y_R$. Conversely, any such support of $k-1$ indices can be realized by doubling one
+of them. These are precisely the two pure graph terms $U_{l-1}z$. At $k=2$ the doubled $\st$ gives the scalar on $X$.
+
+\hd{Distinct indices, including $\st$.}
+Let $B$ be the other $l=k-1$ indices. On $H_R$ the column is
+$\one_{B\subset R}$ and on $K$ it vanishes. Its average on $X_Q$ is
+$1/2$ if $|B\setminus Q|\le1$ and zero otherwise. Equality $B=Q$
+requires an odd transversal. With one overlap, the repeated index needs
+opposite bits. Each event has probability $1/2$. Thus the averaged matrix has entry $1/2$ on the diagonal
+and on pairs of $l$-sets differing by one exchange, and zero elsewhere. This is the matrix in \eqref{eq:block}, since
+$U_{l-1}U_{l-1}\T$ counts common $(l-1)$-subsets. On $Y_R$ the
+contribution $\tfrac12\one_{B\subset R}$ can be subtracted using the
+pure graph terms. For $k=2$ the average on $X$ is simply $1/2$.
+
+\hd{Distinct indices, excluding $\st$.}
+Now take $B$ of size $l=k$. Only $K_S$ and $Y_R$ can contribute because
+the union must include $\st$. The first has value $\one_{B\subset S}$.
+On the second the same two events give the matrix in \eqref{eq:block}.
+This proves the asserted independence and describes the entire invariant
+classical space.
+
+\block{Consequence.}
+For $l\ge2$ a vector supported on the first half of a block is classical
+precisely when its values are in $U_l\im U_{l-1}$. Indeed, the second
+coordinate of \eqref{eq:block} modulo $\im U_{l-1}$ is $(1-l)f/2$.
+Conversely, after all pure $U_l f$ on the first half are
+adjoined, one can realize any invariant function supported on the graph
+half. To produce graph values $w$, set $f=2w/(1-l)$ in \eqref{eq:block},
+cancel the first component and use $z$ to cancel the term in $\im U_{l-1}$.
+
+\block{Comparison with the spike.}
+In $Z_m$ the defect vanishes. In degree one, coefficients $1/4$ on the
+first labels and $1-m/4$ on $p$ give the constant on hyperplanes.
+For $2\le k\le m-1$ its two row types are the flats containing $p$
+(missing $k+1$ pairs) and graphs missing $k$ pairs. They have the
+$(K,Y)$ block \eqref{eq:block} with $l=k$. The same first-index columns
+work, and choosing $p$ with $k-1$ indices gives the pure graph term.
+On the first type, $V$ carries the previous classical restrictions
+$\im U_{k-1}$ into $2U_k\im U_{k-1}$. This part alone is classical by
+the consequence above. Flat sizes are constant on each type, so rescaling
+the two parts of $V$ preserves the classical space. Induction proves the claim.
+
+\newpage
+\section{How the radial operator changes the span}
+Let $\E_1=\Q\one_{\wh I}$. For $2\le k\le m-1$ let $\E_k$ be the space of
+functions supported on the $H$ rows whose values as a function of $R$
+belong to $\im U_{k-1}$. We claim
+\begin{equation}\label{eq:ind}
+             \C_k^\beta=\C_k^0+\E_k,\qquad 1\le k\le m-1 .
+\end{equation}
+Degree one was proved above. Note that $\E_2\subseteq\C_2^0$ by the
+exceptional $l=1$ block. We first check that applying coordinates to the
+extra space produces nothing outside the proposed sum.
+
+\hd{Coordinate steps.}
+From $\wh I$ a last coordinate gives zero. For $i\in I$ and bit $b$,
+\[
+ L_{i_b}\one_{\wh I}
+ =\tfrac12\big(c_{\{i_b,\st_0\}}+c_{\{i_b,\st_1\}}\big)
+     -\tfrac12c_{\{i_0,i_1\}} .
+\]
+On $H_R$ both sides record $i\in R$, on $X$ they record absence of $i_b$,
+and both vanish on $K,Y$.
+
+For $k\ge3$ take a vector in $\E_{k-1}$ with values $w=U_{k-2}z$.
+Again a last coordinate gives zero. A first coordinate $i_b$ can give
+output only on $H$ and $X$. On $H_R$ the value is $w(R\setminus\{i\})$
+if $i\in R$ and zero otherwise. This belongs to $\im U_{k-1}$ by applying
+$U_{k-1}$ to the function $T\mapsto\one_{i\in T}z(T\setminus\{i\})$,
+interpreted as zero off $i\in T$.
+
+On $X_Q$ the value is $w(Q)$ if $i\notin Q$ and the bit present at $i$
+is opposite to $b$, and zero otherwise. The invariant part is available
+by the consequence of \eqref{eq:block} after adjoining $\E_k$. For the
+sign part write $\sigma_i=(-1)^{b_i}$, where $b_i$ is the bit at $i$. For each
+$(k-2)$-set $P\subset I\setminus\{i\}$ take the column with indices
+$P\cup\{i,\st\}$, averaging over bits with the sign of the chosen bit
+at $i$. Its only values are
+$-\tfrac12\sigma_i\one_{P\subset Q}$ on $X_Q$ with $i\notin Q$.
+Indeed a single overlap at $i$ forces the opposite bit, and a transversal
+averages to zero because $P$ is nonempty. On $Y$ a successful extension
+has its unique overlap at $\st$, so the sign at $i$ averages to zero. Summing with coefficients
+$z(P)$ supplies the required sign part.
+
+\hd{Radial steps.}
+Let $\Pi$ be the projection that keeps the $H,K$ rows and sets the graph rows to zero. Output flats of
+rank $r-k$ have size $2(r-k-1)$ on $H,K$ and $r-k$ on the graphs,
+except for the special $X$ at $k=2$. Thus for $2\le k\le m-1$
+\begin{equation}\label{eq:D}
+ D=\frac{V}{r+k}+
+       \left(\frac1{2k+2}-\frac1{r+k}\right)\Pi V + B_k .
+\end{equation}
+Here $B_k=0$ for $k\ge3$. Since $|X|=m$ at $k=2$, we have
+$B_2=(1/(r+1)-1/(r+2))\Pi_X V$, where $\Pi_X$ keeps just these rows.
+This term is classical. An $X$ extends by any of its $m$ opposite labels
+to $\wh I$, or by either last label to a graph hyperplane. Thus, on $X$,
+$V\one_{\wh I}=m$, $Vc_{\{i_b\}}=2\one_{i_b\notin X}$ for $i\in I$, and
+$Vc_{\{\st_b\}}=m+1$. The doubled $\st$ column gives the constant
+supported on $X$. Taking the difference of the two coordinate identities
+above for $b=0,1$ supplies the individual bit signs supported on $X$.
+
+For an input $x$ write $h$ for its values on $H$ and $a$ for its values
+on $K$. At degree one use $h(\{i\})=x(\wh I)$ for every $i$. Directly
+adding either bit at a missing index gives
+\[
+              (\Pi Vx)_H=2(U_{k-1}h+a),\qquad
+              (\Pi Vx)_K=2U_k a .
+\]
+Indeed $a\in\im U_{k-1}$ by induction and the $K$ block of \eqref{eq:block},
+with the degree-one case supplied by the pair totals in Section~2.
+The $H$ output lies in $\E_k$ and the pure $K$ output is classical by
+\eqref{eq:block}. The coordinate argument handles the first term in \eqref{eq:D},
+so this proves the upper inclusion in \eqref{eq:ind}.
+
+\newpage
+\hd{Recovering the entire extra space.}
+For $3\le k<m-1$ the coefficient of $\Pi V$ in \eqref{eq:D} is nonzero.
+Use classical input columns with $k-1$ distinct first indices and no
+$\st$. They have $h=0$, and their $a$ span $\im U_{k-1}$ since the
+chosen indices must be contained in the missing $k$-set on $K$.
+Subtract $Vx/(r+k)$ from $Dx$, rescale and subtract the pure classical
+$K$ output. This produces all of $\E_k$ on $H$. At $k=m-1$, $\E_k$
+is already classical by the dimension calculation below. This completes
+the induction.
+
+\section{Dimensions and the strict dip}\label{sec:dims}
+For $3\le k\le m-1$ put $l=k-1$. By \eqref{eq:block} and the fact that
+$\E_k$ is invariant, the dimension it adds to $\C_k^0$ is
+\begin{equation}\label{eq:diff}
+ \dim\im U_l-\dim U_l\im U_{l-1}.
+\end{equation}
+Use the standard inner product on each $W_l$. Counting single exchanges
+of indices gives
+\[
+ U_l\T U_l-U_{l-1}U_{l-1}\T=(m-2l)\mathrm{Id}_{W_l}.
+\]
+The off-diagonal entries agree and the two diagonals count $m-l$ and
+$l$ choices. For $l<m/2$ both $U_l$ and $U_{l-1}$ are injective, so
+\eqref{eq:diff} is $\binom ml-\binom m{l-1}$. For $l\ge m/2$ the same
+identity shows that $U_l$ vanishes on $\ker U_{l-1}\T$. Hence its image
+is already attained on $\im U_{l-1}$ and \eqref{eq:diff} is zero. This
+justifies the last induction step because $m-2\ge m/2$.
+
+Finally $\delta_0=\delta_r=0$ and $\delta_{r-1}=0$ by classical apolar
+symmetry and $h_1^0=2r$, the full dimension of the rank-one layer.
+Together with $\delta_1=1$ and $\delta_2=0$, this proves
+\eqref{eq:main}.\hfill$\square$
+
+\block{A concrete witness to the increase.}
+For $m=5$ let $t$ on pairs be $+1$ on $12,34$, $-1$ on $13,24$ and
+zero elsewhere. Its sum at every index is zero. Thus $t\in\ker U_1\T$
+and $U_2t$ is nonzero by injectivity. The vector supported on $H$ with
+these values belongs to $\E_3$ and is outside the classical space by
+\eqref{eq:block}. For an explicit word expression let
+$x=\sum_{i<j}t_{ij}c_{\{i_0,j_0\}}$. Its $H$ values vanish and its $K$
+values are $U_2t$. Here $U_3U_2t=0$ since on a four-set the sum of $t$
+is zero. Equation~\eqref{eq:D} therefore gives
+\[
+ \left(D-\frac19 V\right)x
+   =\frac1{36}\,\one_H\, U_2t .
+\]
+In this expression $\one_H\, U_2t$ means extension by zero off $H$.
+The factors $1/8$ and $1/9$ in degree three distinguish four-element
+flats from three-element flats. They account for the new direction.
+
+\block{An explicit separating functional.}
+Write $\overline f(X_Q)$ for the mean over the eight bit choices of $X_Q$
+at $k=3$. On the entire output space define
+\[
+ \lambda(f)=\sum_{|Q|=2}t_Q\,\overline f(X_Q)
+          +\frac12\sum_{|R|=3}(U_2t)(R)\,f(H_R).
+\]
+Every classical triple column is killed by $\lambda$. A triple with no
+last label contributes nothing to either term. A triple that uses the
+last pair and has a repeated index contributes on $X_Q$ only when its
+first index is in $Q$, so the zero sums at each index apply. For the
+remaining case, let $B$ be its two distinct first indices. The means
+on $X_Q$ are $\tfrac12\one_{B\cap Q\ne\varnothing}$ and the values on
+$H_R$ are $\one_{B\subset R}$. The first sum is $-t_B/2$ and the second is
+$t_B/2$ because $U_2\T U_2t=t$. The displayed radial combination gives
+\[
+        \lambda\big((D-V/9)x\big)=\frac{\|U_2t\|^2}{72}
+          =\frac{\|t\|^2}{72}=\frac1{18}.
+\]
+This witnesses a new degree-three vector without computing a matrix rank.
+
+\newpage
+\section{The classical dimensions}\label{sec:ordinary}
+For completeness, the same calculation gives all the classical ranks.
+Write $c_j=\binom mj$ in this section (with an integer subscript),
+and put
+\[
+ F_l=c_l+\min(c_{l-1},c_{l+1}),\qquad
+ T_l=\min\left(\binom{m-1}{l-1},\binom{m-1}l\right).
+\]
+For $2\le k\le m-1$ one has
+\begin{align}
+ h^0_k={}&F_{k-1}+F_k+m(T_{k-1}+T_k)+\min(c_{k-1},c_k)\notag\\
+         &\quad+\one_{k>2}c_{k-1}+\one_{k<m-1}c_k .\label{eq:h0}
+\end{align}
+The remaining entries are $h^0_0=h^0_r=1$ and
+$h^0_1=h^0_{r-1}=2r$.
+
+\hd{Invariant part.}
+By the identity in Section~\ref{sec:dims} and complementation,
+the inclusion map between consecutive subset sizes has full possible
+rank. In \eqref{eq:block}, if $2\le l\le m/2$, the first component
+determines $f$ and the second adds $\dim\im U_{l-1}=c_{l-1}$.
+For $l>m/2$ the graph term $U_{l-1}z$ is arbitrary and the first
+component ranges over all of $W_{l+1}$. This gives $F_l$ in both
+cases, and the exceptional block has dimension $m+1=F_1$.
+
+\hd{Signed averages.}
+For columns on $k$ distinct indices, average over all their bit choices
+after multiplying by the product of the bit signs on any specified
+subset of those indices. These signed averages span the original columns
+by the elementary Fourier expansion on a Boolean cube. A nonempty sign
+set gives zero on flats spanning $p$. On an ordinary graph row a nonzero column
+entry requires one overlap with opposite bits or an odd transversal.
+On the exceptional row $X$ at $k=2$, the indices must be $i,\st$ and
+the bit at $i$ must be opposite to that present. If there is one overlap, only the sign at that index survives a nonconstant average.
+In the transversal case only the product of all chosen first signs survives. The last bit plays no part in the parity test.
+
+For a fixed first index $i$, the sign at a single overlap gives on
+$X_Q$ the matrix from Section~4. It is the inclusion matrix for
+$(k-2)$-sets into $(k-1)$-sets on $I\setminus\{i\}$, multiplied rowwise
+by $-\sigma_i/2$. It has rank $T_{k-1}$. When $k=2$ the column on $X$
+is just $-\sigma_i/2$, also of rank $T_1=1$. On $Y_R$ the analogous
+matrix uses $(k-1)$-sets into $k$-sets on $I\setminus\{i\}$ and has
+rank $T_k$. The two contributions use columns with and without $\st$,
+respectively. A sign at $\st$ contributes on $Y_R$ alone with rank
+$\min(c_{k-1},c_k)$, using $U_{k-1}$ on $I$.
+
+For an odd transversal the surviving product gives the product of all
+first signs present on the graph row, up to a nonzero scalar. Its
+support is the single graph type complementary to the chosen indices.
+This gives one further dimension per $X_Q$ when $k>2$, and one per
+$Y_R$ when $k<m-1$. At $k=2$ the row $X$ already includes all first
+indices and admits only an overlap. At $k=m-1$ a $Y_R$ has only one first
+index, whose sign is already present from the overlap columns.
+
+On each graph type the listed sign functions are independent, since the
+bits there are free. On the exceptional even-parity $X$ only the constant
+and individual signs are used, and they are orthogonal. The ranks therefore add. This proves
+\eqref{eq:h0}. In particular for $m=5$ its middle rank is
+$15+15+40+10+10+10=100$.
+
+\newpage
+\section{Reproducing the twelve-element calculation}\label{sec:checks}
+For $m=5$ take the indices in the order $1,2,3,4,5,\st$.
+Each pair contributes its bit-zero label first. Encoding a binary column
+with the bit coordinate least significant gives the ordered list
+\[
+             2,\ 3,\ 4,\ 5,\ 8,\ 9,\ 16,\ 17,\ 30,\ 31,\ 32,\ 33.
+\]
+The files \script{bases.hex} and \script{flats.tsv} use twelve-bit subset
+masks written in hexadecimal. Bit $0$ of a mask selects the first column,
+bit $11$ the last. The $494$ flats by increasing rank have counts
+\[
+                         (1,12,66,175,196,43,1).
+\]
+Both checks below are deterministic, standalone Python programs. Neither
+uses a finite-field rank calculation for the Hilbert dimensions.
+
+\block{Ordered flat coordinates.}
+\script{check_flats.py} computes all $4096$ binary spans by XOR, closes
+every subset, and counts bases of each flat. In the original $e_X$
+coordinates the entry for $X\lessdot Y$ of an allowed atom map is
+$\beta_X/\beta_Y$, where $\beta_X=\rk(X)!\,b(X)$ and $b(X)$ is the
+number of unordered bases of $X$. The radial entry is
+\[
+  \frac{\beta_X}{\beta_Y}\,\frac{\rk(Y)\,|Y\setminus X|}{12-|X|}.
+\]
+The program checks the radial identity at every level, clears common
+denominators, and retains independent columns by exact integer elimination.
+
+\block{Monomials and words.}
+\script{check_words.py} uses the two-case basis rule of Section~2,
+checks basis exchange and simplicity, and forms the squarefree basis
+polynomial. At an independent monomial $T$, the coordinate derivative
+reads the coefficient at $T\cup\{a\}$ for a new admissible $a$.
+The radial map takes the mean over these admissible extensions up to the
+common degree factor. This is \eqref{eq:op} because exactly the labels
+outside $\cl(T)$ are admissible. Starting from the basis polynomial, the
+program keeps every distinct nonzero word image up to scalar. It computes
+ranks by fraction-free symmetric elimination on integer Gram matrices.
+The two basis lists agree byte for byte. A separate identity check,
+\script{check_dip.py}, evaluates the separating functional of Section~5
+and verifies the degree-two span inclusions directly.
+
+\[
+\begin{array}{c@{\quad}rrrrrrr}
+\toprule
+\text{Differential degree}&0&1&2&3&4&5&6\\
+\midrule
+\text{Independent monomials}&432&656&480&220&66&12&1\\
+\text{Classical images up to scale}&1&12&66&175&196&43&1\\
+\text{Enlarged images up to scale}&1&13&91&468&2116&5455&1\\
+\bottomrule
+\end{array}
+\]
+The ranks from each calculation are those on page one. The example also
+satisfies the front-loading inequalities of the first version of
+\cite{sin}. Chahal and Gupta \cite[Section 8]{cg} distinguish that
+withdrawn question from the revised defect conjecture. The dip here
+directly contradicts the revised statement.
+
+\begingroup\small
+\renewcommand{\refname}{References}
+\begin{thebibliography}{4}
+\setlength{\itemsep}{.2em}
+\setlength{\parskip}{0pt}
+\bibitem{sin} T. Sinclair, \emph{The radial derivative on the graded
+M\"obius algebra}, \href{https://arxiv.org/html/2608.18519v2}{arXiv:2608.18519v2}
+(2 December 2026).
+\bibitem{cg} G. K. Chahal and A. Gupta, \emph{Exponential and graphic
+counterexamples to Sinclair's front-loading conjecture},
+\href{https://arxiv.org/html/2611.40575v1}{arXiv:2611.40575v1} (2026).
+\bibitem{dllw} A. Divoux, M. Larson, C. Lowen and S. Wang, \emph{Matroid
+flat counts can have many peaks}, \href{https://arxiv.org/html/2608.07342v1}{arXiv:2608.07342v1}
+(2026).
+\bibitem{spike} J. D. Douthitt and J. Oxley, \emph{Classes of binary matroids
+with small lists of excluded induced minors},
+\href{https://arxiv.org/html/2412.05739v1}{arXiv:2412.05739v1} (2024).
+\end{thebibliography}
+\endgroup
+\end{document}
