@@ -1,0 +1,204 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[top=0.93in,bottom=0.94in,left=0.98in,right=0.98in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amsthm,booktabs,newpxtext,newpxmath,microtype,xcolor}
+\usepackage[hidelinks]{hyperref}
+\definecolor{sea}{HTML}{09665E}
+\definecolor{ink}{HTML}{172B3B}
+\hypersetup{colorlinks=true,urlcolor=sea,linkcolor=sea}
+\pagestyle{empty}
+\setlength{\parskip}{5.0pt}
+\setlength{\parindent}{0pt}
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+\newcommand{\sect}[1]{\par\addvspace{8pt}{\Large\bfseries\color{ink}#1\par}\nobreak\smallskip}
+\newcommand{\subt}[1]{\par\addvspace{4pt}{\bfseries\color{sea}#1}\enspace}
+\newcommand{\ellw}{\ell(w)}
+\newcommand{\ellx}{\ell(x)}
+\newcommand{\Des}{\operatorname{Des}}
+\newcommand{\rc}{\operatorname{rc}}
+\newcommand{\inv}{\operatorname{inv}}
+\newcommand{\ql}[1]{[q^{#1}]}
+\newcommand{\file}[1]{\texttt{\small #1}}
+\newcommand{\WW}{w_{\!0}}
+\newcommand{\refx}[1]{{\color{sea}\textsf{[#1]}}}
+\newcommand{\finish}{\hfill\(\square\)}
+\begin{document}
+\raggedbottom
+{\fontsize{22}{26}\selectfont\bfseries\color{ink} A sharp bound for common right descents\\[-1pt] in length-thirteen Bruhat intervals\par}
+\vspace{5pt}
+Let \(P_{x,w}\) be the ordinary Kazhdan--Lusztig polynomial in the symmetric group.
+For odd \(d=\ellw-\ellx>0\), write \(\mu(x,w)=\ql{(d-1)/2}P_{x,w}\). Length counts inversions, and right multiplication by \(s_i\) exchanges positions \(i,i+1\).
+
+\subt{Theorem.}Suppose \(x\le w\) in \(S_{12}\), \(d=13\), \(x^{-1}w\) has three cycles including fixed points, and the pair is uncompressible. Then \(\mu(x,w)\le4\). In particular, for every common right descent \(s\),
+\[
+             \mu(x,w)-\mu(xs,ws)\le4.
+\]
+Equality occurs for a connected interval with positive \(\mu(x,w)\).
+
+The implication uses nonnegativity of the coefficients. Thus the theorem proves Conjecture B.4.7 in \refx{1}, with its best possible constant. The upper bound on \(\mu\) needs no connectedness test. The proof below combines a minimality argument and a finite computation with two independent checks.
+
+\sect{An interval attaining the bound}
+Use one-based notation and take \(s=s_3\). The endpoints are
+\[
+\begin{aligned}
+ x&=(1,4,3,2,9,8,7,6,5,12,11,10),\\
+ w&=(4,6,9,1,11,12,2,7,3,8,10,5).
+\end{aligned}
+\]
+Their lengths are \(16,29\), falling to \(15,28\) after applying \(s\). The relative permutation has three cycles.
+\[
+ x^{-1}w=(1\,\,2\,\,8\,\,7\,\,4)(3\,\,5\,\,11\,\,12\,\,9)(6\,\,10).
+\]
+No entry agrees at the same position, so none is cancellable. Starting at \(x\), the following position swaps each increase length by one and end at \(w\).
+\[
+\begin{gathered}
+(1,2),\ (2,3),\ (2,8),\ (3,4),\ (3,5),\ (5,6),\ (5,11),\\
+(6,7),\ (6,10),\ (8,9),\ (8,10),\ (10,11),\ (11,12).
+\end{gathered}
+\]
+This saturated chain proves comparability and connects all twelve vertices. Both the descent recurrence and the path calculation on page 4 give
+\[
+\begin{aligned}
+ P_{x,w}   &=1+10q+38q^2+71q^3+70q^4+32q^5+4q^6,\\
+ P_{xs,ws} &=1+9q+30q^2+48q^3+38q^4+12q^5.
+\end{aligned}
+\]
+The drop is \(4-0=4\). This same interval \textbf{disproves Conjecture B.6.1} in \refx{1}. Indeed, \(G=(13-12-3+2)/2=0\), yet its leading coefficient is four.
+\newpage
+
+\sect{1\quad A class closed under shortening}
+For a pair in \(S_n\), put \(c=\#\mathrm{cycles}(x^{-1}w)\). Let \(h\) count positions \(i\) with
+\(x(i)=w(i)=j\) for which the numbers of entries at least \(j\) before \(i\) agree in the two words. Uncompressible means \(h=0\).
+For now keep \(n=12\) fixed, allow odd gaps \(1\le d\le13\), and impose
+\[
+          d-n+c\le4,\qquad n+c-2h\ge d+2.                    \tag{1}
+\]
+At \(d=13\) these conditions force exactly \(c=3,h=0\).
+
+Suppose \(\mu\ge5\) for a pair in this class. Minimize \(d\), then \(\ellx\). A cover has coefficient one, so \(d\ge3\). Write \(D(p)=\{i:p(i)>p(i+1)\}\). Positivity at the largest permitted degree implies \(D(w)\subseteq D(x)\), and likewise on inverses. Indeed, if \(i\in D(w)\setminus D(x)\), the equality \(P_{x,w}=P_{xs_i,w}\) reduces the gap by one and forces this coefficient to vanish \refx{2}.
+
+\subt{Symmetries.}Inversion of both endpoints and \((x,w)\mapsto(\WW w,\WW x)\), where \(\WW\) is the longest element, preserve \(\mu,d,c,h\). For \(\mu\) see Fact 6 of \refx{2}. At a common entry, transposing the permutation matrices preserves the difference between their northwest rectangle counts. Complementing values and exchanging endpoints preserves equality of the two prefix counts as well. Reversal of both words combined with value complementation has the same invariances. Since \(\ell(\WW w)=66-\ellw\), minimality implies \(2\ellx+d\le66\).
+
+\subt{Forced descents.}If \(w(i)>w(i+2)\), then the corresponding triple of \(x\) must be decreasing. The same holds on inverses. For pattern \(321\) this follows from descent inclusion. For \(312\), write \(s=s_i,t=s_{i+1}\). Unless \(x\) has pattern \(321\), the elementary right star operation \refx{2}, Fact 7, gives
+\[
+\begin{array}{c@{\quad}c@{\quad}c@{\quad}c}
+ (x,w)\text{ patterns}&\text{new endpoints}&\text{new patterns}&\text{gap}\\ \midrule
+ (312,312)&(xs,ws)&(132,132)& d\\
+ (213,312)&(xt,ws)&(231,132)& d-2 .
+\end{array}
+\]
+Both moves preserve \(\mu\). A positive value ensures the new pair is comparable in the displayed orientation. Pattern \(231\) follows by reversing and complementing. In the first row \(c\) is preserved by conjugation, and the common descent preserves \(h\). A common entry that moves across its neighbor crosses a smaller entry in both words, or a larger one in both. Thus the first row contradicts minimality of \(\ellx\).
+
+\subt{Why the second row stays in (1).}Write primes for the new data. Then \(Q'=tQs\) for \(Q=x^{-1}w\), so \(c'\le c+2\). Outside the triple the cancellation tests do not change. Let \(a\) be the number of cancellable positions in the new triple, so \(h'-h\le a\) and \(a\le2\) by the two different patterns. Such positions are singleton cycles of \(Q'\). In recovering \(Q=tQ's\), at least \(a\) of the two transpositions join cycles. For \(a=1\) the first swap touching that singleton joins it to another cycle. For \(a=2\) the three positions start in distinct cycles, so both swaps join. Hence \(c'\ge c+2a-2\), also true for \(a=0\). This proves both inequalities in (1) with \(d'=d-2\), contradicting minimality of \(d\).
+
+\subt{Recurrence check of the two moves.}Put \(u=ws\), whose triple is \(132\). In (B.17) the first term is \(\mu(xt,u)\) by descent invariance at \(t\). For a nonzero correction, a \(t\)-ascent of \(z\) forces \(z=ut\) by descent inclusion and lifting at gap one. This is impossible since \(ut\) ascends at \(s\). A \(t\)-descent forces \(z=xt\) by the same argument below \(z\). This cancels the first term in row one. In row two \(xt\) ascends at \(s\), and \(\mu(xs,u)=0\) since \(xs\) ascends at \(t\).
+\newpage
+
+\sect{2\quad Exhaustive enumeration and a pruning bound}
+Define \(F(p)\) to contain \(D(p)\) and both \(i,i+1\) for each \(p(i)>p(i+2)\). Every minimal exception must satisfy
+\[
+      F(w)\subseteq D(x),\qquad F(w^{-1})\subseteq D(x^{-1}). \tag{2}
+\]
+The following finite computation excludes all such exceptions. It uses integer arithmetic and keeps the twelve positions throughout.
+
+\subt{Enumerating both endpoints.}For each odd \(d=3,5,\ldots,13\) and \(0\le k\le\lfloor(66-d)/2\rfloor\), list all lower words of length \(k\) and upper words of length \(k+d\). In \file{check12.cpp}, placing the largest remaining value in the slot with exactly \(j\) free slots to its right accounts for \(j\) inversions. With \(r\) slots left afterwards, the remaining inversion count must lie between \(0\) and \(\binom r2\). This recursion is bijective. The counts are checked against the coefficients of \(\prod_{i=1}^{12}(1+t+\cdots+t^{i-1})\).
+
+Group lower words by their exact two descent sets. For each upper word retain only those groups containing both required sets in (2), by enumerating every subset of the complementary bits. A run of \(b\) required descents already costs \(\binom{b+1}2\) inversions. A word that cannot fit the lower length is skipped. Choose the lexicographically least upper word under inversion and simultaneous reversal and complementation, retaining all lower words in ties. These operations preserve the conditions and objective.
+
+Test \(x\le w\) by comparing the sorted prefixes of every size componentwise. Compute \(h,c\) directly and test (1). The table counts rows with the stated symmetry convention. The third column includes every surviving row before coefficient evaluation.
+
+\begin{center}\small
+\begin{tabular}{r r r r}
+\toprule
+\(d\) & Comparable under (2) & Also satisfying (1) & Require exact inversion\\
+\midrule
+3&1,586,802&1,586,802&0\\
+5&3,484,704&3,484,607&0\\
+7&4,794,015&4,512,875&0\\
+9&4,897,016&2,933,274&0\\
+11&4,116,174&807,695&1,955\\
+13&2,881,558&34,444&401\\
+\midrule
+Total&21,760,269&13,359,697&2,356\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subt{Upper bound.}For \(K_j(a,b)=\ql{j}P_{a,b}\), use zero on incomparable pairs, \(K_0=1\) on comparable ones, and zero for \(j>0\) when \(\ell(b)-\ell(a)\le2j\). Repeatedly raise \(a\) along any missing right or left descent of \(b\), preserving the polynomial. When the descent sets are contained, choose a right descent \(s\) of \(b\). The ordinary KL recurrence gives
+\[
+      K_j(a,b)\le K_j(as,bs)+K_{j-1}(a,bs).                    \tag{3}
+\]
+All subtracted terms are nonnegative. Recurse on (3), capping the sum at five. By induction this dominates \(\min(5,K_j)\). A bound below five in any symmetry image excludes the original pair, since only its top coefficient is being compared across duality.
+\newpage
+
+\sect{3\quad Exact inversion for the remaining 2,356 pairs}
+The 2,356 remaining pairs are evaluated by \file{paths.cpp}. For a fixed upper endpoint \(w\), process every \(y\in[x,w]\) in decreasing length, starting with \(P_{w,w}=1\). At positive gap \(g=\ell(w)-\ell(y)\), form
+\[
+ B_y=\sum_{y<z\le w} R_{y,z}(q)\,P_{z,w}(q)
+     =q^gP_{y,w}(q^{-1})-P_{y,w}(q).                          \tag{4}
+\]
+The negative of the part of \(B_y\) in degrees \(j<g/2\) is \(P_{y,w}\). The program checks (4) in \emph{every} degree at every vertex, including vanishing of the middle coefficient when \(g\) is even.
+
+\subt{Path weights.}By Dyer's formula \refx{3}, use all upward transposition edges, including jumps longer than a cover. A jump of length \(b\) has weight \(q^{(b-1)/2}(q-1)\). A path of \(r\) edges of total length \(L\) thus has weight \(q^{(L-r)/2}(q-1)^r\). The sum over paths with strictly decreasing lexicographic labels from \(y\) to \(z\) is \(R_{y,z}\), since reverse lexicographic order is a reflection order.
+
+To compute the sum without enumerating paths individually, store at \(z\) the polynomial \(P_{z,w}\) plus contributions of all nonempty paths whose first label is below a given cutoff. For an edge \(y\to z\) with label \(t\), multiply its weight by the stored sum at cutoff \(t\). Summing these products gives \(B_y\) by the unique first edge of a nonempty path. Prefix sums in label order implement every cutoff. The code checks integer additions and subtractions for overflow.
+
+\begin{center}\small
+\begin{tabular}{r r r r r r r r}
+\toprule
+Gap & \(c\) & \(h\) & \(\mu=0\) & \(\mu=1\) & \(\mu=2\) & \(\mu=3\) & \(\mu=4\)\\
+\midrule
+11&5&2&7&451&0&0&1,497\\
+13&3&0&6&146&37&89&123\\
+\bottomrule
+\end{tabular}
+\end{center}
+These counts exhaust the final column on page 3. The calculation visits 31,481,480 vertices and 217,008,219 directed edges across those intervals. No row can witness \(\mu\ge5\). This contradicts the assumed minimal exception and proves the theorem.\finish
+
+\subt{Check on the equality example.}The independent Python implementation \file{witness.py} uses arbitrary-precision integers and checks examples with both reflection orders. For \(P_{x,w}\), \(P_{xs,ws}\), and \(P_{x,ws}\) it counts \(45{,}440\), \(35{,}584\), and \(16{,}016\) interval elements. The last polynomial is \(1+8q+23q^2+32q^3+22q^4+6q^5\).
+In (B.17) of \refx{1}, each of the following indices contributes \(1\cdot1\).
+\[
+\begin{aligned}
+ z_1&=(1,4,3,2,11,9,7,6,5,12,10,8),\\
+ z_2&=(1,4,3,2,9,12,7,6,5,8,11,10).
+\end{aligned}
+\]
+Their gaps above \(x\) are \(3\) and \(1\), respectively. The total correction is \(6-4=2\), so nonnegativity excludes any additional nonzero terms.
+\newpage
+
+\sect{4\quad Independent verification by descent recurrence}
+A second calculation varies the number \(n\) of positions from 3 to 12. A cancellable position can be deleted with standardization, preserving \(d\) and the KL polynomial \refx{2}, Fact 8. Each deletion lowers \(n,c,h\) by one, since it removes a fixed point and affects the remaining prefix differences equally. Both inequalities in (1) are therefore unchanged. A minimal exception, minimizing \(d\), then \(n\), then the lower length, must have \(h=0\). The proof on page 2 applies with \(66\) replaced by \(\binom n2\). The case \(n<3\) cannot have gap at least three.
+
+\file{generate.cpp} fills the positions from left to right using Lehmer digits. It chooses a symmetry representative on the \emph{lower} word, compares prefix ranks by packed integer counts and joins exact descent sets with required ones. The descent recurrence evaluates every surviving row exactly. Stabilizers may retain repeated symmetry images. At \(n=12,h=0\), the paired orbit sets agree after removing those repetitions.
+
+\subt{Second coefficient algorithm.}For a common descent \(s\) of \(a,b\), set \(u=bs\). The exact correction to subtract from the right side of (3) is
+\[
+  \sum_{\substack{a\le z<u,\ zs<z\\r=\ell(u)-\ell(z)\ {\rm odd}\\1\le r\le 2j-1}}
+       \mu(z,u)\, K_{j-(r+1)/2}(a,z).
+\]
+The program \file{evaluate.cpp} lists the lower covers of \(u\) for \(r=1\). For \(r\ge3\) it generates the admissible intermediate words by prefix bounds, imposing the two descent inclusions necessary for \(\mu(z,u)>0\). If the running result reaches zero, positivity forces every further correction to vanish. It checks all 2,356 full polynomials from page 4 coefficient by coefficient as well.
+
+\begin{center}\small
+\begin{tabular}{r r r r r r r}
+\toprule
+Gap&Rows&\(\mu=0\)&\(\mu=1\)&\(\mu=2\)&\(\mu=3\)&\(\mu=4\)\\
+\midrule
+3, 5&0&0&0&0&0&0\\
+7&6&3&3&0&0&0\\
+9&1,101&1,039&62&0&0&0\\
+11&20,405&18,053&2,348&0&0&4\\
+13&38,939&29,432&9,018&200&109&180\\
+\midrule
+Total&60,451&48,527&11,431&200&109&184\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subt{Reproduction.}From the source directory run \file{python3 verify.py} for the fixed-size proof, or \mbox{\file{python3 verify.py -{}-both}} for both checks. The verifier checks the inversion-number ranges, recomputes the results, and compares them with the supplied records.
+
+\subt{References.}\small
+\refx{1} M.\,R.~Zeng et al., \emph{PatternMiner}, \href{https://arxiv.org/pdf/2611.33966}{arXiv:2611.33966}, Appendix B.4.4 and B.6.2.\par
+\refx{2} G.\,S.~Warrington, \emph{Equivalence classes for the \(\mu\)-coefficient of Kazhdan--Lusztig polynomials in \(S_n\)}, \href{https://arxiv.org/pdf/1010.3961}{arXiv:1010.3961}, Facts 5--8.\par
+\refx{3} G.\,T.~Barkley and C.~Gaetz, \emph{The BBDVW conjecture for Kazhdan--Lusztig polynomials of lower intervals}, \href{https://doi.org/10.1093/imrn/rnag022}{IMRN 2026, rnag022}, Definition 2.2 and Theorems 2.3--2.4.
+\end{document}

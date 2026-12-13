@@ -30,7 +30,7 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 
 | ✅ Proved (true) | ❌ Disproved (false) | ⏳ Open |
 |:-:|:-:|:-:|
-| **31** | **16** | **31** |
+| **32** | **17** | **30** |
 
 *Verification* says how a result is known. **Lean-verified**: checked by the Lean kernel. **Computer-assisted / computer-checked**: an exact computation, reproducible from the folder. **AI research**: produced by MathResearchLab's AI agents and not yet checked by a human. Treat it as a lead, not a theorem. Problems marked 🤖 were found and researched by MathResearchLab (`platform/`). New folders are picked up automatically. To change a problem's category or summary, edit `problems.toml`.
 
@@ -38,6 +38,7 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 
 | Problem | Result | Verification |
 |---|---|---|
+| [A common right descent decreases the length-thirteen Kazhdan–Lusztig coefficient by at most four](Conjectures/CommonRightDescentDecreases/) 🤖 | **Proved, sharp**: the maximum coefficient drop is four (PatternMiner B.4.7). | Computer-assisted proof; two exact replays |
 | [A000032: Forberg’s and Purath’s Lucas divisibility observations](Conjectures/A000032LucasNumbersBeginning/) | All four normalized clauses hold. Purath’s second observation is a forward implication; its converse fails at p=401. | Lengyel and Vinson; finite-field proof of the forward implication |
 | [A000122: Plouffe’s Jacobi theta special value](Conjectures/A000122ExpansionJacobiTheta/) | The exact sum equals π^(1/4)/Γ(3/4), a classical theta value cited in Romik’s paper. | Classical evaluation (Romik, equations (1) and (3)); Euler reflection |
 | [A000188: Yanev’s square-multiple identity](Conjectures/A0001881NumberSolutions/) | For every positive n, the number of roots of x² ≡ 0 mod n equals the number of squares among n, 2n, …, n². | Published proof (Fried, Theorem 1) |
@@ -82,6 +83,7 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 | [Evnin: polynomial recurrence for a nonlocal quartic model](Conjectures/EvninNonlocalQuarticRecurrence/) | No fixed-width polynomial-coefficient linear recurrence for the specified Gaussian-field perturbation. The broader question for local interactions remains open. | Mathematical proof |
 | [Hypercube path extension: local degree test](Conjectures/HypercubePathLocalDegreeCriterion/) | The local degree test is insufficient; counterexamples exist in every dimension at least four. | Explicit construction and proof |
 | [Inscribed squares in hypercube Hamiltonian cycles (Sagols–Morales-Luna)](Conjectures/HypercubeSquares/) | **False**; square-free Hamiltonian cycle of Q_8 (also Q_9, Q_10); true for n ≤ 6 | Lean-verified |
+| [Leading KL coefficient in genus-zero Bruhat intervals (PatternMiner B.6.1)](Conjectures/LeadingKLCoefficientGenus/) 🤖 | **False**: a connected, uncompressible genus-zero interval of length 13 has leading coefficient four. | Explicit witness; independently computed exactly |
 | [Mansour’s proposed length-five exactly-once list (Research Direction 6.6)](Conjectures/MansourLengthFiveProposedList/) | The list misses {12232, 12322}. The corrected classification has five nonsingleton classes, not four. | Counterexample by a bijection; exact counts distinguish it from the listed classes |
 | [Order sequences of equal-order simple groups (Cameron–Dey Q8.5)](Conjectures/OrderSequenceSimple/) | **Answered: no**; PSp(6,5) and Ω(7,5) (also PSp(8,3), Ω(9,3)) have incomparable order sequences | Computer-assisted (GAP, cross-checked) |
 | [Parity vectors of Hamiltonian cycles of Qₙ are the balanced vectors (Sagols–Morales-Luna)](Conjectures/ParityVectors/) 🤖 | The 'if' direction is false: in $Q_3$ with $k=4$ the balanced vector 0011 is never a parity vector (for $k=2^{n-1}$ every parity vector alternates) | Elementary proof + exhaustive computer check (n ≤ 4) |
@@ -99,7 +101,6 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 | [A combinatorial interpretation of Kronecker coefficients](Conjectures/CombinatorialInterpretationKroneckerCoef/) 🤖 | AI research run finished; see the folder's report. | AI research (not human-reviewed) |
 | [A combinatorial interpretation of ordinary Schubert structure constants](Conjectures/CombinatorialInterpretationOrdinarySchub/) 🤖 | AI research run finished; see the folder's report. | AI research (not human-reviewed) |
 | [A combinatorial interpretation of symmetric-group character-table row sums](Conjectures/CombinatorialInterpretationSymmetricGrou/) 🤖 | AI research run finished; see the folder's report. | AI research (not human-reviewed) |
-| [A common right descent decreases the length-thirteen Kazhdan–Lusztig coefficient by at most four](Conjectures/CommonRightDescentDecreases/) 🤖 | AI research run finished; see the folder's report. | AI research (not human-reviewed) |
 | [A zero–one bound for the top permitted Kazhdan–Lusztig coefficient when $G=0$](Conjectures/ZeroOneBoundTop/) 🤖 | AI research run finished; see the folder's report. | AI research (not human-reviewed) |
 | [A000041: a(n) is the number of partitions of n (the partition numbers).](Conjectures/A000041NNumberPartitions/) 🤖 | AI research run finished; see the folder's report. | AI research (not human-reviewed) |
 | [A000166: Subfactorial or rencontres numbers, or derangements: number of permutations of n elements with no fixed points.](Conjectures/A000166SubfactorialOrRencontres/) 🤖 | AI research run finished; see the folder's report. | AI research (not human-reviewed) |
