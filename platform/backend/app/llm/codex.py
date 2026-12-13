@@ -18,8 +18,7 @@ import tempfile
 
 from app.llm.base import LLMError, LLMResult
 
-_EFFORTS = {"low", "medium", "high", "xhigh"}
-_EFFORT_MAP = {"max": "xhigh"}
+_EFFORTS = {"low", "medium", "high", "xhigh", "max", "ultra"}
 
 
 def _nullable(s: dict) -> dict:
@@ -69,7 +68,6 @@ class CodexProvider:
 
     def complete_json(self, *, system: str, prompt: str, schema: dict, max_tokens: int = 16000,
                       effort: str = "high") -> LLMResult:
-        effort = _EFFORT_MAP.get(effort, effort)
         env = {k: v for k, v in os.environ.items()
                if k not in ("OPENAI_API_KEY", "CODEX_API_KEY", "ANTHROPIC_API_KEY", "ANTHROPIC_AUTH_TOKEN",
                             "DATABASE_URL")}
