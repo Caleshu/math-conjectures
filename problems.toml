@@ -373,3 +373,9 @@ title = "Unimodality of the radial defect (Sinclair, Conjecture C)"
 category = "disproved"
 result = "**False**: a simple binary rank-six matroid on 12 elements has defect (0, 1, 0, 5, 0, 0, 0)."
 verification = "Explicit witness; three exact reproducible checks"
+
+[ProppTriangularMatchingContinuity]
+title = "Propp’s 2-adic continuity question for triangular matchings (A071093)"
+category = "proved"
+result = "**Proved** for every index and every modulus 2^a; the least periods are determined."
+verification = "Independently audited analytic proof; exact checks for least periods"

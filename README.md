@@ -30,7 +30,7 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 
 | ✅ Proved (true) | ❌ Disproved (false) | ⏳ Open |
 |:-:|:-:|:-:|
-| **32** | **17** | **30** |
+| **33** | **17** | **30** |
 
 *Verification* says how a result is known. **Lean-verified**: checked by the Lean kernel. **Computer-assisted / computer-checked**: an exact computation, reproducible from the folder. **AI research**: produced by MathResearchLab's AI agents and not yet checked by a human. Treat it as a lead, not a theorem. Problems marked 🤖 were found and researched by MathResearchLab (`platform/`). New folders are picked up automatically. To change a problem's category or summary, edit `problems.toml`.
 
@@ -59,6 +59,7 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 | [Mansour’s length-four exactly-once classification (Research Direction 6.6)](Conjectures/MansourLengthFourExactlyOnce/) | Exactly two nontrivial 1-Wilf classes: {1121, 1211} and {1223, 1234}. The full length-four claim is proved; lengths five and higher are separate. | All-length proofs for the equivalent pairs and exact distinguishing counts for all other pairs |
 | [Modular queens: exact common line sums](Conjectures/ModularQueensLineSums/) | Classifies all common queen-line sums; constructs optimal uniform partitions. | Mathematical proof |
 | [Modular queens: exact packings on small sides](Conjectures/ModularQueensExactPackings/) | Exact packing and coloring for sides 4 and 6 in every dimension d ≥ 2, and for side 5 in even dimensions; exactly seven queens fit in the side-5 cube. | Proof and exhaustive check for the side-5 cube |
+| [Propp’s 2-adic continuity question for triangular matchings (A071093)](Conjectures/ProppTriangularMatchingContinuity/) | **Proved** for every index and every modulus 2^a; the least periods are determined. | Independently audited analytic proof; exact checks for least periods |
 | [Propp’s Aztec-diamond parity observations (four square-containing palettes)](Conjectures/ProppAztecSquareContainingParity/) | The tiling count is 1 at order 1 and even at every higher order for all four patterns listed in §5. | Combinatorial proof; exact cross-checks |
 | [Propp’s Aztec-diamond parity observations (square-free palettes)](Conjectures/ProppAztecSquareFreeParity/) | All 21 listed square-free parity patterns hold at every order; in fact every square-free palette closed under diagonal reflection has an even count. | Combinatorial proof by fixed-point-free diagonal reflection |
 | [Propp’s Conjecture 3: exact 2-adic valuation of Aztec-diamond tilings (A356513)](Conjectures/ProppAztecConjecture3/) | With square and horizontal skew tetrominoes, the exact exponent of 2 is n−1 for even n and (n−1)/2 for odd n, at every positive order. | Signed planar matching determinant and exact Gram matrix congruences |
