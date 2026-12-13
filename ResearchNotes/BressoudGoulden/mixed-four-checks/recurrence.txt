@@ -1,0 +1,10 @@
+n block_lists masks any_mixed one_four_masks one_four_mixed
+Raw projected words: 22680 words x 16 masks agree
+4 1 16 14 16 14
+5 2 64 56 64 56
+6 3 192 168 192 168
+7 6 768 672 512 448
+8 12 3072 2716 1280 1120
+9 21 10752 9576 3072 2688
+10 36 36864 32928 7168 6272
+PASS: lists=81 masks=51728 mixed=46130 one_four=12304 one_four_mixed=10766
