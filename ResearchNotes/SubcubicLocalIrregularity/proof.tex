@@ -1,0 +1,399 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=0.9in,top=0.94in,bottom=0.90in,headheight=23pt,headsep=9pt,footskip=28pt]{geometry}
+\usepackage{amsmath,amsthm,amssymb}
+\usepackage{newpxtext,newpxmath}
+\usepackage{microtype,booktabs,array,xcolor,graphicx,enumitem,fancyhdr,titlesec}
+\usepackage{fancyvrb,upquote}
+\definecolor{ink}{HTML}{172B3A}
+\definecolor{ocean}{HTML}{0B6969}
+\definecolor{subtle}{HTML}{485D69}
+\definecolor{muted}{HTML}{6C7E84}
+\definecolor{wine}{HTML}{973D2C}
+\usepackage[unicode=true,colorlinks=true,linkcolor=ocean,citecolor=ocean,urlcolor=ocean,pdftitle={Three colors for locally irregular decompositions of subcubic graphs}]{hyperref}
+\setlength{\parskip}{4.0pt plus 1pt minus 1pt}
+\setlength{\parindent}{0pt}
+\setlist{itemsep=3pt,topsep=2pt,leftmargin=1.6em}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\small\textcolor{ocean}{LOCAL IRREGULARITY}\hspace{9pt}\textcolor{muted}{/}\hspace{9pt}\textcolor{subtle}{Subcubic graphs}}
+\fancyhead[R]{\sffamily\small\textcolor{subtle}{Private proof draft}}
+\fancyfoot[L]{\sffamily\footnotesize\textcolor{muted}{13 December 2026\hspace{8pt} / \hspace{8pt}For independent review}}
+\fancyfoot[R]{\sffamily\small\textcolor{subtle}{\thepage}}
+\renewcommand{\headrulewidth}{0.3pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{muted}\leaders\hrule height \headrulewidth\hfill}}
+\titleformat{\section}{\large\sffamily\bfseries\color{ink}}{\textcolor{ocean}{\thesection}}{0.65em}{}
+\titlespacing*{\section}{0pt}{9pt}{4pt}
+\titleformat{\subsection}{\normalsize\sffamily\bfseries\color{ocean}}{}{0pt}{}
+\titlespacing*{\subsection}{0pt}{8pt}{2pt}
+\newcommand{\hi}[1]{\textcolor{ocean}{\textbf{#1}}}
+\newcommand{\code}[1]{\texttt{\small #1}}
+\newcommand{\degr}[2]{d_{#1}(#2)}
+\newcommand{\Blue}{\mathsf{B}}
+\newcommand{\Green}{\mathsf{G}}
+\newcommand{\Red}{\mathsf{R}}
+\newcommand{\OP}{\mathcal P}
+\newcommand{\US}[1]{U_{#1}}
+\newcommand{\lir}{\operatorname{lir}}
+\newcommand{\set}[1]{\{#1\}}
+\newcommand{\compactdisplay}{\setlength{\abovedisplayskip}{4pt}\setlength{\belowdisplayskip}{4pt}}
+\renewcommand{\arraystretch}{1.14}
+\raggedbottom
+\begin{document}
+\color{ink}
+\compactdisplay
+{\fontsize{23}{26}\selectfont\bfseries Three colors for locally irregular\\[2pt]
+decompositions of subcubic graphs\par}
+\vspace{5pt}
+\hi{Theorem.} Every finite, simple, connected graph $G$ of maximum degree at most three that admits a locally irregular edge coloring satisfies $\lir(G)\le 3$. For connected simple subcubic graphs that are not cacti, the hypothesis of admitting a coloring can be dropped.
+
+An edge $xy$ of color $a$ must satisfy $\degr a x\ne\degr a y$, where $\degr a x$ counts the $a$-edges at $x$. An edge coloring satisfying these inequalities is \emph{locally irregular}. A graph admitting one with some finite palette is \emph{decomposable}, and $\lir$ is the minimum palette size. We permit unused colors. This settles Conjecture~6.1 in the authors' preprint of \cite{six} and includes the lower-degree cases.
+
+\subsection*{Outline}
+Greedily delete cubic vertices while preserving connectivity. The deleted set is independent and the remainder is a cactus. Give all removed stars one color. A finite relation calculation deals with every remaining cactus that contains both a bridge and a cycle of length at least four. If the remainder is a tree, any failure with the two other colors forces a numerical label on every edge. Exchanging a removed vertex with the median of its neighbors changes these labels in a tightly constrained way. Considering at most two successive exchanges rules out a branching median, and the final path admits a direct coloring.
+
+\section{States of a degree-two thread}
+Record the state $(a,i)$ on a port at $x$ when the edge there has color $a$ and $\degr a x=i$. For three colors there are nine states. A maximal thread runs between vertices of degree different from two, possibly the same vertex, with all internal vertices of degree two. Suppressing the threads gives a kernel, possibly with repeated edges or loops. Cycle components are covered by Section~2. No simplicity of the kernel is required.
+
+For endpoint states $(a,i),(b,j)$, write $L$ if $i,j\ne 2$, $H$ if $i,j\ne 1$, and $M$ if $(i\ne 2,\ j\ne 1)$ or $(j\ne 2,\ i\ne 1)$. The exact thread conditions are
+\begin{center}
+\begin{tabular}{@{}cl@{}}
+\toprule
+Number of edges & Condition for extension\\ \midrule
+$1$ & $a=b$ and $i\ne j$\\
+$2$ & $(L\text{ and }a=b)$ or $(H\text{ and }a\ne b)$\\
+$3$ & $M$ and $a\ne b$\\
+$4$ & $H$ or $(L\text{ and }a\ne b)$\\
+odd $\ge5$ & $M$\\
+even $\ge6$ & $H$ or $L$\\ \bottomrule
+\end{tabular}
+\end{center}
+At an internal vertex the two edges are equal (degree two there) or distinct (degree one there). These alternatives must alternate, and they suffice on internal edges. Each distinct step changes the color. With at least two changes any prescribed final color is reachable in a three-color palette. This proves the table, including threads returning to their initial vertex when the two port states are consistent there. Outside cycle components, coloring is equivalent to choosing incident color tuples at the junctions whose states pass every thread test. We solve this problem in the original graph.
+\newpage
+
+\section{Cacti with prescribed red incidences}
+A cactus is a connected graph whose cycles are edge-disjoint. In a subcubic cactus the cycles are vertex-disjoint. Every edge off the cycles is a bridge. Contracting the cycles leaves a tree.
+
+\hi{Observation 1.} A decomposable subcubic cactus can be colored with three colors. Start with any locally irregular coloring. Preserve, at every vertex, exactly which pairs of edges have the same color. This preserves all the degrees that matter on each edge.
+
+To see that three colors suffice for this purpose, root the tree of contracted cycles at any node. At an ordinary vertex realize its partition of at most three incidences, respecting the one incoming bridge if present. On a cycle, color the maximal runs of equal-colored edges in cyclic order so consecutive runs differ. One run needs one color, two runs need two, and three colors always suffice. If there is an incoming bridge, permute the colors to honor its equality or inequality with both adjacent cycle edges. At every other cycle vertex there is at most one outgoing bridge, whose color can be chosen in the same way. This constructs the coloring recursively.
+
+\subsection*{A rooted extension statement}
+Use colors red, blue and green. At a vertex of a subcubic cactus we may add \emph{marks}, each representing an external edge of color red whose other end has red degree three. Marks count toward the degree bound. At a marked vertex the red degree, including all marks there, must differ from three. In the application all marks at the same deleted star agree on its color and degree, so this convention imposes exactly the required inequalities.
+
+A rooted piece has a single extra edge, the \emph{stem}, incident to its root and included in the degree bound. Test every edge and mark, except that on the stem we leave the inequality at the far end to be checked later. A piece \emph{offers} $i$ if the stem can be blue with blue degree $i$ at its root. By symmetry the same degree is available in green.
+
+\hi{Lemma 2.} Every rooted piece offers at least one degree. If its root is on a cycle of length at least four, it offers at least two distinct degrees. Consequently any marked subcubic cactus having a bridge and a cycle of length at least four admits a locally irregular coloring respecting its marks.
+
+\emph{Proof.} Work from the leaves of the contracted tree toward the stem. For each attached child choose one offered degree $i$ and retain the two states
+$U_i=\set{(\Blue,i),(\Green,i)}$
+reported by that child. Choices in different pieces are independent. For a root off the cycles, keep all remaining edges blue or green. The red marks are automatically safe. With zero children the offer is $1$. With one child offering $1,2,3$ the resulting offers are respectively $\set 2,\set 1,\set{1,2}$. With two children the possibilities are
+\begin{center}
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+Child degrees & $1,1$ & $1,2$ & $1,3$ & $2,2$ & $2,3$ & $3,3$\\ \midrule
+Stem degrees & $1,3$ & $2,3$ & $1,2$ & $3$ & $2$ & $1,2$\\ \bottomrule
+\end{tabular}
+\end{center}
+These entries follow by fixing the stem blue and trying the two colors on each child edge. The same table will also control the tree case.
+\newpage
+
+\subsection*{The cycle calculation}
+Let the cycle of the root $v_0$ be $v_0v_1\ldots v_kv_0$, with $k\ge2$. Each $v_h$ for $h>0$ has just one of five possible side conditions
+\[
+D\quad(\text{no side edge}),\qquad R=\set{(\Red,3)},\qquad U_1,\quad U_2,\quad U_3 .
+\]
+We use a Boolean relation $P_X$ on the nine states for each side condition $X$. Its input $(a,i)$ is the state on the entering edge \emph{reported by the preceding vertex}. Its output $(b,j)$ is the state on the leaving edge \emph{reported by the current vertex}. For $D$ put $W=(a,b)$. Otherwise try each $(c,d)\in X$ and put $W=(a,b,c)$. With $n_x(W)$ denoting the multiplicity of $x$ in $W$, include the pair exactly when some such choice has
+\[
+ n_a(W)\ne i,\qquad n_b(W)=j,\qquad
+ n_c(W)\ne d\ \text{ when there is a side edge}.
+\]
+Compose these relations in walk order for $v_1,\ldots,v_k$, to get $P$. With the retained states, the degrees available on a blue stem at $v_0$ form the set
+\[
+ F(P)=\left\{n_{\Blue}(W)\ \middle|\
+ \begin{array}{l}
+ ((a,i),(b,j))\in P,\quad W=(a,b,\Blue),\\
+ n_a(W)=i,\quad n_b(W)\ne j
+ \end{array}\right\}.
+\]
+Indeed the entering state of the first step must be the actual state at the root, and the last edge must pass its inequality at the root. Thus every accepted state has a realization.
+
+The following finite check is part of the proof. Appendix~A gives complete executable code. The one-step sizes in the displayed order are $18,16,20,18,28$. All $25$ two-factor products have nonempty $F$. Start with the $120$ distinct three-factor products and repeatedly append one of the five relations on the right, inserting every new product into a work list. When the list empties the following are the full counts.
+\begin{center}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+$F(P)$ & $\set{1,2}$ & $\set{1,3}$ & $\set{2,3}$ & $\set{1,2,3}$ & Total\\ \midrule
+Distinct products & 17 & 6 & 7 & 2,090 & 2,120\\ \bottomrule
+\end{tabular}
+\end{center}
+Only $2^{81}$ Boolean relations are possible, so this calculation terminates. The final set consists of products of length at least three and is closed under each right extension. Induction on length gives the converse inclusion. The check covers every cycle length.
+
+This proves both assertions about offers, including for a triangle ($k=2$). For the last assertion of Lemma~2, cut a bridge incident to a cycle of length at least four, retaining a stem on each side. Such a bridge exists by connectedness and vertex-disjointness of cycles. Use blue on the bridge and choose unequal offered degrees, possible since the cycle side has at least two choices. All other tests are internal to the two pieces. \hfill$\square$
+
+\hi{Scope of the computation.} The finite alphabet describes arbitrary attached pieces through the inductive offers. The number of vertices, number of cycles and length of every thread remain unrestricted.
+\newpage
+
+\section{Reducing a graph that is not a cactus}
+By Observation~1 it remains to prove the stronger assertion about graphs that are not cacti. Suppose it fails. Among connected simple subcubic graphs that are not cacti and have no coloring with the three available colors, take $G$ minimizing first the number of cubic vertices and then the number of edges. No decomposability assumption is used in this minimization.
+
+\subsection*{Bridges and leaves}
+If a bridge separates two sides $A,B$ both containing an edge, at least one side, say $A$, is not a cactus. Both $A$ and $A$ with the bridge restored as a pendant edge admit three colors by minimality. The $B$ side with an open stem offers some degree $i$. For a cactus this is Lemma~2 without marks. Otherwise color $B$ by minimality and use a missing color on the stem, giving degree one. At the attachment in $A$ a missing color likewise gives degree one. The coloring with a pendant edge gives a degree different from one because the new leaf has degree one in its edge color. Choose a degree different from $i$ and permute colors to agree on the bridge. This contradiction leaves only pendant bridges.
+
+If there is a leaf, its neighbor $v$ must have at least one nonpendant incident edge by connectedness and the existence of cycles. That edge lies on a cycle since it is not a bridge. Thus $v$ is cubic with two other neighbors $x,y$ on this cycle. Replace $xv,vy$ and the leaf edge by a three-edge path between $x,y$ using fresh internal vertices. This subdivides a cycle edge after removing the leaf. It preserves the failure to be a cactus and reduces the number of cubic vertices. In the resulting coloring the edge colors at $x,y$ are distinct, say $a,b$, with degrees different from $2,1$ respectively after possibly reversing the path (Section~1). Restore $xv,vy$ in these colors and color the leaf edge $a$. The degrees at $v$ on $xv,vy$ are $2,1$ and the leaf test holds. Thus $G$ has no bridges. It is 2-connected, since in a subcubic graph every cut vertex is incident with a bridge.
+
+\subsection*{Triangles with two external edges}
+A triangle in $G$ has either two or three cubic vertices. In the first case let the cubic vertices be $u,v$ and their outside neighbors $x,y$. If $x=y$, the absence of bridges forces $G$ to consist of three internally disjoint $uv$ paths of lengths $1,2,2$. More generally we can color any such three paths of lengths $1,2,t$, $t\ge2$. Give $uv$ color $a$, start the two longer paths at $u$ in $a$ and end both at $v$ in a different color $b$. Their terminal multiplicities are $3,2$, so the table in Section~1 applies. The edge $uv$ sees $3,1$.
+
+For $x\ne y$, the exterior is connected, since otherwise one of the two outside edges is a bridge. Replace the triangle and its outside edges by a three-edge path between $x,y$. This path lies on a cycle of length at least four. If the result is just a cycle, the original graph is the three-path case above. Otherwise use minimality or Lemma~2, according as the result is not a cactus or is one. The number of cubic vertices has dropped, and a cactus here has a bridge since a bridgeless subcubic cactus with edges is a single cycle. Restore $xu,yv$ in the two end colors $a,b$ ordered as in the leaf step, color $uv$ with $a$, and give both edges through the third triangle vertex the remaining color. The port degrees at $u,v$ are $2,1$ and each internal inequality holds.
+\newpage
+
+\subsection*{Triangles with three external edges}
+If all three outside neighbors coincide the graph is $K_4$. Give one vertex three distinct incident colors. Orient the other triangle cyclically and give each directed edge the color received by its tail from the first vertex. Every edge sees degrees $1,2$.
+
+This also shows the sharpness of the theorem. With only two colors on $K_4$, the red degrees of adjacent vertices would have to differ even on a blue edge, since the blue degrees are three minus the red degrees. The four red degrees would be $0,1,2,3$, impossible because a vertex of red degree three is adjacent in red to every other vertex.
+
+In the remaining case, choose distinct outside neighbors $x,y$ and let the third be $z$, possibly one of them. The exterior is connected, since each of its components must use at least two of the three outside edges. Replace the triangle and all three outside edges by a fresh three-edge $xy$ path and a pendant edge at $z$. The degrees at the outside vertices are preserved. The result has fewer cubic vertices, a cycle of length at least four and a bridge, so minimality or Lemma~2 applies.
+
+Restore the outside edges at triangle vertices $u,v,w$ in the colors $a,b,c$ from $x,y,z$, respectively. Order $x,y$ so $a\ne b$ and their degrees in these colors differ from $2,1$ respectively. The color degree at $z$ differs from one. To color the triangle use these rules.
+\begin{itemize}
+\item If $c\in\set{a,b}$, give $uv$ color $a$ and give $uw,vw$ the color outside $\set{a,b}$. The three port degrees are $2,1,1$.
+\item Suppose $a,b,c$ are distinct. If either of $y,z$ has color degree two on its outside edge, interchange $v,w$ and their corresponding data if necessary so this holds at $z$. Give $uv$ color $a$ and $uw,vw$ color $c$. The port degrees are $2,1,3$.
+\item Otherwise $a,b,c$ are distinct and the last two exterior color degrees are three. Give $uv,vw,wu$ the colors $a,b,c$ in order. All port degrees are two.
+\end{itemize}
+Each rule satisfies the three triangle inequalities. Even if outside vertices coincide the colors of all their incident edges are preserved. This excludes triangles.
+
+\section{Deleting independent stars}
+Starting with $G$, repeatedly delete a vertex that is currently cubic and is not a cut vertex. Stop when there is none. The deleted set $S$ is independent, since a neighbor of a deleted vertex can no longer have degree three. It is nonempty since $G$ is 2-connected and has a cubic vertex. The remainder $H=G-S$ is connected. Each degree-three vertex of $H$ is a cut vertex. Thus $H$ is a cactus. Indeed, a 2-connected block other than a cycle would have a vertex using all three edges in the block, which cannot be a cut vertex. Also $H$ has at least three vertices since every member of $S$ has three distinct neighbors in $H$.
+
+Color all edges at $S$ red. On $H$ these are precisely the marks of Lemma~2. If $H$ has a cycle and a bridge, the lemma finishes the coloring since $G$ has no triangles. If $H$ is a cycle, take $s\in S$ and any one of its neighbors $v$. The set $S-s+v$ is independent, and the new remainder consists of the path $H-v$ and $s$ joined to its two other neighbors. Neither is an endpoint of the path, by triangle-freeness. The new remainder has a cycle and a bridge, so the same lemma applies. We are left with a tree.
+\newpage
+
+\section{What a failed tree forces}
+From now on consider \emph{any} independent set $S$ of cubic vertices for which $T=G-S$ is a tree. We have such a set by Section~4. Every such tree has at least three vertices. The argument below may be repeated after any exchange preserving these properties.
+
+\hi{Lemma 3.} The edges of $T$ have well-defined labels in $\set{1,2,3}$ with the following incident multisets.
+\[
+\begin{array}{c|ccc}
+ \text{degree in }T &1&2&3\\ \hline
+ \text{labels}&\set{1}&\set{1,2}&\set{2,2,3}
+\end{array}
+\]
+Each edge's label is determined by either rooted side of the cut at that edge, ignoring marks. In particular, an unchanged rooted side forces an unchanged label. An edge labeled $1$ between two vertices of degree two in $T$ cannot have exactly one endpoint adjacent to $S$.
+
+\emph{Proof.} If $T$ had a blue-green locally irregular coloring, we could use red at $S$. Indeed every vertex of the connected tree has at most two edges to $S$, whose vertices have red degree three. Thus there is no such two-coloring of $T$.
+
+At an edge $xy$, cut the tree into its two sides, retaining a stem on each. Ignore all marks. With blue and green alone, each side offers at least one degree by the ordinary-vertex table in Lemma~2. If unequal offers existed, the sides could be combined. The two sets must therefore be the same singleton, whose value labels $xy$. At a leaf it is $1$. At a degree-two vertex the single-child rule in Lemma~2 forces one $1$ and one $2$. At a degree-three vertex only the child pairs $(2,2)$ and $(2,3)$, up to order, can give a singleton, yielding the asserted multiset.
+
+Finally let $xy$ have label $1$ and both endpoints have degree two in $T$. The two rooted sides can realize stem degree one, so deleting the stem leaves each side properly tested in blue and green. The remaining incident edge at the endpoint had a color different from the stem. If just one of $x,y$ is adjacent to $S$, color $xy$ red as well as all the deleted stars. The edge sees $2,1$ and the existing red tests remain valid. This would finish $G$. \hfill$\square$
+
+Call a vertex of degree two in $T$ \emph{marked} if it has a neighbor in $S$. This neighbor is unique. Say that a \emph{branch} is a vertex of degree three in $T$.
+
+\subsection*{An exchange and its components}
+Fix $s\in S$. Call the three neighbors of $s$ its \emph{terminals}. They are distinct vertices of $T$ of tree degree at most two. Let $v$ be their median, the unique common vertex of their three pairwise paths. Either $v$ is a terminal of tree degree two or $v$ is a branch. It is cubic in $G$ and has no neighbor in $S-\set{s}$. Every component of $T-v$ contains exactly one terminal different from $v$. Therefore
+\[
+ S'=(S-\set{s})\cup\set{v},\qquad T'=G-S'
+\]
+again give an independent set and a tree. In each component of $T-v$, the edge $vw$ to the old median is replaced by $sx$ to the component's terminal $x$.
+\newpage
+
+\section{How an exchange moves labels}
+Fix one component of $T-v$. Within it, only labels on the path from $w$ to $x$ can change. For any other edge, the side away from this path is identical before and after the exchange, so Lemma~3 fixes its label. If $w=x$ the replacement edge also has the old label, by the same principle.
+
+Suppose $w\ne x$. Write $\lambda$ for the old label of $vw$ and $\mu$ for the new label of $sx$. The following table lists the possibilities. In the third column the pair records the old and new labels of the first edge of the $wx$ path.
+\begin{center}
+\begin{tabular}{@{}cccl@{}}
+\toprule
+$d_T(w)$ & $\lambda$ & First change & Possible $(d_T(x),\mu)$\\ \midrule
+2 & 1 & $2\to1$ & $(1,1)$ or $(2,3)$\\
+2 & 2 & $1\to1$ & $(1,2)$\\
+3 & 2 & $3\to1$ & none\\
+3 & 3 & $2\to1$ & $(1,1)$ or $(2,3)$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+For degree two at $w$, the new degree is one. For degree three at $w$, its unchanged off-path edge must carry $2$, since only $2$ occurs in both the degree-two and degree-three multisets. This gives the third column. A change $3\to1$ cannot proceed, since the next vertex was a branch, cannot be $x$, and cannot receive a $1$. With an unchanged first label the multiset at each internal vertex forces the next label to be unchanged too. Then $x$ was a leaf, since a degree-two vertex becoming a branch could not keep its incident $1$.
+
+A change $2\to1$ forces successive changes to alternate $2\to1,1\to2$. Each internal path vertex has degree two, since a branch cannot see $1$ in either tree. The last change must be $1\to2$. Indeed $x$ could not have old label $2$ if a leaf, nor new label $1$ if it becomes a branch. Thus the path has positive even length, and the two possibilities for its final vertex are exactly those in the table.
+
+\subsection*{Consequences for the three terminals}
+\hi{Case I.} If $v$ is a terminal, no component has $w=x$ because $s,v,w$ would form a triangle. The two incident labels at $v$ are $1,2$, and $s$ has degree two in $T'$. By the table, both neighbors of $v$ in $T$ have degree two and both other terminals are leaves. On the side of the edge labeled $1$, the path from $v$ to its terminal has only degree-two internal vertices.
+
+\hi{Case II.} If $v$ is a branch, its unique incident edge labeled $3$ leads to another branch $w$, called its paired branch. In this component $x\ne w$. The last row applies, and $s$ is a branch in $T'$, so $\mu=3$ and $d_T(x)=2$. The $wx$ path has positive even length and only degree-two internal vertices, and its last old label is $1$. On either side with old label $2$, the terminal is a leaf unless it equals the immediate neighbor of $v$. In that latter case it has tree degree two and its edge to $v$ has label $2$.
+
+In particular, the path from a branch median to a nonleaf terminal more than one step away contains exactly one internal branch. The edge of this path at the terminal has label $1$.
+\newpage
+
+\section{Excluding a branching median}
+Assume Case II for some $s$. In the notation above, write the path on its label-$3$ side as
+\[
+ v\,w\,p\,\cdots\,x .
+\]
+Here $p$ is the first vertex after $w$, distinct from $x$ because $wx$ has length at least two. The exchange replaces $v$ by $s$ and makes $x$ a branch. The vertex $w$ becomes a marked degree-two vertex of $T'$, adjacent to the deleted $v$, and $wp$ changes from $2$ to $1$. The degree of $p$ is two in both trees. It is adjacent in $G$ to neither $v$ nor $s$, since $T$ is a tree and $x$ is the only terminal of $s$ in its component of $T-v$.
+
+\begin{center}
+\includegraphics[width=0.97\linewidth]{exchange.pdf}
+\end{center}
+{\small\color{subtle}The two other components at $v$ are reattached to $s$ at their terminals. The drawing suppresses their interiors. Dotted lines suppress subpaths. The odd segment from $p$ to $x$ may be a single edge.}
+
+By the last assertion of Lemma~3 applied in $T'$, $p$ must be marked there and hence also in $T$. Let $r\in S-\set{s}$ be its neighbor in the deleted set. Now examine the three terminals of $r$ in the \emph{original} tree $T$. One of them is $p$.
+
+If $r$ had a terminal as median, that median would have to be $p$, since its other two terminals would be leaves. But $p$ has a branch neighbor $w$, contrary to Case I. Thus $r$ has a branch median. Since $p$ is not a leaf, Case II gives precisely two possibilities.
+
+\hi{First possibility.} The vertex $p$ is an immediate terminal on a side labeled $2$. The median for $r$ is then $w$ because $wp$ is the unique incident $2$ at $p$. One other terminal, say $z$, lies on the third side of $w$, away from $v$ and $p$. The last terminal, say $y$, lies beyond $v$ on the label-$3$ side. By Case II it has degree two and is at distance at least two from $v$. It still has degree two in $T'$, since it was not adjacent to $v$ and its only deleted neighbor was $r$.
+
+In $T'$ the path from $p$ to $z$ starts toward $w$, whereas the path to $y$ starts toward $x$ and goes through $s$. Hence $p$ is now the median for $r$. Case I in $T'$ requires $y$ to be a leaf, a contradiction.
+
+\hi{Second possibility.} The vertex $p$ is the terminal on the label-$3$ side for $r$. Its path back to the paired branch starts along its edge labeled $1$, away from $w$. It passes through $x$ because all vertices from $p$ through $x$ have degree two in $T$. Both branches for $r$ and the other two terminals lie beyond $x$. The three pairwise terminal paths are unchanged in $T'$, so the median for $r$ is unchanged. The path from that median to $p$ now has two internal branches, the old paired branch and $x$. In Case II a nonleaf terminal more than one step away must have exactly one internal branch on this path. This excludes all branching medians.
+\newpage
+
+\section{The final path}
+Every $s\in S$ now has a terminal as median. Pick one and call its median $m$. The neighbor $n$ reached from $m$ along the label-$1$ edge has degree two by Case I. Since $m$ is marked, Lemma~3 makes $n$ marked as well. Its deleted neighbor $t$ is different from $s$ because the other terminals of $s$ are leaves. By Case I, $n$ is the median for $t$.
+
+The label-$1$ path from $m$ through $n$ to a leaf has no internal branch. The same holds from $n$ through $m$ in the other direction. Thus $T$ is a path, say
+\[
+ e\ \cdots\ m\,n\ \cdots\ f .
+\]
+Every deleted vertex is adjacent to both leaves, so $S=\set{s,t}$ by the degree bound at $e$. The six edges of these two stars account for all attachments to the path. The lengths from $e$ to $m$ and from $n$ to $f$ are positive and even, since the labels alternate from $1$ at each leaf to $2$ next to the middle edge $mn$.
+
+Give the star of $s$ red and that of $t$ blue. Give $mn$ green. Color the two remaining threads with the terminal colors indicated below.
+\begin{center}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Thread & First edge & Last edge\\ \midrule
+$e$ to $m$ & blue & red\\
+$n$ to $f$ & green & red\\
+\bottomrule
+\end{tabular}
+\end{center}
+Both end degrees on each thread are two in their prescribed colors, and the colors are distinct. Section~1 supplies the required extensions. The green middle edge sees $1,2$. Every star edge sees three at the center and at most two at the other end. This is the final contradiction. Together with Observation~1 it proves the theorem. \hfill$\square$
+
+\subsection*{Dependencies and scope of verification}
+No previous coloring theorem or graph classification is used in the argument. The only computational lemma is the finite closure in Section~2. The tree exchange and the reduction of the original graph are proved above independently of any graph search.
+
+The previous general bound of four for decomposable subcubic graphs is Theorem~6 in the authors' version of \cite{four}. The six-author paper \cite{six} states the three-color question as Conjecture~6.1 in its preprint. Its positive results include claw-free subcubic graphs, cycle permutation graphs and generalized Petersen graphs. The general bow-tie obstruction in \cite{cacti} has degree four and lies outside this statement.
+
+{\small
+\begin{thebibliography}{9}\setlength{\itemsep}{2pt}
+\bibitem{four} B.~Lu\v zar, J.~Przyby\l o and R.~Sot\'ak.
+\emph{New bounds for locally irregular chromatic index of bipartite and subcubic graphs}.
+J. Combin. Optim. 36 (2018), 1425--1438.
+\href{https://doi.org/10.1007/s10878-018-0313-7}{Journal}\enspace
+\href{https://arxiv.org/abs/1611.02341}{arXiv:1611.02341}.
+\bibitem{six} B.~Lu\v zar, M.~Macekov\'a, S.~Rindo\v sov\'a, R.~Sot\'ak, K.~Srokov\'a and K.~\v Storgel.
+\emph{Locally irregular edge-coloring of subcubic graphs}.
+Discrete Appl. Math. 339 (2023), 136--148.
+\href{https://doi.org/10.1016/j.dam.2023.06.020}{Journal}\enspace
+\href{https://arxiv.org/abs/2210.04649}{arXiv:2210.04649}.
+\bibitem{cacti} J.~Sedlar and R.~\v Skrekovski.
+\emph{Local Irregularity Conjecture vs.\ cacti}.
+\href{https://arxiv.org/abs/2207.03941}{arXiv:2207.03941}, 2022, Fig.~1.
+\end{thebibliography}}
+\newpage
+
+\section{Constructive form}
+The argument gives an algorithm for arbitrary input size. The following details explain how to find the coloring without knowing any decomposition in advance. The accompanying \code{construct.py} implements these steps. It checks each recovered witness directly by counting the colors at the ends of the original edges.
+
+\subsection*{Cactus tables and reductions}
+For a cactus, root the tree of contracted cycles. At each node keep \emph{all} feasible states on the incoming bridge, with a realizing choice for each. At an ordinary vertex, try all local color tuples and check child states. At a cycle, start at its attachment and try each local tuple there, propagating feasible states around the remaining vertices as in Section~2. Keep a predecessor for each possible state and test the closing edge. At the top, omit the stem unless an open end was requested. This routine also accepts prescribed red marks.
+
+The table is exact by gluing independent child witnesses. If the input itself is a cactus with no marks or stem, an empty table proves nondecomposability by Observation~1. In every other use, the proof guarantees success or specifies the next exchange to try.
+
+At a nonpendant bridge, solve side $B$ first, including a stem, as in Section~3. If its stem degree is one, solve $A$ with a new pendant edge. Otherwise solve $A$ alone and add a stem of degree one. Thus only one recursive call on the $A$ side is needed. Leaves and triangles use the explicit reductions and lifts of Section~3.
+
+\subsection*{How many exchanges are needed?}
+After the greedy deletion in Section~4, try the marked cactus table. A single remaining cycle needs at most the one exchange described there. If the remainder is a tree, try the marked table for every set obtained by one or two successive median exchanges, always recomputing the median in the current tree.
+
+To see sufficiency, failure of the table for one set gives every assertion of Lemma~3 for that set. The deductions of Cases I and II for a center use Lemma~3 only before and after its own exchange. Thus if all trials fail, both cases hold for all centers in the original tree and in each once-exchanged tree. Section~7 uses them for $s$ and $r$ in the original tree and for $r$ after the first exchange. No third exchange is needed. The final path in Section~8 is then colored directly, allowing the two stars to have different colors.
+
+\subsection*{Running time}
+For a connected graph with $m$ edges, a table takes $O(m+1)$ time, since the state sets have constant size. There are $O((m+1)^2)$ exchange trials. Even a greedy deletion that tests connectivity afresh for each candidate at each stage costs $O((m+1)^3)$ time. At each recursive reduction the sum of child edge counts is at most the parent edge count, and the sum of the edge and cubic-vertex counts decreases along any descent. The depth is therefore $O(m+1)$. With linear bridge and triangle tests, the nonterminal work takes $O((m+1)^2)$ time in total. Summing the cubic bounds at terminal calls gives an overall $O((m+1)^3)$ algorithm.
+\newpage
+
+\section*{Appendix A\quad Complete cycle check}
+This Python 3 listing uses only the standard library. Every relation is a set of ordered pairs of states. Run it unchanged to reproduce the numbers in Section~2.
+
+\begin{Verbatim}[fontsize=\footnotesize,baselinestretch=0.91]
+from itertools import product
+from collections import Counter
+C = 'rbg'
+S = list(product(C, (1,2,3)))
+sides = [[None], [('r',3)]] + [[('b',i),('g',i)] for i in (1,2,3)]
+
+def step(X):
+    A = set()
+    for (a,i), b, t in product(S,C,X):
+        w = [a,b] if t is None else [a,b,t[0]]
+        if w.count(a) == i or (t and w.count(t[0]) == t[1]):
+            continue
+        A.add(((a,i),(b,w.count(b))))
+    return frozenset(A)
+
+def mul(P,Q):
+    return frozenset((x,z) for x,y in P for u,z in Q if y == u)
+
+def offers(P):
+    out = set()
+    for (a,i),(b,j) in P:
+        w = [a,b,'b']
+        if w.count(a) == i and w.count(b) != j:
+            out.add(w.count('b'))
+    return tuple(sorted(out))
+
+A = list(map(step,sides))
+L = {mul(P,Q) for P,Q in product(A,repeat=2)}
+for P in L:
+    if not offers(P):
+        raise ValueError('triangle',P)
+seen = {mul(P,Q) for P in L for Q in A}
+print(list(map(len,A)),len(L),len(seen))
+todo = list(seen)
+results = Counter()
+while todo:
+    P = todo.pop()
+    f = offers(P)
+    if len(f) < 2:
+        raise ValueError('long cycle',P)
+    results[f] += 1
+    for Q in A:
+        T = mul(P,Q)
+        if T not in seen:
+            seen.add(T)
+            todo.append(T)
+print(len(seen),sorted(results.items()))
+\end{Verbatim}
+
+\subsection*{Independent verification}
+\code{independent\_check.py} uses both degrees \emph{inside} the path, gluing equal colors with unequal degrees. It finds $3{,}754$ relations in its closure, each permitting at least two stem degrees.
+
+Appendix~B gives a smaller, independently verifiable certificate. It also records which parts of the argument have been checked in Lean~4.
+\newpage
+
+\section*{Appendix B\quad Independent verification}
+
+\subsection*{A shorter certificate for all cycle lengths}
+There is a second way to check the computational lemma which needs only $114$ small matrices. Let $J$ relate two states if their colors agree and their degrees differ. For a word $w$ in the five side conditions write
+\[
+ Q(w)=P_{w_1}\cdots P_{w_k}J,\qquad Q(\varepsilon)=J .
+\]
+Now both boundary states are reported \emph{outside} the processed path. The last inequality of Section~2 is incorporated into $J$. A degree $d$ is available at the root precisely when there are colors $a,b$ with $W=(a,b,\Blue)$ such that
+\[
+ ((a,n_a(W)),(b,n_b(W)))\in Q(w),\qquad n_{\Blue}(W)=d .
+\]
+Call the set obtained by this rule from any relation $Q$ its output. Outputs are monotone under inclusion.
+
+The file \code{MarkedCycle.lean} contains a list $\mathcal C$ of $114$ relations. The proof checks the following inclusions and output conditions in the Lean kernel.
+\begin{enumerate}
+\item For each of the $25$ two-letter words, $Q(w)$ has nonempty output.
+\item For each of the $125$ three-letter words, some $C\in\mathcal C$ satisfies $C\subseteq Q(w)$.
+\item For every $C\in\mathcal C$ the output has size at least two. For each of the five letters $X$ there exists $C'\in\mathcal C$ with $C'\subseteq P_X C$.
+\end{enumerate}
+Prepending $X$ to a word with $C\subseteq Q(w)$ gives $C'\subseteq P_X C\subseteq Q(Xw)$. This proves the result by induction on length. The file also proves that the row masks implement the existential choices of successive states. An index in the certificate only suggests a witness, whose inclusion is checked. The way the list was found has no bearing on validity.
+
+To regenerate the data, begin with the three-letter relations, then repeatedly adjoin all five left extensions and discard strict supersets until stable. \code{certificate\_check.py} reproduces the list and all $570$ extension witnesses. Its calculation is optional.
+
+\subsection*{What else is checked}
+\code{ThreadLifts.lean} proves the thread table by induction on the number of internal vertices and verifies the leaf and triangle rules after orienting and renaming the two end colors. \code{TreeMoves.lean} derives the incident label multisets from the two-color offers and proves the exchange table and parity constraint for any length of the affected path, assuming its off-path labels are fixed. All three files were checked with Lean~4.36.0. They require only the supplied Lean libraries and use no native evaluation as a proof rule.
+
+\subsection*{What remains a graph argument}
+The formal checks cover the local rules and arbitrary path and cycle lengths. In reviewing the prose, check that the pieces glue with just the indicated states, that a median exchange yields a tree, and that unaffected rooted sides preserve labels. In Section~7, trace the three terminals of the second center before and after the first exchange. The first possibility changes the median. The second preserves the terminal paths while introducing a second internal branch. These geometric deductions and the final coloring complete the argument.
+\end{document}

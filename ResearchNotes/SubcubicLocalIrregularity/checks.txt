@@ -1,0 +1,84 @@
+Local verification of the private proof draft
+Python 3.14.7
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+
+Appendix A, extracted verbatim from proof.tex
+[18, 16, 20, 18, 28] 25 120
+2120 [((1, 2), 17), ((1, 2, 3), 2090), ((1, 3), 6), ((2, 3), 7)]
+
+cycle_closure.py
+One-step sizes in D R U1 U2 U3 order [18, 16, 20, 18, 28]
+Distinct products at length 2 and 3 25 120
+Distinct products of length at least 3 2120
+Root degree sets [((1, 2), 17), ((1, 2, 3), 2090), ((1, 3), 6), ((2, 3), 7)]
+PASS
+
+independent_check.py
+Inside path-end relations for lengths >= 3 3754
+First appearances by length, starting at 3 [123, 468, 848, 807, 623, 451, 260, 111, 36, 16, 8, 3]
+Available blue stem degrees [((1, 2), 19), ((1, 2, 3), 3722), ((1, 3), 6), ((2, 3), 7)]
+Direct port profiles on path, leaf, two- and three-port triangles 42 54 69 606
+Forced degree multisets {1: {(1,)}, 2: {(1, 2)}, 3: {(2, 2, 3)}}
+Exchange rows (old degree, old label) -> first changes, final cases
+((2, 1), ({(2, 1)}, {(2, 3), (1, 1)}))
+((2, 2), ({(1, 1)}, {(1, 2)}))
+((3, 2), ({(3, 1)}, set()))
+((3, 3), ({(2, 1)}, {(2, 3), (1, 1)}))
+PASS
+
+local_checks.py
+Thread relation sizes [18, 36, 42, 54, 63, 63, 63, 63]
+Leaf and two-port triangle cases 42
+Three-port triangle cases [('both have 3', 18), ('repeated', 168), ('second has 2', 24), ('third has 2', 42)]
+PASS
+
+certificate_check.py
+Retained lower relations 114
+Stem degree sets on the records [((1, 2), 5), ((1, 2, 3), 101), ((1, 3), 3), ((2, 3), 5)]
+Three-letter seeds and verified transitions 125 570
+PASS
+
+test_construct.py
+ok isolated vertex 1 0 witness
+ok lone edge 2 1 no coloring
+ok odd path 6 5 no coloring
+ok odd cycle 7 7 no coloring
+ok even cycle 6 6 witness
+ok long cycle with attached cycles 272 274 witness
+ok complete graph 4 6 witness
+ok triangle with common exterior vertex 4 5 witness
+ok triangle and long exterior path 119 120 witness
+ok triangle with two exterior neighbors 9 11 witness
+ok three ports with a repeated neighbor 5 7 witness
+ok triangular prism 6 9 witness
+ok leaf reduction 10 11 witness
+ok bridge between noncacti 8 11 witness
+ok bridge with a rooted path 6 7 witness
+ok bridge with a rooted triangle 7 9 witness
+ok complete bipartite cubic graph 6 9 witness
+ok cycle remainder 7 9 witness
+ok generalized Petersen 202 303 witness
+ok two middle terminals and two even tails 8 11 witness
+ok second star with immediate terminal 17 22 witness
+ok second star with distant terminal 21 26 witness
+PASS
+
+MarkedCycle.lean
+'CycleCertificate.long_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleCertificate.any_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+ThreadLifts.lean
+'ThreadLifts.thread_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreadLifts.oriented' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreadLifts.leaf_and_triangle' depends on axioms: [propext]
+'ThreadLifts.triangle_with_three_ports' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreadLifts.theta_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreadLifts.even_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+TreeMoves.lean
+'TreeMoves.nonempty' depends on axioms: [propext]
+'TreeMoves.forced3' depends on axioms: [propext]
+'TreeMoves.exchange_table' depends on axioms: [propext, Quot.sound]
+
+K4 witness
+[[0, 1, 0], [0, 2, 1], [0, 3, 2], [1, 2, 0], [1, 3, 2], [2, 3, 1]]
+
+PASS

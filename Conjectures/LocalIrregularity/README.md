@@ -1,7 +1,8 @@
 # Local Irregularity Conjecture for subcubic graphs
 
-**Status:** Open. Computer-verified for all connected subcubic graphs on at most 16 vertices:
-every decomposable one has $\mathrm{lir} \le 3$.
+**Status:** Proved. Every finite simple decomposable subcubic graph admits a locally irregular edge-coloring with at most three colors, and K4 requires three. This is [Conjecture 6.1](https://arxiv.org/pdf/2210.04649#page=16), not the unrestricted revised conjecture.
+
+[Full proof](../../ResearchNotes/SubcubicLocalIrregularity/output/pdf/subcubic-local-irregularity.pdf) · [Source and verification](../../ResearchNotes/SubcubicLocalIrregularity/) · [Verification scope](../../ResearchNotes/SubcubicLocalIrregularity/Review.md). The whole proof was independently audited; select certificate lemmas were checked in Lean. The historical computational evidence remains below.
 
 ## Statement
 

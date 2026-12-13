@@ -58,9 +58,9 @@ verification = "Computational evidence"
 
 [LocalIrregularity]
 title = "Local Irregularity Conjecture, subcubic"
-category = "open"
-result = "Holds for all connected subcubic graphs on ≤ 16 vertices (exhaustive)"
-verification = "Computational evidence"
+category = "proved"
+result = "**Proved, sharp**: every decomposable subcubic graph has a locally irregular edge-coloring with at most three colors."
+verification = "Independent proof audit; Lean-checked local certificates"
 
 [AdditiveColouring]
 title = "Additive colouring of bipartite graphs"
