@@ -5,7 +5,7 @@ Conjectures I'm working on, each with an informal write-up and a formal statemen
 
 See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and reproducible checks.
 
-For [Erdős #668 at 19 points](ResearchNotes/Erdos668NineteenPointCongruence.md), there are **exactly six** unit-distance maximizers up to congruence. This is a finite case, not the asymptotic question.
+For Erdős #668, the exact numbers of unit-distance maximizers up to congruence are **[14 at 17 points](ResearchNotes/Erdos668SeventeenPointCongruence.md), [35 at 18 points](ResearchNotes/Erdos668EighteenPointCongruence.md), and [6 at 19 points](ResearchNotes/Erdos668NineteenPointCongruence.md)**. These finite values do not settle the asymptotic question.
 
 A [sharp common-neighbor closure rule](ResearchNotes/DunklMatchingCodegreeClosure.md) proves Dunkl matching ultra-log-concavity for every complete multipartite graph; the unrestricted conjecture remains open.
 
