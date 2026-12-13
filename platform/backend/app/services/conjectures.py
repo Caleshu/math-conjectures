@@ -21,6 +21,24 @@ class ConjectureError(Exception):
     pass
 
 
+def normalize_known_results(results) -> list[dict]:
+    """Retain shorthand citations as structured records for proof workers."""
+    if not isinstance(results, list):
+        raise ConjectureError("known_results must be a list of records or citation strings")
+    normalized = []
+    for result in results:
+        if isinstance(result, dict):
+            normalized.append(result)
+        elif isinstance(result, str) and result.strip():
+            ref = result.strip()
+            normalized.append({"statement": "Research note" if ref.startswith(("https://", "http://")) else ref,
+                               "citation": ref if ref.startswith(("https://", "http://")) else None,
+                               "is_computational": None, "reproduced": None})
+        else:
+            raise ConjectureError("known_results entries must be records or nonempty citation strings")
+    return normalized
+
+
 def slugify(db: Session, title: str) -> str:
     base = re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")[:80] or "conjecture"
     slug, i = base, 2
@@ -48,7 +66,7 @@ def create_conjecture(db: Session, data: dict, *, actor: str, candidate: Candida
         source_page=data.get("source_page") or (candidate.page_number if candidate else None),
         source_section=data.get("source_section") or (candidate.section if candidate else None),
         source_candidate_id=candidate.id if candidate else None,
-        known_results=data.get("known_results") or [], potential_approaches=data.get("potential_approaches") or [],
+        known_results=normalize_known_results(data.get("known_results") or []), potential_approaches=data.get("potential_approaches") or [],
         relevant_theorems=data.get("relevant_theorems") or [],
         status=ConjectureStatus.UNVERIFIED, difficulty_estimate=data.get("difficulty_estimate"),
         difficulty_rationale=data.get("difficulty_rationale"), created_by=actor,
@@ -78,6 +96,8 @@ def update_conjecture(db: Session, c: Conjecture, changes: dict, *, actor: str, 
         raise ConjectureError(f"field must be one of {FIELDS}")
     if changes.get("difficulty_estimate") and changes["difficulty_estimate"] not in DIFFICULTIES:
         raise ConjectureError(f"difficulty_estimate must be one of {DIFFICULTIES}")
+    if "known_results" in changes:
+        changes = {**changes, "known_results": normalize_known_results(changes["known_results"])}
     diff = {}
     for k, v in changes.items():
         old = getattr(c, k)

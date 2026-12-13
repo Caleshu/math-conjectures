@@ -33,6 +33,7 @@ from app.models import (AgentTask, Claim, Conjecture, ConjectureEvent, Experimen
                         ResearchRun, ValidationLevel, utcnow)
 from app.research import agents as A
 from app.research.focus import attack_plan, carried_evidence, experiment_block, handoff
+from app.services.conjectures import normalize_known_results
 
 log = logging.getLogger("mrl.research")
 
@@ -103,7 +104,7 @@ def conjecture_context(db, c: Conjecture) -> str:
     if c.known_results:
         L.append("## Known results (as recorded, with citations; 'reproduced' says whether a computation was "
                  "independently re-run here)")
-        for k in c.known_results:
+        for k in normalize_known_results(c.known_results):
             L.append(f"- {k.get('statement')}  [source: {k.get('citation') or 'unspecified'}; "
                      f"computational={k.get('is_computational')}; reproduced={k.get('reproduced')}]")
             if k.get("note"):

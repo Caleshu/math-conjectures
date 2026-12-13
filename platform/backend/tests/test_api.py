@@ -96,3 +96,16 @@ def test_job_claim_and_stale_resume():
 def test_experiment_requires_exactly_one_code_source(client):
     r = client.post("/api/experiments", json={"title": "bad", "problem": "bad"})
     assert r.status_code == 422
+
+
+def test_patch_keeps_shorthand_proof_citations_structured(client):
+    c = client.post("/api/conjectures", json={**BODY, "title": "Proof citation test"}).json()
+    link = "https://example.com/proof.md"
+    existing = {"statement": "Existing theorem", "citation": "Source"}
+    path = f"/api/conjectures/{c['id']}"
+    r = client.patch(path, json={"changes": {"known_results": [existing, link]}})
+    assert r.status_code == 200, r.text
+    assert r.json()["known_results"] == [existing, {"statement": "Research note", "citation": link,
+                                                   "is_computational": None, "reproduced": None}]
+    assert client.patch(path, json={"changes": {"known_results": [42]}}).status_code == 422
+    assert client.get(path).json()["known_results"][1]["citation"] == link
