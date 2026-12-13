@@ -1,0 +1,192 @@
+checkpoint I?`DV@^jw seen=2600000 skipped=2500000 tested=100000 fully_modular=84271 used_shadow=87023 complete_vectors=7724 exact_rank_calls=39769 GMP=0 cpu=3.269 wall=20.321
+tested at k=1..4: 100000 100000 100000 90438
+checkpoint I?`DULt|O seen=2700000 skipped=2500000 tested=200000 fully_modular=161199 used_shadow=175169 complete_vectors=12118 exact_rank_calls=96448 GMP=0 cpu=7.072 wall=43.845
+tested at k=1..4: 200000 200000 200000 185465
+checkpoint I?bBD`ql_ seen=2800000 skipped=2500000 tested=300000 fully_modular=256137 used_shadow=271711 complete_vectors=14101 exact_rank_calls=109073 GMP=0 cpu=9.017 wall=55.944
+tested at k=1..4: 300000 300000 300000 283271
+checkpoint I?bBEiNRw seen=2900000 skipped=2500000 tested=400000 fully_modular=348532 used_shadow=365482 complete_vectors=18572 exact_rank_calls=129022 GMP=0 cpu=11.032 wall=68.567
+tested at k=1..4: 400000 400000 400000 378291
+checkpoint I?bBEvN~W seen=3000000 skipped=2500000 tested=500000 fully_modular=441500 used_shadow=459645 complete_vectors=23035 exact_rank_calls=148036 GMP=0 cpu=12.909 wall=80.453
+tested at k=1..4: 500000 500000 500000 473813
+checkpoint I?b@`ef~_ seen=3100000 skipped=2500000 tested=600000 fully_modular=533318 used_shadow=556762 complete_vectors=23372 exact_rank_calls=166263 GMP=0 cpu=14.171 wall=88.245
+tested at k=1..4: 600000 600000 600000 573460
+checkpoint I?b@dviZg seen=3200000 skipped=2500000 tested=700000 fully_modular=630293 used_shadow=655780 complete_vectors=23606 exact_rank_calls=171989 GMP=0 cpu=15.023 wall=93.757
+tested at k=1..4: 700000 700000 700000 673183
+checkpoint I?bFDW}bo seen=3300000 skipped=2500000 tested=800000 fully_modular=722923 used_shadow=749022 complete_vectors=28606 exact_rank_calls=192904 GMP=0 cpu=16.443 wall=102.592
+tested at k=1..4: 800000 800000 800000 768129
+checkpoint I?bBbYN^O seen=3400000 skipped=2500000 tested=900000 fully_modular=821315 used_shadow=847684 complete_vectors=29675 exact_rank_calls=197249 GMP=0 cpu=17.338 wall=108.139
+tested at k=1..4: 900000 900000 900000 867060
+checkpoint I?bEUZ|zw seen=3500000 skipped=2500000 tested=1000000 fully_modular=919393 used_shadow=946136 complete_vectors=30852 exact_rank_calls=202329 GMP=0 cpu=18.215 wall=113.641
+tested at k=1..4: 1000000 1000000 1000000 965883
+checkpoint I?bEJrk~o seen=3600000 skipped=2500000 tested=1100000 fully_modular=1014792 used_shadow=1041917 complete_vectors=34337 exact_rank_calls=215524 GMP=0 cpu=19.478 wall=121.665
+tested at k=1..4: 1100000 1100000 1100000 1062398
+checkpoint I?bFTjw|G seen=3700000 skipped=2500000 tested=1200000 fully_modular=1111170 used_shadow=1138602 complete_vectors=36998 exact_rank_calls=225789 GMP=0 cpu=20.519 wall=128.152
+tested at k=1..4: 1200000 1200000 1200000 1159736
+checkpoint I?bDjrung seen=3800000 skipped=2500000 tested=1300000 fully_modular=1209808 used_shadow=1237249 complete_vectors=38172 exact_rank_calls=229863 GMP=0 cpu=21.468 wall=134.077
+tested at k=1..4: 1300000 1300000 1300000 1258562
+checkpoint I?`adREug seen=3900000 skipped=2500000 tested=1400000 fully_modular=1298403 used_shadow=1331457 complete_vectors=40597 exact_rank_calls=258175 GMP=0 cpu=23.409 wall=146.170
+tested at k=1..4: 1400000 1400000 1400000 1356075
+checkpoint I?`aehi^O seen=4000000 skipped=2500000 tested=1500000 fully_modular=1389840 used_shadow=1428056 complete_vectors=40603 exact_rank_calls=276746 GMP=0 cpu=24.678 wall=154.116
+tested at k=1..4: 1500000 1500000 1500000 1456067
+checkpoint I?`fFHV~o seen=4100000 skipped=2500000 tested=1600000 fully_modular=1483582 used_shadow=1525272 complete_vectors=41694 exact_rank_calls=290779 GMP=0 cpu=26.029 wall=162.535
+tested at k=1..4: 1600000 1600000 1600000 1554975
+checkpoint I?`ebPVfw seen=4200000 skipped=2500000 tested=1700000 fully_modular=1580823 used_shadow=1622674 complete_vectors=44094 exact_rank_calls=298783 GMP=0 cpu=26.869 wall=167.828
+tested at k=1..4: 1700000 1700000 1700000 1652575
+checkpoint I?`e`z[NW seen=4300000 skipped=2500000 tested=1800000 fully_modular=1680662 used_shadow=1722618 complete_vectors=44094 exact_rank_calls=299154 GMP=0 cpu=27.565 wall=172.616
+tested at k=1..4: 1800000 1800000 1800000 1752575
+checkpoint I?`eb~y|o seen=4400000 skipped=2500000 tested=1900000 fully_modular=1780268 used_shadow=1822466 complete_vectors=44095 exact_rank_calls=299986 GMP=0 cpu=28.355 wall=177.528
+tested at k=1..4: 1900000 1900000 1900000 1852574
+checkpoint I?`bc^yvo seen=4500000 skipped=2500000 tested=2000000 fully_modular=1878079 used_shadow=1921931 complete_vectors=44096 exact_rank_calls=304707 GMP=0 cpu=29.030 wall=181.764
+tested at k=1..4: 2000000 2000000 2000000 1952573
+checkpoint I?`eRm^~W seen=4600000 skipped=2500000 tested=2100000 fully_modular=1974103 used_shadow=2018469 complete_vectors=47298 exact_rank_calls=315943 GMP=0 cpu=29.971 wall=187.632
+tested at k=1..4: 2100000 2100000 2100000 2049370
+checkpoint I?`eJbNvW seen=4700000 skipped=2500000 tested=2200000 fully_modular=2071777 used_shadow=2117629 complete_vectors=47490 exact_rank_calls=320283 GMP=0 cpu=30.608 wall=191.648
+tested at k=1..4: 2200000 2200000 2200000 2149178
+checkpoint I?`eLfM~G seen=4800000 skipped=2500000 tested=2300000 fully_modular=2167705 used_shadow=2213871 complete_vectors=50740 exact_rank_calls=331934 GMP=0 cpu=31.539 wall=197.437
+tested at k=1..4: 2300000 2300000 2300000 2245906
+checkpoint I?`bMQ\nO seen=4900000 skipped=2500000 tested=2400000 fully_modular=2260710 used_shadow=2308803 complete_vectors=54525 exact_rank_calls=350709 GMP=0 cpu=32.676 wall=204.594
+tested at k=1..4: 2400000 2400000 2400000 2342114
+checkpoint I?`cipw\W seen=5000000 skipped=2500000 tested=2500000 fully_modular=2354541 used_shadow=2405667 complete_vectors=56435 exact_rank_calls=365635 GMP=0 cpu=33.697 wall=210.909
+tested at k=1..4: 2500000 2500000 2500000 2440208
+checkpoint I?`cmMruw seen=5100000 skipped=2500000 tested=2600000 fully_modular=2454175 used_shadow=2505451 complete_vectors=56486 exact_rank_calls=366480 GMP=0 cpu=34.269 wall=214.485
+tested at k=1..4: 2600000 2600000 2600000 2540157
+checkpoint I?`ajiqUW seen=5200000 skipped=2500000 tested=2700000 fully_modular=2552035 used_shadow=2604842 complete_vectors=56542 exact_rank_calls=370947 GMP=0 cpu=34.963 wall=218.837
+tested at k=1..4: 2700000 2700000 2700000 2640101
+checkpoint I?`ferutw seen=5300000 skipped=2500000 tested=2800000 fully_modular=2648041 used_shadow=2702096 complete_vectors=58765 exact_rank_calls=381251 GMP=0 cpu=35.976 wall=225.494
+tested at k=1..4: 2800000 2800000 2800000 2737864
+checkpoint I?`ekzNrw seen=5400000 skipped=2500000 tested=2900000 fully_modular=2746918 used_shadow=2800987 complete_vectors=59823 exact_rank_calls=384598 GMP=0 cpu=36.973 wall=231.677
+tested at k=1..4: 2900000 2900000 2900000 2836806
+checkpoint I?aJB`rv? seen=5500000 skipped=2500000 tested=3000000 fully_modular=2841299 used_shadow=2898014 complete_vectors=60732 exact_rank_calls=400532 GMP=0 cpu=38.241 wall=239.592
+tested at k=1..4: 3000000 3000000 3000000 2935839
+checkpoint I?aNUj{Nw seen=5600000 skipped=2500000 tested=3100000 fully_modular=2924985 used_shadow=2989999 complete_vectors=64999 exact_rank_calls=443305 GMP=0 cpu=40.088 wall=251.267
+tested at k=1..4: 3100000 3100000 3099999 3031350
+checkpoint I?bebZm]w seen=5700000 skipped=2500000 tested=3200000 fully_modular=3023334 used_shadow=3088392 complete_vectors=66363 exact_rank_calls=448170 GMP=0 cpu=41.347 wall=259.471
+tested at k=1..4: 3200000 3200000 3199999 3129986
+checkpoint I?bffbjZw seen=5800000 skipped=2500000 tested=3300000 fully_modular=3122860 used_shadow=3187919 complete_vectors=66829 exact_rank_calls=449590 GMP=0 cpu=42.279 wall=265.361
+tested at k=1..4: 3300000 3300000 3299999 3229520
+checkpoint I?bb^jmzw seen=5900000 skipped=2500000 tested=3400000 fully_modular=3222254 used_shadow=3287314 complete_vectors=67420 exact_rank_calls=451406 GMP=0 cpu=43.237 wall=271.341
+tested at k=1..4: 3400000 3400000 3399999 3328929
+checkpoint I?`rfbktw seen=6000000 skipped=2500000 tested=3500000 fully_modular=3322085 used_shadow=3387272 complete_vectors=67441 exact_rank_calls=451790 GMP=0 cpu=44.034 wall=276.297
+tested at k=1..4: 3500000 3500000 3499999 3428908
+checkpoint I?bNBRk\g seen=6100000 skipped=2500000 tested=3600000 fully_modular=3421705 used_shadow=3487211 complete_vectors=67488 exact_rank_calls=452609 GMP=0 cpu=44.965 wall=282.220
+tested at k=1..4: 3600000 3600000 3599999 3528861
+checkpoint I?bNC~k]w seen=6200000 skipped=2500000 tested=3700000 fully_modular=3518653 used_shadow=3584177 complete_vectors=70351 exact_rank_calls=461731 GMP=0 cpu=46.323 wall=290.594
+tested at k=1..4: 3700000 3700000 3699999 3625998
+checkpoint I?bNfP^vo seen=6300000 skipped=2500000 tested=3800000 fully_modular=3617769 used_shadow=3683349 complete_vectors=71024 exact_rank_calls=464271 GMP=0 cpu=47.147 wall=295.773
+tested at k=1..4: 3800000 3800000 3799999 3725325
+checkpoint I?rFfu}Nw seen=6400000 skipped=2500000 tested=3900000 fully_modular=3716607 used_shadow=3782601 complete_vectors=71452 exact_rank_calls=467014 GMP=0 cpu=47.964 wall=300.900
+tested at k=1..4: 3900000 3900000 3899999 3824896
+checkpoint I?qafbEHw seen=6500000 skipped=2500000 tested=4000000 fully_modular=3814908 used_shadow=3881114 complete_vectors=72861 exact_rank_calls=471753 GMP=0 cpu=48.689 wall=305.516
+tested at k=1..4: 4000000 4000000 3999999 3923486
+checkpoint I?qaeMuZo seen=6600000 skipped=2500000 tested=4100000 fully_modular=3914579 used_shadow=3981054 complete_vectors=72861 exact_rank_calls=472390 GMP=0 cpu=49.308 wall=309.387
+tested at k=1..4: 4100000 4100000 4099999 4023486
+checkpoint I?qbdrU\w seen=6700000 skipped=2500000 tested=4200000 fully_modular=4013462 used_shadow=4079971 complete_vectors=73879 exact_rank_calls=475685 GMP=0 cpu=50.064 wall=314.131
+tested at k=1..4: 4200000 4200000 4199999 4122468
+checkpoint I?qdTvk|W seen=6800000 skipped=2500000 tested=4300000 fully_modular=4112250 used_shadow=4178773 complete_vectors=74964 exact_rank_calls=479293 GMP=0 cpu=50.835 wall=318.988
+tested at k=1..4: 4300000 4300000 4299999 4221383
+checkpoint I?q`r^w~o seen=6900000 skipped=2500000 tested=4400000 fully_modular=4211369 used_shadow=4277899 complete_vectors=75809 exact_rank_calls=481922 GMP=0 cpu=51.609 wall=323.852
+tested at k=1..4: 4400000 4400000 4399999 4320538
+checkpoint I?qdtXsVW seen=7000000 skipped=2500000 tested=4500000 fully_modular=4310923 used_shadow=4377460 complete_vectors=76240 exact_rank_calls=483251 GMP=0 cpu=52.257 wall=327.960
+tested at k=1..4: 4500000 4500000 4499999 4420107
+checkpoint I?qc}tvZw seen=7100000 skipped=2500000 tested=4600000 fully_modular=4410371 used_shadow=4476909 complete_vectors=76776 exact_rank_calls=484905 GMP=0 cpu=52.940 wall=332.280
+tested at k=1..4: 4600000 4600000 4599999 4519571
+checkpoint I?ovCw|yo seen=7200000 skipped=2500000 tested=4700000 fully_modular=4510338 used_shadow=4576887 complete_vectors=76795 exact_rank_calls=484993 GMP=0 cpu=53.571 wall=336.262
+tested at k=1..4: 4700000 4700000 4699999 4619552
+checkpoint I?ouT`jfg seen=7300000 skipped=2500000 tested=4800000 fully_modular=4610195 used_shadow=4676862 complete_vectors=76795 exact_rank_calls=485256 GMP=0 cpu=54.177 wall=340.150
+tested at k=1..4: 4800000 4800000 4799999 4719552
+checkpoint I?otQyeyg seen=7400000 skipped=2500000 tested=4900000 fully_modular=4709926 used_shadow=4776739 complete_vectors=76815 exact_rank_calls=485787 GMP=0 cpu=54.783 wall=343.969
+tested at k=1..4: 4900000 4900000 4899999 4819532
+checkpoint I?optNSlo seen=7500000 skipped=2500000 tested=5000000 fully_modular=4809817 used_shadow=4876696 complete_vectors=76839 exact_rank_calls=485993 GMP=0 cpu=55.420 wall=347.996
+tested at k=1..4: 5000000 5000000 4999999 4919508
+checkpoint I?ov^^{uw seen=7600000 skipped=2500000 tested=5100000 fully_modular=4909803 used_shadow=4976688 complete_vectors=76844 exact_rank_calls=486028 GMP=0 cpu=56.059 wall=352.034
+tested at k=1..4: 5100000 5100000 5099999 5019503
+checkpoint I?qvDX|\w seen=7700000 skipped=2500000 tested=5200000 fully_modular=5009368 used_shadow=5076253 complete_vectors=77278 exact_rank_calls=487333 GMP=0 cpu=56.939 wall=357.627
+tested at k=1..4: 5200000 5200000 5199999 5119069
+checkpoint I?qrdri}G seen=7800000 skipped=2500000 tested=5300000 fully_modular=5109356 used_shadow=5176253 complete_vectors=77278 exact_rank_calls=487356 GMP=0 cpu=57.796 wall=363.024
+tested at k=1..4: 5300000 5300000 5299999 5219069
+checkpoint I?qvNfj}o seen=7900000 skipped=2500000 tested=5400000 fully_modular=5209356 used_shadow=5276253 complete_vectors=77278 exact_rank_calls=487356 GMP=0 cpu=58.363 wall=366.588
+tested at k=1..4: 5400000 5400000 5399999 5319069
+checkpoint I?qmfDsNg seen=8000000 skipped=2500000 tested=5500000 fully_modular=5308644 used_shadow=5375548 complete_vectors=77958 exact_rank_calls=489479 GMP=0 cpu=59.082 wall=371.165
+tested at k=1..4: 5500000 5500000 5499999 5418389
+checkpoint I?qmvNkVo seen=8100000 skipped=2500000 tested=5600000 fully_modular=5408545 used_shadow=5475451 complete_vectors=78054 exact_rank_calls=489772 GMP=0 cpu=59.694 wall=375.049
+tested at k=1..4: 5600000 5600000 5599999 5518293
+checkpoint I?o|vZfyw seen=8200000 skipped=2500000 tested=5700000 fully_modular=5508458 used_shadow=5575364 complete_vectors=78137 exact_rank_calls=490033 GMP=0 cpu=61.024 wall=383.368
+tested at k=1..4: 5700000 5700000 5699999 5618210
+checkpoint ICOcfP\xW seen=8300000 skipped=2500000 tested=5800000 fully_modular=5600611 used_shadow=5671393 complete_vectors=78387 exact_rank_calls=511028 GMP=0 cpu=62.762 wall=394.231
+tested at k=1..4: 5800000 5800000 5799999 5718020
+checkpoint ICOe`XemO seen=8400000 skipped=2500000 tested=5900000 fully_modular=5696711 used_shadow=5769958 complete_vectors=78396 exact_rank_calls=520189 GMP=0 cpu=63.425 wall=398.375
+tested at k=1..4: 5900000 5900000 5899999 5818015
+checkpoint ICQ`fa]vo seen=8500000 skipped=2500000 tested=6000000 fully_modular=5794037 used_shadow=5869400 complete_vectors=78397 exact_rank_calls=525801 GMP=0 cpu=64.028 wall=402.216
+tested at k=1..4: 6000000 6000000 5999999 5918015
+checkpoint ICQfCxklg seen=8600000 skipped=2500000 tested=6100000 fully_modular=5893396 used_shadow=5969325 complete_vectors=78397 exact_rank_calls=527181 GMP=0 cpu=64.483 wall=405.101
+tested at k=1..4: 6100000 6100000 6099999 6018015
+checkpoint ICQeep\vW seen=8700000 skipped=2500000 tested=6200000 fully_modular=5993319 used_shadow=6069294 complete_vectors=78397 exact_rank_calls=527362 GMP=0 cpu=64.906 wall=407.781
+tested at k=1..4: 6200000 6200000 6199999 6118015
+checkpoint ICQdfi]|_ seen=8800000 skipped=2500000 tested=6300000 fully_modular=6092160 used_shadow=6169164 complete_vectors=78397 exact_rank_calls=529839 GMP=0 cpu=65.842 wall=413.607
+tested at k=1..4: 6300000 6300000 6299999 6218015
+checkpoint ICQbdNZno seen=8900000 skipped=2500000 tested=6400000 fully_modular=6192016 used_shadow=6269161 complete_vectors=78397 exact_rank_calls=530131 GMP=0 cpu=66.915 wall=420.386
+tested at k=1..4: 6400000 6400000 6399999 6318015
+checkpoint ICQeTnz~w seen=9000000 skipped=2500000 tested=6500000 fully_modular=6291890 used_shadow=6369121 complete_vectors=78398 exact_rank_calls=530423 GMP=0 cpu=68.043 wall=427.499
+tested at k=1..4: 6500000 6500000 6499999 6418015
+checkpoint ICQbUMn~W seen=9100000 skipped=2500000 tested=6600000 fully_modular=6391781 used_shadow=6469102 complete_vectors=78398 exact_rank_calls=530634 GMP=0 cpu=69.347 wall=435.672
+tested at k=1..4: 6600000 6600000 6599999 6518015
+checkpoint ICQeMTn}W seen=9200000 skipped=2500000 tested=6700000 fully_modular=6491620 used_shadow=6569064 complete_vectors=78398 exact_rank_calls=530965 GMP=0 cpu=70.376 wall=442.131
+tested at k=1..4: 6700000 6700000 6699999 6618015
+checkpoint ICQeuvsFw seen=9300000 skipped=2500000 tested=6800000 fully_modular=6591578 used_shadow=6669031 complete_vectors=78398 exact_rank_calls=531082 GMP=0 cpu=71.276 wall=447.839
+tested at k=1..4: 6800000 6800000 6799999 6718015
+checkpoint ICQRDPXrO seen=9400000 skipped=2500000 tested=6900000 fully_modular=6690832 used_shadow=6768684 complete_vectors=78407 exact_rank_calls=532881 GMP=0 cpu=72.535 wall=455.732
+tested at k=1..4: 6900000 6900000 6899999 6818006
+checkpoint ICQUczkyo seen=9500000 skipped=2500000 tested=7000000 fully_modular=6786101 used_shadow=6865941 complete_vectors=79607 exact_rank_calls=545629 GMP=0 cpu=74.510 wall=468.072
+tested at k=1..4: 7000000 7000000 6999999 6916812
+checkpoint ICQRVakV? seen=9600000 skipped=2500000 tested=7100000 fully_modular=6883768 used_shadow=6964066 complete_vectors=81163 exact_rank_calls=552101 GMP=0 cpu=76.222 wall=478.957
+tested at k=1..4: 7100000 7100000 7099999 7015256
+checkpoint ICRbfat|_ seen=9700000 skipped=2500000 tested=7200000 fully_modular=6981996 used_shadow=7062979 complete_vectors=81945 exact_rank_calls=556638 GMP=0 cpu=77.722 wall=488.328
+tested at k=1..4: 7200000 7200000 7199999 7114485
+checkpoint ICRcunyyw seen=9800000 skipped=2500000 tested=7300000 fully_modular=7081994 used_shadow=7162979 complete_vectors=81945 exact_rank_calls=556640 GMP=0 cpu=78.979 wall=496.238
+tested at k=1..4: 7300000 7300000 7299999 7214485
+checkpoint ICRejr\no seen=9900000 skipped=2500000 tested=7400000 fully_modular=7181993 used_shadow=7262978 complete_vectors=81945 exact_rank_calls=556643 GMP=0 cpu=80.097 wall=503.237
+tested at k=1..4: 7400000 7400000 7399999 7314485
+checkpoint ICRUTXyvw seen=10000000 skipped=2500000 tested=7500000 fully_modular=7281990 used_shadow=7362976 complete_vectors=81945 exact_rank_calls=556651 GMP=0 cpu=80.979 wall=508.736
+tested at k=1..4: 7500000 7500000 7499999 7414485
+checkpoint ICQvDjs~o seen=10100000 skipped=2500000 tested=7600000 fully_modular=7381152 used_shadow=7462141 complete_vectors=82776 exact_rank_calls=559159 GMP=0 cpu=82.564 wall=518.679
+tested at k=1..4: 7600000 7600000 7599999 7513654
+checkpoint ICQudnUjw seen=10200000 skipped=2500000 tested=7700000 fully_modular=7481127 used_shadow=7562135 complete_vectors=82776 exact_rank_calls=559213 GMP=0 cpu=83.400 wall=524.018
+tested at k=1..4: 7700000 7700000 7699999 7613654
+checkpoint ICQvfZ]\w seen=10300000 skipped=2500000 tested=7800000 fully_modular=7580915 used_shadow=7662121 complete_vectors=82776 exact_rank_calls=559643 GMP=0 cpu=84.289 wall=529.606
+tested at k=1..4: 7800000 7800000 7799999 7713654
+checkpoint ICpdfQrlW seen=10400000 skipped=2500000 tested=7900000 fully_modular=7680876 used_shadow=7762103 complete_vectors=82793 exact_rank_calls=559740 GMP=0 cpu=84.890 wall=533.375
+tested at k=1..4: 7900000 7900000 7899999 7813637
+checkpoint ICpbbrR}G seen=10500000 skipped=2500000 tested=8000000 fully_modular=7780876 used_shadow=7862103 complete_vectors=82793 exact_rank_calls=559740 GMP=0 cpu=85.773 wall=538.900
+tested at k=1..4: 8000000 8000000 7999999 7913637
+checkpoint ICpbVo}jW seen=10600000 skipped=2500000 tested=8100000 fully_modular=7880869 used_shadow=7962102 complete_vectors=82793 exact_rank_calls=559755 GMP=0 cpu=86.818 wall=545.397
+tested at k=1..4: 8100000 8100000 8099999 8013637
+checkpoint ICpdrjYfo seen=10700000 skipped=2500000 tested=8200000 fully_modular=7980864 used_shadow=8062102 complete_vectors=82793 exact_rank_calls=559765 GMP=0 cpu=87.803 wall=551.602
+tested at k=1..4: 8200000 8200000 8199999 8113637
+checkpoint ICpdmt~^w seen=10800000 skipped=2500000 tested=8300000 fully_modular=8080864 used_shadow=8162102 complete_vectors=82793 exact_rank_calls=559765 GMP=0 cpu=88.639 wall=556.822
+tested at k=1..4: 8300000 8300000 8299999 8213637
+checkpoint ICrbP~wfg seen=10900000 skipped=2500000 tested=8400000 fully_modular=8180750 used_shadow=8261988 complete_vectors=82906 exact_rank_calls=560107 GMP=0 cpu=89.305 wall=560.980
+tested at k=1..4: 8400000 8400000 8399999 8313524
+checkpoint ICpvTy~~o seen=11000000 skipped=2500000 tested=8500000 fully_modular=8280662 used_shadow=8361900 complete_vectors=82993 exact_rank_calls=560371 GMP=0 cpu=90.210 wall=566.721
+tested at k=1..4: 8500000 8500000 8499999 8413437
+checkpoint ICXefRZjw seen=11100000 skipped=2500000 tested=8600000 fully_modular=8380576 used_shadow=8461814 complete_vectors=83077 exact_rank_calls=560629 GMP=0 cpu=91.150 wall=572.616
+tested at k=1..4: 8600000 8600000 8599999 8513353
+checkpoint ICZffj|~W seen=11200000 skipped=2500000 tested=8700000 fully_modular=8480519 used_shadow=8561813 complete_vectors=83077 exact_rank_calls=560748 GMP=0 cpu=92.350 wall=580.186
+tested at k=1..4: 8700000 8700000 8699999 8613353
+checkpoint ICZVRrrzo seen=11300000 skipped=2500000 tested=8800000 fully_modular=8580519 used_shadow=8661813 complete_vectors=83077 exact_rank_calls=560748 GMP=0 cpu=93.309 wall=586.282
+tested at k=1..4: 8800000 8800000 8799999 8713353
+checkpoint ICZJenwxg seen=11400000 skipped=2500000 tested=8900000 fully_modular=8680518 used_shadow=8761813 complete_vectors=83077 exact_rank_calls=560750 GMP=0 cpu=94.188 wall=591.766
+tested at k=1..4: 8900000 8900000 8899999 8813353
+checkpoint ICZK{~vnw seen=11500000 skipped=2500000 tested=9000000 fully_modular=8780517 used_shadow=8861812 complete_vectors=83077 exact_rank_calls=560753 GMP=0 cpu=95.404 wall=599.328
+tested at k=1..4: 9000000 9000000 8999999 8913353
+checkpoint ICY^V`{^O seen=11600000 skipped=2500000 tested=9100000 fully_modular=8880504 used_shadow=8961812 complete_vectors=83077 exact_rank_calls=560780 GMP=0 cpu=96.310 wall=605.040
+tested at k=1..4: 9100000 9100000 9099999 9013353
+checkpoint ICdcuqynW seen=11700000 skipped=2500000 tested=9200000 fully_modular=8980207 used_shadow=9061602 complete_vectors=83084 exact_rank_calls=561647 GMP=0 cpu=97.210 wall=610.659
+tested at k=1..4: 9200000 9200000 9199999 9113346
+checkpoint ICvfRzm^o seen=11800000 skipped=2500000 tested=9300000 fully_modular=9080061 used_shadow=9161540 complete_vectors=83114 exact_rank_calls=562000 GMP=0 cpu=98.024 wall=615.740
+tested at k=1..4: 9300000 9300000 9299999 9213316
+checkpoint IEhuVqu}w seen=11900000 skipped=2500000 tested=9400000 fully_modular=9180051 used_shadow=9261530 complete_vectors=83124 exact_rank_calls=562030 GMP=0 cpu=98.343 wall=617.787
+tested at k=1..4: 9400000 9400000 9399999 9313306
+checkpoint IQyuvhu^o seen=12000000 skipped=2500000 tested=9500000 fully_modular=9279999 used_shadow=9361518 complete_vectors=83127 exact_rank_calls=562169 GMP=0 cpu=98.876 wall=621.138
+tested at k=1..4: 9500000 9500000 9499999 9413303
+FINISHED n=10 seen=12005168 skipped=2500000 tested=9505168 fully_modular=9285166 used_shadow=9366685 complete_vectors=83128 exact_rank_calls=562172 GMP=0 cpu=98.941 wall=621.554
+tested at k=1..4: 9505168 9505168 9505167 9418470

@@ -1,0 +1,67 @@
+PASS n=1 distinctCached=1 inputStates=1 connectedChecked=1 comparisons=0 cpu=0.003 wall=0.000
+PASS n=2 distinctCached=2 inputStates=2 connectedChecked=1 comparisons=0 cpu=0.003 wall=0.001
+PASS n=3 distinctCached=3 inputStates=3 connectedChecked=1 comparisons=0 cpu=0.003 wall=0.001
+PASS n=4 distinctCached=7 inputStates=7 connectedChecked=3 comparisons=2 cpu=0.003 wall=0.002
+  k=1 ratio=3/2 expression=C]
+PASS n=5 distinctCached=13 inputStates=13 connectedChecked=5 comparisons=4 cpu=0.003 wall=0.002
+  k=1 ratio=6/5 expression=DFw
+PASS n=6 distinctCached=36 inputStates=36 connectedChecked=18 comparisons=27 cpu=0.004 wall=0.002
+  k=1 ratio=10/9 expression=E?~o
+  k=2 ratio=81/50 expression=EFz_
+PASS n=7 distinctCached=94 inputStates=94 connectedChecked=49 comparisons=86 cpu=0.004 wall=0.002
+  k=1 ratio=15/14 expression=F?B~o
+  k=2 ratio=56/45 expression=F?~v_
+PASS n=8 distinctCached=425 inputStates=425 connectedChecked=297 comparisons=756 cpu=0.004 wall=0.003
+  k=1 ratio=21/20 expression=G??F~w
+  k=2 ratio=500/441 expression=G?B~vo
+  k=3 ratio=42/25 expression=G?~vf_
+PASS n=9 distinctCached=1996 inputStates=1996 connectedChecked=1479 comparisons=4174 cpu=0.006 wall=0.006
+  k=1 ratio=28/27 expression=H???F~}
+  k=2 ratio=243/224 expression=H??F~z{
+  k=3 ratio=80/63 expression=H?B~vrw
+PASS n=10 distinctCached=4444 inputStates=5467 connectedChecked=1996 comparisons=7395 cpu=0.007 wall=0.213
+  k=1 ratio=36/35 expression=+H????B~
+  k=2 ratio=343/324 expression=+H???F~}
+  k=3 ratio=225/196 expression=+H??F~z{
+  k=4 ratio=12/7 expression=+H?B~vrw
+PASS n=11 distinctCached=10011 inputStates=15281 connectedChecked=3451 comparisons=13080 cpu=0.010 wall=0.215
+  k=1 ratio=45/44 expression=++H??????
+  k=2 ratio=704/675 expression=++H????B~
+  k=3 ratio=35/32 expression=++H???F~}
+  k=4 ratio=9/7 expression=++H??F~z{
+PASS n=12 distinctCached=25300 inputStates=39761 connectedChecked=10011 comparisons=45282 cpu=0.018 wall=0.429
+  k=1 ratio=55/54 expression=+++H??????
+  k=2 ratio=4374/4235 expression=+++H??????
+  k=3 ratio=2156/2025 expression=+++H????B~
+  k=4 ratio=125/108 expression=+++H???F~}
+  k=5 ratio=243/140 expression=+++H??F~z{
+PASS n=13 distinctCached=0 inputStates=25300 connectedChecked=25300 comparisons=120084 cpu=0.020 wall=0.630
+  k=1 ratio=66/65 expression=++++H??????
+  k=2 ratio=1625/1584 expression=++++H??????
+  k=3 ratio=288/275 expression=++++H??????
+  k=4 ratio=11/10 expression=++++H????B~
+  k=5 ratio=35/27 expression=++++H???F~}
+PASS n=14 distinctCached=0 inputStates=106835 connectedChecked=106835 comparisons=551867 cpu=0.039 wall=1.245
+  k=1 ratio=78/77 expression=+++++H??????
+  k=2 ratio=9317/9126 expression=+++++H??????
+  k=3 ratio=1755/1694 expression=+++++H??????
+  k=4 ratio=294/275 expression=+++++H??????
+  k=5 ratio=220/189 expression=+++++H????B~
+  k=6 ratio=7/4 expression=+++++H???F~}
+PASS n=15 distinctCached=0 inputStates=371124 connectedChecked=371124 comparisons=2001702 cpu=0.126 wall=4.122
+  k=1 ratio=91/90 expression=++++++H??????
+  k=2 ratio=648/637 expression=++++++H??????
+  k=3 ratio=1925/1872 expression=++++++H??????
+  k=4 ratio=104/99 expression=++++++H??????
+  k=5 ratio=243/220 expression=++++++H??????
+  k=6 ratio=176/135 expression=++++++H????B~
+progress operations=4194304 cpu=0.351 wall=11.909
+PASS n=16 distinctCached=0 inputStates=1271473 connectedChecked=1271473 comparisons=7476194 cpu=0.430 wall=14.575
+  k=1 ratio=105/104 expression=+++++++H??????
+  k=2 ratio=17576/17325 expression=+++++++H??????
+  k=3 ratio=1210/1183 expression=+++++++H??????
+  k=4 ratio=27/26 expression=+++++++H??????
+  k=5 ratio=637/594 expression=+++++++H??????
+  k=6 ratio=90/77 expression=+++++++H??????
+  k=7 ratio=44/25 expression=+++++++H????B~
+FINISHED through=16 operations=5074766 cpu=0.430 wall=14.575

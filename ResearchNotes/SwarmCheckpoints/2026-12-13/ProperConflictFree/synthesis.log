@@ -1,0 +1,22 @@
+control4 4 exit 4 candidate
+6
+0 1
+0 2
+0 3
+1 2
+1 4
+2 5
+3 4
+3 5
+4 5
+2 4
+5 0
+3 1
+pet-pair timeout
+woven-petersen 5 exit 3 learner budget after 426 coloring clauses
+woven-cube timeout
+heawood-cube 5 exit 3 learner budget after 619 coloring clauses
+desargues timeout
+dodeca timeout
+wide timeout
+woven-prism timeout

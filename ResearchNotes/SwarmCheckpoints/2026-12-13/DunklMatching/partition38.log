@@ -1,0 +1,12 @@
+PASS k=3 large=0 coefficients=495 positive=468 initialNegative=13 shifts=19 rechecked=475 cpu=0.004 wall=0.000
+PASS k=3 large=1 coefficients=3003 positive=2944 initialNegative=0 shifts=0 rechecked=0 cpu=0.004 wall=0.001
+PASS k=4 large=0 coefficients=3003 positive=2952 initialNegative=32 shifts=41 rechecked=2378 cpu=0.006 wall=0.002
+PASS k=4 large=1 coefficients=19448 positive=19271 initialNegative=0 shifts=0 rechecked=0 cpu=0.014 wall=0.422
+PASS k=5 large=0 coefficients=18564 positive=18469 initialNegative=69 shifts=79 rechecked=9796 cpu=0.030 wall=0.646
+PASS k=5 large=1 coefficients=125970 positive=125370 initialNegative=0 shifts=0 rechecked=0 cpu=0.115 wall=3.734
+PASS k=6 large=0 coefficients=116280 positive=116101 initialNegative=145 shifts=148 rechecked=36112 cpu=0.202 wall=6.279
+PASS k=6 large=1 coefficients=817190 positive=815007 initialNegative=0 shifts=0 rechecked=0 cpu=0.581 wall=19.519
+PASS k=7 large=0 coefficients=735471 positive=735140 initialNegative=284 shifts=262 rechecked=121830 cpu=1.002 wall=32.008
+PASS k=7 large=1 coefficients=5311735 positive=5303416 initialNegative=0 shifts=0 rechecked=0 cpu=3.413 wall=115.668
+PASS k=8 large=0 coefficients=4686825 positive=4686246 initialNegative=515 shifts=447 rechecked=375033 cpu=6.778 wall=221.766
+PASS k=8 large=1 coefficients=34597290 positive=34564959 initialNegative=0 shifts=0 rechecked=0 cpu=26.700 wall=906.928

@@ -1,0 +1,130 @@
+PASS n=1 distinctCached=1 inputStates=1 connectedChecked=1 comparisons=0 cpu=0.009 wall=0.001
+PASS n=2 distinctCached=2 inputStates=2 connectedChecked=1 comparisons=0 cpu=0.009 wall=0.006
+PASS n=3 distinctCached=3 inputStates=4 connectedChecked=1 comparisons=0 cpu=0.009 wall=0.007
+PASS n=4 distinctCached=7 inputStates=9 connectedChecked=3 comparisons=2 cpu=0.009 wall=0.008
+  k=1 ratio=3/2 word=f
+PASS n=5 distinctCached=13 inputStates=20 connectedChecked=5 comparisons=4 cpu=0.010 wall=0.008
+  k=1 ratio=6/5 word=1f
+PASS n=6 distinctCached=31 inputStates=46 connectedChecked=13 comparisons=20 cpu=0.010 wall=0.008
+  k=1 ratio=10/9 word=3f
+  k=2 ratio=81/50 word=3f
+PASS n=7 distinctCached=65 inputStates=109 connectedChecked=25 comparisons=43 cpu=0.010 wall=0.009
+  k=1 ratio=15/14 word=7f
+  k=2 ratio=56/45 word=7f
+PASS n=8 distinctCached=159 inputStates=259 connectedChecked=65 comparisons=159 cpu=0.011 wall=2.030
+  k=1 ratio=21/20 word=ff
+  k=2 ratio=500/441 word=ff
+  k=3 ratio=42/25 word=ff
+PASS n=9 distinctCached=361 inputStates=632 connectedChecked=139 comparisons=370 cpu=0.012 wall=2.032
+  k=1 ratio=28/27 word=1ff
+  k=2 ratio=243/224 word=1ff
+  k=3 ratio=80/63 word=1ff
+PASS n=10 distinctCached=898 inputStates=1543 connectedChecked=361 comparisons=1218 cpu=0.012 wall=2.033
+  k=1 ratio=36/35 word=3ff
+  k=2 ratio=343/324 word=3ff
+  k=3 ratio=225/196 word=3ff
+  k=4 ratio=12/7 word=3ff
+PASS n=11 distinctCached=2136 inputStates=3853 connectedChecked=820 comparisons=2962 cpu=0.013 wall=2.038
+  k=1 ratio=45/44 word=7ff
+  k=2 ratio=704/675 word=7ff
+  k=3 ratio=35/32 word=7ff
+  k=4 ratio=9/7 word=7ff
+PASS n=12 distinctCached=5398 inputStates=9605 connectedChecked=2136 comparisons=9201 cpu=0.016 wall=2.043
+  k=1 ratio=55/54 word=fff
+  k=2 ratio=4374/4235 word=fff
+  k=3 ratio=2156/2025 word=fff
+  k=4 ratio=125/108 word=fff
+  k=5 ratio=243/140 word=fff
+PASS n=13 distinctCached=13263 inputStates=24371 connectedChecked=5087 comparisons=23225 cpu=0.024 wall=4.491
+  k=1 ratio=66/65 word=1fff
+  k=2 ratio=1625/1584 word=1fff
+  k=3 ratio=288/275 word=1fff
+  k=4 ratio=11/10 word=1fff
+  k=5 ratio=35/27 word=1fff
+PASS n=14 distinctCached=33895 inputStates=61783 connectedChecked=13263 comparisons=69594 cpu=0.048 wall=9.358
+  k=1 ratio=78/77 word=3fff
+  k=2 ratio=9317/9126 word=3fff
+  k=3 ratio=1755/1694 word=3fff
+  k=4 ratio=294/275 word=3fff
+  k=5 ratio=220/189 word=3fff
+  k=6 ratio=7/4 word=3fff
+PASS n=15 distinctCached=85114 inputStates=158662 connectedChecked=32552 comparisons=179681 cpu=0.134 wall=25.238
+  k=1 ratio=91/90 word=7fff
+  k=2 ratio=648/637 word=7fff
+  k=3 ratio=1925/1872 word=7fff
+  k=4 ratio=104/99 word=7fff
+  k=5 ratio=243/220 word=7fff
+  k=6 ratio=176/135 word=7fff
+PASS n=16 distinctCached=219556 inputStates=407384 connectedChecked=85114 comparisons=526821 cpu=0.478 wall=93.160
+  k=1 ratio=105/104 word=ffff
+  k=2 ratio=17576/17325 word=ffff
+  k=3 ratio=1210/1183 word=ffff
+  k=4 ratio=27/26 word=ffff
+  k=5 ratio=637/594 word=ffff
+  k=6 ratio=90/77 word=ffff
+  k=7 ratio=44/25 word=ffff
+PASS n=17 distinctCached=0 inputStates=219556 connectedChecked=219556 comparisons=1424675 cpu=0.500 wall=99.045
+  k=1 ratio=120/119 word=1ffff
+  k=2 ratio=5831/5760 word=1ffff
+  k=3 ratio=1248/1225 word=1ffff
+  k=4 ratio=375/364 word=1ffff
+  k=5 ratio=616/585 word=1ffff
+  k=6 ratio=195/176 word=1ffff
+  k=7 ratio=72/55 word=1ffff
+PASS n=18 distinctCached=0 inputStates=1056025 connectedChecked=1056025 comparisons=7139360 cpu=0.855 wall=170.506
+  k=1 ratio=136/135 word=3ffff
+  k=2 ratio=30375/30056 word=3ffff
+  k=3 ratio=20111/19800 word=3ffff
+  k=4 ratio=968/945 word=3ffff
+  k=5 ratio=7290/7007 word=3ffff
+  k=6 ratio=3773/3510 word=3ffff
+  k=7 ratio=1625/1386 word=3ffff
+  k=8 ratio=486/275 word=3ffff
+progress operations=4194304 cpu=1.000 wall=199.493
+progress operations=8388608 cpu=1.615 wall=321.704
+PASS n=19 distinctCached=0 inputStates=3730489 connectedChecked=3730489 comparisons=26229304 cpu=2.576 wall=514.287
+  k=1 ratio=153/152 word=7ffff
+  k=2 ratio=9728/9639 word=7ffff
+  k=3 ratio=2205/2176 word=7ffff
+  k=4 ratio=51/50 word=7ffff
+  k=5 ratio=65/63 word=7ffff
+  k=6 ratio=96/91 word=7ffff
+  k=7 ratio=231/208 word=7ffff
+  k=8 ratio=130/99 word=7ffff
+progress operations=12582912 cpu=2.577 wall=514.289
+progress operations=16777216 cpu=3.277 wall=653.463
+progress operations=20971520 cpu=4.020 wall=802.353
+progress operations=25165824 cpu=4.827 wall=963.296
+progress operations=29360128 cpu=5.469 wall=1091.544
+progress operations=33554432 cpu=6.103 wall=1218.439
+progress operations=37748736 cpu=6.895 wall=1377.070
+progress operations=41943040 cpu=7.703 wall=1538.133
+progress operations=46137344 cpu=8.562 wall=1708.914
+progress operations=50331648 cpu=9.529 wall=1902.823
+PASS n=20 distinctCached=0 inputStates=12693954 connectedChecked=12693954 comparisons=94961160 cpu=9.655 wall=1928.316
+  k=1 ratio=171/170 word=fffff
+  k=2 ratio=9826/9747 word=fffff
+  k=3 ratio=3800/3757 word=fffff
+  k=4 ratio=1521/1496 word=fffff
+  k=5 ratio=14399/14040 word=fffff
+  k=6 ratio=2808/2695 word=fffff
+  k=7 ratio=14/13 word=fffff
+  k=8 ratio=275/234 word=fffff
+  k=9 ratio=39/22 word=fffff
+progress operations=54525952 cpu=10.060 wall=2009.269
+progress operations=58720256 cpu=10.516 wall=2099.915
+progress operations=62914560 cpu=11.001 wall=2197.769
+progress operations=67108864 cpu=11.556 wall=2308.921
+progress operations=71303168 cpu=12.064 wall=2409.266
+progress operations=75497472 cpu=12.550 wall=2507.101
+progress operations=79691776 cpu=13.125 wall=2621.888
+progress operations=83886080 cpu=13.762 wall=2748.843
+progress operations=88080384 cpu=14.354 wall=2867.336
+progress operations=92274688 cpu=14.952 wall=2987.055
+progress operations=96468992 cpu=15.629 wall=3122.678
+progress operations=100663296 cpu=16.318 wall=3260.570
+progress operations=104857600 cpu=16.824 wall=3362.105
+progress operations=109051904 cpu=17.405 wall=3478.215
+progress operations=113246208 cpu=17.881 wall=3573.637
+progress operations=117440512 cpu=18.381 wall=3673.829
+progress operations=121634816 cpu=18.804 wall=3758.391
