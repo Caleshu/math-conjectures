@@ -1,0 +1,182 @@
+#!/usr/bin/env python3
+"""Exploratory local moment relaxation for a recursive fractional cover.
+Graph bits are ordered by increasing larger vertex, then smaller vertex.
+The default is the triangle-free problem on up to six vertices.
+"""
+import os,sys
+from itertools import combinations,combinations_with_replacement, permutations
+from collections import Counter
+from functools import lru_cache
+from fractions import Fraction
+N=int(os.environ.get("ORDER",6))
+TF=int(os.environ.get("TRIANGLE_FREE",1))
+PEN=Fraction(os.environ.get("CURVE","1/2"))
+EXT=int(os.environ.get("EXT",1))
+POS=int(os.environ.get("POS",1))
+def side(n):return n*(n-1)//2
+def edge(x,y):
+ if x>y:x,y=y,x
+ return side(y)+x
+E=[(i,j) for j in range(N) for i in range(j)]
+def bits(w):
+ while w:
+  b=w&-w
+  yield b.bit_length()-1
+  w-=b
+def on(n,F,a,b):return (F>>edge(a,b))&1
+def perm(p):return tuple(edge(p[x],p[y]) for x,y in E[:side(len(p))])
+def shift(F,a):return sum(1<<a[i] for i in bits(F))
+def graphs(n,F):
+ nb=[0]*n
+ ok=True
+ for e in bits(F):
+  i,j=E[e]
+  if TF and nb[i]&nb[j]:return False,False
+  nb[i]|=1<<j
+  nb[j]|=1<<i
+ S=1
+ for _ in range(n):
+  for j in bits(S):S|=nb[j]
+ return True,S==(1<<n)-1
+orbit=[{} for _ in range(N+1)]
+nodes=[[] for _ in range(N+1)]
+conn=[set() for _ in range(N+1)]
+ids={}
+at=[]
+for n in range(1,N+1):
+ perms=[perm(p) for p in permutations(range(n))]
+ for F in range(1<<side(n)):
+  if F in orbit[n]:continue
+  valid,connected=graphs(n,F)
+  if not valid:continue
+  nodes[n].append(F)
+  aut=[]
+  itr={}
+  for a in perms:
+   W=shift(F,a)
+   if W==F:aut.append(a)
+   if W not in itr:
+    inv=[0]*len(a)
+    for i,j in enumerate(a):inv[j]=i
+    itr[W]=tuple(inv)
+  idx={}
+  if connected:
+   conn[n].update(itr)
+   for x,y in combinations_with_replacement(bits(F),2):
+    if (x,y) not in idx:
+     z=len(at)
+     at.append((n,F,x,y))
+     for a in aut:
+      p,q=a[x],a[y]
+      idx[min(p,q),max(p,q)]=idx[max(p,q),min(p,q)]=z
+  for W,inv in itr.items():
+   orbit[n][W]=(F,inv,idx)
+ if n>=2:print("order",n,"connected",len(conn[n]),"moments",len(at),file=sys.stderr)
+def mom(n,F,e,f):
+ _,a,idx=orbit[n][F]
+ return idx[a[e],a[f]]
+@lru_cache(None)
+def extend(z,i):
+ n,F,e,f=at[z]
+ return Counter(mom(n+1,H,e,f) for t in range(1,1<<n) if t>>i&1 and (H:=F+(t<<side(n))) in conn[n+1])
+
+def combine(u,v,w=1):
+ for a,b in v.items():
+  u[a]+=b*w
+ return u
+def canon(t):return tuple(sorted((i,v) for i,v in t.items() if v))
+def deficiency(u,i):
+ t=Counter(u)
+ for z,k in u.items():combine(t,extend(z,i),-k)
+ return t
+# General product of fixed-root missing-degree terms.
+def raw(n,F,x,y,missing):
+ if not missing:return Counter({mom(n,F,x,y):1})
+ d=raw(n,F,x,y,missing[:-1])
+ i=missing[-1]
+ for p in range(1,1<<n):
+  if not p>>i&1:continue
+  G=F+(p<<side(n))
+  if G in conn[n+1]:combine(d,raw(n+1,G,x,y,missing[:-1]),-1)
+ return d
+
+def objective():
+ # Return the coefficient of the averaged obstruction (before the diagonal cost).
+ ans=Counter()
+ for F in conn[4]:
+  if F&33!=33:continue
+  combine(ans,raw(4,F,0,5,()),Fraction(1,2))
+  combine(ans,raw(4,F,0,5,(0,)))
+  if PEN:combine(ans,raw(4,F,0,5,(0,0)),PEN)
+ for F in conn[5]:
+  if F&63!=33:continue
+  p=F>>6
+  if not p&1 or not p&12:continue
+  combine(ans,raw(5,F,0,5,()),-1)
+  if PEN:
+   combine(ans,raw(5,F,0,5,(0,)),-2*PEN)
+   for q in range(1,1<<5):
+    if q&1 and q&12 and (G:=F+(q<<10)) in conn[6]:
+     combine(ans,raw(6,G,0,5,()),-PEN)
+ return ans
+
+def rooted(b,B,r):
+ for j in range(r+1):
+  n=b+j
+  swap=None
+  if j==2:swap=perm(list(range(b))+[b+1,b])
+  for extra in range(1<<(side(n)-side(b))):
+   F=B+(extra<<side(b))
+   if F not in conn[n]:continue
+   for e in bits(F):
+    if swap and (shift(F,swap),swap[e])<(F,e):continue
+    yield n,F,e
+def cell(b,r,t,missing=()):
+ n,F,e=r
+ m,G,f=t
+ a=perm(tuple(range(b))+tuple(range(n,n+m-b)))
+ R=F|shift(G,a)
+ H=n+m-b
+ cross=[edge(i,j) for i in range(b,n) for j in range(n,H)]
+ ans=Counter()
+ for p in range(1<<len(cross)):
+  W=R|shift(p,cross)
+  if W in conn[H]:combine(ans,raw(H,W,e,a[f],missing))
+ return canon(ans)
+def blocks():
+ # All moments are nonnegative. A maximum-degree constraint can be multiplied
+ # by any price product and optionally by more such constraints.
+ seen=set()
+ for z,(n,F,x,y) in enumerate(at):
+  yield (1,[((z,1),)])
+  if EXT:
+   for d in range(1,min(EXT,N-n)+1):
+    for M in combinations_with_replacement(range(n),d):
+     v=canon(raw(n,F,x,y,M))
+     if v and v not in seen:
+      seen.add(v)
+      yield (1,[v])
+ if POS==0:return
+ for b in range(1,N+1):
+  for B in nodes[b]:
+   for r in range(0,min(2,(N-b)//2)+1):
+    # For the largest allowed private order, smaller orders are included.
+    for d in range(0,min(POS-1,N-b-2*r)+1):
+     if r<min(2,(N-b-d)//2):continue
+     Q=list(rooted(b,B,r))
+     if len(Q)<2:continue
+     for M in combinations_with_replacement(range(b),d):
+      B0=[]
+      for i,x in enumerate(Q):
+       for y in Q[:i+1]:B0.append(cell(b,x,y,M))
+      yield (len(Q),B0)
+def main():
+ V=objective()
+ B=list(blocks())
+ print("blocks",Counter(d for d,x in B),"cells",sum(len(t) for k,t in B),"nonzeros",sum(len(c) for k,t in B for c in t),file=sys.stderr)
+ print(len(at),len(B))
+ print(*(float(V[i]) for i in range(len(at))))
+ for d,t in B:
+  print(d)
+  for v in t:print(len(v),*(a for s in v for a in s))
+if __name__=='__main__':main()

@@ -1,0 +1,145 @@
+// Douglas-Rachford local moment SDP exploration. Apple Accelerate.
+// Matrix rows from flags.py. Bounds printed here are floating point diagnostics.
+#define ACCELERATE_NEW_LAPACK
+#include <Accelerate/Accelerate.h>
+#include <algorithm>
+#include <cassert>
+#include <cmath>
+#include <ctime>
+#include <iomanip>
+#include <iostream>
+#include <string>
+#include <utility>
+#include <vector>
+using namespace std;
+using Vec=vector<double>;
+struct Block{
+    int n,off;
+    Vec A,temp,eig,work;
+    Block(int x,int y):n(x),off(y),A(n*n),temp(n*n),eig(n),work(n*n+96*n+100){}
+    void project(const Vec &X,Vec &P){
+        if(n==1){P[off]=max(0.,X[off]);return;}
+        int k=off;
+        const double r=M_SQRT1_2;
+        for(int i=0;i<n;i++)for(int j=0;j<=i;j++)A[i+n*j]=X[k++]*(j==i?1.:r);
+        int info=0,lwork=work.size();
+        dsyev_("V","L",&n,A.data(),&n,eig.data(),work.data(),&lwork,&info);
+        if(info)throw runtime_error("eig failure");
+        int h=0;
+        while(h<n&&eig[h]<=0)h++;
+        if(h==n){fill(P.begin()+off,P.begin()+k,0);return;}
+        if(h==0){copy(X.begin()+off,X.begin()+k,P.begin()+off);return;}
+        for(int j=h;j<n;j++)for(int i=0;i<n;i++)temp[i+n*j]=A[i+n*j]*eig[j];
+        cblas_dgemm(CblasColMajor,CblasNoTrans,CblasTrans,n,n,n-h,1.,temp.data()+h*n,n,A.data()+h*n,n,0.,work.data(),n);
+        k=off;
+        for(int i=0;i<n;i++)for(int j=0;j<=i;j++)P[k++]=work[i+n*j]*(i==j?1.:M_SQRT2);
+    }
+};
+
+struct Data{
+    int n,m,free;
+    vector<Block> blocks;
+    vector<int> pos,order,start,index;
+    Vec c,A,factor;
+    Data(double param){
+        int b;
+        cin>>n>>b>>free;
+        if(!cin||n<2||n>40000)throw runtime_error("input");
+        c.resize(n);pos.resize(n);for(auto &v:c)cin>>v;
+        for(auto &i:pos)cin>>i;
+        vector<vector<pair<int,double>>> rows(n);
+        m=0;
+        for(int z=0;z<b;z++){
+            int h;cin>>h;
+            blocks.emplace_back(h,m);
+            for(int i=0;i<h;i++)for(int j=0;j<=i;j++){
+                int cnt;cin>>cnt;
+                for(int s=0;s<cnt;s++){
+                    int p;double w;cin>>p>>w;
+                    if(!cin||p<0||p>=n)throw runtime_error("row");
+                    if(p)rows[p].emplace_back(m,w*(i==j?1.:M_SQRT2));
+                }
+                m++;
+            }
+        }
+        vector<double>norm(m,0);
+        for(int j=1;j<n;j++)for(auto [i,x]:rows[j])norm[i]+=abs(x);
+        factor.resize(m);
+        for(int i=0;i<m;i++)factor[i]=pow(max(norm[i],1.),-param);
+        for(auto&B:blocks)if(B.n>1) {
+            vector<double>s(B.n);
+            for(int i=0;i<B.n;i++)s[i]=sqrt(factor[B.off+i*(i+1)/2+i]);
+            for(int i=0;i<B.n;i++)for(int j=0;j<=i;j++)factor[B.off+i*(i+1)/2+j]=s[i]*s[j];
+        }
+        for(int j=0;j<n;j++){
+            start.push_back(A.size());
+            double d=0;
+            for(auto [i,x]:rows[j]){
+                double y=x*factor[i]; d+=y*y;
+                index.push_back(i);A.push_back(y);
+            }
+            if(j){
+                if(d<=0)throw runtime_error("empty row");
+                c[j]/=sqrt(d);for(int k=start.back();k<(int)A.size();k++)A[k]/=sqrt(d);
+                order.push_back(j);
+            }
+        }
+        start.push_back(A.size());
+        cerr<<"data m="<<m<<" n="<<n<<" nonzeros="<<A.size()<<" cpu="<<double(clock())/CLOCKS_PER_SEC<<endl;
+    }
+    void sweep(Vec &R,int dir)const{
+        const int N=order.size();
+        auto Z=R.data();auto v=A.data();auto p=index.data();
+        for(int ii=0;ii<N;ii++){
+            int j=order[dir?N-ii-1:ii];
+            int lo=start[j],hi=start[j+1];
+            double t=c[j];
+            for(int h=lo;h<hi;h++)t+=v[h]*Z[p[h]];
+            for(int h=lo;h<hi;h++)Z[p[h]]-=v[h]*t;
+        }
+    }
+    void stats(const Vec&P)const{
+        double a=0,b=0,c1=0;
+        for(int j:order){
+            double w=c[j];
+            for(int k=start[j];k<start[j+1];k++)w+=A[k]*P[index[k]];
+            if(!pos[j]&&w<=0)continue;
+            a+=abs(w);b=max(b,abs(w));
+            if(pos[j])c1+=abs(w);
+        }
+        cerr<<" abs="<<a<<" max="<<b<<" face="<<c1;
+    }
+};
+int main(int argc,char**argv){
+    ios_base::sync_with_stdio(false);cin.tie(nullptr);
+    int steps=argc>1?atoi(argv[1]):500;
+    double param=argc>2?atof(argv[2]):.5;
+    int sweeps=argc>3?atoi(argv[3]):1;
+    double margin=argc>4?atof(argv[4]):1e-7;
+    int output=argc>5?atoi(argv[5]):0;
+    Data D(param);
+    Vec X(D.m),U(D.m),P(D.m),R(D.m),Q(D.m),Y(D.m);
+    for(int t=1;t<=steps;t++){
+        for(int i=0;i<D.m;i++)R[i]=Q[i]=2*P[i]-X[i];
+        for(int j=0;j<sweeps;j++){D.sweep(R,0);D.sweep(R,1);}
+        double r=0;
+        for(int i=0;i<D.m;i++){
+            U[i]+=Q[i]-R[i];X[i]=P[i];
+            Y[i]=X[i]-U[i];
+        }
+        for(auto &B:D.blocks){
+            if(B.n==1){P[B.off]=max(Y[B.off],margin);continue;}
+            for(int i=0;i<B.n;i++)Y[B.off+i*(i+1)/2+i]-=margin;
+            B.project(Y,P);
+            for(int i=0;i<B.n;i++)P[B.off+i*(i+1)/2+i]+=margin;
+        }
+        if(t==steps||t==10||t==50||t%100==0) {
+            for(int i=0;i<D.m;i++)r+=(X[i]-P[i])*(X[i]-P[i]);
+            cerr<<setprecision(8)<<"step="<<t;D.stats(P);
+            cerr<<" delta="<<sqrt(r)<<" cpu="<<double(clock())/CLOCKS_PER_SEC<<endl;
+        }
+    }
+    cout<<setprecision(17);
+    if(output==1)for(int i=0;i<D.m;i++)cout<<P[i]*D.factor[i]<<'\n';
+    if(output==2)for(int i=0;i<D.free;i+=2)cout<<i/2<<" "<<P[i]*D.factor[i]-P[i+1]*D.factor[i+1]<<'\n';
+}
