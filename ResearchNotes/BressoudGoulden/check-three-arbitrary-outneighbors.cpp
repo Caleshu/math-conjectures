@@ -20,9 +20,9 @@ using P=vector<Z>;
 Z at(const P& p,int t){return t>=0&&t<int(p.size())?p[t]:Z();}
 P mul_ratio(const P& p,int a,int b){assert(int(p.size())+a-b>0);P y(p);y.resize(int(p.size())+a-b);for(int t=a;t<int(y.size());++t)y[t]-=p[t-a];for(int t=b;t<int(y.size());++t)y[t]+=y[t-b];return y;}
 P init(int n){P p={1,-1};for(int j=1;j<=n;++j){p=mul_ratio(p,2*j,2);p=mul_ratio(p,2*j-1,1);}return p;}
-bool envelope(int n,P p){
-  const int N=2*n*n+6;P lo(N),hi(N),cu(N);
-  for(int k=0;k<=n;++k){const int r=min(3,n-k),D=p.size()+3*r;P l(D),u(D),v(D+1);
+bool envelope(int n,P p,int max_neighbors=3,int removed_degree=0){
+  const int N=2*n*n+max_neighbors+3-removed_degree;P lo(N),hi(N),cu(N);
+  for(int k=0;k<=n;++k){const int r=min(max_neighbors,n-k),D=p.size()+3*r;P l(D),u(D),v(D+1);
     for(int t=0;t<=D;++t){
       Z x=at(p,t), d=x;d-=at(p,t-1);
       if(t<D)l[t]=u[t]=x;
@@ -50,6 +50,7 @@ uint64_t fallback(int n,const P& p0){
     for(int j=i+1;j<n;++j)for(int k=j+1;k<n;++k){P p=pairwise(pair[j],pair[k],J[i],2*(k-j));guard(p,i,j,k);++ct;}
   }return ct;
 }
+#ifndef BG_ENVELOPE_ONLY
 int main(int argc,char**argv){int first=argc>1?atoi(argv[1]):10,last=argc>2?atoi(argv[2]):49; assert(first>=1&&last<=49&&first<=last);
   bool exact=argc>3;
   for(int n=first;n<=last;++n){const P p0=init(n);
@@ -57,3 +58,5 @@ int main(int argc,char**argv){int first=argc>1?atoi(argv[1]):10,last=argc>2?atoi
     else cout<<n<<" exact PASS "<<fallback(n,p0)<<endl;
   }
 }
+
+#endif
