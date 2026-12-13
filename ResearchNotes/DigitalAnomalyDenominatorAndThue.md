@@ -57,6 +57,27 @@ If both $k$ and $\alpha$ are even, this requires the positive squares $(V^{k/2})
 
 The proof is not a finite search. Claude Opus found the Ribet application for $k=5,\alpha=2$; the extension above treats all the normalized residue cases separately. Other fractions at odd lengths, and even lengths with nonsquare dyadic denominators, are not addressed by this proposition.
 
+## Exact length classification for dyadic unit fractions
+
+**Theorem.** For a fractional part $1/2^m$ with $m\ge1$, the possible digit lengths across all bases are exactly **1** for even $m$, and **1 and 2** for odd $m$.
+
+If the length $k$ has an odd prime divisor $p$, the preceding odd-prime argument applies to $V^{k/p}$ and $U^{k/p}$ in the reduced equation, without requiring $k$ itself to be odd. For $k\ge3$ without any odd prime divisor, $4\mid k$. The square-denominator argument already handles even $m$. More generally, for any unit fraction with denominator $b=2d^2$ and $4\mid k$, the reduced equation becomes $T^4-1=2Z^2$ with $T=V^{k/4}>1$ and $Z=dU^{k/2}>0$. The equation makes $T$ odd and then, modulo 4, $Z$ even. The positive integers $(T^2-1)/2$ and $(T^2+1)/2$ are consecutive, with the latter odd. Their product is $2(Z/2)^2$, so prime valuations in the coprime factors give $(T^2-1)/2=2H^2$ for some positive integer $H$. This would make $T^2$ and $(2H)^2$ positive squares differing by one, a contradiction. For odd $m$, $2^m$ is twice a square, so this covers all remaining lengths at least three.
+
+One-digit existence is explicit: for $b=2^m$, choose any positive $y$ divisible by $b$ and set $B=y(by+1)$, $x=B/b$. Then $x$ is an integer strictly between 0 and $B$ and $x/y=y+1/b$. At length two the [Pell classification](DigitalAnomalyFractions.md) gives infinitely many bases when $m$ is odd (the fraction is nonsquare); even $m$ was already excluded by the difference of squares.
+
+## An odd-prime obstruction for non-unit fractions
+
+**Theorem.** If an odd prime $p$ divides the digit length $k$, no reduced fraction $a/b$ with $0<a<b$, $a=A^p$ and $b=2^eD^p$ for $A,D\ge1$, $0\le e<p$, can be the fractional part. For instance $243/1024$, $243/4096$ and $32/243$ are all excluded at five digits.
+
+Put $X=by$. The anomaly equation gives $X(X+a)=abB^k$. We track valuations modulo $p$:
+
+* If a prime $\ell$ does not divide $a$, it divides at most one of $X$ and $X+a$. If it divides $b$, it must divide $X$, whose valuation is then congruent to $v_\ell(b)$. Otherwise each valuation is 0 modulo $p$.
+* If $\ell\mid a$, put $s=v_\ell(a)$ and $t=v_\ell(X)$. Then $p\mid s$, $\ell\nmid b$, and $t+v_\ell(X+a)\equiv0\pmod p$. If $t<s$ the sum is $2t$, and if $t>s$ it is $t+s$. In either case $p\mid t$ since $p$ is odd. For $t=s$ this is immediate. In all cases $p$ divides $v_\ell(X+a)$ as well.
+
+Thus $X=2^e W^p$ and $X+a=Q^p$ with $W>0$ and $Q>A>0$. Moreover $\gcd(X,a)=h^p$ for some positive integer $h$: each relevant prime has both valuations divisible by $p$. After dividing $Q^p-A^p=2^eW^p$ by $h^p$, write $q=Q/h$, $a_0=A/h$, $w=W/h$. All are integers (if $e>0$, $a$ is odd, so $h$ is odd). The bases $q,a_0$ are coprime, as $\gcd(Q^p,A^p)=\gcd(X,a)=h^p$. A common prime divisor of either of them and $w$ would divide the other, so the three bases are pairwise coprime.
+
+For $e=0$, Fermat's Last Theorem contradicts $a_0^p+w^p=q^p$. For $e=1$, [Darmon–Merel's main theorem, part 1](https://perso.imj-prg.fr/loic-merel/wp-content/uploads/merel-pub/winding.pdf#page=2) excludes the nontrivial primitive triple $(q,-a_0,w)$ in $q^p+(-a_0)^p=2w^p$. Here $q>a_0$ and all three bases are nonzero. For $2\le e<p$ and $p\ge5$, apply [Ribet's Theorem 3](https://doi.org/10.4064/aa-79-1-7-16) to $(q,-w,-a_0)$. If $p=3,e=2$, the Euler result cited above gives the same exclusion. This uses no finite search and does not settle the unrestricted longer-digit question.
+
 ## Reduction of the existential search over lengths
 
 If an anomaly exists at length k≥3 and d≥3 divides k, use B'=B^(k/d). The equality has the same B'^d=B^k. Since aB'≥aB≥b, the digit lower bound holds as well. Thus the existence question for k≥3 reduces to length 4 and odd prime lengths. This also transfers the unit-fraction exclusions to all multiples of the stated exponents.
