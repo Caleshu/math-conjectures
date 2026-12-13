@@ -42,6 +42,21 @@ For a=1 the equation is V^k−b U^k=1. Let d≥3 divide k. If b=c^d−1 or c^d+1
 
 For $b=4$, **the fraction $1/4$ is impossible at any even length or any length divisible by three**. At even length $k=2m$, the required equation $V^{2m}-4U^{2m}=1$ would put two positive squares at distance one. If $k=3m$, it would write $4=(V^m/U^m)^3+(-1/U^m)^3$, contrary to the classical theorem that 4 is not a sum of two rational cubes. Claude independently supplied the cubic descent below. The $1/9$ case was already covered by the preceding Bennett argument.
 
+## Dyadic unit fractions: arbitrary odd lengths and square denominators
+
+**Proposition.** A digital anomaly with fractional part $1/2^\alpha$, where $\alpha\ge1$, cannot have odd length $k>1$. If $\alpha$ is even, it cannot have any length $k\ge2$. Thus $1/4$ is forbidden at every length greater than one.
+
+Independently of the preceding fraction split, substituting $x/B^k=1/2^\alpha$ directly into the anomaly equation gives $B^k=y(2^\alpha y+1)$. These two positive factors are coprime, so $y=U^k$ and $2^\alpha y+1=V^k$ for positive integers $U,V$. Hence $V^k-2^\alpha U^k=1$.
+
+If both $k$ and $\alpha$ are even, this requires the positive squares $(V^{k/2})^2$ and $(2^{\alpha/2}U^{k/2})^2$ to differ by one, which is impossible. Now suppose $k>1$ is odd and choose a prime $p\mid k$. Write $\alpha=qp+r$ with $0\le r<p$, put $A=V^{k/p}$ and $W=2^qU^{k/p}$, and obtain $A^p-2^r W^p=1$. This identity follows by expanding $2^rW^p=2^{r+qp}U^k$. Moreover $A,W$ are coprime: the reduced equation gives this directly.
+
+* If $r=0$, the difference between two positive $p$th powers cannot equal one.
+* If $r=1$, [Bennett's Theorem 1.1](https://personal.math.ubc.ca/~bennett/B-Crelle2.pdf#page=3) allows at most one positive solution of $|A^p-2W^p|=1$ for this fixed $p\ge3$. The pair $(1,1)$ is already such a solution, with signed difference $-1$.
+* If $2\le r<p$ and $p\ge5$, apply [Ribet, *Acta Arithmetica* 79 (1997), 7–16, Theorem 3](https://doi.org/10.4064/aa-79-1-7-16) to the nonzero, pairwise coprime bases $(A,-W,-1)$. The exponent $p$ is prime and the normalized exponent $r$ is in the required range. Ribet rules out $A^p+2^r(-W)^p+(-1)^p=0$.
+* The only remaining option is $p=3,r=2$. Euler's exclusion of a nonzero solution to $a^3+4b^3+c^3=0$, cited in [Ribet's introduction](https://math.berkeley.edu/~ribet/Articles/acta.pdf#page=2) and proved by descent below, applies to $(A,-W,-1)$.
+
+The proof is not a finite search. Claude Opus found the Ribet application for $k=5,\alpha=2$; the extension above treats all the normalized residue cases separately. Other fractions at odd lengths, and even lengths with nonsquare dyadic denominators, are not addressed by this proposition.
+
 ## Reduction of the existential search over lengths
 
 If an anomaly exists at length k≥3 and d≥3 divides k, use B'=B^(k/d). The equality has the same B'^d=B^k. Since aB'≥aB≥b, the digit lower bound holds as well. Thus the existence question for k≥3 reduces to length 4 and odd prime lengths. This also transfers the unit-fraction exclusions to all multiples of the stated exponents.
