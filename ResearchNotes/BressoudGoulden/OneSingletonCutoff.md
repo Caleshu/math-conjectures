@@ -2,7 +2,7 @@
 
 **Theorem.** Let \(r\ge50\). In every tournament on \(r+1\) letters, the tournamented major-index polynomial is unimodal when one letter occurs once and all \(r\) other letters occur twice. No regularity or symmetry of the full polynomial is required.
 
-This treats the large-order range of the one-singleton profile, complementing the [all-order regular-tournament proof](RegularOneSingleton.md). It does not settle all the small irregular tournaments or the [general conjecture](https://github.com/1337isnot1337/solved-conjectures/issues/1263). Compare the external [eventual theorem](https://github.com/1337isnot1337/solved-conjectures/blob/8360bb8f976c56f9083ef4798b5fa5d17529650c/research/bressoud-goulden/eventual.md), which does not state a numerical cutoff, and the separate sufficient conditions in [PR #1835](https://github.com/1337isnot1337/solved-conjectures/pull/1835).
+This treats the large-order range of the one-singleton profile, complementing the [all-order regular-tournament proof](RegularOneSingleton.md). The [arbitrary-core certificate](arbitrary-core-one-singleton/) now settles all smaller orders for this same profile, but not the [general conjecture](https://github.com/1337isnot1337/solved-conjectures/issues/1263). Compare the external [eventual theorem](https://github.com/1337isnot1337/solved-conjectures/blob/8360bb8f976c56f9083ef4798b5fa5d17529650c/research/bressoud-goulden/eventual.md), which does not state a numerical cutoff, and the separate sufficient conditions in [PR #1835](https://github.com/1337isnot1337/solved-conjectures/pull/1835).
 
 ## Pairing positions
 

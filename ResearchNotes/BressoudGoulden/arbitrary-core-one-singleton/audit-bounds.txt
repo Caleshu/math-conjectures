@@ -1,0 +1,7 @@
+All 1274 individual bands contained in 530 grouped bands.
+Identical endpoints on all 415 groups with a single b.
+All labeled ordinary cores through n=5: 1099 cores, 33866 rooted cases.
+transitive 3*Var(2c) = 375 all b = (98, 113) positive V = [(99, 440058695818), (100, 271024714588), (101, 78679922226), (111, 78679922226), (112, 271024714588), (113, 440058695818)] b=5 = (102, 109)
+near-regular 3*Var(2c) = 55 all b = (101, 110) positive V = [] b=5 = (103, 108)
+irregular 3*Var(2c) = 95 all b = (101, 110) positive V = [] b=5 = (103, 108)
+PASS: cores=1102 rooted_cases=36938
