@@ -5,6 +5,10 @@ Conjectures I'm working on, each with an informal write-up and a formal statemen
 
 See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and reproducible checks.
 
+For [Erdős #668 at 19 points](ResearchNotes/Erdos668NineteenPointCongruence.md), there are **exactly six** unit-distance maximizers up to congruence. This is a finite case, not the asymptotic question.
+
+A [sharp common-neighbor closure rule](ResearchNotes/DunklMatchingCodegreeClosure.md) proves Dunkl matching ultra-log-concavity for every complete multipartite graph; the unrestricted conjecture remains open.
+
 For Bressoud–Goulden, [the tournamented major-index coefficients are eventually unimodal near the peak](ResearchNotes/BressoudGoulden/CentralUnimodality.md) for arbitrary tournaments and multiplicities. [Full-support unimodality holds in several growing-alphabet regimes](ResearchNotes/BressoudGoulden/GrowingAlphabetUnimodality.md). There is also a [far-tail monotonicity bound](ResearchNotes/BressoudGoulden/TailMonotonicity.md) for every singleton tournament. [Three and four copies of every letter](ResearchNotes/BressoudGoulden/EqualMultiplicityThreeFour.md) give unimodal polynomials for every tournament. [The five-copy case](ResearchNotes/BressoudGoulden/EqualMultiplicityFive.md) also holds for every tournament. [Together with the published two-copy and at-least-ten-copy cases, every common multiplicity of at least two is covered](ResearchNotes/BressoudGoulden/EqualMultiplicity.md). The unrestricted conjecture remains open.
 
 Three OEIS-linked cycle conjectures are proved: [nested cycle partitions have mean component count asymptotic to e^(−γ/2) √n](ResearchNotes/NestedCyclePartitionMean.md), while [distinct and total cycle counts both average asymptotically √(2n) when all cycle sizes up to the largest are required](ResearchNotes/InitialCycleSizeMeans.md).
