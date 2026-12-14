@@ -90,7 +90,8 @@ def build_report(db, run: ResearchRun) -> dict:
         "run": {"id": run.id, "status": run.status, "limits": run.limits, "iterations": run.iteration,
                 "started_at": run.started_at.isoformat() if run.started_at else None,
                 "finished_at": run.finished_at.isoformat() if run.finished_at else None,
-                "stop_reason": cp.get("stop_reason"), "usage": cp.get("usage"), "error": run.error},
+                "stop_reason": cp.get("stop_reason"), "usage": cp.get("usage"), "error": run.error,
+                "proof_review_outcome": cp.get("proof_review_outcome")},
         "attack": { "round": cp["attack"]["round"], "target": cp["attack"]["target"],
                     "handoff": cp.get("attack_handoff") or {} } if cp.get("attack") else None,
         "conjecture": {"id": c.id, "slug": c.slug, "title": c.title, "status": c.status,
@@ -148,6 +149,7 @@ def to_markdown(r: dict) -> str:
          f"Run `{run['id']}`. Status **{run['status']}**, {run['iterations']} iteration(s). "
          f"Stopped because: {run['stop_reason'] or 'n/a'}.",
          f"Usage: {run['usage']}. Limits: {run['limits']}.", "",
+         *([f"**Proof outcome:** {run['proof_review_outcome']}", ""] if run.get("proof_review_outcome") else []),
          "> Everything under *Claims*, *Candidate lemmas*, *Proof attempts* and *Speculative ideas* was produced by AI "
          "agents and is **not established**. \"No issues found\" means an AI reviewer did not find an error. It is "
          "not a certification. Only results under *Established facts* carry a citation or a reproduced computation.",
@@ -197,7 +199,12 @@ def to_markdown(r: dict) -> str:
         if p["known_gaps"]:
             L += ["*Gaps admitted by the author:*"] + [f"- {g}" for g in p["known_gaps"]] + [""]
         for rv in p["reviews"]:
-            L += [f"*Reviewer verdict:* **{rv['verdict']}**"] + [f"- {i['kind']}: {i['detail']}" for i in rv.get("issues", [])] + [""]
+            L += [f"*Reviewer verdict:* **{rv['verdict']}**"]
+            if rv.get("scope"):
+                L += [f"- Scope: {rv['scope'].replace('_', ' ')}"]
+            if rv.get("key_check"):
+                L += [f"- Decisive check: {rv['key_check']}"]
+            L += [f"- {i['kind']}: {i['detail']}" for i in rv.get("issues", [])] + [""]
     if not r["proof_attempts"]:
         L += ["- none", ""]
     L += ["## Counterexamples and constructions", ""] + ([f"- [{x['ref']}] {x['statement']} *(status: {x['status']})*"

@@ -310,3 +310,72 @@ def test_adaptive_swarm_leaves_unused_budget_on_no_lead(setup, monkeypatch):
     assert result["status"] == "completed"
     assert result["usage"]["model_calls"] == 11
     assert "No fresh checkable lead" in result["stop_reason"]
+
+
+@pytest.mark.parametrize(("scope", "key_check", "gaps", "duplicate", "expected", "outcome"), [
+    ("full_statement", "Checks the final inequality for every permitted n.", [], False,
+     "review_passed", "Full-statement candidate"),
+    ("restricted", "Checks the final inequality when n is even.", [], False,
+     "review_passed", "Only a restricted result"),
+    ("unclear", "Checks an inequality.", [], False,
+     "review_needs_work", "No candidate passed"),
+    ("full_statement", " ", [], False,
+     "review_needs_work", "No candidate passed"),
+    ("full_statement", "Checks the last line only.", ["Missing induction base"], False,
+     "review_needs_work", "No candidate passed"),
+    ("full_statement", "Checks the induction.", [], True,
+     "awaiting_review", "Candidate awaiting review"),
+])
+def test_swarm_review_labels_scope_without_promoting_status(
+    setup, monkeypatch, scope, key_check, gaps, duplicate, expected, outcome
+):
+    from app.research.orchestrator import Orchestrator, _ref
+    from app.research.report import build_report, to_markdown
+
+    rid, _ = setup({"mode": "swarm", "max_model_calls": 6, "concurrency": 1})
+    orch = Orchestrator(rid)
+    with session_scope() as db:
+        run = db.get(ResearchRun, rid)
+        run.checkpoint = {"selected_route": "swarm-02"}
+        selected, other = (
+            ProofAttempt(conjecture_id=run.conjecture_id, research_run_id=rid, strategy=f"strategy {i}",
+                         argument=f"complete argument {i}", known_gaps=gaps if i == 2 else [],
+                         status="awaiting_review", created_by=f"agent:swarm-0{i}") for i in (2, 1)
+        )
+        db.add_all([selected, other])
+        db.flush()
+        selected_id, other_id = selected.id, other.id
+
+    calls = []
+
+    def review_call(role, iteration, system, prompt, schema):
+        calls.append(role)
+        assert "Every H has a square." in prompt.split("## Items to review")[0]
+        assert "complete argument 2" in prompt and "complete argument 1" not in prompt
+        assert "agent:swarm" not in prompt
+        accepted_ref = _ref("P", selected_id)
+        row = {"target_ref": accepted_ref, "verdict": "no_issues_found", "issues": [],
+               "counterexample_attempt": "Checked edge case.", "confidence": 0.9,
+               "scope": scope, "key_check": key_check}
+        return {"summary": "review", "reviews": [row, {**row, "target_ref": _ref("P", other_id)}]
+                + ([row] if duplicate else [])}
+
+    monkeypatch.setattr(orch, "call", review_call)
+    orch.run_review(1)
+    orch.run_review(1)  # completed call must not repeat or consume another slot
+    assert calls == ["reviewer"]
+    monkeypatch.setattr(orch, "run_swarm", lambda: {})
+    orch.run()
+    with session_scope() as db:
+        selected, other = db.get(ProofAttempt, selected_id), db.get(ProofAttempt, other_id)
+        assert selected.status == expected
+        assert other.status == "awaiting_review" and not other.reviewer_feedback
+        run = db.get(ResearchRun, rid)
+        assert db.get(Conjecture, run.conjecture_id).status not in ("proved", "disproved")
+        assert run.checkpoint["proof_review_outcome"].startswith(outcome)
+        md = to_markdown(build_report(db, run))
+        assert "**Proof outcome:**" in md
+        if expected == "review_passed":
+            assert f"Scope: {scope.replace('_', ' ')}" in md and key_check in md
+        if expected == "review_needs_work":
+            assert selected.reviewer_feedback[0]["issues"]

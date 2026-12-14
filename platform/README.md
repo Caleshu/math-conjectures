@@ -64,7 +64,7 @@ Launch from **Research Lab** or from a conjecture's *Research Agents* tab. A run
    *actual* output. Claims backed by a trusted exact computation get validation level 3, never "proof". The Literature
    Specialist's queries run against arXiv, OpenAlex, Crossref and Semantic Scholar. Its assessment may cite only
    returned records, and references that don't match a real result are discarded.
-3. **Adversarial review.** The reviewer receives every proof attempt and the strongest claims, without their authors,
+3. **Adversarial review.** The reviewer receives candidate proof attempts (one prioritized argument in swarm mode) and the strongest claims, without their authors,
    and returns per-item verdicts (`no_issues_found`, `needs_work`, `unsupported`, `flawed`, `false`) with the issues
    found and a counterexample attempt. "No issues found" is shown as exactly that, never as "verified".
 4. **Orchestration.** The orchestrator identifies conflicts and assigns at most one focused follow-up per agent.
@@ -226,6 +226,8 @@ API reference: [`docs/API.md`](docs/API.md), plus interactive OpenAPI at `/docs`
 ### Proof Swarm
 
 Open **Research Lab**, select one conjecture, and leave **Proof Swarm** enabled. An optional shared proof target narrows the goal without making the first attempts see each other's output. New swarms start with up to eight independent scouts. A triage call then chooses one checkable lead or stops. At most two targeted checks follow a new gap, for up to three narrowing rounds; repeated gaps do not get another pass. Blind review and synthesis keep reserved calls. Historical fixed-width runs retain their original plan during resume. The concurrency setting controls how many Codex processes run at once (up to five); the 50-call budget is not 50 simultaneous processes. Small API runs can set a smaller call cap.
+
+The reserved referee call prioritizes one full candidate argument from the selected route. It compares the draft to the original statement, distinguishes full from restricted scope, and records the decisive check or first blocker. A pass requires an explicit scope, a concrete check, and no open gaps. The live board and report show the review outcome separately from run completion. No extra call is added, and even a full-scope AI review pass is not formal verification or a solved status.
 
 Swarm runs require the signed-in Codex CLI and refuse alternate providers, even if a paid API key or another provider is configured. A provider limit pauses the run for manual resume. Finished routes are checkpointed. Review does not change the conjecture's status or constitute formal verification. Launch with `POST /api/research/runs` and `limits: {"mode":"swarm","focus":"one exact gap","concurrency":5}`.
 

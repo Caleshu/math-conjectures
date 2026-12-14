@@ -13,7 +13,7 @@ type Task = {
 type BoardRun = {
   tasks: Task[]; status: string;
   limits: { max_model_calls: number; policy?: string; focus?: string; concurrency?: number };
-  checkpoint?: { phase?: string; reviewed_items?: number; allocation_stop?: string; selected_gap?: string };
+  checkpoint?: { phase?: string; reviewed_items?: number; allocation_stop?: string; selected_gap?: string; proof_review_outcome?: string };
   job?: { heartbeat_at?: string; status?: string } | null;
   claims: { verification_status: string }[];
   proof_attempts: { status: string }[];
@@ -132,6 +132,7 @@ export function ProofSwarmBoard({ run }: { run: BoardRun }) {
             <span><strong className="text-ink">{run.checkpoint?.reviewed_items ?? 0}</strong> reviewed items</span>
             <span><strong className="text-ink">{run.proof_attempts.filter((p) => p.status === "review_passed").length}</strong> passed review</span>
           </div>
+          {typeof run.checkpoint?.proof_review_outcome === "string" && <p className="mt-2 text-xs text-ink-2">{run.checkpoint.proof_review_outcome}</p>}
           <p className="mt-2 text-[11px] text-ink-3">Agent review is not a verified proof and does not change the conjecture’s status.</p>
         </div>
       </div>

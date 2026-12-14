@@ -36,6 +36,8 @@ export function Review({ r }: { r: any }) {
         {r.confidence != null && <span className="text-ink-3 tabular">confidence {Number(r.confidence).toFixed(2)}</span>}
         {r.iteration && <span className="text-ink-3">iteration {r.iteration}</span>}
       </div>
+      {r.scope && <div className="mt-1.5 text-ink-2">Scope: {r.scope.replace(/_/g, " ")}</div>}
+      {r.key_check && <div className="mt-1.5 text-ink-2">Decisive check: <MathText text={r.key_check} /></div>}
       {r.issues?.length > 0 && (
         <ul className="mt-1.5 list-disc space-y-0.5 pl-5 text-ink-2">
           {r.issues.map((i: any, k: number) => <li key={k}><span className="text-ink-3">{i.kind.replace(/_/g, " ")}:</span> <MathText text={i.detail} /></li>)}

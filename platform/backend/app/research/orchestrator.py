@@ -15,6 +15,7 @@ checkpointed in `agent_tasks`, so a run interrupted by a restart resumes without
 """
 from __future__ import annotations
 
+from collections import Counter
 import json
 import re
 import logging
@@ -33,6 +34,7 @@ from app.models import (AgentTask, Claim, Conjecture, ConjectureEvent, Experimen
                         ResearchRun, ValidationLevel, utcnow)
 from app.research import agents as A
 from app.research.focus import attack_plan, carried_evidence, experiment_block, handoff
+from app.research.proof_review import audit_proof, proof_review_outcome
 from app.services.conjectures import normalize_known_results
 
 log = logging.getLogger("mrl.research")
@@ -580,8 +582,8 @@ class Orchestrator:
                 selected = (run.checkpoint or {}).get("selected_route")
                 proofs.sort(key=lambda p: (not (p.created_by.startswith("agent:refine-") or
                                                p.created_by == f"agent:{selected}"),
-                                           len(p.known_gaps or []), -len(p.argument or ""), p.created_by))
-                proofs = proofs[:8]
+                                           len(p.known_gaps or []), -len(p.argument or ""), p.created_by, p.id))
+                proofs = proofs[:1]  # One complete argument gets the existing reserved review call.
             claims = db.scalars(select(Claim).where(Claim.research_run_id == self.run_id)).all()
             unreviewed = [c for c in claims if not c.reviews and c.created_by != "agent:reviewer"]
             prio = {"counterexample_candidate": 0, "lemma": 1, "bound": 1, "reduction": 2, "equivalent_formulation": 2,
@@ -619,33 +621,49 @@ class Orchestrator:
         except (LLMError, LimitReached) as e:
             self.finish_task(tid, {}, status="failed", error=str(e))
             raise
+        # Do not accept hallucinated refs or conflicting repeat verdicts.
+        pmap = {_ref("P", p.id): p.id for p in proofs}
+        cmap = {_ref("C", c.id): c.id for c in targets}
+        selected_refs = Counter([_ref("P", p.id) for p in proofs] + [_ref("C", c.id) for c in targets])
+        rows = data.get("reviews", [])
+        returned_refs = Counter(r.get("target_ref", "").strip() for r in rows)
         status_map = {"no_issues_found": "no_issues_found", "needs_work": "needs_work", "unsupported": "disputed",
                       "flawed": "disputed", "false": "refuted"}
         with session_scope() as db:
-            pmap = {_ref("P", p.id): p.id for p in db.scalars(select(ProofAttempt).where(ProofAttempt.research_run_id == self.run_id))}
-            cmap = {_ref("C", c.id): c.id for c in db.scalars(select(Claim).where(Claim.research_run_id == self.run_id))}
-            applied = 0
-            for r in data.get("reviews", []):
+            applied_reviews = []
+            for r in rows:
                 ref = r.get("target_ref", "").strip()
+                if selected_refs[ref] != 1 or returned_refs[ref] != 1:
+                    continue
                 rec = {"by": "agent:reviewer", "iteration": iteration, "verdict": r["verdict"], "issues": r["issues"],
                        "counterexample_attempt": r.get("counterexample_attempt"), "confidence": r.get("confidence"),
                        "at": utcnow().isoformat()}
                 if ref in pmap:
                     p = db.get(ProofAttempt, pmap[ref])
+                    rec = audit_proof(rec, r, p.known_gaps)
                     p.reviewer_feedback = list(p.reviewer_feedback) + [rec]
-                    p.status = {"no_issues_found": "review_passed"}.get(r["verdict"], "review_" + r["verdict"])
-                    if r["verdict"] == "no_issues_found":
+                    verdict = rec["verdict"]
+                    p.status = {"no_issues_found": "review_passed"}.get(verdict, "review_" + verdict)
+                    if verdict == "no_issues_found":
                         p.validation_level = ValidationLevel.INDEPENDENTLY_REVIEWED_PROOF
-                    applied += 1
+                    applied_reviews.append({"target_ref": ref, **rec})
                 elif ref in cmap:
                     cl = db.get(Claim, cmap[ref])
                     cl.reviews = list(cl.reviews) + [rec]
                     cl.verification_status = status_map[r["verdict"]]
-                    applied += 1
+                    applied_reviews.append({"target_ref": ref, **rec})
+            proof_reviews = [r for r in applied_reviews if r["target_ref"] in pmap]
+            summary = data.get("summary")
+            if proofs:
+                summary = "No usable proof verdict was returned." if not proof_reviews else "\n".join(
+                    f"{r['target_ref']}: {r['verdict'].replace('_', ' ')} ({r['scope'].replace('_', ' ')}). "
+                    + (r["issues"][0].get("detail", "") if r["issues"] else r["key_check"])
+                    for r in proof_reviews
+                )
             t = db.get(AgentTask, tid)
             t.status, t.current_task = "completed", None
-            t.output = {**data, "applied": applied}
-            t.report_markdown = data.get("summary")
+            t.output = {**data, "summary": summary, "reviews": applied_reviews, "applied": len(applied_reviews)}
+            t.report_markdown = summary
             return t.output
 
     def run_synthesis(self, iteration: int) -> dict:
@@ -919,7 +937,9 @@ class Orchestrator:
             run.status = final_status
             run.finished_at = utcnow()
             cp = dict(run.checkpoint or {})
-            cp.update(phase="finished", stop_reason=stop_reason, usage=self.usage())
+            proofs = db.scalars(select(ProofAttempt).where(ProofAttempt.research_run_id == self.run_id)).all()
+            cp.update(phase="finished", stop_reason=stop_reason, usage=self.usage(),
+                      proof_review_outcome=proof_review_outcome(proofs))
             if self.attack and final_status == "completed":
                 cp["attack_handoff"] = handoff(db, run, syn.get("attack_handoff") or {})
             run.checkpoint = cp
@@ -929,7 +949,8 @@ class Orchestrator:
             rep = build_report(db, run)
             run.report_markdown = to_markdown(rep)
             db.add(ConjectureEvent(conjecture_id=self.conjecture_id, event_type="research_run", actor="orchestrator",
-                                   summary=f"Research run {final_status}: {stop_reason}",
+                                   summary=(f"Research run {final_status}: {cp['proof_review_outcome']} "
+                                            f"({stop_reason})"),
                                    details={"research_run_id": self.run_id, "usage": cp["usage"]}))
         return {"status": final_status, "stop_reason": stop_reason, "usage": self.usage()}
 
