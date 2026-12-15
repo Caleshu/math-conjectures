@@ -35,3 +35,9 @@ Over $\mathbf F_q$ for $q\ge4$, the same idea gives the sufficient threshold $q^
 to be an integer. The numerator is congruent to $-2$ modulo $q-1$, a contradiction. As before a plane with $q+1$ points supplies every direction in the plane.
 
 The argument is an elementary refinement of counting planes through a secant; compare Proposition 5 of [Storme and Sziklai](https://ftp.gwdg.de/pub/EMIS/journals/JACO/Volume14_3/u8317n067597m52p.fulltext.pdf). No priority claim is made.
+
+## One-point completion preserving every direction
+
+A separate Astra attempt gave a useful structural observation. If $T$ consists of $q^{n-1}-1$ points of $\mathbf F_q^n$, with $q^{n-1}>2$, and misses at least one direction, it can be completed to $q^{n-1}$ points without creating any new direction. Set $z=-\sum_{t\in T}t$ in affine coordinates. For each missing direction $U$, project to $\mathbf F_q^n/U$. The image has exactly one omitted element, and the sum of the entire quotient space is zero. Therefore the omitted element is precisely the projection of $z$. The same $z$ fills the vacancy in every missing-direction quotient; it is not in $T$, and all previously missing directions stay missing.
+
+For 24 points in $\operatorname{AG}(3,5)$, this also gives the distinct proof route of completing to 25 and applying [Storme and Sziklai, Corollary 6](https://ftp.gwdg.de/pub/EMIS/journals/JACO/Volume14_3/u8317n067597m52p.fulltext.pdf). Unlike the stronger size thresholds above, the completion preserves the entire original direction set.
