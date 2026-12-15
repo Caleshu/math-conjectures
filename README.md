@@ -9,6 +9,8 @@ See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and rep
 
 **[Graffiti.pc Conjectures 317, 318 and 320](ResearchNotes/Graffiti317-318-320-WellTotalDomination.md) are true.** Under each of the three hypotheses, every minimal total dominating set has exactly two vertices.
 
+**[Graffiti.pc Conjecture 348](ResearchNotes/Graffiti348TotalDominationTrees.md) is true.** A counting argument on trees strengthens the total-domination bound from 2|B|/3 to 2(|B|+1)/3.
+
 For [Graffiti.pc Conjecture 157](ResearchNotes/Graffiti157RadialCircleLeaves.md), a direct breadth-first proof gives the exact sharp bound in terms of pendant vertices and radial-circle edges. The note credits a prior proof of the original conjecture.
 
 For Erdős #668, the exact numbers of unit-distance maximizers up to congruence are **[14 at 17 points](ResearchNotes/Erdos668SeventeenPointCongruence.md), [35 at 18 points](ResearchNotes/Erdos668EighteenPointCongruence.md), and [6 at 19 points](ResearchNotes/Erdos668NineteenPointCongruence.md)**. A [short independent proof of the previously known 16-point uniqueness](ResearchNotes/Erdos668SixteenPointCongruence.md) uses the exact product-grid structure. These finite values do not settle the asymptotic question.
