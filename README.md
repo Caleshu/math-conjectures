@@ -7,6 +7,8 @@ See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and rep
 
 **[Graffiti.pc Conjecture 76](ResearchNotes/Graffiti76TriangleTreeCounterexample.md) is false.** Agarwal gave an earlier disproof. The independent 18-vertex tree of triangles here has no induced tree on nine vertices, and the note gives a 3-connected cubic counterexample family.
 
+**[Graffiti.pc Conjecture 435](ResearchNotes/Graffiti435PathCounterexample.md) is false.** The four-vertex path has 2-independence number 3, against the conjectured bound of 2.
+
 **[Graffiti.pc Conjecture 416](ResearchNotes/Graffiti416CriticalIndependentSets.md) is true.** The subtraction of two is unnecessary, and stars attain the stronger bound.
 
 **[Graffiti.pc Conjecture 343](ResearchNotes/Graffiti343TreeAnnihilation.md) is true.** A two-color construction proves the tree inequality, with equality for an infinite family.
