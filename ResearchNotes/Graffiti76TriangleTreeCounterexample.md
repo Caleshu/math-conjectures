@@ -9,7 +9,7 @@ An 18-vertex connected subcubic graph has one triangle through each vertex and a
 \operatorname{tree}(G)\ \ge\
 \frac{\#\{v:T(v)=\max_w T(w)\}}{\lfloor 2|E(G)|/|V(G)|\rfloor}
 \]
-for every simple connected graph with at least two vertices. Here \(T(v)\) is the number of triangles containing \(v\), and \(\operatorname{tree}(G)\) is the largest order of an induced tree. The [current catalogue](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/) still lists the entry as open; the survey [*Lower bounds on the largest induced tree*](https://github.com/takumayellow/math-autoresearch/tree/main/papers/p0011_wowii_tree_lower_bounds) reports finite checks and related partial results.
+for every simple connected graph with at least two vertices. Here \(T(v)\) is the number of triangles containing \(v\), and \(\operatorname{tree}(G)\) is the largest order of an induced tree. The [current catalogue](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/) credits Shreyansh Agarwal with an earlier disproof, submitted November 23, 2026, using a triangle-free blow-up of a 5-cycle with pendant leaves. The construction here is independent and gives a smaller explicit witness and a 3-connected cubic family. The survey [*Lower bounds on the largest induced tree*](https://github.com/takumayellow/math-autoresearch/tree/main/papers/p0011_wowii_tree_lower_bounds) reports finite checks and related partial results.
 
 ## Construction and exact bound
 
