@@ -17,3 +17,11 @@ From the relevant subdirectory, with Python assertions enabled:
 - `Ulam4b/`: `python3 -B missing_three.py` (requires `cadical` on PATH with LRAT support). The replay verified 27 odd-exponent and 21 even-exponent finite cases.
 
 These replays check finite subarguments. They do not independently certify the mathematical reductions. The snapshot contains text notes and source files only; it does not include compiled binaries or private chat logs.
+
+## End-of-run addendum
+
+These drafts were saved after the initial snapshot. They do not resolve the original conjectures.
+
+- **Erdős #982:** [radial-motion and rank restrictions](Erdos982/PROGRESS26-20261215.md), with two checkers.
+- **B₂₁₁:** [prime-frequency separation](B211/PrimeSeparation.md), [layer-pattern analysis](B211/HoleLayers.md), and [palette restrictions](B211/HoleLayerPalettes.md).
+- **Finch:** [distance-to-support restrictions](Ulam4b/radius.md) and a [checker](Ulam4b/radius_check.py).
