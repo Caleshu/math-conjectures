@@ -17,3 +17,20 @@ If $d=0$, set $X=0$ and let $y$ vary. The second equation becomes $t^2-(y-a_1/2)
 If $d\ne0$, substitute $y=d/X-b_0/2$, $x=X-b_1/2$ and multiply the second equation by $X^2$. This gives $(Xt)^2=R(X)$, where $R$ is a polynomial of degree at most four with $R(0)=d^2\ne0$. A solution must avoid $X=0$ and $R(X)=0$. Write $R=S^2 W$ where $W$ is squarefree, including its nonzero scalar. If $W$ is constant, it is a square because $R(0)=d^2$; take any nonzero $X$ with $R(X)\ne0$. Otherwise the smooth projective double cover $U^2=W(X)$ has genus at most one. It has at least $q+1-2\sqrt q$ points by [Hasse–Weil](https://www.ias.edu/sites/default/files/David%20Harvey%20pointcounting.pdf#page=14) (the genus-zero conic has a point above $X=0$ and hence $q+1$ points). At most two points lie over infinity and at most two over $X=0$. At most four more lie over roots of $R$: an odd multiplicity contributes at most one point, and an even multiplicity at most two, in each case bounded by the multiplicity. Since $q+1-2\sqrt q>8$ for $q\ge17$, a remaining point gives $t=S(X)U/X\ne0$. Restoring the affine part yields slope $P_1(v)$.
 
 **Attribution.** Gemini Neon derived the split-coordinate midpoint equations over $F_5$. The argument above uses the square constant term of the quartic to remove the nonsquare-square exception, then applies the point count. See [the separate exhaustive result over $F_5$](AldersonCubicGraphsF5.md).
+
+## All field sizes for two pure-square perturbations
+
+**Theorem (Gemini Neon).** If the field has characteristic greater than three, every map $f(x,y)=(x^2y+b y^2,xy^2+a x^2)$ admits a zero-slope secant in every direction, with no size restriction. By the preceding theorem it is enough to treat the prime fields of order $5,7,11,13$.
+
+Axes use symmetric endpoints as before. For a non-axis direction $v=(1,m)$, define $\alpha=a/m$, $\beta=bm^2$, $u=\alpha+\beta$, and $d=\alpha-\beta$. For midpoint $(x,y)$ put $r=(mx-\alpha)+(y-\beta)$ and $s=(mx-\alpha)-(y-\beta)$. Multiplying the first component of the slope by $m$ and subtracting the second, then taking twice their sum, gives the equivalent equations
+$$rs=ud,\qquad (2mt)^2=s^2-3r^2-8ur-5u^2-d^2.$$
+If $ud=0$, set $r=0$ and use the difference-of-squares argument above. Otherwise set $r=uz$ and substitute $s=ud/r$. The equation is equivalent to asking for a nonzero $z$ at which
+$$p_c(z)=-3z^4-8z^3-(5+c)z^2+c=-(z+1)(3z^3+5z^2+cz-c)$$
+is a nonzero square, with $c=(d/u)^2$ a nonzero square.
+
+- For $q=5,13$, $p_c(1)=-16$ works for every $c$ since $-1$ is a square.
+- For $q=7$, the pairs $(c,z)=(1,4),(2,2),(4,4)$ give residues $4,2,1$, respectively.
+- For $q=11$, the pairs $(c,z)=(1,3),(3,4),(4,3),(5,5),(9,4)$ give residues $5,3,3,4,1$, respectively.
+
+All occurrences of squares must be nonzero, so each choice above gives $t\ne0$.
+An independent direct secant check also passed all 4,360 field/parameter/direction combinations for these four fields.
