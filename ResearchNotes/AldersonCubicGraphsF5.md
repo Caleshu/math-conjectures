@@ -17,3 +17,9 @@ A separate GPT-6.3 Astra derivation reduced the nonquadratic tests to 15,625 rep
 - Input substitutions swapping the coordinates, scaling the first by 2, and adding the second to the first generate the input linear group. The replay acts on cubic row spaces and row-reduces after each operation. It finds 5 rank-one and 16 rank-two orbits.
 - After fixing a cubic representative $C$, translating the input by $h$ changes the quadratic part by $D_h C$. Reduce quadratic coefficients modulo the span of the two directional derivatives along the basis vectors. That span has dimension two except for a rank-one cube of a linear form, when its dimension is one: a vanishing directional derivative, in coordinates adapted to that direction and characteristic five, makes both cubics depend on only one variable.
 - Thus one rank-one orbit has $5^5$ quadratic choices, the other four have $5^4$ each, and each rank-two orbit has $5^4$. The replay checks 5,625 rank-one and 10,000 rank-two maps. The rank-zero case also has a direct proof: a quadratic map has secant slope $Df(z)v$ for all directions at a fixed midpoint $z$.
+
+## An odd-field class beyond bounded degree
+
+Over an odd finite field $K$, suppose $f(x)=Lx+E(x)+g(\ell(x))$ on $K^2$, with $L$ linear, $E(-x)=E(x)$, $\ell:K^2\to K$ linear, and $g:K\to K^2$ arbitrary. There is no degree hypothesis. The graph determines the projective line of
+$A(v)=Lv+(g(1)-g(-1))\ell(v)/2$.
+Indeed the secant between $tv$ and $-tv$ has slope $Lv+[g(t\ell(v))-g(-t\ell(v))]/(2t)$. If $\ell(v)=0$, take any $t\ne0$; otherwise take $t=1/\ell(v)$. The even part cancels. Translation allows the common midpoint to be arbitrary. This handles a structural class, not vector-valued functions with general odd part.
