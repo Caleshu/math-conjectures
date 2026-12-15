@@ -7,6 +7,8 @@ See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and rep
 
 **[Graffiti.pc Conjecture 76](ResearchNotes/Graffiti76TriangleTreeCounterexample.md) is false.** Agarwal gave an earlier disproof. The independent 18-vertex tree of triangles here has no induced tree on nine vertices, and the note gives a 3-connected cubic counterexample family.
 
+**[Graffiti.pc Conjecture 325](ResearchNotes/Graffiti325DoubleUniversal.md) is true.** On five or more vertices its condition forces two nonadjacent vertices that are each adjacent to every other vertex, plus a degree-two common neighbor.
+
 **[Graffiti.pc Conjectures 317, 318 and 320](ResearchNotes/Graffiti317-318-320-WellTotalDomination.md) are true.** Under each of the three hypotheses, every minimal total dominating set has exactly two vertices.
 
 **[Graffiti.pc Conjecture 348: a sharp tree bound](ResearchNotes/Graffiti348TotalDominationTrees.md).** The sharp total-domination bound ⌈(3|B|+2−2ρ)/4⌉ holds for connected graphs, with equality families for every cycle rank ρ.
