@@ -66,7 +66,7 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 
 | ✅ Proved (true) | ❌ Disproved (false) | ⏳ Open |
 |:-:|:-:|:-:|
-| **34** | **17** | **29** |
+| **45** | **26** | **29** |
 
 *Verification* says how a result is known. **Lean-verified**: checked by the Lean kernel. **Computer-assisted / computer-checked**: an exact computation, reproducible from the folder. **AI research**: produced by MathResearchLab's AI agents and not yet checked by a human. Treat it as a lead, not a theorem. Problems marked 🤖 were found and researched by MathResearchLab (`platform/`). New folders are picked up automatically. To change a problem's category or summary, edit `problems.toml`.
 
@@ -89,6 +89,17 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 | [Equi-independence number α₌(Qₙ) of the hypercube (Sagols–Morales-Luna)](Conjectures/EquiIndependenceNumberHypercube/) | Ben Barber’s Theorem 1 gives the exact maximum in every positive dimension. In particular Q₆ = 20 and Q₇ = 44. | Published proof (Barber, Theorem 1) |
 | [Exactly sixteen positive fourth powers: eventual threshold](Conjectures/FourthPowersExactSixteen/) | Every sufficiently large integer is a sum of exactly 16 positive fourth powers, but not every sufficiently large integer is a sum of 15. Complete small-exception lists are not claimed. | Corollary of Wang–Zhao; exact bounded checks |
 | [Gonality of Q_6](Conjectures/GonalityQ6/) | **gon(Q_6) = 32** (written proof using Huang’s signed matrix) | Written proof; original computational proof retained |
+| [Graffiti.pc Conjecture 157](Conjectures/Graffiti157/) | Radial-circle edges and pendant vertices give a sharp spanning-tree leaf bound. | Earlier proof credited; independent proof and sharpness |
+| [Graffiti.pc Conjecture 208](Conjectures/Graffiti208/) | A matching-number bound in terms of the missing edges forces a Hamiltonian path. | Written proof; independent mathematical check |
+| [Graffiti.pc Conjecture 232](Conjectures/Graffiti232/) | A radius–periphery bound follows from total domination. | Written proof; independent mathematical check |
+| [Graffiti.pc Conjecture 242](Conjectures/Graffiti242/) | A diameter-path argument gives a sharp stronger tree bound. | Written proof; independent mathematical check |
+| [Graffiti.pc Conjecture 317](Conjectures/Graffiti317/) | Under the conjecture’s hypothesis, every minimal total dominating set has size two. | Earlier proof submission credited; independent proof |
+| [Graffiti.pc Conjecture 318](Conjectures/Graffiti318/) | The conjecture’s hypothesis forces every minimal total dominating set to have size two. | Earlier published proof credited; independent proof |
+| [Graffiti.pc Conjecture 320](Conjectures/Graffiti320/) | Under this separate hypothesis, every minimal total dominating set has size two. | Earlier proof submission credited; independent proof |
+| [Graffiti.pc Conjecture 325](Conjectures/Graffiti325/) | The hypothesis forces every minimal total dominating set to have size two. | Earlier positive report credited; independent proof |
+| [Graffiti.pc Conjecture 343](Conjectures/Graffiti343/) | The tree inequality follows by constructing two total dominating sets; equality occurs infinitely often. | Written proof; independent mathematical check |
+| [Graffiti.pc Conjecture 348](Conjectures/Graffiti348/) | A stronger total-domination bound holds with sharp equality families. | Earlier proof credited; independent proof and sharpness |
+| [Graffiti.pc Conjecture 416](Conjectures/Graffiti416/) | A sharp stronger inequality removes the subtraction of two. | Written proof; independent mathematical check |
 | [Kuca's conjecture, V(2,5)](Conjectures/KucaV25/) | **Proved** for n = 5: even terms are 2, 10, 52 (period 694 from 2131) | Computer-assisted; Lean formalization in progress |
 | [Local Irregularity Conjecture, subcubic](Conjectures/LocalIrregularity/) | **Proved, sharp**: every decomposable subcubic graph has a locally irregular edge-coloring with at most three colors. | Independent proof audit; Lean-checked local certificates |
 | [Mandal's modified totient: at most four distinct primes](Conjectures/MandalPhiPlusFourPrimeRange/) | 4 is the only composite solution within this prime-factor range. General existence remains open. | Proof and exhaustive exact finite reduction |
@@ -119,6 +130,15 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 | [Calkin–Wilf: unrestricted coordinate criterion](Conjectures/CalkinWilfUnrestrictedCoordinateRule/) | False as an unrestricted extension; binary digits {0,1,2,3,4,5,7,10} are monotone although the coordinate test rejects them. | Proof; exact check of binary minimality |
 | [Digital anomalies (Seraj)](Conjectures/DigitalAnomalies/) | **Conjecture 4.6 false; infinitely many two-digit anomalies** (Pell family x = B²/2) | Lean-verified |
 | [Evnin: polynomial recurrence for a nonlocal quartic model](Conjectures/EvninNonlocalQuarticRecurrence/) | No fixed-width polynomial-coefficient linear recurrence for the specified Gaussian-field perturbation. The broader question for local interactions remains open. | Mathematical proof |
+| [Graffiti.pc Conjecture 247](Conjectures/Graffiti247/) | A two-hub construction refutes the bound in every regular degree at least seven. | Earlier disproof credited; improved degree threshold |
+| [Graffiti.pc Conjecture 267](Conjectures/Graffiti267/) | The sharp distance-to-total-domination ratio is two, even at arbitrarily large prescribed girth. | Earlier disproof credited; sharp extension |
+| [Graffiti.pc Conjecture 281](Conjectures/Graffiti281/) | A 15-vertex counterexample beats the proposed total-domination bound. | Earlier disproof credited; smaller explicit witness |
+| [Graffiti.pc Conjecture 287](Conjectures/Graffiti287/) | A 27-vertex tree refutes the Havel–Hakimi total-domination bound. | Explicit counterexample and written check |
+| [Graffiti.pc Conjecture 302](Conjectures/Graffiti302/) | A 22-vertex graph disproves the even-distance bound; the gap is unbounded. | Explicit counterexample and written check |
+| [Graffiti.pc Conjecture 354](Conjectures/Graffiti354/) | A 36-vertex tree gives 14 against a proposed lower bound of 15, with an unbounded gap. | Explicit counterexample and written check |
+| [Graffiti.pc Conjecture 398](Conjectures/Graffiti398/) | A five-vertex graph gives 2-domination number 3 against a proposed bound of 1. | Explicit counterexample and written check |
+| [Graffiti.pc Conjecture 435](Conjectures/Graffiti435/) | The four-vertex path has 2-independence number 3 against the conjectured bound of 2. | Explicit counterexample and written check |
+| [Graffiti.pc Conjecture 76](Conjectures/Graffiti76/) | An 18-vertex tree of triangles refutes the induced-tree claim. | Earlier disproof credited; independent construction |
 | [Hypercube path extension: local degree test](Conjectures/HypercubePathLocalDegreeCriterion/) | The local degree test is insufficient; counterexamples exist in every dimension at least four. | Explicit construction and proof |
 | [Inscribed squares in hypercube Hamiltonian cycles (Sagols–Morales-Luna)](Conjectures/HypercubeSquares/) | **False**; square-free Hamiltonian cycle of Q_8 (also Q_9, Q_10); true for n ≤ 6 | Lean-verified |
 | [Leading KL coefficient in genus-zero Bruhat intervals (PatternMiner B.6.1)](Conjectures/LeadingKLCoefficientGenus/) 🤖 | **False**: a connected, uncompressible genus-zero interval of length 13 has leading coefficient four. | Explicit witness; independently computed exactly |

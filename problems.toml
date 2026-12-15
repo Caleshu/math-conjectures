@@ -379,3 +379,123 @@ title = "Propp’s 2-adic continuity question for triangular matchings (A071093)
 category = "proved"
 result = "**Proved** for every index and every modulus 2^a; the least periods are determined."
 verification = "Independently audited analytic proof; exact checks for least periods"
+
+[Graffiti76]
+title = "Graffiti.pc Conjecture 76"
+category = "disproved"
+result = "An 18-vertex tree of triangles refutes the induced-tree claim."
+verification = "Earlier disproof credited; independent construction"
+
+[Graffiti157]
+title = "Graffiti.pc Conjecture 157"
+category = "proved"
+result = "Radial-circle edges and pendant vertices give a sharp spanning-tree leaf bound."
+verification = "Earlier proof credited; independent proof and sharpness"
+
+[Graffiti208]
+title = "Graffiti.pc Conjecture 208"
+category = "proved"
+result = "A matching-number bound in terms of the missing edges forces a Hamiltonian path."
+verification = "Written proof; independent mathematical check"
+
+[Graffiti232]
+title = "Graffiti.pc Conjecture 232"
+category = "proved"
+result = "A radius–periphery bound follows from total domination."
+verification = "Written proof; independent mathematical check"
+
+[Graffiti242]
+title = "Graffiti.pc Conjecture 242"
+category = "proved"
+result = "A diameter-path argument gives a sharp stronger tree bound."
+verification = "Written proof; independent mathematical check"
+
+[Graffiti247]
+title = "Graffiti.pc Conjecture 247"
+category = "disproved"
+result = "A two-hub construction refutes the bound in every regular degree at least seven."
+verification = "Earlier disproof credited; improved degree threshold"
+
+[Graffiti267]
+title = "Graffiti.pc Conjecture 267"
+category = "disproved"
+result = "The sharp distance-to-total-domination ratio is two, even at arbitrarily large prescribed girth."
+verification = "Earlier disproof credited; sharp extension"
+
+[Graffiti281]
+title = "Graffiti.pc Conjecture 281"
+category = "disproved"
+result = "A 15-vertex counterexample beats the proposed total-domination bound."
+verification = "Earlier disproof credited; smaller explicit witness"
+
+[Graffiti287]
+title = "Graffiti.pc Conjecture 287"
+category = "disproved"
+result = "A 27-vertex tree refutes the Havel–Hakimi total-domination bound."
+verification = "Explicit counterexample and written check"
+
+[Graffiti302]
+title = "Graffiti.pc Conjecture 302"
+category = "disproved"
+result = "A 22-vertex graph disproves the even-distance bound; the gap is unbounded."
+verification = "Explicit counterexample and written check"
+
+[Graffiti317]
+title = "Graffiti.pc Conjecture 317"
+category = "proved"
+result = "Under the conjecture’s hypothesis, every minimal total dominating set has size two."
+verification = "Earlier proof submission credited; independent proof"
+
+[Graffiti318]
+title = "Graffiti.pc Conjecture 318"
+category = "proved"
+result = "The conjecture’s hypothesis forces every minimal total dominating set to have size two."
+verification = "Earlier published proof credited; independent proof"
+
+[Graffiti320]
+title = "Graffiti.pc Conjecture 320"
+category = "proved"
+result = "Under this separate hypothesis, every minimal total dominating set has size two."
+verification = "Earlier proof submission credited; independent proof"
+
+[Graffiti325]
+title = "Graffiti.pc Conjecture 325"
+category = "proved"
+result = "The hypothesis forces every minimal total dominating set to have size two."
+verification = "Earlier positive report credited; independent proof"
+
+[Graffiti343]
+title = "Graffiti.pc Conjecture 343"
+category = "proved"
+result = "The tree inequality follows by constructing two total dominating sets; equality occurs infinitely often."
+verification = "Written proof; independent mathematical check"
+
+[Graffiti348]
+title = "Graffiti.pc Conjecture 348"
+category = "proved"
+result = "A stronger total-domination bound holds with sharp equality families."
+verification = "Earlier proof credited; independent proof and sharpness"
+
+[Graffiti354]
+title = "Graffiti.pc Conjecture 354"
+category = "disproved"
+result = "A 36-vertex tree gives 14 against a proposed lower bound of 15, with an unbounded gap."
+verification = "Explicit counterexample and written check"
+
+[Graffiti398]
+title = "Graffiti.pc Conjecture 398"
+category = "disproved"
+result = "A five-vertex graph gives 2-domination number 3 against a proposed bound of 1."
+verification = "Explicit counterexample and written check"
+
+[Graffiti416]
+title = "Graffiti.pc Conjecture 416"
+category = "proved"
+result = "A sharp stronger inequality removes the subtraction of two."
+verification = "Written proof; independent mathematical check"
+
+[Graffiti435]
+title = "Graffiti.pc Conjecture 435"
+category = "disproved"
+result = "The four-vertex path has 2-independence number 3 against the conjectured bound of 2."
+verification = "Explicit counterexample and written check"
