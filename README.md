@@ -7,6 +7,8 @@ See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and rep
 
 **[Graffiti.pc Conjecture 76](ResearchNotes/Graffiti76TriangleTreeCounterexample.md) is false.** Agarwal gave an earlier disproof. The independent 18-vertex tree of triangles here has no induced tree on nine vertices, and the note gives a 3-connected cubic counterexample family.
 
+**[Graffiti.pc Conjecture 354](ResearchNotes/Graffiti354OpenNeighborhoodCounterexample.md) is false.** A 36-vertex tree with two centers gives 14 against the proposed lower bound of 15; the gap is unbounded.
+
 **[Graffiti.pc Conjecture 242](ResearchNotes/Graffiti242TreeDiameter.md) is true.** A diameter-path argument gives a sharp strengthening of the mean-eccentricity bound.
 
 **[Graffiti.pc Conjecture 398](ResearchNotes/Graffiti398TwoDominationCounterexample.md) is false.** A five-vertex counterexample has 2-domination number 3 against a bound of 1; the gap is unbounded.
