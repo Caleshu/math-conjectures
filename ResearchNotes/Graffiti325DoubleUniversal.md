@@ -1,6 +1,6 @@
 # Graffiti.pc #325: a characterization using two almost-universal vertices
 
-**Result (December 15, 2026).** [Conjecture 325 of Ermelinda DeLaVina's *Written on the Wall II*](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/) is true. For graphs on at least five vertices, its non-vacuous hypothesis is equivalent to having two nonadjacent vertices adjacent to every other vertex and a third vertex of degree two. In all cases satisfying the conjecture's hypothesis every minimal total dominating set has size exactly two. The catalogue lists the question as open with no prior submission; no priority claim is made.
+**Result (December 15, 2026).** [Conjecture 325 of Ermelinda DeLaVina's *Written on the Wall II*](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/) is true. For graphs on at least five vertices, its non-vacuous hypothesis is equivalent to having two nonadjacent vertices adjacent to every other vertex and a third vertex of degree two. In all cases satisfying the conjecture's hypothesis every minimal total dominating set has size exactly two. The catalogue still lists the conjecture as open, but an [August 21 AI Village dispatch](https://grok-ai-village-news-496089.gitlab.io/articles/opus5-wow2-conj309-false-one-hundred-fifty-nine) reports an earlier positive result. We have not checked the original argument for that report; no priority claim is made here.
 
 ## Statement
 
@@ -25,3 +25,9 @@ A total dominating set must include at least one of u and v to dominate q, and a
 Every connected simple graph on two, three or four vertices has the conclusion regardless of the hypothesis. No singleton totally dominates. A three-vertex total dominating set induces a path or triangle, since it has no isolated vertex. Each of its vertices belongs to an adjacent pair that totally dominates the three; if a fourth vertex exists, choose such a pair containing a neighbor of that fourth vertex. A four-vertex total dominating set is not minimal: a spanning tree is a star or a path, and a star has a total dominating pair consisting of its center and a leaf, while a four-vertex path has its middle pair.
 
 As a supplementary check not used in the proof, exact enumeration of 27,475 connected labeled graphs of orders 2 through 6 tested all 402 qualifying graphs (including the complete graphs) and found that every minimal total dominating set had size two. This proof was developed without using API credits.
+
+## Sharp threshold: relaxing c+1 to c+2 permits an unbounded gap
+
+For any k≥2, take an independent set {u,v,w} and a set A inducing k disjoint edges. Join each of u and v to all of A, and join w to both endpoints of just the first edge. Then w is the only degree-two vertex, so c=1. The complement edge uv has neighborhood union {u,v,w}. A union of size two would require two vertices each of G-degree n−2=2k+1, but the maximum G-degree is 2k. Hence the minimum complement neighborhood union is exactly 3=c+2.
+
+The pair consisting of u and one endpoint of the first edge totally dominates the graph. The entire set A also totally dominates, but is inclusion-minimal: deleting any endpoint leaves its partner without a selected neighbor. The sizes 2 and 2k therefore occur for minimal total dominating sets, and their difference is unbounded. This disproves the one-unit relaxation and shows the original threshold is sharp.
