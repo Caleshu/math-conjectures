@@ -5,11 +5,11 @@ Conjectures I'm working on, each with an informal write-up and a formal statemen
 
 See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and reproducible checks.
 
-**[Graffiti.pc Conjecture 76](ResearchNotes/Graffiti76TriangleTreeCounterexample.md) is false.** An 18-vertex tree of triangles has no induced tree on nine vertices; the same construction gives an infinite family of counterexamples.
+**[Graffiti.pc Conjecture 76](ResearchNotes/Graffiti76TriangleTreeCounterexample.md) is false.** Agarwal gave an earlier disproof. The independent 18-vertex tree of triangles here has no induced tree on nine vertices, and the note gives a 3-connected cubic counterexample family.
 
 **[Graffiti.pc Conjectures 317, 318 and 320](ResearchNotes/Graffiti317-318-320-WellTotalDomination.md) are true.** Under each of the three hypotheses, every minimal total dominating set has exactly two vertices.
 
-**[Graffiti.pc Conjecture 348](ResearchNotes/Graffiti348TotalDominationTrees.md) is true.** A counting argument on trees strengthens the total-domination bound from 2|B|/3 to 2(|B|+1)/3.
+**[Graffiti.pc Conjecture 348: a sharp tree bound](ResearchNotes/Graffiti348TotalDominationTrees.md).** An explicit infinite family attains Afrasyab’s stronger total-domination bound ⌈(3|B|+2)/4⌉.
 
 For [Graffiti.pc Conjecture 157](ResearchNotes/Graffiti157RadialCircleLeaves.md), a direct breadth-first proof gives the exact sharp bound in terms of pendant vertices and radial-circle edges. The note credits a prior proof of the original conjecture.
 
