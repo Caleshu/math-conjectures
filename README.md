@@ -5,7 +5,7 @@ Conjectures I'm working on, each with an informal write-up and a formal statemen
 
 See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and reproducible checks.
 
-**[Graffiti.pc Conjecture 157](ResearchNotes/Graffiti157RadialCircleLeaves.md) is proved.** A breadth-first spanning tree yields a sharp bound, in terms of pendant vertices and edges in a farthest distance layer.
+For [Graffiti.pc Conjecture 157](ResearchNotes/Graffiti157RadialCircleLeaves.md), a direct breadth-first proof gives the exact sharp bound in terms of pendant vertices and radial-circle edges. The note credits a prior proof of the original conjecture.
 
 For Erdős #668, the exact numbers of unit-distance maximizers up to congruence are **[14 at 17 points](ResearchNotes/Erdos668SeventeenPointCongruence.md), [35 at 18 points](ResearchNotes/Erdos668EighteenPointCongruence.md), and [6 at 19 points](ResearchNotes/Erdos668NineteenPointCongruence.md)**. A [short independent proof of the previously known 16-point uniqueness](ResearchNotes/Erdos668SixteenPointCongruence.md) uses the exact product-grid structure. These finite values do not settle the asymptotic question.
 
