@@ -1,0 +1,239 @@
+// Spectral triple necessary conditions, using connected torus parameterization.
+#include <algorithm>
+#include <cstdint>
+#include <cstdio>
+#include <cstdlib>
+#include <ctime>
+#include <cstring>
+#include <numeric>
+#include <cassert>
+using namespace std;
+using U=uint64_t;using I=int32_t;using L=int64_t;
+constexpr int D=27,W=2*D;
+constexpr U ALL=(U(1)<<53)-1;
+constexpr int P[]={2,3,5,7,11,13,17,19,23,29,31,37,41,43,47,53,59,61,67,71,73,79,83,89,97,101,103};
+struct Entry{int n,t,e;};struct Block{Entry a[25];int k;};Block block[D];
+int up,lo,hi,lim,mode,nspec,spec[D];
+int y[212],x[212][D],C[53][4],card[53];
+int old[D][53],col[D][24],nc[D];
+long long countN[D+1],trials,steps,split,rigid,dead,ecount,solves,periods[D+1],tested;
+clock_t start;
+double elapsed(){return double(clock()-start)/CLOCKS_PER_SEC;}
+void report(const char *why){
+ printf("%s y3=%d t=%.2f trials=%lld steps=%lld splits=%lld rigid=%lld bad=%lld E=%lld sov=%lld tested=%lld nodes",why,y[3],elapsed(),trials,steps,split,rigid,dead,ecount,solves,tested);
+ for(int i=0;i<=up;i++){if(!countN[i])break;printf(" %d:%lld/%lld",i?P[i-1]:1,countN[i],periods[i]);}puts("");fflush(stdout);
+}
+inline I checked(L a){if(a>100000000||a< -100000000){report("OVERFLOW");abort();}return I(a);}
+inline int mod(L a,int m){int z=a%m;return z<0?z+m:z;}
+struct Eq{
+ int u,v,s,z;
+ L dot(const I *c,int n)const{
+    L r=0;const int *a=x[u],*b=x[v];
+    if(s==2){for(int j=0;j<n;j++)r+=L(a[j]-b[j])*(c[2*j]+c[2*j+1]);}
+    else{for(int j=0;j<n;j++)r+=L(a[j]-b[j])*c[2*j+s];}
+    return r;
+ }
+};
+struct Model{
+ // Coordinates in ker Y basis, constants b/m, each row of a multiplies a free circle parameter.
+ int n,r,m,axes;
+ I b[W],a[W][W];
+ void copy(const Model &z){
+    n=z.n;r=z.r;m=z.m;axes=z.axes;memcpy(b,z.b,2*n*sizeof(I));
+    for(int j=0;j<r;j++)memcpy(a[j],z.a[j],2*n*sizeof(I));
+ }
+ void extend(const Model &z){
+    copy(z);b[2*n]=b[2*n+1]=0;
+    for(int j=0;j<r;j++)a[j][2*n]=a[j][2*n+1]=0;
+    memset(a[r],0,2*(n+1)*sizeof(I));memset(a[r+1],0,2*(n+1)*sizeof(I));
+    a[r][2*n]=a[r+1][2*n+1]=1;
+    ++n;r+=2;
+ }
+ // -1 free, 0 and 1 stand for 0 and a half, 2 means fixed otherwise.
+ int value(Eq e)const{
+    for(int j=r-1;j>=0;j--)if(e.dot(a[j],n))return -1;
+    int t=mod(e.dot(b,n),m);return !t?0:(2*t==m?1:2);
+ }
+ void addrow(int u,int v,L z){
+    for(int k=0;k<2*n;k++)a[u][k]=checked(a[u][k]-z*a[v][k]);
+ }
+ void swaprow(int u,int v){
+   for(int k=0;k<2*n;k++)swap(a[u][k],a[v][k]);
+ }
+ // Recursively impose a list of equations, splitting gcd-th roots as needed.
+ template<class F>void solve(const Eq *e,int cnt,int start,F const &cb){
+   for(int l=start;l<cnt;l++){
+      Eq w=e[l];int z=mod(w.z*(m/2)-w.dot(b,n),m);
+      I v[W];int p=-1;
+      for(int j=0;j<r;j++){
+         v[j]=checked(w.dot(a[j],n));
+         if(v[j]&&(p<0||abs(v[j])<=abs(v[p])))p=j;
+      }
+      if(p<0){if(z)return;continue;}
+      if(p!=r-1){swaprow(p,r-1);swap(v[p],v[r-1]);p=r-1;}
+      for(int j=0;j<p;j++){
+         while(v[j]){
+            int q=v[j]/v[p];
+            if(q){v[j]-=q*v[p];addrow(j,p,q);}
+            if(v[j]){swap(v[j],v[p]);swaprow(j,p);}
+         }
+      }
+      r--;
+      int d=abs(v[p]);
+      if(v[p]<0)z=z?m-z:0;
+      int den=checked(L(d)*m);
+      if(d==1){
+         for(int k=0;k<2*n;k++)b[k]=mod(b[k]+L(z)*a[p][k],m);
+         continue;
+      }
+      if(d>10000){report("GCD");abort();}
+      for(int j=0;j<d;j++){
+         Model t;t.copy(*this);t.m=den;int g=den/2;
+         for(int k=0;k<2*n;k++){
+            t.b[k]=mod(L(b[k])*d+L(z+j*m)*a[p][k],den);
+            g=gcd(g,t.b[k]);
+         }
+         if(g>1){t.m/=g;for(int k=0;k<2*n;k++)t.b[k]/=g;}
+         t.solve(e,cnt,l+1,cb);
+      }
+      return;
+   }
+   cb(*this);
+ }
+};
+inline bool acceptableE(int ex,const Model &b){
+ if(ex<0||card[ex]<2)return true;
+ int possible=7;bool covered=true;int *r=C[ex];
+ for(int j=1;j<card[ex];j++)for(int k=0;k<j;k++){
+    bool can=false;
+    for(int a=0;a<3;a++){
+       Eq e{r[j],r[k],a,1};int t=b.value(e);
+       if(t==1||t<0)can=true;
+       if(t==0||t==1)possible&=~(1<<a);
+    }
+    covered&=can;
+ }
+ return covered||possible;
+}
+inline U rot(U x,int k){return ((x>>k)|(x<<(53-k)))&ALL;}
+void dfs(int i,const Model &b,int ex,U full);
+struct Option{Eq eq[5];int n,axis;};
+struct Options{
+ int u[4][4][3];int *r,n;const Model *b;
+ int val(int i,int j,int s){
+    int &v=u[i][j][s];if(v!=9)return v;
+    return u[j][i][s]=v=b->value({r[i],r[j],s,0});
+ }
+ int prepare(const Model &a,int c,Option *o){
+   b=&a;r=C[c];n=card[c];int k=0;
+   for(int i=0;i<n;i++)for(int j=0;j<i;j++)for(int s=0;s<3;s++)u[i][j][s]=u[j][i][s]=9;
+   int ns=min(3,b->axes+1);
+   if(n==2){
+      for(int s=0;s<ns;s++){
+         int w=val(0,1,s);if(w==1)return -1;
+         if(w<0){o[k].axis=s;o[k].n=1;o[k].eq[0]={r[0],r[1],s,1};k++;}
+      }
+      return k;
+   }
+   int fix=-1,num=-1;
+   for(int l=0;l<3;l++){
+      int i=l,j=(l+1)%3;
+      int x=val(i,j,0);if(x==-1||x==2)continue;
+      int y=val(i,j,1);if(y==-1||y==2)continue;
+      if(!x&&!y)return 0;
+      fix=!x?0:!y?1:2;num=n==3?l:l==0?0:l==1?2:1;
+      ns=max(ns,fix+1);break;
+   }
+   for(int s=0;s<ns;s++)for(int j=0;j<3;j++){
+      if(fix>=0&&(fix!=s||num!=j))continue;
+      int i=n==3?j:0,l=n==3?(j+1)%3:1+j,d=n==3?(j+2)%3:1+(j+1)%3,e=1+(j+2)%3;
+      int t=(s+1)%3;auto &q=o[k];q.n=0;q.axis=s;
+      auto test=[&](int h,int f,int a,int z) {
+         int w=val(h,f,a);
+         if(w>=0)return w==z;
+         q.eq[q.n++]={r[h],r[f],a,z};return true;
+      };
+      if(!test(i,l,s,0)||!test(i,l,t,1)||!test(i,d,s,1))continue;
+      if(n==4&&(!test(d,e,s,0)||!test(d,e,t,1)))continue;
+      if(!q.n)return -1;
+      k++;
+   }
+   return k;
+ }
+};
+void advance(int i,int j,const Model& b,int ex,U full){
+ while(j<nc[i]){
+    int c=col[i][j];
+    if(c==ex){++j;continue;}
+    if((++steps&524287)==0&&elapsed()>lim){report("LIMIT");exit(2);}
+    Option opts[9];Options opt;int n=opt.prepare(b,c,opts);
+    if(n<0){++rigid;++j;continue;}
+    if(ex<0&&card[c]<4&&mode!=1){
+       if(mode==2||acceptableE(c,b)){
+          ecount++;advance(i,j+1,b,c,full);
+       }
+    }
+    if(!n){dead++;return;}
+    for(int k=0;k<n;k++){
+       auto &w=opts[k];Model t;t.copy(b);t.axes=max(t.axes,w.axis+1);++solves;
+       t.solve(w.eq,w.n,0,[&](const Model &u){
+          split++;advance(i,j+1,u,ex,full);
+       });
+    }
+    return;
+ }
+ if(mode==2||acceptableE(ex,b))dfs(i+1,b,ex,full);
+}
+
+void dfs(int i,const Model& b,int ex,U full){
+ ++countN[i];periods[i]+=b.r==0;
+ if(i==up){
+    if(countN[i]<=2){
+       printf("candidate E=%d ",ex);for(int k=0;k<up;k++)printf("%d ",y[P[k]]);puts("");fflush(stdout);
+       if(up==D){
+          printf("mod %d free %d values",b.m,b.r);for(int k=0;k<2*i;k++)printf(" %d",b.b[k]);puts("");
+          report("FOUND");exit(0);}
+    }
+    return;
+ }
+ auto &B=block[i];U choices=!i?2:i==1?((U(1)<<hi)-(U(1)<<lo)):ALL;
+ if(i>=7&&211/P[i]==211/P[i-1])choices&=ALL<<y[P[i-1]];
+ if(i<nspec)choices&=U(1)<<spec[i];
+ U taken=full;if(ex>=0&&card[ex]>=3)taken|=U(1)<<ex;
+ for(int k=0;k<B.k&&choices;k++)if(B.a[k].e==1)choices&=~rot(taken,y[B.a[k].t]);
+ while(choices){
+    if((++trials&262143)==0&&elapsed()>lim){report("LIMIT");exit(2);}
+    int v=__builtin_ctzll(choices);choices&=choices-1;
+    int j=0;U nf=full,inter=0;
+    for(;j<B.k;j++){
+       auto [n,t,e]=B.a[j];int z=y[t]+e*v;y[n]=z%53;x[n][0]=x[t][0]+z/53;
+       int c=y[n];if(card[c]>=4-(c==ex))break;
+       if(!(inter&(U(1)<<c)))old[i][c]=card[c];
+       C[c][card[c]++]=n;
+       if(card[c]==4)nf|=U(1)<<c;
+       inter|=U(1)<<c;
+    }
+    if(j==B.k){
+       nc[i]=0;
+       for(int m=4;m>=2;m--)for(U a=inter;a;a&=a-1){
+         int c=__builtin_ctzll(a);
+         if(card[c]==m)col[i][nc[i]++]=c;
+       }
+       Model t;t.extend(b);advance(i,0,t,ex,nf);
+    }
+    while(j)--card[y[B.a[--j].n]];
+ }
+}
+int main(int argc,char **argv){
+ if(argc<6||argc>33)return 1;
+ nspec=argc-6;for(int j=0;j<nspec;j++)spec[j]=atoi(argv[6+j]);
+ lo=atoi(argv[1]);hi=atoi(argv[2]);up=atoi(argv[3]);lim=atoi(argv[4]);mode=atoi(argv[5]);
+ assert(lo>=0&&hi<=53&&lo<hi&&up<=D);
+ for(int n=2;n<=211;n++){
+   int i=D-1;while(i>=0&&n%P[i])i--;if(i<0)continue;
+   int t=n,e=0;while(t%P[i]==0){t/=P[i];e++;}
+   auto &b=block[i];assert(b.k<24);b.a[b.k++]={n,t,e};
+   memcpy(x[n],x[t],sizeof(x[n]));if(i)x[n][i]=e;
+ }
+ card[0]=1;C[0][0]=1;Model b{};b.m=2;start=clock();dfs(0,b,-1,0);report("DONE");
+}

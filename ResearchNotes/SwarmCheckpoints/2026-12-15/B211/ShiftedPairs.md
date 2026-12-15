@@ -1,0 +1,284 @@
+# A binary shift of an additive pair index, extreme multiplicities
+
+> **Working draft.** AI-assisted research snapshot. Not an independently verified proof of the unrestricted problem. [Public checkpoint index](../README.md).
+
+Suppose a purported coloring has the form
+
+    C(x)=(a(x)+d f(x), b(x)),
+
+where a:L→C106 is additive, f,b are arbitrary bits, and L,T are as in
+BinaryShift.md. There is no assumption of periodicity. If d=0 use
+Pairs.md. If d has order two reduce a modulo the step and apply
+SpectralComplete.md. Write n_z for the number of labels t_i with
+a_i=a(t_i)=z. In what follows take d of order 53 or 106.
+
+## The cycle profiles
+
+Take a translation-invariant measure on the orbit closure of (f,b)
+as in BinaryShift.md, and let p be the mean of f. If f is almost surely
+constant, use Pairs.md. Thus 0<p<1. Test a translated clique. The
+expected number of labels at corrected index z is
+
+    (1−p)n_z + p n_(z−d) ≤ 2.
+
+Each n_z≤4 since in one uncorrected column the four residual choices
+(f,b) must all be different. If n_z=4, both neighbors must be zero
+and p=1/2, by the two inequalities. For n_z=3 both neighbors are
+at most one. Thus n_z+n_(z−d)≤4 always. The total deficit in these
+last inequalities is two. Work in the order of step d.
+
+For order 53, one cycle is full and the other deficient by one label.
+The full cycle has n_z=2 throughout by odd length. In the deficient
+cycle either a single edge has deficit two, giving alternation 1,3
+with one repeated 1, or two edges have deficit one, giving a path
+2,...,2 and a path 1,3,...,1. Indeed on the remaining edges the
+counts alternate and the endpoints at a break add to three. An
+odd cycle cannot contain a 0,4 path bounded on both sides by 3,
+since the complementary 3,...,3 path and the 0,...,0 path would
+both have odd length.
+
+For order 106 each parity of edges has total deficit one. Thus the
+two breaks are at edges of opposite parity and the paths are odd
+in length. They are of the following forms, allowing paths of length
+one (number of vertices).
+
+    I.    2,...,2           and   1,3,...,1
+    II.   0,4,...,0         and   3,1,...,3
+
+The case of all counts at most two is addressed separately. We prove
+here the impossibility of profile II, including its endpoint cases.
+
+## Triple slots and common shifts
+
+Normalize d=1. Put A=a mod 2 and call primes with A=1 marked.
+In profile II there are r singleton positions all of the minority
+parity, r+1 triple positions and 52−r quadruple positions, both of
+the majority parity, with 0≤r≤52. If r=0, a has image in the even
+subgroup by label 1, and the coloring gives an additive index of
+size 53 with residual (f,b). This contradicts SpectralComplete.md.
+Assume r≥1. The two neighbors of a singleton are triples, so p=1/2
+by the expected capacity inequalities.
+
+At each successive edge with endpoint counts summing to four, both
+corrected slots over the common index are used almost surely, at
+every translate. We use these simultaneous equations throughout.
+Put g=(−1)^f. Expanding the slot count shows that the sums of
+g(x+t_i) in the two uncorrected columns agree, for every x. Hence
+every singleton has the same g-translate, denoted G(x), equal also
+to the sum at each triple. Each quadruple has sum zero.
+
+Any collection of majority labels with a common g-translate H
+different from G as a function has size at most
+
+    (r+1)+2(52−r)=105−r.                               (1)
+
+Indeed choose x where the signs differ. At most one of each triple
+and two of each quadruple have sign H(x). For all pointwise
+applications choose a realization satisfying all displayed slot
+conditions at every translate.
+
+## When the minority parity has a 0,1 integer lift
+
+Suppose an integer homomorphism W:L→Z equals one on the minority
+labels and zero on the majority labels. This includes the case
+when the minority has A=1 and the least marked prime exceeds 14,
+by counting marked factors. The map Y=(a−W)/2 modulo 53 is additive.
+We show how to get a four-valued residual coloring over Y.
+
+In increasing order let the triple columns be z_0,...,z_r, with
+a singleton t_(i_j) between z_(j−1) and z_j for 1≤j≤r. Use τ_t
+for translation by t and P_j for the sum of the three translations
+in z_j. For each bit b₀ let
+
+    U_s=4·1_{f=s,b=b₀}−1,    s=0,1.
+
+Treat the indicators as functions on the invariant probability space.
+The two saturated slots at the singleton imply for every j
+
+    P_j U_0 + τ_(t_(i_j)) U_1=0,
+    P_(j−1) U_1 + τ_(t_(i_j)) U_0=0.
+
+These equations give zero means (the matrix of counts has rows
+(3,1) and (1,3)), hence second moments three. At any triple z_l the
+three original residual pairs are distinct, so P_l U_s takes only
+−3 and 1, with mean zero and second moment three.
+
+Define D=−τ_(−t_(i_1)) P_1 and E=−τ_(−t_(i_1)) P_0. Then
+DU_0=U_1 and EU_1=U_0. These commuting operators are inverses on the
+translation subspace generated by both functions. Moreover they are
+isometries on it. Indeed in the spectral measure of U_0 of mass three
+the multipliers have product one almost everywhere and each has
+squared modulus integrating to three, by the triple moments for U_0.
+Thus both have modulus one almost everywhere by equality in the
+arithmetic-geometric mean inequality. The same argument or DU_0=U_1
+covers U_1.
+
+Apply D^k for k∈Z simultaneously to the four centered indicators,
+using E for negative powers. Their sums stay zero. Each new value
+is an integer congruent to −1 modulo 4 since D,E are negative sums
+of three translations. Its mean and second moment remain zero and
+three. Therefore it is −1 or 3 almost surely by averaging the
+nonnegative polynomial (x+1)(x−3) on that congruence class.
+We get a genuine four-color value R(x,k) given by the unique positive
+indicator at translate x. On every triple, the transformed sums
+are still −3 or 1 by the identical moment argument on integers
+congruent to 1 modulo 4. In particular no residual repeats there.
+
+On each original quadruple the sum of every centered indicator
+is zero at every level. Also for every j≥1,
+
+    P_j D^k U_s + τ_(t_(i_j)) D^(k+1) U_s=0
+
+for either s, by the first slot equation and DU_0=U_1. Choose one
+sample satisfying all these countably many conclusions. Color x by
+
+    (Y(x), R(x,W(x))).
+
+The full Y-columns are the quadruples and the triples z_j joined
+to their preceding singleton, where the displayed equations give
+all four different residuals. The exceptional triple z_0 also has
+different residuals. This contradicts SpectralComplete.md, including
+when r=1.
+
+## Common shift on small primes in all remaining cases
+
+Let q be the least marked prime and c=floor(211/q). If no marked
+prime exists the image is even, already excluded. If the minority
+has A=0, then q≤7 since otherwise the 68 smooth labels through 7
+would be in a minority of size at most 52. All these minority
+translates agree with g itself by label 1. All marked primes
+p≤c have the same g-translate as q, since qp and q² are minority
+labels. The same holds on any A-one label p n using such p because
+n has A=0. This includes at least 139−r labels from the 139 smooth
+through 29. Hence by (1) the common translate equals g. In particular
+f is invariant on all prime axes through 23.
+
+If the minority has A=1 we may assume q≤13 by the integer lift.
+All marked primes have translate G, and f is invariant at unmarked
+primes through c by multiplying them by q. For q≤5 the labels q
+and q³ imply invariance at 2t_q. Thus all A-zero labels smooth
+through 29 have translate g, forcing g=G by (1). For q=7 the same
+argument on labels through 29 with no marked factors gives at least
+139−17−r labels as in TwoFibers.md. For q=11 use labels smooth
+through 19 with no marked factors. There are at least 123−5−r
+of these by excluding the possible pairs (11,11), (11,13), (11,17),
+(11,19), (13,13) in addition to the minority. Again g=G.
+
+For q=13 we have c=16. All 84 labels smooth through 11 have
+translate g. If g≠G, (1) gives r≤21 and each triple has at most
+one of these 84 labels. Thus at least 84−(52−r)=32+r different
+a-values occur on them. But the 15 products 13n, n≤16, n≠13,
+are all minority singletons. Their positions run in an interval
+of r successive odd positions on C106. Subtracting the position
+of 13 and dividing by two shows that the a_n/2 in C53 for those
+15 cofactors lie in an interval of r consecutive residues.
+All 84 smooth labels except
+
+    125,147,162,175,189,198,200
+
+are products of two such cofactors, as may be checked by listing
+their products with repetition. Their half-values therefore occupy
+at most 2r−1+7 positions. This is less than 32+r for r≤21. Thus
+g=G also in this case.
+
+It follows for q≤7 that f is invariant through prime 23. For
+q=11,13 with minority A=1 it is invariant on all marked primes
+and all unmarked primes through c, in particular through 13.
+
+## Using the existing pair check correctly
+
+Use pairphase.cpp and pairphase.log in Pairs.md. Their precise
+prefix consequence is as follows. For an additive Y:L→C106 on
+the labels smooth through 23 with capacity two, suppose all
+equal-index differences of distinct such labels admit a common
+sign homomorphism on their generated lattice taking each to −1.
+Then for N the intersection of this lattice with L₆ (axes through
+13), the index [L₆:N] is finite with 2-adic valuation at most one.
+Indeed this is the only early successful-prefix pruning test, and no
+unpruned assignment gets through prime 23. Equalities with common
+factors give exactly the same differences after cancellation.
+The normalization of Y at 2 applies since the powers there have
+capacity two. In triangular elimination the six rows with first
+six pivots generate the intersection with L₆.
+
+For q≤7 apply this with Y=a. Equal indices give opposite b at
+every translate because f is invariant on every input through
+this prefix. The sign kernel on N is therefore a period subgroup
+of the whole coloring on L₆. Its index has 2-adic valuation at
+most two. To remove extra odd factors, take the odd-order subgroup
+of the quotient by this kernel lying in ker a. Use the majority
+value of b over its translations at every point. This is well
+defined, since the kernel already gives periods, and preserves
+every required opposite pair since a and f are unchanged under
+these translations. The new coloring has common period index on
+L₆ dividing 4·53, since the retained odd factor embeds in C106.
+This contradicts SixAxes.md.
+
+For q=11,13 it suffices to find such a prefix Y agreeing with a on
+L₆. Indeed a is onto C106 there since q is marked and its
+53-component is nontrivial on the core by capacity. Thus N has
+odd index in ker(a|L₆). Any sign on N extends to a sign on that
+kernel by evaluating on an odd common multiple. Restricted to
+the first four axes this extends to an ordinary sign there, since
+a has odd order on those axes. Combining a and the sign would
+inject the 68 labels smooth through 7 into C106, contrary to
+smooth106 in period.py.
+
+## Constructing the needed prefix for q=11,13
+
+Fix a base x. Let V be spanned by the primes through 23 where f
+is known invariant above. Only unmarked primes p>c in this prefix
+are outside V. There is at most one (23) for q=11 and at most
+three (17,19,23) for q=13. They occur in separate blocks p n with
+n<q. Give Y=a on V, and set
+
+    Y_p=a_p+f(x+t_p)−f(x)
+
+for the remaining primes. Thus at the base and at its translates
+by V the corrected indices on this prefix agree with Y up to the
+same common constant. Capacity two follows.
+
+Represent the core labels in V by one vertex and each other block
+by its own vertex. Write t_i=s_j+v_i in vertex j, with s_j either
+zero for the core or the corresponding prime vector for a block,
+and v_i in V. For each pair of equal Y-values put an edge between
+their vertices. The functions B_j(w)=(−1)^b(x+s_j+w) on V satisfy
+
+    B_j(w+v_i)=−B_l(w+v_k)
+
+for the edge pairing i,k from j,l. In the component containing
+the core this gives a common sign prescription on V from all
+closed walks. Their displacement translations flip B_core according
+to the walk length, by composing the equations. This defines a
+sign on the subgroup of those displacements. Extend to a unit
+character on V by divisibility, then assign the free prime phases
+along a spanning tree so every edge gives opposite label phases.
+Closed walks give precisely the consistency needed off the tree.
+
+In a component disjoint from the core, there are no loops since
+cofactors in each free block have distinct a-values by multiplication
+by q into the minority. Parallel edges have identical displacement
+vectors. Otherwise two of their equations give a period of B_j
+which is the difference t_(uv')−t_(u'v) for distinct products of
+the two cofactor pairs, each at most 12²≤211. Those products have
+the same a and involve only invariant primes, so that difference
+must flip b everywhere, impossible.
+
+Thus all such components can be treated by the same tree construction
+with the character already chosen on V unless all three possible
+free blocks form a triangle disjoint from the core. In that case
+q=13 and the three Y_p have the same parity. They cannot be even,
+since the even core already includes the 84 labels smooth through
+11, and the blocks add 12+11+9>106−84. Hence all are odd.
+Replace Y_23 by Y_13. The nine labels of the new block now duplicate
+the corresponding labels 13n in the core. These were single since
+the core odd labels are the 15 distinct labels 13n and the other
+blocks had no edges to the core. Give the new prime phase the
+negative of the phase at 13. The two remaining blocks have no
+cycle except parallel edges, handled above.
+
+The resulting unit character takes value −1 on every duplicate
+difference and restricts to a sign on their generated lattice.
+This supplies precisely the prefix just ruled out. The proof of
+impossibility for profile II is complete. Profile I and the
+order-53 step do not follow from this argument.

@@ -1,0 +1,110 @@
+# Rational spans of the equal-length relations
+
+> **Working draft.** AI-assisted research snapshot. Not an independently verified proof of the unrestricted problem. [Public checkpoint index](../README.md).
+
+Private draft, 15 December 2026. Uniform necessary conditions for a minimal failure of the sum inequality related to [Erdős 982](https://www.erdosproblems.com/982). The argument is elementary and independent of the large-order proof attempt, the angle bounds and the computer searches. The full problem is unresolved here.
+
+## 1. Statement
+
+Take \(S\) in the real Euclidean plane with no three collinear. Write \(T(S)\) for the sum over pins in \(S\) of the number of distinct positive distances to the other points. Put \(E(S)=\binom{|S|}2\). A failure of the floor bound at every pin implies \(T(S)<E(S)\). Take \(S\) inclusion-minimal subject to this last strict inequality. Thus every proper subset satisfies the sum bound.
+
+Let \(K\subseteq\mathbb R\) be **any** subfield, with \(K=\mathbb Q\) the principal example. Let \(L\) be the \(K\)-span of the difference vectors of \(S\), and \(t=\dim_K L\). Write \(uv\) for the formal symmetric product of vectors in \(\operatorname{Sym}^2_K L\), i.e. a product of linear forms viewed as polynomials on the dual. Let
+\[
+ \mu:\operatorname{Sym}^2_K L\longrightarrow\mathbb R,\quad
+ \mu(uv)=u\cdot v .
+\]
+An isosceles triple with pin \(p\) and different targets \(x,y\) gives a relation
+\[
+ (x-p)^2-(y-p)^2=(x-y)(x+y-2p)\in\ker\mu .
+\]
+Call the span of all these relations \(A_0\), and take **any** intermediate space \(A_0\subseteq A\subseteq\ker\mu\). Set \(A_W=A\cap\operatorname{Sym}^2_K W\) for \(W\le L\).
+
+**Theorem.** If \(t\ge3\), then for every proper \(K\)-subspace \(W<L\) one has
+\[
+           \dim A-\dim A_W\ \ge\ t-\dim W+1 .                     \tag{1}
+\]
+In particular the \(K\)-span of all squared distances has dimension at most \(\binom t2-1\), and at least \(t+1\) independent formal relations are required among the ties themselves. If \(t=2\), all squared distances are proportional over \(K\).
+
+To see the assertion on squared distances from (1), take \(W=0,\ A=\ker\mu\). The span of the squared distances equals the image of \(\mu\) by polarization of vectors from one fixed point. The additive dimension \(t\) can be much smaller than \(|S|-1\). This is a restriction on minimal failures, which need not fail the maximum conjecture themselves.
+
+## 2. Two counting facts
+
+Join two targets by a graph edge if they are tied at some pin of \(S\). Call a chord serving as such a pair a base, whether or not it is also an equal leg elsewhere.
+
+**Connectivity.** The graph is connected. Here is a short proof following the partition method of [Wu and Peng](https://hexagonmath.org/pdf/2612.00264v1). Otherwise partition \(S=X\sqcup Y\) into unions of components of sizes \(a\ge b>0\). No class meets both. Use \(T(U,V)\) for counts with pins in \(U\) and targets in \(V\), and \(I(U,V)\) for numbers of tied unordered target pairs with those choices. Each pair has at most two pins, by its perpendicular bisector. Since a class of size \(k\) saves \(k-1\le\binom k2\) counts, \(T(S,Y)\ge b(|S|-1)-b(b-1)=ab\). With \(U=T(X,X)\ge\binom a2\), one has \(I(X,X)\ge a(a-1)-U\), so \(I(Y,X)\le U\). Cauchy–Schwarz on the class sizes gives
+\[
+ T(S)\ \ge\ ab+U+\frac{(ab)^2}{ab+2U}
+ \ \ge\ ab+\binom a2+\frac{ab^2}{a+b-1}
+ \ >\ E(S).
+\]
+The middle substitution is valid since \(a+b-1\ge\sqrt2 b\) for \(|S|\ge3,\ a\ge b\). The last term exceeds \(\binom b2\). This proves connectivity.
+
+**A triangle with two legs serving as bases.** Let \(F\) be any set of chords such that every isosceles triple with one chord in \(F\) has all three in \(F\). Count \(T_F\) at both endpoints of these chords, grouping equal lengths at each pin. If \(T_F<|F|\), there is an isosceles triple in \(F\) with **both legs bases**.
+
+In fact let \(b\) be the number of base chords in \(F\) and \(d=2|F|-T_F=\sum(k-1)\) over the occupied classes. Then \(d\le\sum\binom k2\le2b\). If no such triangle exists, at most one of the legs in any class is a base, so \(d\le2(|F|-b)\) by counting directed nonbase legs. These inequalities imply \(d\le |F|\), a contradiction. Quantitatively, if \(m_C\) counts base legs in each class and \(R=\sum_C\binom{|C|-1}{2}\), then
+\[
+           \sum_C(m_C-1)_+\ \ge\ 2(|F|-T_F)+R .
+\]
+Indeed \(d+R\le2b\) and \(d\le2(|F|-b)+\sum_C(m_C-1)_+\).
+
+## 3. Projection and completion of a square
+
+For \(W\le L\), let \(\pi:L\to L/W\) be the quotient map, also acting on symmetric products. Put \(q=t-\dim W\). Then
+\[
+             \dim A-\dim A_W\ \ge\ \dim \pi A\ \ge\ q .           \tag{2}
+\]
+For the second bound, for every proper subspace \(H<L\) some tie has both \(x-y\) and \(x+y-2p\) outside \(H\). Otherwise translate \(S\) by one of its points and project to \(L/H\), obtaining labels \(a_x\) not all equal, one zero. Along every graph edge either \(a_x=a_y\) or \(a_x+a_y=2a_p\). In the additive group generated by these labels, all labels thus agree modulo twice that group, by connectivity. A nonzero finitely generated torsion-free abelian group cannot equal twice itself. This contradiction proves the claim. Construct a flag from \(W\) to \(L\) along with independent products as follows. Starting with \(H=W\), select such a tie and enlarge \(H\) by the first factor \(x-y\) of its product. All earlier products vanish in the symmetric square modulo the current \(H\), while the new product does not. Repeating \(q\) times proves (2).
+
+This also proves the assertion for \(t=2\), as \(\dim\ker\mu\ge2\) and \(\dim\operatorname{Sym}^2 L=3\).
+
+Suppose for a contradiction that (1) fails when \(t\ge3\). By (2) choose a proper \(W\) of **largest dimension** at which the extreme sides of (2) agree. Put \(\bar L=L/W,\ B=\pi A\), so \(\dim B=q\). We use the following three consequences.
+
+* If an element of \(A\) projects to zero, it belongs to \(A_W\). In particular a nonzero product in \(A\) with one factor in \(W\) has both factors in \(W\). This follows from the mixed coefficients in a basis extending a basis of \(W\).
+* For \(U\le\bar L\), the dimension of \(B\cap(U\cdot\bar L)\) is at most \(\dim U\). Here \(U\cdot\bar L\) denotes the span of products with one factor in \(U\), the kernel of reduction modulo \(U\). Apply (2) to the inverse image of \(U\).
+* If \(q>1\), any \(v\notin W\) has \(A_{W+Kv}=A_W\). Indeed an increase of at least one would give equality in (2) at the larger proper space.
+
+If \(q=1\), take \(a\notin W\). Some element of \(A\) has the form \(a^2+2aw+Q\), \(w\in W,\ Q\in\operatorname{Sym}^2 W\). On setting \(b=a+w\), every element of \(A\) has zero mixed part in \(L=W\oplus Kb\), since \(A\) is spanned by \(A_W\) and \(b^2+Q-w^2\). Section 4 excludes this possibility.
+
+## 4. A one-dimensional splitting lemma
+
+Suppose \(L=W\oplus Kb\), with \(W\ne0,\ b\ne0\), and every actual tie has zero mixed part in its formal relation. Each point, after a common translation, has a unique expression \(w_i+h_i b\). Call sets of common \(h_i\) layers. All layers are proper subsets. For two equal legs \(w+hb,\ w'+h'b\), the condition is
+\[
+                                hw=h'w' .                          \tag{3}
+\]
+There are three types of directed legs. They are within a layer, pure multiples of \(b\), or mixed with both components nonzero. A mixed leg ties only with a mixed leg. If \(w'=r w,\ h'=h/r\) in such a tie, equality of ordinary Euclidean lengths gives
+\[
+                    (r^2-1)(r^2 |w|^2-h^2|b|^2)=0 .
+\]
+The ordinary cross terms cancel by (3), with no physical orthogonality needed. Opposite legs are impossible by noncollinearity. Thus a mixed class has size at most two, since, after the original leg, there is at most one other possibility up to sign. If \(|w|=|h b|\) the mixed leg is necessarily a singleton.
+
+Let \(M\) be the number of unordered mixed chords and \(s\) the number of directed mixed singletons. The mixed count is \(M+s/2\). Let \(J\) count unordered pure \(b\)-chords. Each pin has at most one such neighbour, by noncollinearity. A directed pure \(b\)-leg contributes a new distance unless it ties with a within-layer leg. For every one of the \(c\) exceptions, say from \(p\) to \(p+hb\) with a tied target \(p+w\), assign the directed leg from \(p+hb\) to \(p+w\). This is mixed and a singleton by the equal-component observation. These assignments are different because the initial point of the assigned leg uniquely determines its pure \(b\)-neighbour \(p\). Hence \(s\ge c\) and \(c\le2J\). The total outside the within-layer counts adds
+\[
+                   M+s/2+2J-c\ \ge\ M+J .
+\]
+The layer counts meet their own sum bounds by minimality. This contradicts \(T(S)<E(S)\), as desired. More generally the same proof transfers the sum inequality from the layers in any configuration satisfying (3).
+
+## 5. Excluding the remaining quotients
+
+Assume \(q>1\). An isosceles triple with a chord in \(W\) lies in a coset of \(W\). For a base in \(W\) this follows by the first consequence of §3 applied to the two factors. For a leg in \(W\) a second leg \(v\notin W\) would contradict the third consequence, since their difference of squares would be a new relation on \(W+Kv\).
+
+Let \(F\) consist of all chords outside \(W\). The cosets contribute at least their internal numbers of chords by minimality, and no distance class mixes internal and external legs. Thus \(T_F<|F|\). Take the triangle of §2 and write \(u=x-p,\ v=y-p\) for its two legs. Since both are bases, there are nonzero vectors \(a,b\in L\) such that
+\[
+                     u^2-v^2,\quad ua,\quad vb\quad\in A.           \tag{4}
+\]
+For example \(a=x+p-2r\) for a witness \(r\) of \(xp\), with a possible common sign in the product. The vectors \(a,b\) are outside \(W\) by the first consequence of §3.
+
+The projections \(\bar u,\bar v\) are independent. Otherwise \(u^2-v^2\) would belong to the relations on \(W+Ku\) and hence to \(A_W\), impossible for the product \((u-v)(u+v)\) since \(u-v\notin W\) and \(u+v\ne0\). Put \(U=\langle\bar u,\bar v\rangle_K\). The three projected products in (4) all lie in \(B\cap(U\cdot\bar L)\), of dimension at most two. In any dependence both coefficients of the last two products must be nonzero. The first product is divisible by neither \(\bar u\) nor \(\bar v\), and the last two products are nonzero. Comparing the mixed terms between \(U\) and a complement now shows that \(\bar a,\bar b\in U\). The first two projected products are independent. Hence \(A_{W+Ku+Kv}\) gains at least two dimensions over \(A_W\), and (2) and maximality force \(q=2\).
+
+Lift the same dependence on the three products to \(L\). Its sum belongs to \(A_W\). Comparing mixed terms between \(Ku+Kv\) and \(W\) forces the \(W\) components of \(a,b\) to be zero, again because both last coefficients are nonzero. With \(V=Ku+Kv\), we conclude
+\[
+                 L=W\oplus V,\qquad A=A_W\oplus A_V .
+\]
+Here \(\dim A_V=2\). The ordinary inner product on \(V\) therefore has all its values proportional over \(K\). Equivalently, \((u\cdot v)/|u|^2\in K\). Since \(t\ge3\), both \(W,V\) are proper.
+
+For completeness, a tie of \(w+h\) and \(w'+h'\) with components in \(W,V\) must have \(w\otimes h=w'\otimes h'\), by the mixed coefficients. A mixed leg can only tie with a mixed one with \(w'=r w,\ h'=h/r\). The \(W\)-part \((1-r^2)w^2\) must separately belong to \(A_W\subseteq\ker\mu\). Thus \(r^2=1\), giving no other target. Pure legs in different summands cannot tie, since that would also require a nonzero square in \(A_W\). All classes with ties are therefore internal to individual cosets of \(W\) or of \(V\). Their chord sets are disjoint, all other chords are singletons at both ends, and all such cosets meet the sum bound by minimality. This is the final contradiction and proves (1).
+
+## 6. What the result leaves open
+
+For a minimal failure of rational dimension three the squared lengths span at most two rational dimensions. Dimension one cannot occur there. A basis of three vectors would have a rational Gram matrix up to scale, of real rank two and hence with a nonzero rational kernel, contrary to the basis property. This leaves the two-dimensional case for the length span. In rational dimension two one still has to analyze the rational Gram exceptions to the dyadic criterion in partitions-20261215.md. The strict inequality (1) leaves many possibilities in larger dimension as well.
+
+A useful way to check the counting step without any arithmetic is to mark all chords that are bases and then form the connected components on chords generated by belonging to a common isosceles triangle. Any component with excess must contain a triangle all three of whose chords are marked. For a direct computational check of the other steps see check_relation_spans.py.

@@ -1,0 +1,29 @@
+# Erdős 982 checkpoint, 13 December 2026
+
+> **Working draft.** AI-assisted research snapshot. Not an independently verified proof of the unrestricted problem. [Public checkpoint index](../README.md).
+
+The full conjecture remains unresolved. No exact counterexample, no proof for all n, and no effective reduction of the finite gap to known cases. All material is private and unreviewed. Stop-work request received for the weekly allowance.
+
+## Status and sources
+
+[Problem 982](https://www.erdosproblems.com/982) and [Erdős–Fishburn C2](https://doi.org/10.1007/BF02573998) ask for a vertex with at least floor(n/2) distinct positive distances. Regular polygons are sharp. Deletion reduces odd orders to even. [Through 13](https://quantavane.com/achievements/theorems/erdos-problem-982-for-every-n-up-to-13/) and [Chen through 17](https://aixiv.online/abs/2612.02227) are reports, with [Chen's certificates](https://github.com/chenyaso12/erdos-982-14-17-reproducibility/releases/tag/ed021-repro-v1) not locally replayed. [Wu–Peng](https://hexagonmath.org/pdf/2612.00264v1) claim the stronger sum bound n²/2 for rational coordinates in general position, using parity induction. This does not cover the real case. [Published bound](https://jocg.org/index.php/jocg/article/view/2937) and [Kominers preprint](https://scottkom.com/assets/articles/Kominers_Distinct_Distances_from_a_Vertex.pdf) have leading constants 13/36+1/22701 and 13/36+3/5270 respectively.
+
+## Drafts
+
+* asymptotic.md together with free_targets.md, algebraic_arcs.md and circles.md is a **proposed, unverified proof for sufficiently large n**. Prioritise checking the moving decomposition, mixed divisors and incidence arguments before relying on that claim. No usable bound on n follows. Scope and assumptions are given in each file.
+* annulus.md supersedes five_opposite.md. It establishes the half bound for n≥14, minimum angular separation θ about an interior point and min/max radius ratio ≥2cos θ−1, including two arbitrary radii on equally spaced rays. rotation.md gives separate high order rotational hypotheses. check_rotation.py, check_circles.py and check_identities.py are arithmetic controls only.
+* exact_polygon.py is an exact real-algebraic verifier. sample18.json is a near miss seeing 8 and 9 alternately. No witness. c3_lift.py and check_c3_tables.py handle threefold Gram equations. No exhaustive computational claim for n≥18.
+
+## New nine-target argument to review
+
+For even n=2m≥18, label vertices cyclically. Consider each row of distances at i to offsets m−4 through m+4. The following argument gives a proposed local result that some row sees five distances there. It suffices for the conjecture if every pin has m−5 further distinct lengths disjoint from that list. No such separation is proved in general.
+
+Suppose each row has at most four levels. check_nine.py was run successfully in Python 3. It uses strict growth of d(i+1,x)−d(i,x) along the common targets in order, by the quadrilateral diagonal inequality. Every weak increase in one row's suffix forces a strict increase in the next prefix. Each suffix has longest weakly increasing subsequence at most four and each prefix longest weakly decreasing subsequence at most four. Repeatedly drop words without incoming or outgoing edges. This gives 71 words, 114 transitions. Pair opposite rows i and i+m. For strips of 2 through 7 consecutive paired rows, identify each shared distance of pins i+a and i+m+b seen at entries 4+b−a and 4+a−b (zero-based, |a−b|≤4). Reject a strict cycle among the identified length variables and prune the resulting overlapping strip graph. The final four surviving states force alternating words A=002131200 and B=021323120. This is an exhaustive rank calculation under the four-level hypothesis. An independent implementation would be useful.
+
+Both words are symmetric. Put D_k(i)=d(i,i+m+k). It has period m+k, hence gcd(2m,m+k). If m is even, D_1 is constant and D_3 has period 1 or 3. At A rows D_3=D_4, and stepping by m+4 preserves A rows. In the period 3 case this step cycles the residues mod 3, so D_3 is constant. If m is odd, D_1 has period 2, D_4 is constant, and D_3 is constant on A rows by equality with D_4.
+
+In either case follow Z_j=p_{i+j(m+1)} from an A row. This traverses every vertex for m even, and all A vertices for m odd. Its edges e_j=Z_{j+1}−Z_j have common length and its three-step chords have common length. Put W=e_{j−1}+e_j. Then e_{j−2} and e_{j+1} have equal projections on W by the two three-step lengths. They cannot be parallel since the corresponding chords cross (indices relative to Z_j are −2,m−1 and m+1,2). Reflection in the direction W therefore exchanges these edges and also exchanges e_{j−1},e_j. Hence directed turns repeat every two edges. A direct isometry maps Z_j to Z_{j+2} for every j, a rotation of order m. For even m this gives central symmetry and hence the half bound by the diameter disk, with five distinct lengths along the last five steps to an antipode at a maximum-radius pin.
+
+For odd m the A vertices form a regular m-gon. Each B vertex lies on the perpendicular bisector of the A pair at offsets m±2, so it is exactly on the intervening half-step ray by convexity. Constant D_4 forces a common B radius since the angle π−4π/m is obtuse. The smaller radius exceeds cos(π/m) times the larger by convexity. The angular gap comparison in rotation.md rules out D_0=D_3 at B, a contradiction. Recheck carefully before making any public claim. Odd orders follow by deleting one vertex and using ten opposite targets.
+
+If authorised to resume, audit the new lemma independently, then consider a variable-width version of the opposite lists to bridge the separation hypothesis. No blind octagon starts. Do not present a local or asymptotic theorem as a complete solution.
