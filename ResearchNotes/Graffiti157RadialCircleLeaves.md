@@ -8,6 +8,8 @@ L_s(G)\ge p+\sqrt{2M}.
 \]
 Here \(L_s\) is the maximum number of leaves of a spanning tree; \(p\) is the number of degree-one vertices of \(G\); and \(M\) is the maximum, over centers \(v\), of the number of edges induced by \(R(v)=\{u:d_G(v,u)=\operatorname{rad}(G)\}\). The [catalogue](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/index.html) and the [Formal Conjectures statement](https://google-deepmind.github.io/formal-conjectures/src/FormalConjectures/WrittenOnTheWallII/GraphConjecture157/) were checked on December 15, 2026; the entries consulted list it as open.
 
+[Earlier work on spanning-tree leaf bounds](https://github.com/takumayellow/math-autoresearch/blob/c24c95c4e0f706f5e236ad6b5bd68ca9a851710c/README.md) also proves Conjecture 157 using a layer-drop lemma that includes the sphere-plus-pendants estimate. The Formal Conjectures source additionally records a proof submitted on November 25, 2026. The note below gives a direct proof and describes equality for each positive radial edge count and each pendant count.
+
 ## Proof
 
 In fact, fix **any** root \(v\) and let \(R\) be its farthest distance layer, at distance \(\operatorname{ecc}(v)\). For \(|V(G)|\ge2\), build a breadth-first spanning tree rooted at \(v\): each nonroot vertex selects one neighbor that is one step closer to \(v\). The selected edges form a tree because parent paths strictly decrease the distance and end at \(v\).
