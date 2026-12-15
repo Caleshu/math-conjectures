@@ -27,3 +27,17 @@ For any h ≥ 1 start with 3h+1 centers, named r and a_j,b_j,c_j for 1 ≤ j ≤
 The degree-two vertices are precisely the d_w and the x_j,y_j. All centers have degree at least three. Their other-degree neighbors consist exactly of all 3h+1 centers, all 3h+1 leaves e_w, and the 2h vertices p_j,q_j. Hence |B| = 8h+2, and the earlier lower bound gives γ_t(T) ≥ (3(8h+2)+2)/4 = 6h+2 = |S|. These trees give equality and show that the coefficient cannot increase even if an additive constant is allowed.
 
 An independent tree dynamic program also checks the exact values for h = 1 through 20. The proof of the infinite family does not depend on those checks.
+
+## Sharp extension to graphs with cycles
+
+Let G be a connected simple graph on at least two vertices. Keep the same definition of B, put b = |B|, and let ρ = |E(G)| − |V(G)| + 1 be the cycle rank. Then
+
+**γ_t(G) ≥ ⌈(3b + 2 − 2ρ)/4⌉.**
+
+For every fixed nonnegative ρ, equality holds in arbitrarily large graphs. This extends Afrasyab’s tree estimate and the equality construction above.
+
+**Proof.** For any total dominating set S, take a spanning tree in each of the c components of G[S], and add exactly one edge from each vertex outside S to a chosen neighbor in S. The edges taken form a forest with |V(G)| − c edges, so there are c − 1 + ρ unused edges. As in the tree proof, the selected vertices and selected degree-two neighbors account for at most |S| vertices of B. Let Z be the remaining vertices of B.
+
+Each v in Z has degree at least three: it is not degree two, and if it were a leaf its sole neighbor, of degree two, would have to be selected. Exactly one forest edge is incident to v, so at least two unused-edge incidences are at v. Choose a degree-two neighbor x of v. It is unselected by the definition of Z. Therefore the edge vx is unused, since the forest never uses an edge with two unselected endpoints. Its incidence at x is an additional one. Such additional incidences are distinct for distinct v (even if the chosen x were the same), and do not coincide with those counted at Z because x has degree two. Counting both ends of each unused edge gives 3|Z| ≤ 2(c−1+ρ). Every component of G[S] has size at least two, so c ≤ |S|/2. Hence 3b ≤ 3|S|+2(c−1+ρ) ≤ 4|S|−2+2ρ, giving the bound.
+
+**Equality.** In the h-gadget construction above, for any h ≥ max{1,ρ}, identify a_j with the common center r for exactly ρ different indices j *before* attaching each center’s pendant edge and pendant length-two path. In each of these gadgets the root now meets both p_j and q_j. The graph stays simple and connected; each identification decreases the vertex count by one without changing the gadget edge count, and attaches one less pendant tree, so the cycle rank is exactly ρ. There are c = 3h+1−ρ centers, all of degree at least three. The degree-two vertices are the c support vertices d_w and all x_j,y_j. Thus b = 2c+2h, and the centers together with all d_w are a total dominating set of size 2c, just as above. Substitution gives (3b+2−2ρ)/4 = 2c. Letting h grow with ρ fixed proves sharpness.
