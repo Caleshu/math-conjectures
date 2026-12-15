@@ -396,7 +396,7 @@ verification = "Earlier proof credited; independent proof and sharpness"
 title = "Graffiti.pc Conjecture 208"
 category = "proved"
 result = "A matching-number bound in terms of the missing edges forces a Hamiltonian path."
-verification = "Written proof; independent mathematical check"
+verification = "Earlier Lean proof credited; independent written proof"
 
 [Graffiti232]
 title = "Graffiti.pc Conjecture 232"
@@ -432,7 +432,7 @@ verification = "Earlier disproof credited; smaller explicit witness"
 title = "Graffiti.pc Conjecture 287"
 category = "disproved"
 result = "A 27-vertex tree refutes the Havel–Hakimi total-domination bound."
-verification = "Explicit counterexample and written check"
+verification = "Earlier disproof reported; independent explicit counterexample"
 
 [Graffiti302]
 title = "Graffiti.pc Conjecture 302"
@@ -480,7 +480,7 @@ verification = "Earlier proof credited; independent proof and sharpness"
 title = "Graffiti.pc Conjecture 354"
 category = "disproved"
 result = "A 36-vertex tree gives 14 against a proposed lower bound of 15, with an unbounded gap."
-verification = "Explicit counterexample and written check"
+verification = "Explicit disproof and sharp asymptotic replacement bound"
 
 [Graffiti398]
 title = "Graffiti.pc Conjecture 398"
@@ -498,4 +498,4 @@ verification = "Written proof; independent mathematical check"
 title = "Graffiti.pc Conjecture 435"
 category = "disproved"
 result = "The four-vertex path has 2-independence number 3 against the conjectured bound of 2."
-verification = "Explicit counterexample and written check"
+verification = "Earlier erratum credited; independent literal counterexample"

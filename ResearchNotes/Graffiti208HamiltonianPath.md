@@ -32,3 +32,7 @@ This completes the proof, and closure transfers traceability back to the origina
 ## The matching number cannot simply be replaced by the order bound
 
 The join of a triangle and five independent vertices has eight vertices and ten missing edges, meeting the relaxation $m\le3\lfloor n/2\rfloor-2$. It has no Hamiltonian path: five independent vertices need at least four other vertices to separate them along a path, but only three are available. Its matching number is three, so it fails the original hypothesis. An independent Astra derivation also confirmed the closure argument and the small-order exclusions.
+
+## Prior work
+
+[Google DeepMind’s Formal Conjectures entry](https://google-deepmind.github.io/formal-conjectures/src/FormalConjectures/WrittenOnTheWallII/GraphConjecture208/) records an earlier matching Lean proof by Ehud Tamir, registered in [Palomar on November 28, 2026](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-28-000056), and reports a November 20 proof submission to the original catalogue. The argument here is independent; it is not the first resolution.

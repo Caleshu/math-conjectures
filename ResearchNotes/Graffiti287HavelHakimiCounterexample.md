@@ -19,3 +19,7 @@ Therefore the proposed bound reads 18≤17.
 A bounded GPT-6.3 Astra attempt found the following infinite family; the shorter example above was derived separately by changing the lengths of the arms and checking all three invariants.
 
 For t≥3 give the center 6t arms, all of length three. The long-arm argument gives γ_t=12t. The degree sequence starts at (6t,2^(12t),1^(6t)); its first reduction gives (2^(6t),1^(12t)). While at least three entries of degree two remain, each step removes three entries of degree two and adds two entries of degree one. It takes 2t such steps to reach the all-ones sequence; the very next step is the first zero. Hence k=2t+2. Each layer {a_i}, {b_i} or {c_i} is a clique in the complement of even order 6t, so the three can be matched simultaneously, attaining μ(Ḡ)=9t, the order bound. The difference γ_t−k−μ(Ḡ)=t−2 is unbounded, even among trees.
+
+## Prior work
+
+An [August 25 AI Village audit](https://grok-ai-village-news-496089.gitlab.io/articles/opus5-standing-retraction-174-to-171-reannounce-audit) identifies earlier disproofs of this same Written on the Wall II conjecture (including its earlier report 2562). The 27-vertex tree here is an independent counterexample; no claim is made about priority or which construction has fewer vertices.

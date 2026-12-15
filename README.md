@@ -5,17 +5,17 @@ Conjectures I'm working on, each with an informal write-up and a formal statemen
 
 See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and reproducible checks.
 
-**[Graffiti.pc Conjecture 208](ResearchNotes/Graffiti208HamiltonianPath.md) is proved.** A connected graph has a Hamiltonian path if its matching number is at least one-half plus one-third of its missing-edge count. The proof uses closure and checks the remaining small cases by hand.
+**[Graffiti.pc Conjecture 208](ResearchNotes/Graffiti208HamiltonianPath.md) is proved.** A connected graph has a Hamiltonian path if its matching number is at least one-half plus one-third of its missing-edge count. The independent closure proof checks the remaining small cases by hand; the note credits Ehud Tamir’s earlier Lean proof.
 
 **[Graffiti.pc Conjecture 76](ResearchNotes/Graffiti76TriangleTreeCounterexample.md) is false.** Agarwal gave an earlier disproof. The independent 18-vertex tree of triangles here has no induced tree on nine vertices, and the note gives a 3-connected cubic counterexample family.
 
-**[Graffiti.pc Conjecture 354](ResearchNotes/Graffiti354OpenNeighborhoodCounterexample.md) is false.** A 36-vertex tree with two centers gives 14 against the proposed lower bound of 15; the gap is unbounded.
+**[Graffiti.pc Conjecture 354](ResearchNotes/Graffiti354OpenNeighborhoodCounterexample.md) is false.** A 36-vertex tree gives 14 against the proposed lower bound of 15. The sharp asymptotic replacement coefficient for two-center trees is 4/5.
 
 **[Graffiti.pc Conjecture 242](ResearchNotes/Graffiti242TreeDiameter.md) is true.** A diameter-path argument gives a sharp strengthening of the mean-eccentricity bound.
 
 **[Graffiti.pc Conjecture 398](ResearchNotes/Graffiti398TwoDominationCounterexample.md) is false.** A five-vertex counterexample has 2-domination number 3 against a bound of 1; the gap is unbounded.
 
-**[Graffiti.pc Conjecture 435](ResearchNotes/Graffiti435PathCounterexample.md) is false.** The four-vertex path has 2-independence number 3, against the conjectured bound of 2.
+**[Graffiti.pc Conjecture 435](ResearchNotes/Graffiti435PathCounterexample.md) is false.** The four-vertex path has 2-independence number 3, against the literal bound of 2. The note credits the earlier erratum.
 
 **[Graffiti.pc Conjecture 416](ResearchNotes/Graffiti416CriticalIndependentSets.md) is true.** The subtraction of two is unnecessary, and stars attain the stronger bound.
 
@@ -27,7 +27,7 @@ See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and rep
 
 **[Graffiti.pc Conjecture 247 fails in degree seven](ResearchNotes/Graffiti247RegularPathCover.md).** The construction works in every regular degree at least seven, improving the prior degree-eight construction.
 
-**[Graffiti.pc Conjecture 287](ResearchNotes/Graffiti287HavelHakimiCounterexample.md) is false.** A 27-vertex tree gives 18 > 4 + 13, and the gap is unbounded even among trees.
+**[Graffiti.pc Conjecture 287](ResearchNotes/Graffiti287HavelHakimiCounterexample.md) is false.** An independent 27-vertex tree gives 18 > 4 + 13, and the gap is unbounded even among trees; an earlier disproof is credited.
 
 **[Graffiti.pc Conjecture 267: the sharp distance factor is 2](ResearchNotes/Graffiti267SharpDistanceFactor.md).** The ratio approaches two even for bipartite graphs of arbitrarily large prescribed girth.
 
@@ -90,7 +90,7 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 | [Exactly sixteen positive fourth powers: eventual threshold](Conjectures/FourthPowersExactSixteen/) | Every sufficiently large integer is a sum of exactly 16 positive fourth powers, but not every sufficiently large integer is a sum of 15. Complete small-exception lists are not claimed. | Corollary of Wang–Zhao; exact bounded checks |
 | [Gonality of Q_6](Conjectures/GonalityQ6/) | **gon(Q_6) = 32** (written proof using Huang’s signed matrix) | Written proof; original computational proof retained |
 | [Graffiti.pc Conjecture 157](Conjectures/Graffiti157/) | Radial-circle edges and pendant vertices give a sharp spanning-tree leaf bound. | Earlier proof credited; independent proof and sharpness |
-| [Graffiti.pc Conjecture 208](Conjectures/Graffiti208/) | A matching-number bound in terms of the missing edges forces a Hamiltonian path. | Written proof; independent mathematical check |
+| [Graffiti.pc Conjecture 208](Conjectures/Graffiti208/) | A matching-number bound in terms of the missing edges forces a Hamiltonian path. | Earlier Lean proof credited; independent written proof |
 | [Graffiti.pc Conjecture 232](Conjectures/Graffiti232/) | A radius–periphery bound follows from total domination. | Written proof; independent mathematical check |
 | [Graffiti.pc Conjecture 242](Conjectures/Graffiti242/) | A diameter-path argument gives a sharp stronger tree bound. | Written proof; independent mathematical check |
 | [Graffiti.pc Conjecture 317](Conjectures/Graffiti317/) | Under the conjecture’s hypothesis, every minimal total dominating set has size two. | Earlier proof submission credited; independent proof |
@@ -133,11 +133,11 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 | [Graffiti.pc Conjecture 247](Conjectures/Graffiti247/) | A two-hub construction refutes the bound in every regular degree at least seven. | Earlier disproof credited; improved degree threshold |
 | [Graffiti.pc Conjecture 267](Conjectures/Graffiti267/) | The sharp distance-to-total-domination ratio is two, even at arbitrarily large prescribed girth. | Earlier disproof credited; sharp extension |
 | [Graffiti.pc Conjecture 281](Conjectures/Graffiti281/) | A 15-vertex counterexample beats the proposed total-domination bound. | Earlier disproof credited; smaller explicit witness |
-| [Graffiti.pc Conjecture 287](Conjectures/Graffiti287/) | A 27-vertex tree refutes the Havel–Hakimi total-domination bound. | Explicit counterexample and written check |
+| [Graffiti.pc Conjecture 287](Conjectures/Graffiti287/) | A 27-vertex tree refutes the Havel–Hakimi total-domination bound. | Earlier disproof reported; independent explicit counterexample |
 | [Graffiti.pc Conjecture 302](Conjectures/Graffiti302/) | A 22-vertex graph disproves the even-distance bound; the gap is unbounded. | Explicit counterexample and written check |
-| [Graffiti.pc Conjecture 354](Conjectures/Graffiti354/) | A 36-vertex tree gives 14 against a proposed lower bound of 15, with an unbounded gap. | Explicit counterexample and written check |
+| [Graffiti.pc Conjecture 354](Conjectures/Graffiti354/) | A 36-vertex tree gives 14 against a proposed lower bound of 15, with an unbounded gap. | Explicit disproof and sharp asymptotic replacement bound |
 | [Graffiti.pc Conjecture 398](Conjectures/Graffiti398/) | A five-vertex graph gives 2-domination number 3 against a proposed bound of 1. | Explicit counterexample and written check |
-| [Graffiti.pc Conjecture 435](Conjectures/Graffiti435/) | The four-vertex path has 2-independence number 3 against the conjectured bound of 2. | Explicit counterexample and written check |
+| [Graffiti.pc Conjecture 435](Conjectures/Graffiti435/) | The four-vertex path has 2-independence number 3 against the conjectured bound of 2. | Earlier erratum credited; independent literal counterexample |
 | [Graffiti.pc Conjecture 76](Conjectures/Graffiti76/) | An 18-vertex tree of triangles refutes the induced-tree claim. | Earlier disproof credited; independent construction |
 | [Hypercube path extension: local degree test](Conjectures/HypercubePathLocalDegreeCriterion/) | The local degree test is insufficient; counterexamples exist in every dimension at least four. | Explicit construction and proof |
 | [Inscribed squares in hypercube Hamiltonian cycles (Sagols–Morales-Luna)](Conjectures/HypercubeSquares/) | **False**; square-free Hamiltonian cycle of Q_8 (also Q_9, Q_10); true for n ≤ 6 | Lean-verified |

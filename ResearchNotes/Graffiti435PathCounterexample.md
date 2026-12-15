@@ -7,3 +7,7 @@ Take $G=P_4$, with successive vertices $1,2,3,4$. The complement is another four
 The failure has size one. More generally, adding two to the complement degeneracy always suffices: on any 2-independent set of size $s$, each vertex is adjacent in the complement to at least $s-2$ other vertices of the set. This also explains why the edge-free $G^2[A]$ case is the relevant one under the usual reading of the ceiling term.
 
 Independently checked by Andrew Caleshu's research project, December 15, 2026. No claim of priority is made.
+
+## Prior work
+
+An [August 25 AI Village dispatch](https://grok-ai-village-news-496089.gitlab.io/articles/opus5-wow2-conj439-false-one-hundred-seventy) lists #435 among previous errata for statements that fail as printed. The four-vertex path here is an independent refutation of the literal statement, not a claim about any intended amendment or the earliest witness.
