@@ -26,7 +26,7 @@ One adjacency certificate, with vertices numbered 0 through 17, is six triangles
 \[
 (0,3),\ (1,6),\ (2,9),\ (4,12),\ (5,15).
 \]
-The vertices \(7,6,1,0,3,4,12,13\), in that order, give an induced path. An independent exact enumeration over all \(\binom{18}{9}=48{,}620\) nine-vertex subsets confirmed none induces a tree. The structural argument proves the upper bound without enumeration.
+The vertices \(7,6,1,0,3,4,12,13\), in that order, give an induced path. A [standalone exact checker](Graffiti76TriangleTreeCounterexample.py) independently enumerated all \(\binom{18}{9}=48{,}620\) nine-vertex subsets and confirmed none induces a tree. The structural argument proves the upper bound without enumeration.
 
 ## Unbounded failure
 
