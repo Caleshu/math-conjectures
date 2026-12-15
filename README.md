@@ -5,6 +5,8 @@ Conjectures I'm working on, each with an informal write-up and a formal statemen
 
 See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and reproducible checks.
 
+**[Graffiti.pc Conjecture 208](ResearchNotes/Graffiti208HamiltonianPath.md) is proved.** A connected graph has a Hamiltonian path if its matching number is at least one-half plus one-third of its missing-edge count. The proof uses closure and checks the remaining small cases by hand.
+
 **[Graffiti.pc Conjecture 76](ResearchNotes/Graffiti76TriangleTreeCounterexample.md) is false.** Agarwal gave an earlier disproof. The independent 18-vertex tree of triangles here has no induced tree on nine vertices, and the note gives a 3-connected cubic counterexample family.
 
 **[Graffiti.pc Conjecture 354](ResearchNotes/Graffiti354OpenNeighborhoodCounterexample.md) is false.** A 36-vertex tree with two centers gives 14 against the proposed lower bound of 15; the gap is unbounded.
