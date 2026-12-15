@@ -1,0 +1,27 @@
+# A hyperplane concentration criterion for Alderson 8.1(i)
+
+Every set in $\operatorname{AG}(4,5)$ that has at least 18 points in one affine hyperplane determines a full projective line of directions. In particular the conclusion of [Alderson's Conjecture 8.1(i)](https://arxiv.org/pdf/2607.22297#page=22) holds for any 25-point set with this concentration. There is no conclusion here for unrestricted 25-point sets.
+
+It suffices to show that any 18 points in three-dimensional affine space over $\mathbf F_5$ have an affine plane containing at least six of them. In that plane any given direction has five parallel affine lines, so six points determine the direction by pigeonhole. All six directions of the plane form a projective line.
+
+## The 18-point bound
+
+Let $S$ consist of 18 points in $\operatorname{AG}(3,5)$ and suppose no affine plane contains six of them. A line containing $\ell$ points of $S$ lies in six affine planes. Their complements of the line partition the points outside it, so $|S|\le \ell+6(5-\ell)=30-5\ell$. In particular $\ell\le2$ whenever the line is a secant.
+
+For an affine plane $P$, write $k_P=|P\cap S|$. For a secant $L$, the six planes through it have a total of $18-2=16$ points off $L$ counted with multiplicity. Thus
+`sum_{P containing L} (5-k_P)=6(5-2)-16=2`.
+In particular no plane with exactly two points of $S$ can exist, as it would contribute three to this nonnegative sum.
+
+Fix $x\in S$. Let $b_j$ be the number of planes through $x$ meeting $S$ in exactly $j$ points, for $j=3,4,5$. Sum the secant defect over the 17 distinct lines from $x$ to other points. Each plane with $j$ points contributes $(j-1)(5-j)$. This gives $4b_3+3b_4=34$. Counting those same line-plane incidences without the defect gives $2b_3+3b_4+4b_5=102$. Subtracting shows $b_3$ is even; the first equation and nonnegativity give $b_3\in\{1,4,7}$, hence $b_3=4$ for every $x$.
+
+Consequently there are exactly $18\cdot4/3=24$ planes with three points of $S$. Denote the counts of planes with four and five points by $a_4,a_5$. Summing the defect over the $\binom{18}{2}=153$ secants gives $6\cdot24+6a_4=306$, or $a_4=27$. Counting all pair-plane incidences now gives
+`3(24)+6(27)+10 a_5=6(153)`.
+This would make $10 a_5=684$, impossible. The bound follows.
+
+## A general finite-field bound
+
+Over $\mathbf F_q$ for $q\ge4$, the same idea gives the sufficient threshold $q^2-q-1$ inside an affine three-space. Suppose exactly that many points are present and no plane has more than $q$. The $q+1$ planes through a line containing $\ell\ge3$ points would give the impossible bound $q^2+q-q\ell\le q^2-2q$. Therefore every secant has exactly two chosen points and, since the total deficit across its planes is one, lies in a unique plane with exactly $q-1$ points. The secant pairs would be partitioned into sets of size $\binom{q-1}{2}$, requiring
+`binom(q^2-q-1,2)/binom(q-1,2)=(q^2-q-1)(q+1)/(q-1)`
+to be an integer. The numerator is congruent to $-2$ modulo $q-1$, a contradiction. As before a plane with $q+1$ points supplies every direction in the plane.
+
+The argument is an elementary refinement of counting planes through a secant; compare Proposition 5 of [Storme and Sziklai](https://ftp.gwdg.de/pub/EMIS/journals/JACO/Volume14_3/u8317n067597m52p.fulltext.pdf). No priority claim is made.
