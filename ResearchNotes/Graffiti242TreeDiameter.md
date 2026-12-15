@@ -1,0 +1,20 @@
+# Graffiti.pc #242: a total domination bound for trees
+
+The [catalogue](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/) asks whether $2\gamma_t(T)\ge c+\operatorname{ecc}_{\rm avg}(T)$ for a tree on at least two vertices, where $c$ is the number of components of the subgraph induced by the closed neighborhood of the degree-two vertices. In fact
+$$2\gamma_t(T)\ge c+\operatorname{diam}(T).$$
+
+Let $S$ be a minimum total dominating set and $P=v_0\ldots v_d$ a diametral path. Call the components counted by $c$ blocks. For a component $K$ of $T[S]$, let $a_K=|K\cap P|$, $b_K=|K-P|$, and let $I_K$ be the vertices on $P$ adjacent to a vertex in $K$. When $a_K>0$ its intersection with $P$ is an interval and $|I_K|\le a_K+2$; a vertex of $K$ off the path can touch $P$ only at a vertex of $K\cap P$. When $a_K=0$, $K$ attaches through one branch and $|I_K|\le1$. Each $K$ has at least two vertices. In the cases $a_K=0,1,$ or at least 2 these facts give
+$$2|K|-|I_K|\ge b_K+\max(0,a_K-2).$$
+Since the $I_K$ cover $P$, it remains to charge $c-1$ units to the sum of the right sides.
+
+**Off-path blocks.** Each block contains a degree-two vertex and a neighbor of that vertex in $S$. For a branch $B$ of $T-P$, let $q_B$ count blocks entirely inside $B$ and missing $P$. Thus $|S\cap B|\ge q_B$. If the attachment vertex $v_j$ on $P$ does not belong to $S$, the branch's first vertex must have a neighbor in $S\cap B$. In that case $S\cap B$ is a nonempty union of whole components of $T[S]$. A component of size $k$ meets at most $k-1$ blocks: if entirely in the closed neighborhood it meets just one, and otherwise at most $k-1$ of its vertices lie in blocks. Thus $|S\cap B|\ge q_B+1$ for such an attachment.
+
+**Gaps on the path.** If $p$ blocks meet $P$, then their intersections with $P$ are $p$ separated intervals. For each gap between two intervals form a triple of consecutive vertices centered at the gap's first vertex. None of the triple has degree two: the gap's first vertex is outside the closed neighborhood of the degree-two vertices. None is a path endpoint, since an endpoint on the edge of such a gap could belong to a block only via its degree-two neighbor. Thus all three have an off-path branch. Distinct triples overlap only at an endpoint and only for consecutive gaps.
+
+If a triple lies entirely in $S$, charge it to $\max(0,a_K-2)$ for the component containing it. For $g$ triples in one component, their centers are at least two indices apart, so $a_K\ge 2g+1$, enough for all $g$ charges. Otherwise charge it to a vertex $v_j$ of the triple outside $S$, preferring one unshared with other triples. It has at least one unspent unit among its branches by the off-path estimate. If it is charged twice, it is the unique shared vertex of two triples and lies in the intervening block. Neither path neighbor has degree two, so it must have an off-path degree-two neighbor $w$. Let $y$ be the other neighbor of $w$. Because $v_j\notin S$, we have $y\in S$; and $y$ has a neighbor $y'\in S$ in the same branch by total domination. Both are in the block meeting $P$ or are outside all blocks (indeed $y$ is in that block, and if $y'$ belongs to any block it must be the same one). Thus this branch contributes at least two unspent units, enough for both charges.
+
+The total is $\sum_B q_B+p-1=c-1$ if $p>0$, and all $c$ are already covered off the path if $p=0$. This proves the inequality. Average eccentricity is at most diameter, giving the conjecture.
+
+**Sharpness.** For fixed $m\ge2$, take the path $P_{4m}=v_0\ldots v_{4m-1}$ and attach $M$ leaves at each of $v_1$ and $v_{4m-2}$. There is one block, the diameter is $4m-1$, and $S=\{v_{4j+1},v_{4j+2}:0\le j<m\}$ is a total dominating set. The theorem therefore gives equality for the diameter bound. As $M$ grows, the mean eccentricity tends to the diameter, so no fixed positive slack can be added to the original inequality either.
+
+Found by Claude Opus in Andrew Caleshu's research project on December 15, 2026, with independent review of the charging argument and definitions. No claim of priority is made.
