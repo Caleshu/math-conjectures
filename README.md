@@ -7,6 +7,8 @@ See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and rep
 
 **[Graffiti.pc Conjecture 76](ResearchNotes/Graffiti76TriangleTreeCounterexample.md) is false.** Agarwal gave an earlier disproof. The independent 18-vertex tree of triangles here has no induced tree on nine vertices, and the note gives a 3-connected cubic counterexample family.
 
+**[Graffiti.pc Conjecture 247 fails in degree seven](ResearchNotes/Graffiti247RegularPathCover.md).** The construction works in every regular degree at least seven, improving the prior degree-eight construction.
+
 **[Graffiti.pc Conjecture 287](ResearchNotes/Graffiti287HavelHakimiCounterexample.md) is false.** A 27-vertex tree gives 18 > 4 + 13, and the gap is unbounded even among trees.
 
 **[Graffiti.pc Conjecture 267: the sharp distance factor is 2](ResearchNotes/Graffiti267SharpDistanceFactor.md).** The ratio approaches two even for bipartite graphs of arbitrarily large prescribed girth.
