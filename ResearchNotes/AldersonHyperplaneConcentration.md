@@ -2,6 +2,16 @@
 
 Every set in $\operatorname{AG}(4,5)$ that has at least 18 points in one affine hyperplane determines a full projective line of directions. In particular the conclusion of [Alderson's Conjecture 8.1(i)](https://arxiv.org/pdf/2607.22297#page=22) holds for any 25-point set with this concentration. There is no conclusion here for unrestricted 25-point sets.
 
+## 17 points using an established coding-theory bound
+
+A 25-point set over $\mathbf F_5$ in fact needs only **17** points in one hyperplane for this criterion. Choose 17 such points and give their affine three-space coordinates $(x,y,z)$. If no plane contains six of them, the columns $(1,x,y,z)^\mathsf T$ span $\mathbf F_5^4$: otherwise a nonzero affine form would vanish on all 17. Every nonzero affine form vanishes on at most five chosen points, since its zero set is either an affine plane or empty. Thus the span of the four rows would be a quinary linear code with parameters $[17,4,d]$ for $d\ge12$. [Boukliev, Kapralov, Maruta and Fukui, Theorem 2.6 (1997)](https://www.moi.math.bas.bg/moiuser/~iliya/pdf_site/getPDFbkmf.pdf#page=2) exclude this code (the Griesmer value at distance 12 is 17, to which their theorem adds at least one). Hence six points are coplanar. This proof uses their published computer-assisted nonexistence theorem; the argument below for 18 is search-free.
+
+The plane-size step cannot be pushed to 16 without another idea: the affine points
+`232, 423, 242, 324, 312, 031, 203, 120, 402, 040, 204, 020, 430, 443, 044, 304`
+(with digits denoting coordinates) have respectively 3, 32, 16, 16, 56 and 32 planes with intersection sizes 0 through 5, and none with size at least six. This was checked by enumerating the five translates for each of the 31 projective plane normals. Their pairwise differences determine all 31 directions, so this is **not** a counterexample to a 16-point direction criterion.
+
+## Elementary proof at 18 points
+
 It suffices to show that any 18 points in three-dimensional affine space over $\mathbf F_5$ have an affine plane containing at least six of them. In that plane any given direction has five parallel affine lines, so six points determine the direction by pigeonhole. All six directions of the plane form a projective line.
 
 ## The 18-point bound
