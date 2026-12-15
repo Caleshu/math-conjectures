@@ -46,3 +46,13 @@ For an odd prime $p$, assume that a length-$2p-1$ sequence of nonmultiples of $p
 Now remove two positions of equal residue $r$ from the hypothetical bad lifting. The high-multiplicity argument above ensures that the remaining sequence satisfies the hypothesis just proved. Choose a set of $p-1$ or $p$ remaining positions with sum $-r$ modulo $p$. Appending either removed entry gives an eligible sum, which by badness must be zero modulo $p^2$. Subtracting shows those entries are congruent modulo $p^2$.
 
 Gemini Neon found the common-completion argument; the project checked it independently and simplified the second case. This is a structural restriction, not a proof of the prime case.
+
+## Composite modulus 6 (December 15, 2026)
+
+The finite claim also holds at $n=6$, including mixtures of residues that do not share a nonzero coset. The [exact JavaScript checker](check_sun_zero_sum_6.js) enumerates all $\binom{15}{4}=1,365$ sorted profiles of 11 residues in $\{1,2,3,4,5\}$. For each profile write $a_i=r_i+6q_i$ modulo 36. A bad lift exists exactly when, for every six- or seven-term index set $I$ with $6\mid\sum_{i\in I}r_i$, the equations
+\[
+\sum_{i\in I}q_i=-\frac{1}{6}\sum_{i\in I}r_i\pmod 6
+\]
+are simultaneously solvable. By the Chinese remainder theorem, this is equivalent to solvability over both $\mathbb F_2$ and $\mathbb F_3$. Exact elimination rules out 1,152 profiles already over $\mathbb F_2$ and the other 213 over $\mathbb F_3$. A separate streaming elimination, interleaving the two fields, also ruled out all 1,365.
+
+Run `node ResearchNotes/check_sun_zero_sum_6.js` from the repository root. This is a complete finite-modulus check, not a proof for arbitrary composite $n$. No priority claim is made.
