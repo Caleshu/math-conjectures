@@ -31,3 +31,11 @@ The vertices \(7,6,1,0,3,4,12,13\), in that order, give an induced path. An inde
 ## Unbounded failure
 
 Take \(H\) to be the complete rooted binary tree of height \(h\ge2\). Then \(B=2^{h+1}-1\) and \(\operatorname{diam}(H)=2h\), so the induced-tree number is \(4h+2\) while the proposed lower bound is \(3(2^{h+1}-1)/2\). The ratio tends to zero. In particular no fixed positive multiple of the proposed lower bound is valid even for connected subcubic graphs in which every vertex is in exactly one triangle.
+
+## The failure persists in cubic graphs
+
+The triangle replacement also works when the base \(H\) is a connected cubic graph. The resulting graph is cubic and its only triangles are the replacement triangles: the between-triangle edges form a matching. Every induced tree still meets at most two vertices in each triangle. Contract the nonempty intersections of an induced tree with the triangles; each intersection is connected, so the quotient is a tree of maximum degree two, and hence is a path in \(H\). In particular \(\operatorname{tree}(G_H)\le 2P(H)\), where \(P(H)\) is the maximum order of a simple path of \(H\), not necessarily induced.
+
+Build \(H_h\) as follows. Start with a rooted tree of depth \(h\) in which the root has three children, every other nonleaf has two children, and all leaves are at depth \(h\). Replace each leaf with a copy of \(K_4\) with one edge subdivided once, attaching the former parent to the subdivision vertex. This gives a simple connected cubic graph. It has \(B=18\cdot 2^{h-1}-2\) vertices: there are \(3\cdot2^{h-1}\) five-vertex terminal gadgets and \(3\cdot2^{h-1}-2\) other vertices. Every gadget attaches by a bridge. Thus a simple path can visit at most two terminal gadgets (one at each end) and at most \(2h-1\) vertices outside them, giving \(P(H_h)\le 2h+9\).
+
+The cubic triangle replacement \(G_{H_h}\) has degree three and one triangle at every vertex, so the conjecture predicts \(\operatorname{tree}(G_{H_h})\ge B\). Instead \(\operatorname{tree}(G_{H_h})\le4h+18\). Already at \(h=2\), the 102-vertex cubic graph gives at most 26 against the claimed lower bound of 34, and the ratio again tends to zero.
