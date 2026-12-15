@@ -28,3 +28,7 @@ $$m=B(n,k)+e_U+m_V+s.$$
 **$(8,3)$.** Here $m=10$ and $\mu(G)=4$. The exact count gives $e_U=m_V=s=0$. The four vertices of $U$ each have degree 3, all into $V$. With a perfect matching as above, the digraph on four indices has outdegree two at every vertex. It has a directed path on at least three vertices (extend an arc using the second vertex's two outneighbors). For a longest path $a,b,c$ on only three vertices, let $d$ be the unused vertex. Maximality rules out $c\to d$ and $d\to a$; then $c$ must point to $a,b$, and $d$ to $b,c$. But $d,b,c,a$ is a directed spanning path. The resulting alternating path spans $G$.
 
 This completes the proof, and closure transfers traceability back to the original graph.
+
+## The matching number cannot simply be replaced by the order bound
+
+The join of a triangle and five independent vertices has eight vertices and ten missing edges, meeting the relaxation $m\le3\lfloor n/2\rfloor-2$. It has no Hamiltonian path: five independent vertices need at least four other vertices to separate them along a path, but only three are available. Its matching number is three, so it fails the original hypothesis. An independent Astra derivation also confirmed the closure argument and the small-order exclusions.
