@@ -7,6 +7,8 @@ See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and rep
 
 **[Graffiti.pc Conjecture 76](ResearchNotes/Graffiti76TriangleTreeCounterexample.md) is false.** Agarwal gave an earlier disproof. The independent 18-vertex tree of triangles here has no induced tree on nine vertices, and the note gives a 3-connected cubic counterexample family.
 
+**[Graffiti.pc Conjecture 343](ResearchNotes/Graffiti343TreeAnnihilation.md) is true.** A two-color construction proves the tree inequality, with equality for an infinite family.
+
 **[Graffiti.pc Conjecture 232](ResearchNotes/Graffiti232RadiusPeriphery.md) is true.** A three-vertex tree lemma bounds the radius plus distance from the periphery by twice the total domination number.
 
 **[Graffiti.pc Conjecture 302](ResearchNotes/Graffiti302EvenDistanceCounterexample.md) is false.** A 22-vertex graph gives total domination 8 against a bound of 7, and the gap is unbounded.
