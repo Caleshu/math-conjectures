@@ -1,0 +1,17 @@
+# A full proof of Graffiti.pc #343
+
+In the [original catalogue](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/), #343 asks whether a tree $T$ on $n>2$ vertices with at least one vertex of degree two satisfies $\gamma_t(T)\le A(\overline T)+\lceil c/2\rceil$, where $c$ counts the components induced by the degree-two vertices. Here $A(H)$ is the largest number of smallest degrees of $H$ whose sum is at most $|E(H)|$.
+
+**Theorem.** If $b$ is the number of degree-two vertices adjacent to a leaf, then $\gamma_t(T)\le\lfloor(n+b)/2\rfloor$. This implies the conjecture, including for paths.
+
+**A coloring fact.** Given a subset $U$ of the vertices of a forest, color $U$ red and blue so that every vertex with at least two neighbors in $U$ sees both colors. For each such vertex choose one pair of its $U$-neighbors and put an edge between them in an auxiliary graph on $U$. This graph is a forest: a cycle in it would alternate with the distinct vertices that supplied its edges to make a cycle in the original forest. The cycle vertices lie in the same original bipartition class, and the supplying vertices in the opposite class, so the alternating vertices are all distinct. Properly color the auxiliary forest with two colors.
+
+**Two dominating sets.** Put every support vertex (a vertex adjacent to a leaf) in both sets. For every support vertex of degree at least three, designate one of its leaf neighbors to be in neither set. Call the remaining vertices $U$. Any vertex not adjacent to a support vertex is not a leaf. It has at most one designated neighbor, and can have such a neighbor only if it is itself of degree at least three. It therefore has at least two neighbors in $U$. Color $U$ by the fact above and put one color in each set. Every vertex has a neighbor in each set, either a support vertex or a neighbor of the set's color. Thus these are both total dominating sets.
+
+Each vertex of $U$ contributes one to the combined size. Every support vertex of degree at least three contributes twice, but this is offset by its designated leaf. Each degree-two support vertex contributes one extra. Thus the sizes sum to $n+b$; the smaller is at most $\lfloor(n+b)/2\rfloor$.
+
+**Conjecture.** In a nonpath tree each component of the degree-two subgraph contains at most one support vertex, since a degree-two path bounded by leaves at both ends would be the entire tree. Thus $b\le c$ in that case. For a path, $b\le2$ and $c=1$. In both cases $\gamma_t(T)\le\lfloor n/2\rfloor+\lceil c/2\rceil$. Finally $A(H)\ge\lfloor n/2\rfloor$ in any $n$-vertex graph: the average of its smallest $\lfloor n/2\rfloor$ degrees is at most the overall average. Apply this to the complement.
+
+**Sharpness.** For even $k\ge2$, take a path of $k$ vertices $v_i$ and attach both a leaf and a length-three arm $v_i x_i y_i z_i$ to each. Then $n=5k$ and $c=k$. Every total dominating set contains each $v_i,y_i$ and at least one of $x_i,z_i$ for each $i$; taking all $v_i,x_i,y_i$ works. Thus $\gamma_t=3k$. For every even-order tree $A(\overline T)=n/2$: if the $n/2+1$ smallest complementary degrees summed to at most $(n-1)(n-2)/2$, then the corresponding $n/2+1$ largest tree degrees would sum to at least $2(n-1)$, impossible since some positive tree degrees were omitted. Consequently the family attains the conjectured bound for unbounded $c$.
+
+Found with GPT-6.3 Astra in Andrew Caleshu's research project on December 15, 2026, and independently checked against the statement and definitions. No claim of priority is made.
