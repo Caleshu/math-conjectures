@@ -1,5 +1,7 @@
 # A hyperplane concentration criterion for Alderson 8.1(i)
 
+**Update:** An [exact direction-set computation](AldersonAG3DirectionThresholdF5.md) lowers the threshold to **12** in a hyperplane. The original plane-occupancy proofs below remain useful as separate routes.
+
 Every set in $\operatorname{AG}(4,5)$ that has at least 18 points in one affine hyperplane determines a full projective line of directions. In particular the conclusion of [Alderson's Conjecture 8.1(i)](https://arxiv.org/pdf/2607.22297#page=22) holds for any 25-point set with this concentration. There is no conclusion here for unrestricted 25-point sets.
 
 ## 17 points using an established coding-theory bound
