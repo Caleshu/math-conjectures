@@ -4,15 +4,15 @@ import { MathText } from "@/components/Math";
 import { A, Badge, StatusBadge } from "@/components/ui";
 
 export const ROLE_NAMES: Record<string, string> = {
-  strategist: "Mathematical Strategist",
-  extremal: "Extremal Mathematician",
-  construction: "Construction & Counterexample Agent",
-  computational: "Computational Mathematician",
-  literature: "Literature Specialist",
-  reviewer: "Adversarial Proof Reviewer",
+  strategist: "Proof attempt",
+  extremal: "Bounds and structure",
+  construction: "Counterexample search",
+  computational: "Exact computation",
+  literature: "Source check",
+  reviewer: "Independent proof check",
   orchestrator: "Orchestrator",
 };
-export const roleName = (r: string) => ROLE_NAMES[r.replace("agent:", "")] ?? r;
+export const roleName = (r: string) => ROLE_NAMES[r.replace("agent:", "")] ?? (r === "swarm-01" ? "Lead proof route" : r);
 
 export const STATUS_HELP: Record<string, string> = {
   unverified: "Not reviewed yet.",

@@ -75,7 +75,7 @@ def launch(body: LaunchIn, db: Session = Depends(get_db), user: dict = Depends(c
         raise HTTPException(404, "conjecture not found")
     if not available_providers():
         raise HTTPException(409, "No AI provider available. Install and log in to Claude Code, or set ANTHROPIC_API_KEY.")
-    raw_limits = {"policy": "adaptive", **body.limits} if body.limits.get("mode") == "swarm" else body.limits
+    raw_limits = {"policy": "focused", **body.limits} if body.limits.get("mode") == "swarm" else body.limits
     limits = normalize_limits(raw_limits)
     if limits.get("mode") == "swarm" and "codex" not in available_providers():
         raise HTTPException(409, "Proof Swarm requires a signed-in Codex CLI. No alternate provider will be used.")

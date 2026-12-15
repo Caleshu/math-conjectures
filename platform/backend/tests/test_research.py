@@ -379,3 +379,33 @@ def test_swarm_review_labels_scope_without_promoting_status(
             assert f"Scope: {scope.replace('_', ' ')}" in md and key_check in md
         if expected == "review_needs_work":
             assert selected.reviewer_feedback[0]["issues"]
+
+
+def test_focused_policy_uses_one_lead_then_independent_review(setup, monkeypatch):
+    from app.research import orchestrator
+    rid, script = setup({"mode": "swarm", "policy": "focused", "max_model_calls": 50,
+                         "concurrency": 5, "focus": "Decide the exact statement."})
+
+    def tracked(**kwargs):
+        assert kwargs.pop("allow_fallback") is False
+        result = script(**kwargs)
+        if kwargs["purpose"] == "research:swarm-01":
+            assert "Decide the exact statement" in kwargs["prompt"]
+            assert "A real-looking record" in kwargs["prompt"]
+            result.data["proof_attempts"] = [{"strategy": "direct proof", "target": "full",
+                                               "argument": "Full candidate argument.", "lemmas": [],
+                                               "known_gaps": []}]
+        if kwargs["purpose"] == "research:reviewer":
+            assert "Full candidate argument." in kwargs["prompt"]
+        return result
+
+    monkeypatch.setattr(orchestrator, "tracked_json_call", tracked)
+    r = orchestrator.Orchestrator(rid)
+    assert r.limits["concurrency"] == 1
+    assert r.limits["max_model_calls"] == 6
+    assert r.run()["status"] == "completed"
+    assert [role for role, _ in script.calls] == ["swarm-01", "reviewer", "orchestrator"]
+    assert orchestrator.Orchestrator(rid).run()["status"] == "completed"
+    assert len(script.calls) == 3
+    with session_scope() as db:
+        assert db.query(AgentTask).filter_by(research_run_id=rid, agent_role="literature").count() == 1
