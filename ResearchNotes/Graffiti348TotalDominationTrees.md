@@ -18,10 +18,12 @@ Let c be the number of components of T[S]. Contract each of these components in 
 
 Solving for s and minimizing over S proves the result. For the four-vertex path, |B| = 2 and γ_t(T) = 2, so equality in the strengthened inequality occurs. No claim is made about the optimal coefficient as |B| tends to infinity.
 
-## Sharp coefficient for all orders
+## Sharp coefficient on an infinite family
 
 The [earlier manuscript of Koyar Afrasyab](https://github.com/KAVentures/Graffiti.pc.c179/blob/main/conjectures/c348/paper/paper.tex), listed in the catalogue as submitted November 25 and pending review, already proves #348 and gives the stronger bound γ_t(T) ≥ ⌈(3|B| + 2)/4⌉. The argument above was developed independently and gives a weaker bound. The following family attains the earlier bound exactly for arbitrarily large trees, so its coefficient 3/4 is best possible.
 
 For any h ≥ 1 start with 3h+1 centers, named r and a_j,b_j,c_j for 1 ≤ j ≤ h. At each center w attach one pendant edge w–l_w and one pendant two-edge path w–d_w–e_w. For each j add a path b_j–x_j–p_j–q_j–y_j–c_j through four new vertices and add the edges r–p_j and a_j–q_j. Each addition joins three fresh centers to r and creates no cycle. Take S to consist of all centers and all d_w. The two selected vertices w,d_w dominate one another and their pendant neighbors. Each x_j and y_j is dominated by its adjacent center, p_j by r, and q_j by a_j. Thus S totally dominates and |S| = 6h+2.
 
 The degree-two vertices are precisely the d_w and the x_j,y_j. All centers have degree at least three. Their other-degree neighbors consist exactly of all 3h+1 centers, all 3h+1 leaves e_w, and the 2h vertices p_j,q_j. Hence |B| = 8h+2, and the earlier lower bound gives γ_t(T) ≥ (3(8h+2)+2)/4 = 6h+2 = |S|. These trees give equality and show that the coefficient cannot increase even if an additive constant is allowed.
+
+An independent tree dynamic program also checks the exact values for h = 1 through 20. The proof of the infinite family does not depend on those checks.
