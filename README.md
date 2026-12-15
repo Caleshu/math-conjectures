@@ -9,7 +9,7 @@ See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and rep
 
 **[Graffiti.pc Conjectures 317, 318 and 320](ResearchNotes/Graffiti317-318-320-WellTotalDomination.md) are true.** Under each of the three hypotheses, every minimal total dominating set has exactly two vertices.
 
-**[Graffiti.pc Conjecture 348: a sharp tree bound](ResearchNotes/Graffiti348TotalDominationTrees.md).** An explicit infinite family attains Afrasyab’s stronger total-domination bound ⌈(3|B|+2)/4⌉.
+**[Graffiti.pc Conjecture 348: a sharp tree bound](ResearchNotes/Graffiti348TotalDominationTrees.md).** The sharp total-domination bound ⌈(3|B|+2−2ρ)/4⌉ holds for connected graphs, with equality families for every cycle rank ρ.
 
 For [Graffiti.pc Conjecture 157](ResearchNotes/Graffiti157RadialCircleLeaves.md), a direct breadth-first proof gives the exact sharp bound in terms of pendant vertices and radial-circle edges. The note credits a prior proof of the original conjecture.
 
