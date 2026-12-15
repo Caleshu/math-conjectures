@@ -1,0 +1,33 @@
+# Graffiti.pc Conjecture 76 is false
+
+An 18-vertex connected subcubic graph has one triangle through each vertex and average degree \(23/9\), but its largest induced tree has only eight vertices. Moreover, the same construction gives an unbounded family of counterexamples. This is an AI-assisted proof note; no chronological priority is claimed.
+
+## The conjecture
+
+[DeLaVina, *Written on the Wall II*, Conjecture 76](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/wowiiaii.pdf#page=45) asks whether
+\[
+\operatorname{tree}(G)\ \ge\
+\frac{\#\{v:T(v)=\max_w T(w)\}}{\lfloor 2|E(G)|/|V(G)|\rfloor}
+\]
+for every simple connected graph with at least two vertices. Here \(T(v)\) is the number of triangles containing \(v\), and \(\operatorname{tree}(G)\) is the largest order of an induced tree. The [current catalogue](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/) still lists the entry as open; the survey [*Lower bounds on the largest induced tree*](https://github.com/takumayellow/math-autoresearch/tree/main/papers/p0011_wowii_tree_lower_bounds) reports finite checks and related partial results.
+
+## Construction and exact bound
+
+For a tree \(H\) of maximum degree at most three, replace every vertex of \(H\) by a triangle. Replace each edge of \(H\) by one bridge between its endpoint triangles. At each triangle, assign the incident bridges to different vertices; this is possible since the degree in \(H\) is at most three. Let \(G_H\) denote the new graph and let \(B=|V(H)|\). If \(B\ge2\), it has \(3B\) vertices and \(4B-1\) edges, so its floor average degree is two. Bridges are in no triangles, hence \(T(v)=1\) for every vertex.
+
+The largest induced tree of \(G_H\) has exactly \(2(\operatorname{diam}(H)+1)\) vertices:
+
+- An induced tree uses at most two vertices in each triangle. If it meets several triangles, the triangles it meets form a connected subtree of \(H\), and every edge of this subtree must be represented by its bridge. Since bridges use distinct vertices in each triangle, that subtree has maximum degree at most two and is a path. It therefore has at most \(\operatorname{diam}(H)+1\) vertices.
+- On a longest path in \(H\), take both bridge endpoints in each interior triangle and take the bridge endpoint and one other vertex in each endpoint triangle. The induced subgraph alternates edges inside triangles with bridges and is itself a path of the stated order.
+
+For an explicit example, let \(H\) be the six-vertex tree made by joining two degree-three vertices, each with two additional leaf neighbors. Its diameter is three. Thus \(G_H\) has 18 vertices, 23 edges and \(\operatorname{tree}(G_H)=8\), whereas the claimed lower bound is \(18/2=9\).
+
+One adjacency certificate, with vertices numbered 0 through 17, is six triangles on consecutive triples and the additional edges
+\[
+(0,3),\ (1,6),\ (2,9),\ (4,12),\ (5,15).
+\]
+The vertices \(7,6,1,0,3,4,12,13\), in that order, give an induced path. An independent exact enumeration over all \(\binom{18}{9}=48{,}620\) nine-vertex subsets confirmed none induces a tree. The structural argument proves the upper bound without enumeration.
+
+## Unbounded failure
+
+Take \(H\) to be the complete rooted binary tree of height \(h\ge2\). Then \(B=2^{h+1}-1\) and \(\operatorname{diam}(H)=2h\), so the induced-tree number is \(4h+2\) while the proposed lower bound is \(3(2^{h+1}-1)/2\). The ratio tends to zero. In particular no fixed positive multiple of the proposed lower bound is valid even for connected subcubic graphs in which every vertex is in exactly one triangle.
