@@ -5,13 +5,15 @@ These write-ups record scoped results and obstructions separately from the repos
 | Topic | Result |
 |---|---|
 | [Erdős #614](Erdos614/) | Exact extremal number and equality cases throughout the ERSS band; a further range for large $k$. |
+| [Erdős #556, nine-cycle case](Erdos556C9NeighborhoodObstruction.md) | A four-vertex neighborhood restriction for hypothetical counterexamples; unrestricted colorings are not settled. |
 | [Calkin–Wilf](CalkinWilf.md) | Small-digit monotonicity, the first binary exception, eventual monotonicity for product-form digit sets, and exact lower growth below the first linear cap. |
 | [Mandal's modified totient](MandalPhiPlus.md) | No second solution with at most four distinct primes; finiteness for each fixed prime count. |
 | [Evnin's continuum question](EvninContinuum.md) | A nonlocal quartic obstruction and a Gaussian finite-rank criterion. |
 | [Raney zero runs](RaneyZeroRuns.md) | Exact eventual families of possible and record run lengths; closed form for prime-power parameters. |
 | [Hypercube prescribed paths](HypercubePrescribedPath.md) | A nonextendable path despite all vertices passing the local degree test. |
 | [Scramble number and screewidth of Q₆](HypercubeScrambleNumberQ6.md) | sn(Q₆) = scw(Q₆) = 30, two below gon(Q₆) = 32. |
-| [Gonality of polytope graphs](PolytopeGonality.md) | gon(24-cell) = 16; exact gonality of 8 of the 13 Archimedean solids and bounds for the rest; second gonality of the five Platonic solids. |
+| [Gonality of polytope graphs](PolytopeGonality.md) | The 24-cell has first gonality 16 and [second gonality 24](24CellSecondGonality.md) for all positive edge lengths. Ten of 13 Archimedean graph gonalities are exact; the other three have bounds. |
+| [Gonality of demicubes](DemicubeGonality.md) | Exact gonalities 14, 28, 56, and [112](EightDemicubeGonality.md) in dimensions 5–8, including for arbitrary positive metric edge lengths. |
 | [Modular queens](ModularQueensLineSums.md) | Exact common line sums and optimal uniform partitions, with a polynomial-in-translations proof. |
 | [Small modular queens boards](ModularQueensSmallBoards.md) | Exact packings and colorings for side lengths 4 and 6, and an exact count of maximum packings on the side-5 cube. |
 | [Side-five modular queens](ModularQueensSideFiveEven.md) | Exact packing and coloring in every even dimension, with a uniform-marginal criterion for equality. |
