@@ -197,3 +197,25 @@ The [exact composite-modulus checker](check_sun_s1_composite.js), together with 
 For each representative, the same lift equations as at modulus 9 are tested. By the Chinese remainder theorem, solvability modulo \(m\) is equivalent to solvability modulo each maximal prime-power factor. Elimination uses only unit pivots over a prime power and divides the remaining equations by the underlying prime where permitted. An independent packed-row implementation repeated the modulus-10 check, with 739 systems surviving modulo 2 but none surviving both primes.
 
 Combining these values, the modulus-9 check, and the prime theorem establishes \(s_1(m)=2m+1\) for every \(3\le m\le11\). In particular the preceding three-odd proof also applies at \(n=16\) using \(s_1(8)=17\). No novelty claim is made for individual small values.
+
+## One zero-residue block extends the prime-square range
+
+**Mixed lemma.** For an odd prime \(p\), among \(2p\) integers nonzero modulo \(p\) and one integer \(z\equiv0\bmod p\), some \(p\) entries sum to a multiple of \(p\) but not of \(p^2\). There is no nondivisibility assumption on \(z\) beyond the stated congruence.
+
+Work modulo \(p^2\), assume failure, and apply [Lin's Theorem 1.1](https://arxiv.org/html/2611.14248v1#Thmtheorem1.1) to the \(2p\) units. In its first case there are \(p\) entries in each of two distinct nonzero residues \(a,b\bmod p\). The equation
+\[
+i(a-b)\equiv b\pmod p
+\]
+has a solution \(1\le i\le p-2\): the endpoint choices 0 and \(p-1\) would make \(b\) or \(a\) zero. Thus \(z\) with \(i\) entries from the first class and \(p-1-i\) from the second is eligible. Swaps within these split classes force constant lifts modulo \(p^2\) in both. A pure \(p\)-set from either class now contradicts failure.
+
+In Lin's second case the units have the form \(a^{p-1}b^{p-1}xy\) modulo \(p^2\), where \(a-b\) is a unit and
+\[
+x=-j a-(p-1-j)b,\qquad y=-j' a-(p-1-j')b,\quad j+j'=p-1.
+\]
+The same root \(i\) gives \(z=-i a-(p-1-i)b\bmod p^2\) by failure. Since \(x\) and \(y\) are units while \(z\) is not, neither \(j\) nor \(j'\) equals \(i\). In particular \(i+j\ne p-1\). Put \(k\equiv i+j\bmod p\), \(0\le k\le p-2\). Use \(z,x\), \(k\) copies of \(a\), and \(p-2-k\) of \(b\). Its sum is
+\[
+(k-i-j)(a-b)-p b \equiv -p b\ \text{or}\ -p a\pmod{p^2},
+\]
+since \(k-i-j\) is either zero or \(-p\). Both values are nonzero multiples of \(p\bmod p^2\), a contradiction.
+
+**Application.** At half-modulus \(m=p^2\), the original \(4p^2-4\) nonmultiples of \(p^2\) have a good block whenever the zero class modulo \(p\) contains at most \(5p-7\) terms. The previous sparse-zero result covers counts at most \(4p-7\), so suppose the count is between \(4p-6\) and \(5p-7\). Extract \(p\)-term blocks inside each nonzero class as before, leaving at most \(2p-2\) terms per class. At least \((2p-1)p+1\) entries are extracted in multiples of \(p\), providing at least \(2p\) blocks with unit quotients. The zero class has at least \(2p-1\) entries, so ordinary EGZ supplies one disjoint block with quotient divisible by \(p\). Applying the mixed lemma to these quotients gives a union of \(p\) blocks with original sum divisible by \(p^2\) but not by \(p^3\), stronger than needed. This closes the additional zero-class counts \(4p-6,\ldots,5p-7\); the remaining range for larger primes is not settled by this argument.
