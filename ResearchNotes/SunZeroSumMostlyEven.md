@@ -170,3 +170,30 @@ Sun's Theorem 1.3(ii) gives \(s_1(9)\ge19\). Suppose a sequence of 19 nonmultipl
 \sum_{r=1}^8 c_r y_r \equiv -\frac{\sum_{r=1}^8 r c_r}{9}\pmod 9.
 \]
 Multiplication by a unit modulo 9 preserves the original failure property, so one residue-count vector per unit orbit suffices. The [standalone exact checker](check_sun_s1_9.js) generates 1,266 selection templates and 475,180 possible residue-count vectors, including 79,232 orbit representatives. All but 204 are inconsistent already modulo 3. Those 204 are inconsistent modulo 9: pivot on units using integer congruence arithmetic, then, in the unpivoted rows, reject any right-hand side not divisible by 3 and otherwise divide by 3 to obtain a system over \(\mathbb F_3\). No residue-count vector survives. This proves the upper bound. The argument for three odd entries given above then applies at the half-modulus \(m=9\).
+
+## A lift-reduction theorem at composite moduli
+
+Suppose \(m>2\) and \(s_1(e)\le2e+1\) for every proper divisor \(e>1\) of \(m\). In any counterexample to \(s_1(m)\le2m+1\), all occurrences of any given residue modulo \(m\) have one common lift modulo \(m^2\). Moreover, any class modulo a proper divisor \(d>1\) contains at most \(m+2(m/d)-2\) entries.
+
+**Coset bound for a composite quotient.** The earlier argument in one residue class of \(x\equiv r\bmod d\) applies with \(e=m/d\) in place of the prime \(p\): ordinary EGZ extracts the blocks of size \(e\); for \(r=0\) use the assumed \(s_1(e)\le2e+1\) to guarantee the first block's transformed sum is not divisible by \(e^2\). (The same omission comparison works over a nonprime quotient.) Thus \(m+2e-1\) entries in one such class already suffice.
+
+**Prescribing an occurrence.** If some residue \(a\not\equiv0\bmod m\) occurs at least \(m+1\) times, exchanging one entry between two pure \(m\)-sets makes all lifts in that class equal, and the sum of a pure set is \(m a\not\equiv0\bmod m^2\). Therefore each residue has multiplicity at most \(m\). Remove any two entries with common residue \(r\) and consider \((m-1)\)-term sums on the \(2m-1\) remaining indices. For a trivial stabilizer, the [DeVos–Goddyn–Mohar bound](https://doi.org/10.1016/j.aim.2008.11.003) uses capped multiplicity sum at least \(2m-2\): there can be at most one class of size \(m\), so capping at \(m-1\) loses at most one term. It gives at least \(m\) different sums.
+
+For a proper nontrivial stabilizer of index \(d\) and order \(e=m/d\), the coset bound gives every coset size at most \(C=m+2e-2\). Among nonnegative coset counts totaling \(2m-1\) and bounded by \(C\), the sum of their caps at \(m-1\) is minimized by concentrating the counts in one size-\(C\) class and a second with \(2m-1-C\) entries. This follows by moving mass toward a more occupied class, which cannot increase a sum of concave cap functions. The resulting lower bound is \(2m-2e\), at least \(m+d-2\) because the difference is \((d-2)(e-1)\). The DeVos–Goddyn–Mohar bound again gives at least \(m\) sums. If the stabilizer is the whole group, the nonempty sumset is already the whole group. In every case choose a sum of residue \(-r\); adjoining either excluded entry gives two eligible sums. Subtracting shows equality of the lifts. In particular a class of size \(m\) would also give a good pure block, so all the multiplicities in a counterexample are at most \(m-1\).
+
+This reduces the exact-bound test at \(m\) to feasible residue-count profiles and linear systems modulo \(m\), as at modulus 9. It does not establish consistency or inconsistency for all moduli.
+
+### Exact values at 4, 6, 8, and 10
+
+The [exact composite-modulus checker](check_sun_s1_composite.js), together with the reduction above, gives \(s_1(4)=9,\ s_1(6)=13,\ s_1(8)=17,\) and \(s_1(10)=21\). The base \(s_1(2)=3\) is elementary; [Lin](https://arxiv.org/html/2611.14248v1#Thmtheorem1.2) supplies the odd prime divisors, and the modulus-8 check uses the modulus-4 check. Sun's Theorem 1.3(ii) supplies the corresponding lower bounds.
+
+| Modulus | Selection templates | Residue profiles | Unit-orbit representatives | Consistent modulo every prime factor | Consistent modulo the modulus |
+|---:|---:|---:|---:|---:|---:|
+| 4 | 2 | 1 | 1 | 1 | 0 |
+| 6 | 33 | 629 | 320 | 0 | 0 |
+| 8 | 374 | 59,306 | 15,096 | 205 | 0 |
+| 10 | 4,381 | 3,388,639 | 847,350 | 0 | 0 |
+
+For each representative, the same lift equations as at modulus 9 are tested. By the Chinese remainder theorem, solvability modulo \(m\) is equivalent to solvability modulo each maximal prime-power factor. Elimination uses only unit pivots over a prime power and divides the remaining equations by the underlying prime where permitted. An independent packed-row implementation repeated the modulus-10 check, with 739 systems surviving modulo 2 but none surviving both primes.
+
+Combining these values, the modulus-9 check, and the prime theorem establishes \(s_1(m)=2m+1\) for every \(3\le m\le11\). In particular the preceding three-odd proof also applies at \(n=16\) using \(s_1(8)=17\). No novelty claim is made for individual small values.
