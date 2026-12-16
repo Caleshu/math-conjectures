@@ -417,3 +417,13 @@ Write the two vectors as \((h_i,u_i,v_i)\) for \(i=1,2\), with common lifts \(Z,
 \Delta A+(h_1v_2-h_2v_1)Z\equiv0\pmod{p^3}.
 \]
 The coefficient of \(Z\) equals \(p(v_2-v_1)-\Delta\), which is divisible by \(p\). As \(p\mid Z\) and \(A\) is a unit, \(p^2\mid\Delta\). The count cap gives \(|\Delta|\le(p-2)^2\), so \(\Delta=0\). The unit-count pairs are nonzero and proportional over the rationals. Their total counts \(k_i=u_i+v_i\) must differ because otherwise the entire count vectors would coincide. Now combine the equations with coefficients \(k_2,-k_1\): the unit terms cancel, leaving \(p(h_1-h_2)Z\equiv0\bmod p^3\), impossible since \(0<|h_1-h_2|<p\) and \(p^2\nmid Z\). This also settles the one-middle-entry case of a three-unit progression.
+
+### A unit-count determinant test for three different omissions
+
+For any three eligible selections in a four-class mixed profile, let \(U\) be their \(3\times3\) unit-count matrix and \(h\) their column of zero counts. Let \(L\) be the column of the three unit lifts. Under failure, \(UL+hZ\equiv0\bmod p^3\), and the row-length constraint is \(U\mathbf1=p\mathbf1-h\). Thus
+\[
+ U(L-Z\mathbf1)\equiv-pZ\mathbf1\equiv0\pmod{p^2}.
+\]
+Every coordinate of \(L-Z\mathbf1\) is a unit, so multiplying by the adjugate forces \(p^2\mid\det U\).
+
+In particular, take three selections each omitting a different unit but using both other units. After reordering, \(U\) has zero diagonal and strictly positive off-diagonal counts. Its determinant is positive (the sum of the two cyclic products); it is at most the product of the row sums \(k_i=p-h_i\), by nonnegativity and expansion of that product. Therefore \(k_1k_2k_3<p^2\) rules out failure. More generally the two cyclic products must sum to a multiple of \(p^2\). This test does not assert that suitable selections exist in every profile.
