@@ -5,6 +5,8 @@ Conjectures I'm working on, each with an informal write-up and a formal statemen
 
 See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and reproducible checks.
 
+**[Graffiti.pc Conjecture 217: an alternate proof](ResearchNotes/Graffiti217StructuralProof.md).** A structural argument replaces the classification of 39 degree sequences. Kenta Kitamura’s earlier Lean proof settled the conjecture; this is not a new solve.
+
 **[Graffiti.pc Conjecture 208](ResearchNotes/Graffiti208HamiltonianPath.md) is proved.** A connected graph has a Hamiltonian path if its matching number is at least one-half plus one-third of its missing-edge count. The independent closure proof checks the remaining small cases by hand; the note credits Ehud Tamir’s earlier Lean proof.
 
 **[Graffiti.pc Conjecture 76](ResearchNotes/Graffiti76TriangleTreeCounterexample.md) is false.** Agarwal gave an earlier disproof. The independent 18-vertex tree of triangles here has no induced tree on nine vertices, and the note gives a 3-connected cubic counterexample family.
