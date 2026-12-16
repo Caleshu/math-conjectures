@@ -263,3 +263,17 @@ The count with deletions \(\delta_i\), \(\sum_i\delta_i=2\), would therefore be 
 Take two different eligible vectors \(c,d\). Every entry of either vector is positive: a selection supported on no more than two distinct residues can sum to zero modulo \(p\) only if it uses \(p\) equal residues, which are unavailable. Thus each entry is at most \(p-2\). The cross product is a nonzero vector divisible componentwise by \(p\), since the two rows each lie in the mod-\(p\) kernel of both the all-ones row and the row of the three distinct residues, a one-dimensional space. Write \(c\times d=pv\); each \(|v_i|<p\), since the magnitude of each minor is at most \((p-2)^2<p^2\). In the assumed failure \(c\cdot L=d\cdot L=0\bmod p^3\), so the vector triple-product identity gives \(v\times L=0\bmod p^2\).
 
 Pick a coordinate \(v_j\ne0\), a unit modulo \(p^2\). The congruences imply \(L_i\equiv v_i v_j^{-1}L_j\bmod p^2\) for all \(i\). At least one \(L_i\) is a unit, so \(L_j\) is a unit. For the index \(i\) of the zero residue, reduction modulo \(p\) forces \(v_i=0\bmod p\) and hence \(v_i=0\) in the integers, since \(|v_i|<p\). This gives \(L_i=0\bmod p^2\), forbidden. This proves the three-class case.
+
+## Mixed blocks when the occupied residues form a progression
+
+For every odd prime \(p\), the mixed conclusion also holds if the support modulo \(p\) is an arithmetic progression (with distinct terms). Suppose it contains the zero residue and assume all eligible \(p\)-term sums vanish modulo \(p^3\). Use the common-lift and high-multiplicity reductions above, so every class has count at most \(p-2\).
+
+**Pair exchanges lift.** Take two disjoint pairs of indices whose sums are equal modulo \(p\). The other \(2p-3\) indices have all residues as \((p-2)\)-term sums: the multiplicity cap \(p-2\) and the DeVos–Goddyn–Mohar bound give at least \(1-(p-2)+(2p-3)=p\) if the stabilizer is trivial, and otherwise the full group. There is therefore a common \((p-2)\)-term completion. Subtracting the two eligible \(p\)-sums shows that the pair sums are equal modulo \(p^3\).
+
+Index the support in progression order by \(j=0,\ldots,\ell-1\), with lifts \(L_j\), and let \(j_0\) be the index of residue zero. There are at least three classes; the three-class case is proved above. For \(\ell\ge4\), use pairs \((j,j+3),(j+1,j+2)\). Writing \(D_j=L_{j+1}-L_j\), this gives \(D_j=D_{j+2}\). If \(\ell\ge5\), the pairs \((0,4),(1,3)\) then give \(D_0=D_1\). For \(\ell=4\), at least one interior class is repeated (otherwise there are at most \(2(p-2)+2\) entries), so the pairs \((j-1,j+1),(j,j)\) at that interior class also make adjacent differences equal. In either case
+\[
+L_j=L_{j_0}+(j-j_0)D \pmod{p^3},
+\]
+where \(D\) is a unit modulo \(p\).
+
+An eligible \(p\)-term set exists by EGZ. Its sum of the integer indices \(j-j_0\) is \(kp\) with \(|k|\le\ell-1\le p-1\), and its lift sums to \(p(L_{j_0}+kD)\). If \(k\ne0\) this is nonzero even modulo \(p^2\), since \(p\mid L_{j_0}\). If \(k=0\) it is nonzero modulo \(p^3\), since \(p^2\nmid L_{j_0}\). Either way contradicts failure. This treats progression support, not arbitrary support.
