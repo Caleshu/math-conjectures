@@ -32,9 +32,9 @@ The gonality column is from the primer and was re-derived as a check of the code
 | Truncated cuboctahedron | 48 | **8** | exhaustive: no degree-7 divisor | divisor found |
 | Truncated icosahedron | 60 | **10** | exhaustive: no degree-9 divisor | [explicit degree-10 divisor](TruncatedIcosahedralGonalityTen.md) |
 | Truncated dodecahedron | 60 | **10** | exhaustive: no degree-9 divisor | [explicit degree-10 divisor](TruncatedIcosahedralGonalityTen.md) |
-| Rhombicosidodecahedron | 60 | ≤ 20 | — | divisor found |
-| Snub dodecahedron | 60 | ≤ 40 | — | [Checked 40-chip certificate](ArchimedeanGonalityUpperCertificates.md#snub-dodecahedron) |
-| Truncated icosidodecahedron | 120 | ≤ 20 | — | [Checked 20-chip certificate](ArchimedeanGonalityUpperCertificates.md#truncated-icosidodecahedron) |
+| Rhombicosidodecahedron | 60 | 10–20 | — | [Checked bounds](ArchimedeanGonalityBounds.md) |
+| Snub dodecahedron | 60 | 15–36 | — | [Checked bounds](ArchimedeanGonalityBounds.md) |
+| Truncated icosidodecahedron | 120 | 10–20 | — | [Checked bounds](ArchimedeanGonalityBounds.md) |
 
 "Scramble, k" is the uniform scramble whose eggs are all connected k-vertex sets. Its order is a lower bound on gonality by [Harp–Jackson–Jensen–Speeter, Theorem 4.1](https://arxiv.org/abs/2006.01020). The snub cube is the one case where the best uniform scramble (order 11) is far from the gonality.
 
