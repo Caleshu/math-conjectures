@@ -398,12 +398,7 @@ This is divisible by \(p\), and since \(h\not\equiv0\bmod p\), choose \(y\bmod p
 
 The sparsity restriction \(L+R<p\) can be dropped when \(M\ge2\). Keep the lift relation \(A+C\equiv2B\pmod{p^3}\). If \((h,\delta)=(0,0)\) is eligible, its sum is \(pB\) modulo \(p^3\), impossible. Otherwise, with \(L\le R\) after reversing the progression if necessary, put \(J=p-2L-M\). We have \(J>0\): if \(2L+M\ge p\), choose \(\max(0,\lceil(p-M)/2\rceil)\) from each extreme and fill with the middle, producing that forbidden pair. Here the chosen number does not exceed \(\lfloor p/2\rfloor\), since \(M\ge2\).
 
-For any projected pair, \(\delta=k-2w_L-w_M\ge k-2L-M=J-h\), and \(\delta\le k=p-h\). Thus
-\[
- -1+\frac{J}{k}\ \le\ \frac{\delta-(p-2L-M)}{k} \quad\text{is not needed; directly}\quad
- 1-\frac{2L+M}{k}\le \frac{\delta}{k}\le1 .
-\]
-For two projected pairs of the same sign in \(\delta\), \(|K|=|k_1\delta_2-k_2\delta_1|<p^2\) because both terms have that sign and \(|\delta_i|\le\max(L,R)<p\). If \(\delta_i\ge0\ge\delta_j\), then
+For any projected pair, \(\delta=k-2w_L-w_M\ge k-2L-M=J-h\), and \(\delta\le k=p-h\). For two projected pairs of the same sign in \(\delta\), \(|K|=|k_1\delta_2-k_2\delta_1|<p^2\) because both terms have that sign and \(|\delta_i|\le\max(L,R)<p\). If \(\delta_i\ge0\ge\delta_j\), then
 \[
  |K|=k_j\delta_i-k_i\delta_j\le k_j k_i+k_i(h_j-J)=k_i(p-J)<p^2.
 \]
