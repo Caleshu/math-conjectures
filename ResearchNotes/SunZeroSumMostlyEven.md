@@ -156,3 +156,17 @@ For a nonzero class \(r\), the proof actually gives nondivisibility by \(md\): i
 4p^2-4-(4p-7)-(p-1)(2p-2)=2p^2+1
 \]
 entries in multiples of \(p\), so there are at least \(2p+1\) disjoint blocks. Each block has \(x\)-sum \(p b\) with \(b\) nonzero modulo \(p\). For odd \(p\), Lin on the \(b\)'s gives \(p\) blocks whose union \(x\)-sum is divisible by \(p^2\) but not by \(p^3\). (For \(p=2\) use the same elementary three-odd argument as above.) Together with the concentration threshold, this leaves the intermediate range \(4p-6\) through \(p^2+2p-2\) for the size of the zero class, and only when every nonzero class is below the concentration threshold. These are sufficient tests, not an unrestricted prime-square proof.
+
+## Exact value s1(9) = 19
+
+**Theorem (computer-assisted).** The \(s_1\) part of [Sun's Conjecture 1.2](https://arxiv.org/html/2606.18234v5#Thmconjecture1.2) holds at the prime square \(9\): \(s_1(9)=19\). Consequently, [Conjecture 1.1(i)](https://arxiv.org/html/2606.18234v5#Thmconjecture1.1) holds at \(n=18\) with exactly three odd entries. This gives the value at one modulus, not the general formula.
+
+Sun's Theorem 1.3(ii) gives \(s_1(9)\ge19\). Suppose a sequence of 19 nonmultiples of 9 has no nine-term sum divisible by 9 but not 81. By Sun's Theorem 1.5, each nonzero residue modulo 9 occurs at most 8 times. By the preceding sharp coset bound with \(m=9,p=d=3\), each residue class modulo 3 occurs at most 13 times.
+
+**Equal residues have equal lifts.** Take two entries with the same residue \(r\bmod9\). On the 17 other indices, every residue modulo 9 occurs as an eight-term sum. To see this, let \(H\) be the stabilizer of those sums and apply the [DeVos–Goddyn–Mohar bound](https://doi.org/10.1016/j.aim.2008.11.003). If \(H\) is trivial, the bound is \(1-8+17=10\), because all multiplicities are at most 8. If \(|H|=3\), let \(m_j\) be the three class counts modulo 3. We have \(\sum_j\min(8,m_j)\ge(8/13)17>10\), since \(m_j\le13\). The lower bound is therefore at least \(3(1-8+11)=12\). Both exceed the group order; the only remaining stabilizer is the entire group, and the sumset is nonempty. An eight-term sum of residue \(-r\) completes either of the original two entries to an eligible nine-term sum, so subtraction forces the two entries to be equal modulo 81.
+
+**Finite lift constraints.** Write the common lift for residue \(r\in\{1,\ldots,8\}\) as \(r+9 y_r\bmod81\). Let \(a_r\) be the residue counts, and let a nine-term selection have counts \(c_r\le a_r\), with \(\sum_r r c_r\equiv0\bmod9\). Failure imposes the linear congruence
+\[
+\sum_{r=1}^8 c_r y_r \equiv -\frac{\sum_{r=1}^8 r c_r}{9}\pmod 9.
+\]
+Multiplication by a unit modulo 9 preserves the original failure property, so one residue-count vector per unit orbit suffices. The [standalone exact checker](check_sun_s1_9.js) generates 1,266 selection templates and 475,180 possible residue-count vectors, including 79,232 orbit representatives. All but 204 are inconsistent already modulo 3. Those 204 are inconsistent modulo 9: pivot on units using integer congruence arithmetic, then, in the unpivoted rows, reject any right-hand side not divisible by 3 and otherwise divide by 3 to obtain a system over \(\mathbb F_3\). No residue-count vector survives. This proves the upper bound. The argument for three odd entries given above then applies at the half-modulus \(m=9\).
