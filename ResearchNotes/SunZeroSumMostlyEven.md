@@ -385,3 +385,11 @@ Subtract \(k_2S_1\) from \(k_1S_2\). The difference is
 p(h_2-h_1)Z+K D,\qquad K=k_1\delta_2-k_2\delta_1.
 \]
 Eligibility gives \(d\delta_i\equiv a h_i\bmod p\), so \(p\mid K\). Also \(-L\le\delta_i\le R\) and \(k_i\le p\), whence \(|K|\le p(L+R)<p^2\). Divide the congruence by \(p\). Since \(p\mid Z\) and \(D\) is a unit, \(K/p\equiv0\bmod p\), so the strict bound forces \(K=0\). Now \((h_2-h_1)Z\equiv0\bmod p^2\); \(h_2-h_1\) is nonzero and has absolute value less than \(p\). This contradicts \(p^2\nmid Z\). As the interval in \(\delta\) has width at most \(L+R<p\), a remaining failure in this sparse-extreme case must have exactly one feasible pair \((h,\delta)\). Existence of at least one follows by EGZ; ruling out a singleton in general is a separate step.
+
+**The singleton cannot occur.** If there is a unique eligible projected pair \((h,\delta)\), then \(h>0\). Indeed, remove one zero-class index and complete it to an eligible \(p\)-set: the remaining \(2p\) entries have all residues as their \((p-1)\)-term sums by the prime-order DeVos–Goddyn–Mohar bound and the class cap. Also \(h\le p-2\).
+
+Construct an auxiliary sequence, not assumed to satisfy the mixed hypothesis. Choose integer representatives \(B,D\) for \(a,d\), and give the unit classes lifts \(B-D,B,B+D\), while giving the zero class lift \(p y\). Add an integer \(t\) to every lift, choosing \(t\bmod p\) to avoid zero in all four classes; this is possible since \(p\ge5\). The \(p\)-term zero sums modulo \(p\) retain exactly the original eligible count vectors. Their auxiliary sums are all the same integer
+\[
+p(B+t)+h(p y-B)+\delta D.
+\]
+This is divisible by \(p\), and since \(h\not\equiv0\bmod p\), choose \(y\bmod p\) to make it divisible by \(p^2\). That contradicts [Lin's prime theorem](https://arxiv.org/html/2611.14248v1#Thmtheorem1.2) applied to the \(2p+1\) auxiliary units. Hence there are at least two projected pairs, and because \(L+R<p\), they have different zero counts. The previous argument proves the mixed lemma for the entire stated sparse-extreme progression-of-units case.
