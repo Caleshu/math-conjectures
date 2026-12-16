@@ -8,6 +8,8 @@ The [Platonic-solids primer](https://arxiv.org/abs/2407.05158) computes the gona
 
 **600-cell: 54–96.** The [checked bounds](600CellGonalityBounds.md) hold for the discrete graph and every positive edge-length assignment. The exact value is not settled.
 
+**120-cell: 17–180 (discrete).** The [checked bounds](120CellGonalityBounds.md) give the metric lower bound at all lengths and the upper bound for unit lengths and a specified larger family. The exact value is not settled.
+
 **Second gonality of the Platonic solids** (least degree of a rank-2 divisor):
 
 | Solid | Vertices | gon | gon₂ |
