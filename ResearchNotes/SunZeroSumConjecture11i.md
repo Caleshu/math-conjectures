@@ -141,3 +141,37 @@ A Claude Opus 5.5 proof attempt independently closed the two exceptional residue
 Form the graph whose vertices are \(m\)-term subsets of the odd positions with \(x\)-sum zero modulo \(m\), with edges between disjoint blocks. An odd closed walk in this graph suffices. If the sums on its blocks are \(ms_i\), then failure on every adjacent union gives \(s_i+s_{i+1}\equiv-1\pmod{2m}\). In particular the parities of the \(s_i\) must alternate, which is impossible on an odd closed walk. The three-disjoint-block argument is the triangle case.
 
 In particular, suppose a zero-sum \(m\)-block has counts \(c_r\) in each residue class \(r\), and each used class contains at least \(2c_r+1\) available positions. Within such a class, label \(2c_r+1\) positions cyclically, and take the \(c_r\)-position intervals starting at the multiples of \(c_r\). Consecutive intervals are disjoint, producing a closed walk of odd length \(2c_r+1\). Lengthen shorter walks by traversing an edge out and back until all have the same odd length. At each step take the union of the class-wise intervals. This produces the required odd closed walk in the block graph.
+
+## All even moduli, with exactly three even entries
+
+**Theorem.** Sun's Conjecture 1.1(i) holds for every even \(n\) when exactly three entries are even.
+
+Let \(n=2m\). The case \(m=1\) is vacuous, and \(m=3,4\) follow from the full modulus checks above. The [standalone replay](check_sun_zero_sum_three_even.js) directly checks 262,144 lifts at \(m=2\). At \(m=5,6\), after skipping the profiles covered by the high-multiplicity or three-block arguments above, it rules out respectively 12,900 and 12,390 pairs of odd and even residue profiles by exact modular elimination. The same split-class argument used for modulus 8 is valid here: every split odd class has a common lift by swaps, and an unsplit one contributes its total lift. The three even lift variables remain separate. The code solves the systems modulo the prime-power factors of \(2m\); after eliminating unit pivots over a prime power, the unused rows must have right sides divisible by the prime, and one divides those rows through by that prime to continue.
+
+Assume \(m\ge7\) and all eligible sums vanish modulo \(4m^2\). Each class modulo \(2m\) has at most \(2m-1\) entries by the high-multiplicity argument. Write the \(4m-4\) odd entries as \(1+2x_i\). A \(3m\)-term zero sum among the \(x_i\bmod m\) would give three disjoint blocks as above. Assuming none exists, apply the [DeVos–Goddyn–Mohar bound](https://www.sfu.ca/~mohar/Reprints/2009/BM09_AM220_DeVos_KneserAdditionTh.pdf#page=4) to the complementary \(k=m-4\) sums. For their stabilizer \(H\) of index \(d\), this gives \(\sum_C\min(k,M_C)\le k+d-2\). If \(H\) were nontrivial then \(d\le m/2\), so \(2k>k+d-2\) and exactly one coset has at least \(k\) entries. That coset has at least \(4m-d-2\) entries. With \(q=m/d\), this is at least \((3d+1)q-1\) since \((d-1)(q-1)\ge2\). The subgroup EGZ argument then gives three blocks, a contradiction. Thus \(H\) is trivial and the cap is \(2k+2\).
+
+As \(k\ge3\), there are at most two classes with multiplicity at least \(k\). If there were one such class, there would be at most \(k+2=m-2\) other entries, so that class would have size at least \(3m-2\). If there were none, the cap would fail. Hence just two heavy classes remain, with \(t\le2\) entries outside them. Write their multiplicities \(2m-r\), \(2m-s\), where \(r,s\ge1\), \(r+s=4+t\). Their \(x_i\)-residue difference must generate \(\mathbb Z/m\). Otherwise its order \(D\) is between \(2\) and \(m/2\), and there exists a multiple \(j\) of \(D\) in \([3,m-3]\): take \(j=D\) if \(D\ge3\), else \(j=4\). An \(m\)-block with \(j\) from one and \(m-j\) from the other then meets the odd-walk criterion above, since each class contains at least \(2m-5\) entries.
+
+Taking \(m\) copies from each heavy class gives an eligible \(2m\)-selection that splits both classes. Let \(A,B\) be their common odd lifts modulo \(4m^2\), \(v=(B-A)/2\) a unit modulo \(m\); the selection gives \(m(A+B)\equiv0\pmod{4m^2}\), so \(A\equiv-v\pmod m\). Normalize the two \(x_i\) residues to 0 and 1. An outside entry of normalized residue \(c\in\{2,\ldots,m-1\}\) can go into a \(2m\)-selection with only that outside entry and with \(j=m-c\) or \(2m-c\) copies of \(B\), filling with \(A\). The first count is feasible iff \(c\le m-r+1\), the second iff \(c\ge s\). They cannot both fail since \(r+s\le6\), and cannot both be feasible since subtracting the eligible sums would give \(m(B-A)\equiv0\pmod{4m^2}\). Thus each such entry is congruent modulo \(4m^2\) to \(A+w(B-A)\), where either \(w=c\in[2,s-1]\) or \(w=c-m\in[2-r,-1]\).
+
+For a selection of \(L\) odds, define the effective \(B\)-count to be the actual \(B\)-count plus the sum of the selected outside weights. Choosing \(h\) specified outside entries of total weight \(w'\) makes the attainable interval
+\[
+\left[w'+\max(0,L-h-2m+r),\;w'+\min(2m-s,L-h)\right].
+\]
+Take the union over all subsets of the \(t\) outside entries, yielding \(I\) for \(L=2m\) and \(J\) for \(L=2m-2\). Two attainable counts in the same residue modulo \(m\) that differ by \(m\) cannot both be eligible, because their sums differ by \(m(B-A)\).
+
+Here is the full finite endpoint check (only the deficits \(r,s\) and the at most two outside weights are enumerated, not the modulus). Each constituent interval has constant lower endpoint and upper endpoint \(2m\) plus a constant. The unions are intervals: direct substitution at \(m=7\) checks overlaps, which are preserved as \(m\) grows. Discard cases in which \(I\) contains two representatives of 0 modulo \(m\). For the others \(I=[a,2m+b]\) with \(a>0>b\); the only nonzero residues not represented twice are \(Z=\{1,\ldots,a-1\}\cup\{b+1,\ldots,-1\}\) (signed notation). Enumerating \(r+s=4+t,\ t=0,1,2\) and each weight in the two stated ranges yields 30 unordered patterns, 18 discarded for residue 0 and five more for \(Z=\varnothing\). The remaining seven are:
+
+| \(r,s\) | Weights | \(Z\) | \(J\) |
+|---|---|---|---|
+| \(1,3\) | none | \(\{-2,-1\}\) | \([0,2m-3]\) |
+| \(2,2\) | none | \(\{-1,1\}\) | \([0,2m-2]\) |
+| \(3,1\) | none | \(\{1,2\}\) | \([1,2m-2]\) |
+| \(1,4\) | \(2\) | \(\{-1\}\) | \([0,2m-2]\) |
+| \(2,3\) | \(2\) | \(\{1\}\) | \([0,2m-1]\) |
+| \(3,2\) | \(-1\) | \(\{-1\}\) | \([-1,2m-2]\) |
+| \(4,1\) | \(-1\) | \(\{1\}\) | \([0,2m-2]\) |
+
+Every even entry \(E\) must have \(-E/(2v)\bmod m\) in \(Z\): this is the eligible count residue in \(I\) when adding just \(E\), and it is nonzero. Among the three even entries, two therefore have the same signed value \(z\in Z\). Select both of them and \(2m-2\) odds. Since \(A\equiv-v\bmod m\), the eligible effective count in \(J\) is \(2z-1\bmod m\). In every row the displayed \(J\) contains two representatives of this residue with difference \(m\) for each \(z\in Z\). The two sums cannot both vanish modulo \(4m^2\). This contradiction closes the three-even case.
+
+This theorem does not assert the conjecture for arbitrary mixtures.
