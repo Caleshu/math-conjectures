@@ -6,6 +6,8 @@ The [Platonic-solids primer](https://arxiv.org/abs/2407.05158) computes the gona
 
 **24-cell: gon = sn = 16.** The uniform scramble whose eggs are all connected 3-vertex sets has hitting number 16 and egg-cut number 18, so order 16. One chip on each vertex outside a maximum independent set (α = 8) gives the matching upper bound gon ≤ 24 − 8 = 16. See the [non-computational proof](24CellGonalityHandProof.md), which also proves metric gonality 16 for every choice of positive edge lengths.
 
+**24-cell second gonality: 24.** The [rank-two proof](24CellSecondGonality.md) works discretely and for every positive metric edge-length assignment, with repeated demands allowed.
+
 **600-cell: 54–96.** The [checked bounds](600CellGonalityBounds.md) hold for the discrete graph and every positive edge-length assignment. The exact value is not settled.
 
 **120-cell: 17–180 (discrete).** The [checked bounds](120CellGonalityBounds.md) give the metric lower bound at all lengths and the upper bound for unit lengths and a specified larger family. The exact value is not settled.
