@@ -29,3 +29,19 @@ For \(m=1\) no even entry is allowed, so both cases are vacuous. Otherwise write
 If there are \(4m-1\) even terms, three disjoint blocks are guaranteed by repeated EGZ. If there are \(4m-2\), the [three-block structural dichotomy](SunZeroSumConjecture11i.md#all-even-moduli-with-exactly-one-even-entry) gives three such blocks unless the transformed sequence uses at most two residues; the preceding theorem already handles that latter case.
 
 Finally, [Sun's Theorems 1.3 and 1.4, Remarks 1.4 and 1.5](https://arxiv.org/html/2606.18234v5#S1) give a block whose transformed sum is *not* divisible by \(m^2\): the threshold is at most \(4m-3\) for \(m\ge4\), at most 7 for \(m=3\), and 3 for \(m=2\). Each is at most \(4m-2\). This contradicts the forced \(\psi\equiv0\bmod m\) and completes the proof. The argument does not cover two or more odd terms in general.
+
+## Exactly two odd entries at twice a prime
+
+**Theorem.** Sun's Conjecture 1.1(i) holds for \(n=2p\), \(p\) prime, when exactly two entries are odd.
+
+Moduli 4 and 6 were handled above. In fact the following proof works for every \(m\ge5\) for which Sun's exact-length constant satisfies \(s_1(m)\le4m-4\). For primes \(p\ge5\), this is supplied by [Cong Lin, Corollary 1.2](https://arxiv.org/html/2611.14248v1#Thmtheorem1.2), which gives \(s_1(p)=2p+1\).
+
+There are \(4m-3\) transformed even entries \(x_i\). For a block \(B\) use \(\psi(B)=\sum_{i\in B}x_i/m\bmod 2m\). Under failure, disjoint blocks have opposite \(\psi\). If two blocks intersect in at least two positions, their complement has at least \(2m-1\) terms and EGZ gives a common disjoint block, forcing equal \(\psi\).
+
+Suppose there are three disjoint blocks. They all have \(\psi=0\bmod m\) by the opposite-sign rule. Any block \(D\) with \(\psi(D)\ne0\bmod m\) must intersect each of these three in exactly one position: disjointness or an intersection of size at least two would force \(\psi(D)=0\bmod m\). Thus \(D\) contains the entire \(m-3\) positions outside the three blocks. Delete one of those outside positions. By \(s_1(m)\le4m-4\), the remaining sequence still contains a block with \(\psi\ne0\bmod m\), contradiction.
+
+If there are no three disjoint blocks, the [structural reduction for \(4m-3\) residues](SunZeroSumConjecture11i.md#all-even-moduli-with-exactly-two-even-entries) applies to the transformed evens. Its hypotheses are exactly absence of three blocks and the multiplicity bound \(2m-1\); the latter follows here from the large-class argument in this note. Thus there are two heavy classes with generating difference; either they have sizes \(2m-1,2m-2\) and exhaust the sequence, or they have sizes \(2m-1,2m-3\) and the singleton has normalized residue 2 when the larger and smaller classes are normalized to 0 and 1.
+
+Take \(m\) entries from each heavy class. This is an admissible set and splits both classes, so swaps imply common transformed lifts \(U,V\bmod 2m^2\), with \(U+V\equiv0\pmod{2m}\). The difference \(V-U\) is a unit modulo \(m\), hence \(m\) is odd. If a singleton \(C\) occurs, another admissible \(2m\)-set uses it and takes \(m+1\) copies of \(U\), \(m-2\) of \(V\). Comparing sums shows \(C\equiv2V-U\pmod{2m^2}\); count it as two \(V\)'s minus one \(U\) in an effective count.
+
+A selection of \(2m+1\) transformed entries is admissible precisely when its effective \(V\)-count \(i\) satisfies \(2i\equiv1\pmod m\), using \(U+V\equiv0\pmod m\). Without the singleton, every count \(i\in[2,2m-2]\) is attainable. With a singleton in the sequence, omitting it attains \(i\in[2,2m-3]\), and including it attains \(i\in[3,2m-1]\). Thus the two counts \((m+1)/2\) and \((3m+1)/2\) are attainable in either case for \(m\ge5\). The transformed sums differ by \(m(V-U)\not\equiv0\pmod{2m^2}\), so both cannot fail. This proves the claim.
