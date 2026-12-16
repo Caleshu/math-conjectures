@@ -19,7 +19,7 @@ For the truncated icosahedron, view vertices as oriented original edges. From a 
 
 For the truncated dodecahedron, use a pair of opposite pentagonal faces $P,Q$ of the original dodecahedron. The other ten vertices form a decagon whose alternate vertices $A,B$ attach to $P,Q$ respectively, with one attachment per vertex. In the truncation the oriented-edge types are edges internal to $P$, $P\to A$, $A\to P$, $A\to B$, $B\to A$, $B\to Q$, $Q\to B$, and edges internal to $Q$. Each degree-three vertex in the original dodecahedron becomes a triangle, which gives the alternating cut sizes in the table.
 
-For a direct check on the linked graphs, the starting face cycles are `0,2,7,11,3` and `0,1,4,7,12,19,18,10,6,2`, respectively. BFS distance layers from these sets give the table. The icosahedral layer proof was found independently by Gemini Neon; the analogous dodecahedral layer proof was constructed and checked separately. The lower bounds remain the archived degree-nine searches.
+For a direct check on the linked graphs, the starting face cycles are `0,2,7,11,3` and `0,1,4,7,12,19,18,10,6,2`, respectively. BFS distance layers from these sets give the table. The icosahedral layer proof was found independently by Gemini Neon; the analogous dodecahedral layer proof was also independently derived by Neon and separately constructed and checked on the committed graph. The lower bounds remain the archived degree-nine searches.
 
 ## Upper-bound certificates
 
