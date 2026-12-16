@@ -24,9 +24,9 @@ The [standalone checker](PolytopeGonality/check_seven_demicube.cjs) exhausts cho
 
 In an egg cut the smaller side has size s≥3. At 3≤s≤5 the elementary bound 21s−s(s−1) is at least 57. At s≥6 the spectral estimate is at least 12·6·58/64 >56. This completes the scramble bound and gives gonality 56 both discretely and for every positive metric length assignment.
 
-## Dimension eight: bounds, not an exact value
+## Why the uniform scramble alone does not settle dimension eight
 
-The discrete and metric gonality (for every assignment of positive edge lengths) lie in **[100,112]**. For the upper bound, a 16-element independent set is given by the evaluations on the eight binary three-dimensional vectors of all binary affine-linear functions. The nonconstant differences have weight four and the nonzero constant difference has weight eight.
+The [full proof](EightDemicubeGonality.md) gives discrete and metric gonality **112** for every positive edge-length assignment. The older uniform scramble argument below gave only **[100,112]**. For the upper bound, a 16-element independent set is given by the evaluations on the eight binary three-dimensional vectors of all binary affine-linear functions. The nonconstant differences have weight four and the nonzero constant difference has weight eight.
 
 For the lower bound use all connected five-vertex sets as eggs. Every egg cut has smaller side s≥5. For 5≤s≤8 the elementary bound 28s−s(s−1) is at least 120. For s≥9 the spectral bound is at least 14·9·119/128>117. A hitting deletion leaves a set S whose induced components have at most four vertices and hence maximum degree at most three. Let m=|S|. The character formula gives least adjacency eigenvalue −4. Decomposing the indicator of S into its mean and orthogonal part, the adjacency quadratic form is at least 28m²/128−4(m−m²/128)=m²/4−4m. It is at most 3m by maximum induced degree. Therefore m≤28, so the hitting number is at least 100.
 
