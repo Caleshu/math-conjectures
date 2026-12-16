@@ -19,3 +19,13 @@ If \(g=2\), taking \(i=m/2\) implies \(m\mid u\). If \(g\ge3\), subtract twice t
 ## Two odd entries: the pair can be necessary
 
 At modulus 6, take the nine even entries \(8,8,8,8,8,16,16,16,16\). The only even-only admissible 6- or 7-term total is 72, a multiple of 36. This is not a counterexample to the conjecture. If the two odd entries sum to \(s\), then according as \(s\equiv0,2,4\pmod6\) one can add even-entry sums \(\{48,72\},\{40,64\},\{32,56\}\), respectively, with admissible lengths. Each pair differs by 24, not a multiple of 36, so at least one full selection succeeds. This example shows that the odd pair cannot always be ignored.
+
+## All even moduli with zero or exactly one odd entry
+
+**Theorem.** Sun's Conjecture 1.1(i) holds at every even modulus \(n=2m\) if the sequence contains no odd entries or exactly one odd entry.
+
+For \(m=1\) no even entry is allowed, so both cases are vacuous. Otherwise write each even entry as \(2x_i\), so \(x_i\not\equiv0\pmod m\). There are at least \(4m-2\) such entries. Call a set of \(m\) transformed entries with sum divisible by \(m\) a *block*, and write \(\psi(B)=\sum_{i\in B}x_i/m\bmod 2m\). If every eligible selection fails, the original sum on the union of two disjoint blocks is \(2m(\psi(B)+\psi(C))\equiv0\pmod{4m^2}\), so their \(\psi\)'s are opposite modulo \(2m\). If \(B,C\) intersect, the complement of their union has at least \(2m-1\) entries, so EGZ supplies a common disjoint block, and their \(\psi\)'s are equal. Three pairwise disjoint blocks therefore force \(2\psi=0\bmod 2m\), i.e. \(\psi\equiv0\pmod m\) on all three and hence, by the pairwise relations, on every block.
+
+If there are \(4m-1\) even terms, three disjoint blocks are guaranteed by repeated EGZ. If there are \(4m-2\), the [three-block structural dichotomy](SunZeroSumConjecture11i.md#all-even-moduli-with-exactly-one-even-entry) gives three such blocks unless the transformed sequence uses at most two residues; the preceding theorem already handles that latter case.
+
+Finally, [Sun's Theorems 1.3 and 1.4, Remarks 1.4 and 1.5](https://arxiv.org/html/2606.18234v5#S1) give a block whose transformed sum is *not* divisible by \(m^2\): the threshold is at most \(4m-3\) for \(m\ge4\), at most 7 for \(m=3\), and 3 for \(m=2\). Each is at most \(4m-2\). This contradicts the forced \(\psi\equiv0\bmod m\) and completes the proof. The argument does not cover two or more odd terms in general.
