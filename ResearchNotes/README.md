@@ -10,6 +10,8 @@ These write-ups record scoped results and obstructions separately from the repos
 | [Evnin's continuum question](EvninContinuum.md) | A nonlocal quartic obstruction and a Gaussian finite-rank criterion. |
 | [Raney zero runs](RaneyZeroRuns.md) | Exact eventual families of possible and record run lengths; closed form for prime-power parameters. |
 | [Hypercube prescribed paths](HypercubePrescribedPath.md) | A nonextendable path despite all vertices passing the local degree test. |
+| [Scramble number and screewidth of Q₆](HypercubeScrambleNumberQ6.md) | sn(Q₆) = scw(Q₆) = 30, two below gon(Q₆) = 32. |
+| [Gonality of polytope graphs](PolytopeGonality.md) | gon(24-cell) = 16; exact gonality of 8 of the 13 Archimedean solids and bounds for the rest; second gonality of the five Platonic solids. |
 | [Modular queens](ModularQueensLineSums.md) | Exact common line sums and optimal uniform partitions, with a polynomial-in-translations proof. |
 | [Small modular queens boards](ModularQueensSmallBoards.md) | Exact packings and colorings for side lengths 4 and 6, and an exact count of maximum packings on the side-5 cube. |
 | [Side-five modular queens](ModularQueensSideFiveEven.md) | Exact packing and coloring in every even dimension, with a uniform-marginal criterion for equality. |
