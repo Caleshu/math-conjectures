@@ -23,3 +23,21 @@ Use all connected three-vertex sets as eggs. A set that contains no egg induces 
 The [standalone checker](PolytopeGonality/check_seven_demicube.cjs) exhausts choices of seven of these words in increasing order, rejecting a choice as soon as it creates a vertex of induced degree at least two. It returns no extension (24,024 recursive calls). Since an independent set of size eight exists, the maximum size of an egg-free set is eight, and the hitting number is 56.
 
 In an egg cut the smaller side has size s≥3. At 3≤s≤5 the elementary bound 21s−s(s−1) is at least 57. At s≥6 the spectral estimate is at least 12·6·58/64 >56. This completes the scramble bound and gives gonality 56 both discretely and for every positive metric length assignment.
+
+## Dimension eight: bounds, not an exact value
+
+The discrete and metric gonality (for every assignment of positive edge lengths) lie in **[100,112]**. For the upper bound, a 16-element independent set is given by the evaluations on the eight binary three-dimensional vectors of all binary affine-linear functions. The nonconstant differences have weight four and the nonzero constant difference has weight eight.
+
+For the lower bound use all connected five-vertex sets as eggs. Every egg cut has smaller side s≥5. For 5≤s≤8 the elementary bound 28s−s(s−1) is at least 120. For s≥9 the spectral bound is at least 14·9·119/128>117. A hitting deletion leaves a set S whose induced components have at most four vertices and hence maximum degree at most three. Let m=|S|. The character formula gives least adjacency eigenvalue −4. Decomposing the indicator of S into its mean and orthogonal part, the adjacency quadratic form is at least 28m²/128−4(m−m²/128)=m²/4−4m. It is at most 3m by maximum induced degree. Therefore m≤28, so the hitting number is at least 100.
+
+One tempting route to the exact value 112 does not work: a set with all components of size at most four need not have size at most 16. A 20-vertex witness consists of the five components listed below, using decimal integers for the eight-bit words. Replaying adjacency by the popcount of the XOR verifies the component sizes directly.
+
+```text
+5, 129, 135, 195
+10, 18, 27, 51
+60, 180, 189, 245
+96, 102, 105, 111
+204, 216, 222, 250
+```
+
+This witness is not a divisor or an upper bound on gonality. It only shows that the connected-five-vertex scramble has hitting number at most 108 and cannot prove 112 by itself.
