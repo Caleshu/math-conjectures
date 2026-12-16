@@ -325,3 +325,17 @@ The [packed checker at modulus 12](check_sun_s1_12.js) completes the same exact 
 For general \(d\), let \(b\)'s be the extracted quotients and suppose a zero-class quotient \(z\) is \(0\bmod d\) with \(q\nmid z/d\), where \(q\) is prime. Put \(e=v_q(d)\). If \(U\) is a disjoint set of \(d-1\) quotients summing to \(0\bmod d\) with \(v_q(\sum U)\ne e\), the union with \(z\) is good: its sum has \(q\)-adic valuation \(\min(e,v_q(\sum U))<2e+1\). Thus a failure constrains every such completion to have sum \(-z\bmod q^{2e+1}\). This is a conditional filter, not the general mixed transfer.
 
 If \(q\nmid d\), the zero-free version of the transfer at any length is equivalent to the original \(s_1(d)\) bound at that length: one direction is immediate, and in the other, multiply an input without a good \(d\)-block modulo \(d^2\) by \(q\). The residue classes stay nonzero modulo \(d\), and no sum can gain the desired nondivisibility modulo \(q d^2\). At \(d=4\) a concrete sharp eight-entry example is \(q\cdot(1,1,1,7,7,7,2,6)\) with \(q\) odd, since every eligible four-set in the inner list has sum 16. Therefore one cannot generally replace nine by eight in the four-quotient lemma.
+
+## Exactly three odd entries at ten, fourteen, or sixteen times a prime
+
+The quotient transfer also works at \(d=5,7,8\), with exact finite checks that apply to all prime multipliers at once. The mixed quotient assertion is: given \(2d+1\) integers \(b\) such that \(q\nmid b/d\) whenever \(d\mid b\), some \(d\)-set has sum divisible by \(d\) but not by \(qd^2\), for every integer \(q\ge2\).
+
+In a failure every residue class has at most \(d\) entries. With \(d+1\) or more in a class, swaps in pure \(d\)-sets force equal lifts, after which a pure sum \(db\) is not divisible by \(qd^2\). List all eligible \(d\)-sets of each capped profile by their count vectors. Write \(b=r+d y\) with \(0\le r<d\). Failure imposes \(\sum y\equiv-\sum r/d\pmod{qd}\) on each eligible set. As in the six-quotient lemma, a split class has a common lift by swapping; an unsplit class can instead be represented by a whole-class sum. The [exact checker](check_sun_mixed_quotients.js) first eliminates profiles whose equations are inconsistent modulo \(d\). Each remaining profile has a split zero class. The checker verifies an integer combination of its original equations with left-hand side \(d y_0\) and right-hand side zero. Thus \(q\mid y_0\), impossible. The verification uses integer row certificates, with no sampling or floating-point linear algebra.
+
+| \(d\) | Capped profiles | Consistent modulo \(d\) | Certified \(d y_0=0\) |
+|---:|---:|---:|---:|
+| 5 | 735 | 34 | 34 |
+| 7 | 42,252 | 327 | 327 |
+| 8 | 294,624 | 474 | 474 |
+
+To transfer, set \(m=dq\) with \(q\) prime and start with \(4m-4\) nonmultiples of \(m\). Extract \(q\)-blocks by residue modulo \(d\) as above, leaving at most \(2q-2\) in each of the \(d-1\) nonzero classes and at most \(2q\) in the zero class. At least \(2dq+2d-6>2dq\) entries are extracted, in multiples of \(q\), so there are at least \(2d+1\) quotients. The mixed quotient assertion gives \(d\) of them whose blocks unite to a good \(m\)-set. Hence \(s_1(dq)\le4dq-4\), yielding Sun's Conjecture 1.1(i) with exactly three odd entries at \(n=2dq\). The conjecture with arbitrary parity counts is not settled.
