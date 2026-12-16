@@ -9,3 +9,30 @@ Write the heavy multiplicities \(2m-r,2m-s\) and the number of outside entries \
 Use the same signed outsider and effective-count reduction as in the linked linear proof. The [exact endpoint replay](check_sun_zero_sum_six_even_endpoints.js) enumerates the 178,780 profiles of \(m\in[12,25]\), the two deficits, and the at most five outsider weights \(w\) with \(2\le w<s\) or \(2-r\le w<0\). Among effective counts for \(2m\) odds, two representatives of 0 already give a contradiction. If not, each signed even-entry residue must avoid the residues represented twice by that set. For each surviving choice of six residues, examine each nonempty subset of them: if it has size \(k'\), the odd count is \(2m-2\lfloor k'/2\rfloor\), and the desired effective-count residue is the sum of the even residues minus \(\lfloor k'/2\rfloor\). The replay finds two effective-count representatives of that residue for some subset in every case. Distinct representative counts differ by a positive multiple \(am\) with \(a<m\), since the count range has width at most \(2m-1+5\cdot10<m^2\) for \(m\ge12\). Their lifted sums differ by \(2amv\), with \(v\) a unit mod \(m\), and so they cannot both vanish modulo \(4m^2\).
 
 This proves the asserted range. It does not use a search over lifts. It uses a finite exact check of the endpoint patterns only where the linear bound does not yet apply.
+
+## Completion at the smaller moduli
+
+**Theorem (complete six-even scope).** Sun's Conjecture 1.1(i) holds at every even modulus with exactly six even entries. The proof is computer-assisted below the analytic cutoff. It does not settle unrestricted parity mixtures.
+
+At \(m=1\) the case is vacuous; at \(m=2\) any four of the six even entries are eligible, since each is \(2\bmod4\). If they all sum to zero modulo 16, comparing four-sets forces all six lifts equal, but four times such a lift is \(8\bmod16\). Moduli 6 and 8 are covered by the previous full-input checks. For the other unfinished cases use the [exact small-moduli replay](check_sun_zero_sum_six_even_small.js).
+
+The all-odd prefilters discard any odd residue profile for which a class has size at least \(2m\), a \(3m\)-set of transformed odds sums to zero modulo \(m\), or an odd closed walk of disjoint \(m\)-blocks is guaranteed by the half-type criterion. The second prefilter uses complementary length \(m-7\), since the total number of odds is \(4m-7\). For \(m=8\), multiplication by an odd unit modulo 16 allows the total of the transformed odd sequence to be normalized to zero modulo 8: its length 25 is \(1\bmod8\), so the action on the total is \(T\mapsto uT+(u-1)/2\bmod8\); choose \(u(2T+1)=1\bmod16\). Under that normalization, any term of residue zero is the forbidden one-term complement. The replay therefore has only 91,976 odd profiles to consider at \(m=8\). A separate orbit scan from unrestricted profiles gave the same number of residual systems.
+
+For \(m=9,10\), write \(k=m-7\). If the \(k\)-term sums omit the total, the DGM cap with trivial stabilizer is \(2k+5\). For a nontrivial stabilizer of index \(d\) and order \(q=m/d\), the cap is \(\sum_C\min(k,N_C)\le k+d-2\). At \(m=9,d=3\) this leaves one heavy coset containing at least 28 entries; occupancy 29 already supplies the needed three blocks by subgroup EGZ, so exactly 28 remain to check. At \(m=10,d=2\), all 33 entries must lie in one parity coset. At \(m=10,d=5\), a single heavy coset contains at least 30 entries, and 31 already suffices by subgroup EGZ; if there are two heavy cosets, they exhaust the sequence. The replay includes all these periodic possibilities as well as the trivial-stabilizer profiles.
+
+At \(m=11\) the stabilizer is necessarily trivial. Its cap 13 at \(k=4\) forces either two heavy classes or three heavy classes and at most one singleton outside. At \(m=12\) the nontrivial stabilizer is excluded by the same inequality as above for the large moduli: \((d-1)(q-1)\ge5\). In the trivial case \(k=5\) and cap 15 allow exactly two heavy classes, or three heavy classes with no outside entries. For the two-heavy case at \(m=11\) the difference is a unit automatically. The smaller class has size at least \(m\). If it has exactly \(m\), label it \(B\); the other class has size \(2m-1\) and there are five outsiders. An outsider of normalized residue \(c\in[2,m-1]\) can be combined with \(m-c\) copies of \(B\) and \(m+c-1\) copies of \(A\) to form an eligible \(2m\)-set. This splits both classes, giving the common lifts required in the two-heavy reduction. All other two-heavy cases at \(m=11\) are split by the selection of \(m\) from each class. The endpoint replay at this modulus rejects every case (12,770 patterns, 106 surviving the first tests) using the same effective-count calculation above. The two-heavy branch at \(m=12\) was already included in the large-modulus check.
+
+For the remaining profiles, reduce each original entry to \(r+2m\,y\), \(0\le r<2m\). For an eligible set of size \(2m\) or \(2m+1\), failure imposes \(\sum y\equiv-\sum r/(2m)\pmod{2m}\). Within an odd class that is split by any eligible set, swapping forces equal lifts. If no eligible set splits the class, its total lift is a single unknown. Retain one lift variable per even entry, a valid relaxation even for repeated even residues. First check the all-odd equations; then, for each surviving profile, check every multiset of six nonzero even residues using all eligible equations. The system is solved exactly by prime-power elimination and the Chinese remainder theorem. No system survives.
+
+| \(m\) | Residual odd profiles after prefilters | Exact six-even lift systems rejected |
+|---:|---:|---:|
+| 5 | 135 | 11,340 |
+| 6 | 87 | 18,270 |
+| 7 | 71 | 32,802 |
+| 8 | 71 | 65,604 |
+| 9 | 71 | 121,836 |
+| 10 | 71 | 213,213 |
+| 11, three heavy | 4 | 20,020 |
+| 12, three heavy | 1 | 8,008 |
+
+Together with the analytic large-modulus and two-heavy checks, this covers every even modulus.
