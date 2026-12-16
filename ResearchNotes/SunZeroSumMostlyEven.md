@@ -373,3 +373,15 @@ The mixed quotient lemma also holds at \(d=9\): of \(19\) integers \(b\) with \(
 The [faster independent enumeration of eligible count vectors](check_sun_nine_quotient.js) checks 333,977 residue-profile representatives under multiplication by units modulo \(9\), of which 253 survive the equations modulo \(9\); all 253 have the same \(9y_0=0\) certificate. For the orbit reduction at any fixed \(q\), lift a unit modulo \(9\) to an integer coprime to \(81q\) by the Chinese remainder theorem. Multiplying the input by that unit preserves the hypotheses and any counterexample, so examining one residue profile per orbit suffices. For each representative, the count-vector generator fixes its final two entries using the length and residue conditions, retaining both allowable endpoints if the congruence permits two. The integer certificates are checked as in the earlier cases.
 
 Apply the same quotient extraction with \(m=9q\): the eight nonzero classes leave at most \(2q-2\) terms per class, and the zero class leaves at most \(2q\). Therefore \(s_1(9q)\le36q-4\) for every prime \(q\), and Sun's Conjecture 1.1(i) holds for exactly three odd entries at original modulus \(n=18q\).
+
+### Two different zero counts suffice with sparse extremes
+
+Keep the progression-of-units setup above. If \(L+R<p\), two eligible selections with different zero counts suffice, regardless of collinearity. Write their counts as \((h_i,\delta_i)\), set \(k_i=p-h_i\), and put \(D=C-B\). The earmarked-pair exchange works modulo \(p^3\), so failure gives
+\[
+S_i=k_iB+h_iZ+\delta_iD\equiv0\pmod{p^3}.
+\]
+Subtract \(k_2S_1\) from \(k_1S_2\). The difference is
+\[
+p(h_2-h_1)Z+K D,\qquad K=k_1\delta_2-k_2\delta_1.
+\]
+Eligibility gives \(d\delta_i\equiv a h_i\bmod p\), so \(p\mid K\). Also \(-L\le\delta_i\le R\) and \(k_i\le p\), whence \(|K|\le p(L+R)<p^2\). Divide the congruence by \(p\). Since \(p\mid Z\) and \(D\) is a unit, \(K/p\equiv0\bmod p\), so the strict bound forces \(K=0\). Now \((h_2-h_1)Z\equiv0\bmod p^2\); \(h_2-h_1\) is nonzero and has absolute value less than \(p\). This contradicts \(p^2\nmid Z\). As the interval in \(\delta\) has width at most \(L+R<p\), a remaining failure in this sparse-extreme case must have exactly one feasible pair \((h,\delta)\). Existence of at least one follows by EGZ; ruling out a singleton in general is a separate step.
