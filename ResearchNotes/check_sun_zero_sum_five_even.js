@@ -12,6 +12,10 @@ console.log({m:2,lifts:count});
 for(const m of [5,6,7,8,9,10]){
  const n=2*m,L=4*m-6;let totals=0,residual=0,tested=0;
  const a=Array(m).fill(0);
+ const gcd=(x,y)=>y?gcd(y,x%y):x;
+ const maps=[];
+ if(m===9)for(let u=3;u<n;u+=2)if(gcd(u,n)===1){const a0=Array(m);for(let i=0;i<m;i++)a0[(u*i+(u-1)/2)%m]=i;maps.push(a0);}
+ function representative(){for(const perm of maps){for(let i=0;i<m;i++){const x=a[perm[i]];if(x<a[i])return false;if(x>a[i])break;}}return true;}
  const mod=(z,q)=>((z%q)+q)%q;
  const inv=(a,q)=>{for(let x=1;x<q;x++)if(a*x%q===1)return x;return 0};
  function solvable(rows,p,q,cols){
@@ -34,6 +38,8 @@ for(const m of [5,6,7,8,9,10]){
  function check(a){
   totals++;
   if(Math.max(...a)>=n)return;
+  if(!representative())return;
+  if(m===10&&(a.filter(v=>v>0).length!==3||a.some(v=>v>0&&v<m-6)))return;
   const total=a.reduce((u,k,r)=>u+k*r,0)%m;
   function hit(r,left,s){if(left===0)return s%m===total;if(r>=m)return false;
   for(let i=0;i<=Math.min(left,a[r]);i++)if(hit(r+1,left-i,s+r*i))return true;return false;}
@@ -76,7 +82,7 @@ for(const m of [5,6,7,8,9,10]){
 {
 
 let patterns=0, tested=0;
-for(let m=11;m<22;m++)for(let j=0;j<=4;j++)for(let r=1;r<=5+j;r++){
+for(let m=10;m<22;m++)for(let j=0;j<=4;j++)for(let r=1;r<=5+j;r++){
  const s=6+j-r,W=Array.from({length:20},(_,i)=>i-10).filter(w=>(w>=2&&w<s)||(w<0&&w>=2-r));
  function visit(k,w){
   if(w.length<j){for(let i=k;i<W.length;i++)visit(i,[...w,W[i]]);return;}
