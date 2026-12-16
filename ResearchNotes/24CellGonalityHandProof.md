@@ -1,6 +1,6 @@
 # A proof by hand that the 24-cell has gonality 16
 
-**Theorem.** The discrete graph of the 24-cell has gonality and scramble number both equal to 16. This gives a non-computational proof of the value in [the polytope notes](PolytopeGonality.md) and addresses the 24-cell question in [Beougher et al., Section 6](https://arxiv.org/html/2407.05158#S6). It concerns graph divisors, not the metric 24-cell, and makes no claim of discovery priority.
+**Theorem.** The discrete graph of the 24-cell has gonality and scramble number both equal to 16. This gives a non-computational proof of the value in [the polytope notes](PolytopeGonality.md) and addresses the 24-cell question in [Beougher et al., Section 6](https://arxiv.org/html/2407.05158#S6). The argument also gives metric gonality 16 for every choice of positive edge lengths, as shown below. No discovery-priority claim is made.
 
 ## An upper bound
 
@@ -23,6 +23,14 @@ Take as eggs all connected sets of three vertices.
 The nontrivial Laplacian eigenvalues are therefore at least 4. If the smaller side $S$ of an egg cut has $s$ vertices, then $3\le s\le12$. Subtracting the mean from its indicator and applying the spectral gap gives $|\partial S|\ge 4s(24-s)/24$. This is at least 18 for $6\le s\le12$. For $3\le s\le5$, regularity and the complete graph bound on internal edges give $|\partial S|\ge8s-s(s-1)\ge18$. Equality is attained by a triangle, with its sign-reversed triangle in the complement. The egg-cut number is 18.
 
 The scramble thus has order $\min(16,18)=16$. [Harp, Jackson, Jensen and Speeter, Theorem 4.1](https://arxiv.org/html/2006.01020#S4) bounds gonality below by scramble number, completing the proof.
+
+## Metric gonality for arbitrary positive edge lengths
+
+**Corollary.** Give each edge of the 24-cell graph an arbitrary positive real length. The resulting metric graph has divisorial gonality exactly 16.
+
+The graph is simple and 8-regular, so it is the canonical loopless model of the metric graph. [Echavarria et al., Lemmas 2.15 and 2.16](https://arxiv.org/pdf/2103.15253#page=9) bound metric gonality below by the scramble number of this model and above by its vertex count minus its independence number. The scramble of order 16 and the independent set of eight established above therefore give matching bounds: 16 and 24−8.
+
+For a direct picture of the upper bound, place one chip at each vertex outside the independent set. To reach an unchipped vertex, slide one chip toward it along every incident edge, all by the length of the shortest incident edge. There is a chip at every neighboring vertex, and at least one chip reaches the target. This is a metric chip-firing move along those edge segments. By [Luo's rank-determining theorem](https://arxiv.org/abs/0906.2807), the original vertices suffice to test rank one.
 
 ## Relation to the computational record
 
