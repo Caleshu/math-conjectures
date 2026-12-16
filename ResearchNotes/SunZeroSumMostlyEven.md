@@ -431,3 +431,7 @@ In particular, take three selections each omitting a different unit but using bo
 ## Semiprime update
 
 The [semiprime proof note](SunZeroSumSemiprime.md) gives an adaptation of Lin's inverse proof in \(\mathbb Z/(p^2q)\mathbb Z\). It proves the three-odd-entry case at \(n=2pq\) for all primes \(5\le p\le q\), and, with the earlier \(s_1(9)=19\), at \(n=2p^2\) for every odd prime \(p\). The square and finite mixed-profile checks above are retained as earlier results. The unrestricted parity conjecture is not settled.
+
+## All even moduli: three-odd case completed
+
+The [consolidated proof](SunZeroSumThreeOdd.md) removes the restriction on the even modulus for exactly three odd entries. It establishes the needed upper bound on $s_1(m)$ for every $m\ge3$, improving the previously used general bound by at least one. Together with the results above, this covers at most three odd entries. The unrestricted conjecture remains open.
