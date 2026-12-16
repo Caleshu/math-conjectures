@@ -1,0 +1,21 @@
+# Partial cases of Sun's conjecture with few odd entries
+
+This complements the [few-even-entry results](SunZeroSumConjecture11i.md), using [Sun's Conjecture 1.1(i)](https://arxiv.org/html/2606.18234v5). Write the modulus \(n=2m\) and each even entry as \(2x\), with \(x\not\equiv0\pmod m\). Claude Opus 5.5 proposed these restricted arguments; the project checked and simplified them. Arbitrary mostly-even sequences are not covered.
+
+## A large class among the evens
+
+Suppose there are at most two odd entries. A transformed residue class \(r\bmod m\) with at least \(2m+1\) entries forces a good choice: any \(2m\) from it have sum divisible by \(m\), and if all such sums vanish modulo \(2m^2\), swaps force the entries to be equal modulo \(2m^2\). Their \(2m\)-term sum then cannot vanish because \(r\ne0\).
+
+The same is true for a class of exactly \(2m\) entries if there are at least \(m\) other even entries, in particular for \(m\ge3\) with at most two odd entries. Subtract \(r\) from the outside transformed entries and use the cyclic Davenport constant to find a nonempty zero sum using at most \(m\) of them. Add sufficiently many entries of class \(r\) to make a \(2m\)-selection; this splits the class. In a failure, swaps force equal lifts in that class; taking the whole class now gives the contradiction. Consequently the conjecture holds with no odd entries and at most two transformed residues, since \(4m-1\) entries on at most two residues force a class of size at least \(2m\).
+
+## One odd entry and at most two transformed residues
+
+Under these assumptions the conjecture holds for every \(m\). The large-class argument reduces to sizes \(2m-1,2m-1\). Let \(u,v\) be the respective transformed lifts modulo \(2m^2\), forced to be common lifts by swapping in the \(2m\)-selection taking \(m\) from each class. If all eligible choices fail, this selection gives \(m(u+v)\equiv0\pmod{2m^2}\), so \(v=-u+2mw\) modulo \(2m^2\).
+
+Let \(g=\gcd(u-v,m)\), \(h=m/g\). A \(2m\)-selection taking \(i\) from the first class is eligible iff \(h\mid i\); failure would give
+\((i-m)u-mi w\equiv0\pmod{m^2}\).
+If \(g=2\), taking \(i=m/2\) implies \(m\mid u\). If \(g\ge3\), subtract twice the congruence at \(i=h\) from that at \(i=2h\), again giving \(m\mid u\). Both are contradictions. If \(g=1\), then \(u-v\equiv2u\pmod m\) is a unit, so \(m\) is odd. The two \(2m+1\)-selections with first-class counts \((m+1)/2\) and \((3m+1)/2\) are feasible and eligible. Their lifted sums differ by \(m(u-v)\), a nonzero residue modulo \(2m^2\). Thus they cannot both fail.
+
+## Two odd entries: the pair can be necessary
+
+At modulus 6, take the nine even entries \(8,8,8,8,8,16,16,16,16\). The only even-only admissible 6- or 7-term total is 72, a multiple of 36. This is not a counterexample to the conjecture. If the two odd entries sum to \(s\), then according as \(s\equiv0,2,4\pmod6\) one can add even-entry sums \(\{48,72\},\{40,64\},\{32,56\}\), respectively, with admissible lengths. Each pair differs by 24, not a multiple of 36, so at least one full selection succeeds. This example shows that the odd pair cannot always be ignored.
