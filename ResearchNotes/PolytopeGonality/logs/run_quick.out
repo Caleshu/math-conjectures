@@ -1,0 +1,31 @@
+== Second gonality (rank 2) of the Platonic solids
+tetrahedron: degree 3: rank2 d=3 chunk=0/1 checked=10 found=0 | degree 4: rank2 d=4 chunk=0/1 checked=6 found=1
+cube: degree 5: rank2 d=5 chunk=0/1 checked=330 found=0 | degree 6: rank2 d=6 chunk=0/1 checked=3 found=1
+octahedron: degree 5: rank2 d=5 chunk=0/1 checked=126 found=0 | degree 6: rank2 d=6 chunk=0/1 checked=1 found=1
+icosahedron: degree 11: rank2 d=11 chunk=0/1 checked=352716 found=0 | degree 12: rank2 d=12 chunk=0/1 checked=1717 found=1
+dodecahedron: degree 9: rank2 d=9 chunk=0/1 checked=2220075 found=0 | degree 10: rank2 d=10 chunk=0/1 checked=5 found=1
+== Uniform scramble lower bounds (uscr = all 2^n subsets; CP-SAT = independent recomputation)
+24-cell: best uniform scramble order = 16 (k=3) | CP-SAT for k=3: hitting=16 egg-cut=18 -> order 16 (agrees)
+truncated_tetrahedron: best uniform scramble order = 4 (k=4) | CP-SAT for k=4: hitting=5 egg-cut=4 -> order 4 (agrees)
+cuboctahedron: best uniform scramble order = 6 (k=2) | CP-SAT for k=2: hitting=8 egg-cut=6 -> order 6 (agrees)
+truncated_octahedron: best uniform scramble order = 6 (k=6) | CP-SAT for k=6: hitting=8 egg-cut=6 -> order 6 (agrees)
+truncated_cube: best uniform scramble order = 4 (k=4) | CP-SAT for k=4: hitting=9 egg-cut=4 -> order 4 (agrees)
+rhombicuboctahedron: best uniform scramble order = 8 (k=4) | CP-SAT for k=4: hitting=12 egg-cut=8 -> order 8 (agrees)
+snub_cube: best uniform scramble order = 11 (k=5) | CP-SAT for k=5: hitting=12 egg-cut=11 -> order 11 (agrees)
+icosidodecahedron: best uniform scramble order = 10 (k=6) | CP-SAT for k=6: hitting=12 egg-cut=10 -> order 10 (agrees)
+== Upper bounds (winning divisors)
+24-cell: alpha=8, one chip off a maximum independent set -> degree 16
+truncated_tetrahedron: exh d=4 chunk=0/1 checked=128 found=1
+cuboctahedron: exh d=6 chunk=0/1 checked=1641 found=1
+truncated_octahedron: exh d=6 chunk=0/1 checked=55096 found=1
+truncated_cube: exh d=6 chunk=0/1 checked=33647 found=1
+rhombicuboctahedron: exh d=8 chunk=0/1 checked=1074742 found=1
+icosidodecahedron: exh d=10 chunk=0/1 checked=85517974 found=1
+truncated_cuboctahedron: exh d=8 chunk=0/1 checked=105569338 found=1
+snub_cube: alpha=8, one chip off a maximum independent set -> degree 16
+snub_dodecahedron: alpha=18, one chip off a maximum independent set -> degree 42
+truncated_icosahedron: annealing at degree 11: found (seed 2)
+truncated_dodecahedron: annealing at degree 12: found (seed 1)
+rhombicosidodecahedron: annealing at degree 20: found (seed 2)
+truncated_icosidodecahedron: annealing at degree 24: found (seed 1)
+wrote 19 certificates
