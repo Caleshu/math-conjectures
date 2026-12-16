@@ -148,3 +148,11 @@ Take the entries in the common class, written \(x=r+d y\) with \(0\le r<d\). Use
 An \(m\)-term set formed by any \(d\) of the blocks has \(x\)-sum \(m(r+\sum w_j)\). If every such sum were divisible by \(m^2\), omitting different blocks would force all \(w_j\) to coincide modulo \(m\), and \(r+d w_1\equiv0\pmod m\). If \(r\ne0\), reduction modulo \(d\) contradicts this. If \(r=0\), it gives \(p\mid w_1\), again a contradiction.
 
 For sharpness use \(2p-1\) copies of \(1-d\) and \(m-1\) copies of \(1\). Both entries are nonmultiples of \(m\), in class \(1\bmod d\). An \(m\)-term selection must use \(i\in[1,2p-1]\) copies of \(1-d\); its sum \(m-di\) is divisible by \(m\) only at \(i=p\), where it is zero. This is a sharp restricted case for the good-block condition; it does not determine the unrestricted constant \(s_1(m)\).
+
+For a nonzero class \(r\), the proof actually gives nondivisibility by \(md\): if every union sum vanished modulo \(md\), comparing omissions modulo \(d\) would force \(r+d w_1\equiv0\pmod d\). For \(m=p^2\), this improves the \(2p^2-1\)-term argument independently found by Claude Opus 5.5, which applies EGZ directly to the \(y\)'s modulo \(p^2\). Claude also independently obtained the same sharp example in the nonzero class for \(d=p\).
+
+**Sparse zero class at \(m=p^2\).** The full list of \(4p^2-4\) entries also has a good block if at most \(4p-7\) are zero modulo \(p\). For each nonzero class modulo \(p\), extract \(p\)-term blocks from its \(y\)'s with sum divisible by \(p\), leaving at most \(2p-2\) entries in the class by EGZ. In total this removes at least
+\[
+4p^2-4-(4p-7)-(p-1)(2p-2)=2p^2+1
+\]
+entries in multiples of \(p\), so there are at least \(2p+1\) disjoint blocks. Each block has \(x\)-sum \(p b\) with \(b\) nonzero modulo \(p\). For odd \(p\), Lin on the \(b\)'s gives \(p\) blocks whose union \(x\)-sum is divisible by \(p^2\) but not by \(p^3\). (For \(p=2\) use the same elementary three-odd argument as above.) Together with the concentration threshold, this leaves the intermediate range \(4p-6\) through \(p^2+2p-2\) for the size of the zero class, and only when every nonzero class is below the concentration threshold. These are sufficient tests, not an unrestricted prime-square proof.
