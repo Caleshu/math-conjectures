@@ -4,7 +4,7 @@ The [Platonic-solids primer](https://arxiv.org/abs/2407.05158) computes the gona
 
 ## Results
 
-**24-cell: gon = sn = 16.** The uniform scramble whose eggs are all connected 3-vertex sets has hitting number 16 and egg-cut number 18, so order 16. One chip on each vertex outside a maximum independent set (α = 8) gives the matching upper bound gon ≤ 24 − 8 = 16. See also the [non-computational proof](24CellGonalityHandProof.md).
+**24-cell: gon = sn = 16.** The uniform scramble whose eggs are all connected 3-vertex sets has hitting number 16 and egg-cut number 18, so order 16. One chip on each vertex outside a maximum independent set (α = 8) gives the matching upper bound gon ≤ 24 − 8 = 16. See the [non-computational proof](24CellGonalityHandProof.md), which also proves metric gonality 16 for every choice of positive edge lengths.
 
 **Second gonality of the Platonic solids** (least degree of a rank-2 divisor):
 
@@ -30,7 +30,7 @@ The gonality column is from the primer and was re-derived as a check of the code
 | Snub cube | 24 | **16** | exhaustive: no degree-15 divisor | 24 − α, α = 8 |
 | Icosidodecahedron | 30 | **10** | scramble, k = 6 | divisor found |
 | Truncated cuboctahedron | 48 | **8** | exhaustive: no degree-7 divisor | divisor found |
-| Truncated icosahedron | 60 | **10** | exhaustive: no degree-9 divisor | [explicit degree-10 divisor](TruncatedIcosahedralGonalityTen.md) |
+| Truncated icosahedron | 60 | **10** | [scramble of order 10](TruncatedIcosahedralGonalityTen.md#an-independent-soccer-ball-lower-bound) | [explicit degree-10 divisor](TruncatedIcosahedralGonalityTen.md) |
 | Truncated dodecahedron | 60 | **10** | exhaustive: no degree-9 divisor | [explicit degree-10 divisor](TruncatedIcosahedralGonalityTen.md) |
 | Rhombicosidodecahedron | 60 | 10–20 | — | [Checked bounds](ArchimedeanGonalityBounds.md) |
 | Snub dodecahedron | 60 | 15–36 | — | [Checked bounds](ArchimedeanGonalityBounds.md) |
