@@ -427,3 +427,7 @@ For any three eligible selections in a four-class mixed profile, let \(U\) be th
 Every coordinate of \(L-Z\mathbf1\) is a unit, so multiplying by the adjugate forces \(p^2\mid\det U\).
 
 In particular, take three selections each omitting a different unit but using both other units. After reordering, \(U\) has zero diagonal and strictly positive off-diagonal counts. Its determinant is positive (the sum of the two cyclic products); it is at most the product of the row sums \(k_i=p-h_i\), by nonnegativity and expansion of that product. Therefore \(k_1k_2k_3<p^2\) rules out failure. More generally the two cyclic products must sum to a multiple of \(p^2\). This test does not assert that suitable selections exist in every profile.
+
+## Semiprime update
+
+The [semiprime proof note](SunZeroSumSemiprime.md) gives an adaptation of Lin's inverse proof in \(\mathbb Z/(p^2q)\mathbb Z\). It proves the three-odd-entry case at \(n=2pq\) for all primes \(5\le p\le q\), and, with the earlier \(s_1(9)=19\), at \(n=2p^2\) for every odd prime \(p\). The square and finite mixed-profile checks above are retained as earlier results. The unrestricted parity conjecture is not settled.
