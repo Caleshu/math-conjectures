@@ -212,3 +212,24 @@ For these endpoint checks, \(|u|\le2t^2\), all outsider shifts have magnitude at
 If both signs occur, adding the necessary inequalities gives \(r+s\ge t+2+j_-+M_-+M_+\ge t+2+j\), a contradiction. If all \(z\)'s are positive, the necessary inequality for \(r\) and \(r+s=t+1+j\) imply \(s\le j_+\). Choose no evens and all positive outsiders. Their shift makes the upper endpoint \(2m+M_+-\max(s,j_+)\ge2m\), while the lower endpoint is below \(m\). The two eligible counts \(m,2m\) give a contradiction. If all \(z\)'s are negative, the necessary inequality for \(s\) implies \(r\le j-M_+\le j_-\). With no evens and all negative outsiders, the lower endpoint is at most zero and the upper endpoint exceeds \(m\). The eligible counts 0 and \(m\) again contradict failure.
 
 This proof is uniform in \(t\) and has no finite-search step. It does not settle even moduli when the number of even entries is larger than the stated bound, nor the general odd-modulus conjecture.
+
+### Linear cutoff: \(n\ge8t+4\)
+
+The same result holds under the stronger cutoff \(m\ge4t+2\). The structural proof above (the stabilizer bound, heavy-class reduction, generator criterion, and signed outsider weights) already works with this bound. The only bounds that used \(m\) quadratic in \(t\) came from taking whole sign classes. Choosing prefixes instead gives the linear bound below. The sign-interval contradiction was also independently obtained by Claude Opus 5.5.
+
+Retain \(r,s,j\) and write \(a,b\) for the numbers of negative and positive outsider weights, with sums of absolute values \(U,W\), respectively. Thus \(a+b=j\), \(U\ge a\), and \(W\ge2b\). Put \(R=r-a-U\) and \(S=s-W\).
+
+**First \(R,S\ge1\).** If \(R\le0\), choose a smallest prefix of negative outsiders with total absolute weight \(U'\) and count \(a'\) satisfying \(U'+a'\ge r\). Each weight magnitude is at most \(r-2\). Minimality gives \(U'\le2r-3\) and \(U'+a'\le2r-2\). With no evens, choose actual \(B\)-counts \(U'\) and \(m+U'\); the corresponding effective counts are \(0,m\). They fit the actual-count interval \([\max(0,r-a'),\,2m-\max(s,a')]\), since \(U'\ge r-a'\) and \(U'+\max(s,a')\le\max(2r+s-3,2r-2)<4t+2\). This contradicts failure. If \(S\le0\), choose a smallest prefix of positive outsiders with total weight \(W'\ge s\) and count \(b'\). Then \(W'\le2s-2\) and \(W'\ge2b'\). Actual counts \(m-W',2m-W'\) fit the interval \([\max(0,r-b'),\,2m-\max(s,b')]\) and give effective counts \(m,2m\), again a contradiction. In the lower endpoint check use \(W'+r\le2s+r-2<4t+2\). Consequently
+\[
+ R+S=t+1+j-a-U-W\le t+1-j.
+\]
+
+**Use prefixes of the even sign classes.** For positive \(z\)'s let \(p\) count the whole class. If \(p+\lfloor p/2\rfloor\ge R\), take a shortest prefix of \(k'\ge1\) of them for which \(\sum z+\lfloor k'/2\rfloor\ge R\). Put \(c=2\lfloor k'/2\rfloor\) and \(u=\sum z-\lfloor k'/2\rfloor\). The increment in the crossing quantity \(u+c\) is at most \(r\), since positive \(z\le r-1\). Thus \(R\le u+c\le R+r-1\). Include all negative outsiders. Actual counts \(u+U,u+U+m\) meet the lower bound \(\max(0,r-c-a)\). They meet the upper bound \(2m-\max(s,c+a)\) since
+\[
+u+U+\max(s,c+a)\le \max(2r+s-1-a-c,\ 2r-1)<4t+2.
+\]
+The effective counts \(u,u+m\) are both eligible. Thus failure requires \(R\ge p+\lfloor p/2\rfloor+1\), also true when \(p=0\) by \(R\ge1\).
+
+For the negative sign let \(\nu\) be its size, and if \(\nu+\lfloor\nu/2\rfloor\ge S\) take a shortest prefix with \(-u=-\sum z+\lfloor k'/2\rfloor\ge S\). The increment bound is \(s\), so \(-u\le S+s-1\). Include all positive outsiders. The actual counts \(u+m-W,u+2m-W\) lie below \(2m-\max(s,c+b)\): we have \(-u\ge S=s-W\), and \(-u\ge k'+\lfloor k'/2\rfloor\ge c+b-W\). The lower bound \(\max(0,r-c-b)\) holds since \(-u+W+r\le2s+r-1<4t+2\). Thus effective counts \(u+m,u+2m\) are both eligible. Failure requires \(S\ge\nu+\lfloor\nu/2\rfloor+1\), again including the empty sign class.
+
+Adding gives \(R+S\ge p+\nu+2=t+2\), contradicting \(R+S\le t+1-j\). Therefore at any even modulus \(n\ge8t+4\) the conjecture holds for sequences with exactly \(t\) even entries; the proportion allowed here is now bounded below by a positive constant as \(n\) grows.
