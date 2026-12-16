@@ -46,7 +46,7 @@ For $s=8$, suppose $e(S)\ge21$. Some vertex then has induced degree $m\ge6$.
 
 Both are contradictions.
 
-Finally, for $9\le s\le12$, the [spectral gap 4 established in the rank-one proof](24CellGonalityHandProof.md#egg-cut-number) yields
+Finally, for $9\le s\le12$, the [spectral gap 4 established in the rank-one proof](24CellGonalityHandProof.md#a-scramble-of-order-16) yields
 $
 |\delta(S)|\ge \frac{4s(24-s)}{24}\ge22.5.
 $
