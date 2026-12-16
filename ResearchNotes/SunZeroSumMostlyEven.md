@@ -138,3 +138,13 @@ assert obstructions == [((1,)*5 + (2,)*3, 3), ((4,)*3 + (5,)*5, 3)]
 ~~~
 
 The exact-length bound uses only EGZ, its length-\((2q-2)\) inverse theorem, and Lin's prime result; the finite enumeration is needed here only for the displayed application at \(n=12\). This is a proof note, not a claim of bibliographic priority.
+
+## Sharp good-block threshold in one residue class
+
+Let \(m=pd\), with \(p\) prime and \(d\ge2\). **If at least \(m+2p-1\) of the transformed entries lie in one class modulo \(d\)**, and none is divisible by \(m\), there is an \(m\)-term sum divisible by \(m\) but not \(m^2\). The threshold is sharp for a sequence in a single class, when the class is not specified in advance. In particular for \(m=p^2\) it gives the exact worst-case threshold \(p^2+2p-1\) for a single class modulo \(p\).
+
+Take the entries in the common class, written \(x=r+d y\) with \(0\le r<d\). Use EGZ modulo \(p\) to extract \(d+1\) disjoint \(p\)-term blocks of \(y\)'s, each with sum divisible by \(p\); the threshold leaves at least \(2p-1\) terms when choosing the last block. Write the block sums as \(p w_1,\ldots,p w_{d+1}\). If \(r=0\), each \(y\) is nonzero modulo \(p\). Choose the first block by [Lin's prime theorem](https://arxiv.org/html/2611.14248v1#Thmtheorem1.2) for odd \(p\), so \(p\nmid w_1\), then use EGZ for the others. For \(p=2\), two of any three odd \(y\)'s are equal modulo 4 and their sum is 2 modulo 4, giving the same property.
+
+An \(m\)-term set formed by any \(d\) of the blocks has \(x\)-sum \(m(r+\sum w_j)\). If every such sum were divisible by \(m^2\), omitting different blocks would force all \(w_j\) to coincide modulo \(m\), and \(r+d w_1\equiv0\pmod m\). If \(r\ne0\), reduction modulo \(d\) contradicts this. If \(r=0\), it gives \(p\mid w_1\), again a contradiction.
+
+For sharpness use \(2p-1\) copies of \(1-d\) and \(m-1\) copies of \(1\). Both entries are nonmultiples of \(m\), in class \(1\bmod d\). An \(m\)-term selection must use \(i\in[1,2p-1]\) copies of \(1-d\); its sum \(m-di\) is divisible by \(m\) only at \(i=p\), where it is zero. This is a sharp restricted case for the good-block condition; it does not determine the unrestricted constant \(s_1(m)\).
