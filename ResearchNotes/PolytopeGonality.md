@@ -1,10 +1,10 @@
 # Gonality of the 24-cell, the Archimedean solids, and second gonality of the Platonic solids
 
-The [Platonic-solids primer](https://arxiv.org/abs/2407.05158) computes the gonality of the five Platonic solids and lists the 24-cell, the Archimedean solids and higher gonalities of the Platonic solids as open directions. This note settles the 24-cell, eight of the thirteen Archimedean solids and all five second gonalities, and bounds the other five Archimedean solids. Discovery priority is unverified; no published values were found.
+The [Platonic-solids primer](https://arxiv.org/abs/2407.05158) computes the gonality of the five Platonic solids and lists the 24-cell, the Archimedean solids and higher gonalities of the Platonic solids as open directions. This note settles the 24-cell, ten of the thirteen Archimedean solids and all five second gonalities, and bounds the other three Archimedean solids. Discovery priority is unverified; no published values were found.
 
 ## Results
 
-**24-cell: gon = sn = 16.** The uniform scramble whose eggs are all connected 3-vertex sets has hitting number 16 and egg-cut number 18, so order 16. One chip on each vertex outside a maximum independent set (α = 8) gives the matching upper bound gon ≤ 24 − 8 = 16.
+**24-cell: gon = sn = 16.** The uniform scramble whose eggs are all connected 3-vertex sets has hitting number 16 and egg-cut number 18, so order 16. One chip on each vertex outside a maximum independent set (α = 8) gives the matching upper bound gon ≤ 24 − 8 = 16. See also the [non-computational proof](24CellGonalityHandProof.md).
 
 **Second gonality of the Platonic solids** (least degree of a rank-2 divisor):
 
@@ -30,8 +30,8 @@ The gonality column is from the primer and was re-derived as a check of the code
 | Snub cube | 24 | **16** | exhaustive: no degree-15 divisor | 24 − α, α = 8 |
 | Icosidodecahedron | 30 | **10** | scramble, k = 6 | divisor found |
 | Truncated cuboctahedron | 48 | **8** | exhaustive: no degree-7 divisor | divisor found |
-| Truncated icosahedron | 60 | 10 or 11 | exhaustive: no degree-9 divisor | divisor found |
-| Truncated dodecahedron | 60 | 10 to 12 | exhaustive: no degree-9 divisor | divisor found |
+| Truncated icosahedron | 60 | **10** | exhaustive: no degree-9 divisor | [explicit degree-10 divisor](TruncatedIcosahedralGonalityTen.md) |
+| Truncated dodecahedron | 60 | **10** | exhaustive: no degree-9 divisor | [explicit degree-10 divisor](TruncatedIcosahedralGonalityTen.md) |
 | Rhombicosidodecahedron | 60 | ≤ 20 | — | divisor found |
 | Snub dodecahedron | 60 | ≤ 42 | — | 60 − α, α = 18 |
 | Truncated icosidodecahedron | 120 | ≤ 24 | — | divisor found |
@@ -63,6 +63,6 @@ The logs of the runs behind this note are in `logs/`.
 
 ## Open
 
-Settling the truncated icosahedron and truncated dodecahedron needs the degree-10 exhaustive run (about 4.4 × 10¹⁰ divisors each) or a better lower-bound argument. The last three Archimedean solids need a new lower-bound idea: on these cubic and near-cubic graphs, small eggs are cut off by few edges, so uniform scrambles stay far below the upper bounds.
+The three remaining Archimedean solids need a new lower-bound idea: on these cubic and near-cubic graphs, small eggs are cut off by few edges, so uniform scrambles stay far below the upper bounds.
 
 The computations were designed and run with Claude (Anthropic). They are not Lean-formalized or human-refereed.
