@@ -1,0 +1,5 @@
+truncated_cube d=5: exh d=5 chunk=0/2 checked=8970 found=0 exh d=5 chunk=1/2 checked=8805 found=0 
+truncated_cuboctahedron d=7: exh d=7 chunk=0/2 checked=10613516 found=0 exh d=7 chunk=1/2 checked=12344937 found=0 
+snub_cube d=15: exh d=15 chunk=0/2 checked=2830615094 found=0 exh d=15 chunk=1/2 checked=3276474031 found=0 
+truncated_icosahedron d=9: exh d=9 chunk=0/2 checked=3287619831 found=0 exh d=9 chunk=1/2 checked=3234743826 found=0 
+truncated_dodecahedron d=9: exh d=9 chunk=0/2 checked=3287619831 found=0 exh d=9 chunk=1/2 checked=3234743826 found=0 
