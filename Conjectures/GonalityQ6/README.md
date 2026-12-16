@@ -4,6 +4,8 @@
 
 Related: [seven-cube lower bound](../../ResearchNotes/HypercubeGonalityQ7LowerBound49.md) and [independent squarefree verification](../../ResearchNotes/HypercubeMultiplicityFreeGonalityQ6.md).
 
+**Metric companion:** [Every subdivision and every positive metric length assignment has gonality at least 31](METRIC_LOWER_BOUND.md). With unit lengths the exact metric value is still open between 31 and 32.
+
 ## Statement
 
 The (divisorial) gonality of a graph G is the minimum degree of a divisor of positive rank in chip-firing on G. The upper
