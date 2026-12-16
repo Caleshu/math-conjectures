@@ -67,3 +67,35 @@ The same signed relation also gives a shorter proof for exactly one odd entry. A
 ### Stronger nondivisibility in the prime one-odd case
 
 Gemini Neon independently verified that, for \(m=p\) an odd prime and one odd entry, the chosen transformed sum can be required to be nonzero modulo \(p^2\), not just modulo \(2p^2\). The signed-union proof above also gives this directly: assume all eligible transformed sums vanish modulo \(p^2\) and apply the same construction of \(B,C,W\); 2 is invertible modulo \(p^2\), so the resulting contradiction remains valid. In the original variables the output sum is consequently divisible by \(2p\) but not by \(p^2\).
+
+## Exactly three odd entries at twice an odd prime
+
+**Theorem.** Sun's Conjecture 1.1(i) holds at \(n=2p\), \(p\) an odd prime, with exactly three odd entries. More generally the following proof works for \(m\ge8\) whenever the transformed evens contain an \(m\)-block of sum divisible by \(m\) but not by \(m^2\). This hypothesis holds if \(s_1(m)\le4m-4\), in particular for large odd primes by Lin, and also for even \(m\) if all transformed evens are relatively prime to \(m\), by [Sun's Theorem 1.4(ii)](https://arxiv.org/html/2606.18234v5#S1).
+
+Put \(Y=\{(o_i+o_j)/2:1\le i<j\le3\}\) modulo \(m\). Choose a good block \(B\) among the \(4m-4\) transformed evens and a disjoint zero-sum \(m\)-block \(C\) by EGZ. If the remaining sequence \(R\), of length \(2m-4\), contains a zero-sum \(m\)- or \((m+1)\)-set, or if for some \(y\in Y\) it contains an \((m-2)\)- or \((m-1)\)-set summing to \(-y\), the signed three-set relation in the preceding section finishes. In the second alternative include the odd pair to make the third original selection.
+
+**Only one remainder pattern can obstruct this.** For \(m\ge8\), use the [inverse EGZ classification of Bialostocki–Dierker–Grynkiewicz–Lotspeich, Appendix, p. 182](https://www.impan.pl/shop/en/publication/transaction/download/product/83859#page=10). A sequence with no \(m\)-term zero sum extends to a maximal such sequence of length \(2m-4,2m-3,\) or \(2m-2\). The table below collects the length-\((2m-4)\) patterns obtained from the Appendix, including deletions from its larger maximal patterns. Patterns are normalized by writing an actual residue as \(a+d x\) with \(d=b-a\) invertible modulo \(m\). The two sets in the right columns list all missing normalized sums of the indicated lengths. They follow by choosing the exceptional \(x\)'s first, then varying the number of \(1\)'s between the lower and upper available counts.
+
+| Normalized pattern of \(R\) | Missing \((m-1)\)-sums | Missing \((m-2)\)-sums |
+|---|---|---|
+| \(0^{m-2}1^{m-2}\) | \(0,-1\) | \(-1\) |
+| \(0^{m-1}1^{m-3}\) | \(-2,-1\) | \(-2,-1\) |
+| \(0^{m-2}1^{m-3}2\) | \(0\) | none |
+| \(0^{m-1}1^{m-4}2\) | \(-1\) | \(-1\) |
+| \(0^{m-1}1^{m-5}2^2\) | none | none |
+| \((-1)0^{m-3}1^{m-3}2\) | none | none |
+| \(0^{m-1}1^{m-4}3\) | none | none |
+
+A missing normalized sum \(q\) at the two lengths translates to a missing choice \(y=a-dq\) or \(y=2a-dq\), respectively. Since \(a,b\ne0\), the only common missing choice is in the second row: it requires \(b=2a\) and \(y=3a\). Thus every obstruction is \(R=a^{m-1}(2a)^{m-3}\), \(a\) a unit, with every member of \(Y\) equal to \(3a\). For \(m=5,7\) the same obstruction classification follows by directly enumerating the 84 and 3,003 residue profiles respectively, taking both plain lengths and both fixed odd-pair lengths. Modulus 6 is already covered by the full check.
+
+**For a fixed good block \(B\), every complement of \(B\cup C\) must be this obstruction in a counterexample.** Write \(a,b=2a\) for one such remainder. Any other obstructing remainder sharing either of these two residues uses the same \(a,b\). If it shares \(a\), that value cannot be the doubled class \(2a'\), since \(a=2a'\) and \(3a=3a'\) would give \(3a'=0\), impossible for a unit at \(m\ge5\). If it shares \(b\), that value cannot be the first class since \(3b=3a\) would give \(3a=0\); then \(2a'=2a,\ 3a'=3a\) imply \(a'=a\).
+
+Let \(S\) be the transformed evens outside \(B\), including \(C\) and the remainder \(R\). In fact \(C\) contains only \(a,b\). Otherwise normalize \(a,b\) to \(0,1\) and inspect an outside entry \(z\) of \(C\).
+* For \(z\ge3\), replace \(C\) by the block using \(z\), \(z-1\) zeros and \(m-z\) ones from \(R\). Its remainder retains zeros and so has the same \(a,b\) profile. Hence the old and new block have the same residue multiset; \(S\) has at least \(m\) zeros. Replacing \(C\) by a pure zero block also leaves a remainder retaining some ones, forcing the same profile again, impossible for a mixed block.
+* If the only outside residue is 2 and occurs at least twice in \(C\), replace \(C\) by the block using two 2's, two zeros and \(m-4\) ones. As above, the remainder retains an anchor and equality of profiles forces the old block to have that type, after which a pure zero block gives the contradiction. If there is only one 2, zero-sumness requires \(m-2\) ones and one zero, and there are again enough zeros in \(S\) for a pure block, giving the same contradiction.
+
+Thus \(C\) is pure \(a\) or pure \(b\), and \(S\) has multiplicities \((2m-1,m-3)\) or \((m-1,2m-3)\). In the first case, the \(a\) class has a common lift \(U\): use \(B\) with \(m\) entries of \(a\) to force swaps within it. A pure \(a\)-block \(B'\) is good since its transformed sum is \(mU\), not divisible by \(m^2\). There cannot be an \(a\) in \(B\), since the original multiplicity would then reach \(2m\) and force a good selection by the large-class argument (the same argument applies here for three odd entries, as there are still at least \(m\) outside if the class size is exactly \(2m\)). Outside \(B'\) there are \(m-1\) entries of \(a\) and \(m-3\) of \(b\), plus \(B\). Every possible remainder after removing a block there retains at least one of these anchor residues. Applying the same profile argument shows that \(B\) consisted entirely of \(b\), and switching to \(B'\) therefore reduces to the second case.
+
+Now \(S\) has \(m-1\) of \(a\) and \(2m-3\) of \(b\). The latter class has common lift \(V\) by swaps with \(B\), and \(\sum B\equiv-mV\pmod{2m^2}\). Fix one pair of odds with half-sum \(y\); its residue is \(3a\). The admissible selection of \(B\), the pair, one \(a\), and \(m-2\) of \(b\) splits the \(a\)-class, forcing its common lift \(U\), and gives \(U-2V+y\equiv0\). The selection of \(B\), two \(a\)'s and \(m-1\) of \(b\) gives \(2U-V\equiv0\). The selection of the pair and \(m-1\) each of \(a,b\) gives \((m-1)(U+V)+y\equiv0\). All three congruences are modulo \(2m^2\). Subtracting the first from the third and using \(V=2U\) yields \(3mU\equiv0\pmod{2m^2}\), impossible because \(U\equiv a\) is a unit and \(m\ge5\).
+
+This closes the prime case using Lin for the initial good block. For unrestricted composite \(m\), the initial good-block hypothesis is not supplied by the general \(s_1(m)\le4m-3\) bound, so that case is not claimed here.
