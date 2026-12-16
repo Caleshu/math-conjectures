@@ -62,3 +62,20 @@ z=t,\ -t,\ w^2t
 for the three rows, respectively. All these \(z\) lie outside \(\mathbb Q(i\sqrt3)\), and the \(A_i,B_j\) lie inside it. Distinct columns therefore cannot collide; distinct cells in the same column cannot collide either. All 50 designated unit edges are realized, and there can be no extra ones by the bound of 50.
 
 Finally, use \(S=\sum_{u<v}|p_u-p_v|^2=19\sum_u|p_u|^2-|\sum_u p_u|^2\) to distinguish the six candidates. Substitution of the displayed coordinates gives the pairs \(431\pm8\sqrt{33}/3,\ 391\pm8\sqrt{33}/3,\ 381\pm2\sqrt{33}/3\), respectively. All six values are distinct, so all six representatives are incongruent.
+
+
+## A real-embedding count for the asymptotic approach
+
+Let \(D\) be the labeled squared-distance matrix of an actual extremizer with a unit triangle. Suppose its entries are algebraic and set \(K=\mathbb Q(D)\). Then every real embedding \(\sigma:K\hookrightarrow\mathbb R\) produces another planar realization of the same labeled unit graph.
+
+To see this, anchor at a triangle vertex \(0\). The Gram matrix has entries \((D_{0i}+D_{0j}-D_{ij})/2\). Its rank is two, and the principal block of the other triangle vertices is the rational positive-definite matrix with diagonal \(1\) and off-diagonal \(1/2\). All rank-three minors still vanish after applying \(\sigma\); the triangle block is unchanged. Its Schur complement must be zero, so the conjugate Gram matrix is positive semidefinite of rank two and realizes the conjugate distances. Injectivity preserves both nonzero distances and unit equalities and inequalities. The unit-edge count therefore stays maximal.
+
+Let \(H_0\le\operatorname{Aut}_{\mathbb Q}(K)\) consist of the automorphisms taking \(D\) to a simultaneous row/column permutation of itself. Then the number of distinct unlabeled classes produced by this construction is exactly
+\[
+r_1(K)/|H_0|,
+\]
+where \(r_1(K)\) is the number of real embeddings. In fact, if two embedded matrices agree after relabeling, their entries generate the same image field, so the two embeddings differ by precomposition with an element of \(H_0\). The converse is immediate and precomposition acts freely. Every such permutation preserves the unit graph, so \(|H_0|\le|\operatorname{Aut}(G)|\). Without a unit triangle the same orbit formula applies to the subset of real embeddings whose conjugate Gram matrix is positive semidefinite; that subset is stable under \(H_0\).
+
+For a fixed graph, its labeled squared-distance matrices are a semialgebraic set over \(\mathbb Q\): impose positive semidefiniteness and rank at most two on the anchored Gram matrix, positive off-diagonal distances, and the exact unit/nonunit constraints. If this set is finite, every coordinate of every matrix is real algebraic, by projecting this set onto each coordinate and using quantifier elimination over real closed fields. If it is infinite it has continuum many matrices, and quotienting by finitely many label permutations leaves continuum many congruence classes. Thus at an order with finitely many extremal congruence classes, algebraicity of all the relevant distance matrices is automatic.
+
+At \(n=19\), the normalized product coordinates above give squared distances in \(\mathbb Q(\sqrt{33})\), and the displayed nonrational sums show that the generated field is exactly that field. The same sums force \(H_0\) to be trivial, since they are invariant under relabeling but not under the nontrivial field automorphism. This accounts for the two classes per graph already counted above. The remaining asymptotic step would be to force an unbounded real-embedding orbit count for actual extremizers at every sufficiently large order (or get unbounded class counts by another route). This lemma does not give that growth.
