@@ -99,3 +99,42 @@ Thus \(C\) is pure \(a\) or pure \(b\), and \(S\) has multiplicities \((2m-1,m-3
 Now \(S\) has \(m-1\) of \(a\) and \(2m-3\) of \(b\). The latter class has common lift \(V\) by swaps with \(B\), and \(\sum B\equiv-mV\pmod{2m^2}\). Fix one pair of odds with half-sum \(y\); its residue is \(3a\). The admissible selection of \(B\), the pair, one \(a\), and \(m-2\) of \(b\) splits the \(a\)-class, forcing its common lift \(U\), and gives \(U-2V+y\equiv0\). The selection of \(B\), two \(a\)'s and \(m-1\) of \(b\) gives \(2U-V\equiv0\). The selection of the pair and \(m-1\) each of \(a,b\) gives \((m-1)(U+V)+y\equiv0\). All three congruences are modulo \(2m^2\). Subtracting the first from the third and using \(V=2U\) yields \(3mU\equiv0\pmod{2m^2}\), impossible because \(U\equiv a\) is a unit and \(m\ge5\).
 
 This closes the prime case using Lin for the initial good block. For unrestricted composite \(m\), the initial good-block hypothesis is not supplied by the general \(s_1(m)\le4m-3\) bound, so that case is not claimed here.
+
+## Exactly three odd entries at four times an odd prime
+
+**Theorem.** For every odd prime \(q\), \(s_1(2q)\le 8q-4\). Consequently Sun's Conjecture 1.1(i) holds for \(n=4q\) with exactly three odd entries. The theorem does not assert an exact value for \(s_1(2q)\), nor does it settle other composite half-moduli.
+
+Put \(m=2q\). Suppose that in a sequence of \(8q-4\) integers, none divisible by \(m\), every \(m\)-term sum divisible by \(m\) is divisible by \(m^2=4q^2\). A *block* in the argument below means \(q\) terms summing to zero modulo \(q\). If three disjoint blocks consist of terms of the same parity, every pairwise union has length \(2q\) and sum divisible by \(2q\). Subtracting one pairwise sum from the sum of the other two yields twice one block sum, so each block sum must be divisible by \(2q^2\).
+
+If there are at least \(4q-1\) odd entries, three such odd blocks exist by repeated EGZ modulo \(q\); each has odd sum, a contradiction. If there are at least \(4q-1\) even entries, all of them are nonzero modulo \(q\). First select a block whose sum is not divisible by \(q^2\) by [Cong Lin's Corollary 1.2](https://arxiv.org/html/2611.14248v1#Thmtheorem1.2); the remaining \(3q-1\) terms contain two disjoint blocks by EGZ. This also contradicts the pairwise relation. Exactly \(4q-2\) entries of each parity remain to consider.
+
+**Shape of the odd entries modulo \(q\).** They contain no three disjoint blocks. We use the [inverse EGZ theorem at length \(2q-2\)](https://doi.org/10.1016/0012-365X(94)00328-G): a length-\((2q-2)\) sequence without a block is \(u^{q-1}v^{q-1}\) with \(u\ne v\).
+
+First, any sequence of length \(3q-2\) without two disjoint blocks has the shape \(u^{2q-1}v^{q-1}\). To see this, remove one block \(D\) and normalize its inverse-EGZ complement to \(0^{q-1}1^{q-1}\) by an affine change modulo \(q\). If \(D\) contains a term of residue \(z\in[2,q-1]\), an alternative block consists of that term, \(z-1\) zeros and \(q-z\) ones from the complement. The new complement still contains both zero and one and has no block, so the inverse theorem forces \(D\) minus that term to consist of the zeros and ones removed. The whole sequence now has at least \(q\) of each, a contradiction. Thus \(D\) is supported on 0 and 1 and, being a block, is pure.
+
+Next remove a block \(E\) from the \(4q-2\) odds. The complement has shape \(0^{2q-1}1^{q-1}\) under an affine normalization, by the preceding argument. If \(E\) contains a residue \(z\in[2,q-1]\), make the same alternative block. Its complement retains \(2q-z\ge q+1\) zeros and \(z-1\ge1\) ones. The length-\((3q-2)\) classification again forces the complement to be \(0^{2q-1}1^{q-1}\); hence \(E\) minus that term consists of \(z-1\) zeros and \(q-z\) ones. The whole sequence then contains at least \(2q\) zeros and \(q\) ones, a contradiction. So \(E\) is pure. The odd residues therefore have multiplicities either \((3q-1,q-1)\) or \((2q-1,2q-1)\).
+
+**Eliminating both shapes.** Equal odd residues modulo \(q\) are equal modulo \(2q\). In the first shape the large class has more than \(2q\) entries. Comparing pure \(2q\)-sets that swap one index forces all entries of the class to have the same lift modulo \(4q^2\). A pure \(2q\)-set then sums to \(2q\) times an odd lift, not divisible by \(4q^2\).
+
+In the second shape take \(q\) odd entries from each class. Such a set always sums to zero modulo \(2q\). Swapping indices within either class forces constant lifts \(a,b\bmod 4q^2\) on the respective classes, and failure gives \(q(a+b)\equiv0\pmod{4q^2}\). In particular \(a+b\equiv0\pmod q\). Fix any two even entries \(x,y\) and add \(2q-2\) odds, of which \(i\) are from the \(b\)-class. Every \(0\le i\le2q-2\) is feasible. The sum is automatically even, and exactly one residue of \(i\bmod q\) makes it divisible by \(q\), since \(a\not\equiv b\pmod q\). If that residue occurs twice in the range, those two admissible sums differ by \(q(b-a)\), not divisible by \(q^2\). Therefore the residue occurs only once, at \(i=q-1\). The odds used there contribute \((q-1)(a+b)\equiv0\pmod q\), so \(x+y\equiv0\pmod q\) for every pair of even entries. Three of them force each to be \(0\bmod q\), since \(q\) is odd. Those even entries would be \(0\bmod 2q\), forbidden. This proves the bound.
+
+**Application to three odd entries.** For \(q\ge5\), set the half-modulus in the preceding section to \(m=2q\ge10\). The bound just proved supplies the required good initial block at length \(4m-4\). For \(q=3\), the remainder classification at \(m=6\) can be checked directly using the following enumeration of all 495 nonzero-residue profiles of size eight. The only obstructing profiles are \(1^5 2^3\) and \(5^5 4^3\), both with missing choice \(y=3\); each has exactly the stated \(a^{m-1}(2a)^{m-3}\) form. The rest of the preceding proof applies for \(m=6\).
+
+~~~python
+from itertools import combinations_with_replacement, combinations
+cases = 0
+obstructions = []
+for r in combinations_with_replacement(range(1, 6), 8):
+    cases += 1
+    sums = {k: {sum(t) % 6 for t in combinations(r, k)}
+            for k in (4, 5, 6, 7)}
+    if 0 in sums[6] or 0 in sums[7]:
+        continue
+    for y in range(6):
+        if all((-y) % 6 not in sums[k] for k in (4, 5)):
+            obstructions.append((r, y))
+assert cases == 495
+assert obstructions == [((1,)*5 + (2,)*3, 3), ((4,)*3 + (5,)*5, 3)]
+~~~
+
+The exact-length bound uses only EGZ, its length-\((2q-2)\) inverse theorem, and Lin's prime result; the finite enumeration is needed here only for the displayed application at \(n=12\). This is a proof note, not a claim of bibliographic priority.
