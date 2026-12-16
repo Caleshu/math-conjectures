@@ -4,6 +4,23 @@
 
 The [merged polytope searches](PolytopeGonality.md) excluded rank-one effective divisors of degree nine on both graphs. The two search chunks on each graph had exact matching coverage counts; see the [independent audit](PolytopeGonalityAudit.md#exact-size-check-for-archived-exhaustive-chunks). The lower bound is computer-assisted. This note closes both upper-bound gaps by explicit degree-ten divisors; it makes no priority claim and does not concern metric graphs.
 
+## A short layer-firing proof of both upper bounds
+
+There is a more geometric certificate than the firing vectors below. Start at a pentagonal face of the truncated icosahedron, or a decagonal face of the truncated dodecahedron, and partition the graph into layers by distance from that face. In both graphs the cuts between successive layers are biregular: all vertices on the same side of a cut have the same number of cut edges. The layer sizes and cut sizes are:
+
+| Graph | Layer sizes in order | Successive cut sizes |
+|---|---|---|
+| Truncated icosahedron | 5, 5, 10, 10, 10, 10, 5, 5 | 5, 10, 10, 10, 10, 10, 5 |
+| Truncated dodecahedron | 10, 5, 5, 10, 10, 5, 5, 10 | 10, 5, 10, 10, 10, 5, 10 |
+
+Put 10 chips uniformly on the starting face (two per pentagon vertex or one per decagon vertex). If the 10 chips are spread uniformly on layer $L_i$, fire the union of $L_0$ through $L_i$ exactly $10/e_i$ times, where $e_i$ is the number of edges in the cut to $L_{i+1}$. Biregularity ensures this transports all 10 chips uniformly to $L_{i+1}$ without debt. This produces equivalent effective divisors whose supports cover every vertex.
+
+For the truncated icosahedron, view vertices as oriented original edges. From a pole $N$, write $A$ for its five neighbors, $B$ for the five neighbors of the opposite pole $S$. The layer types, in order, are $N\to A$, $A\to N$, edges internal to $A$, $A\to B$, $B\to A$, edges internal to $B$, $B\to S$, and $S\to B$. Reversing an oriented edge and moving one place in the cyclic order of the edges at its tail are precisely the three neighbors in the truncation. This gives the cut counts above.
+
+For the truncated dodecahedron, use a pair of opposite pentagonal faces $P,Q$ of the original dodecahedron. The other ten vertices form a decagon whose alternate vertices $A,B$ attach to $P,Q$ respectively, with one attachment per vertex. In the truncation the oriented-edge types are edges internal to $P$, $P\to A$, $A\to P$, $A\to B$, $B\to A$, $B\to Q$, $Q\to B$, and edges internal to $Q$. Each degree-three vertex in the original dodecahedron becomes a triangle, which gives the alternating cut sizes in the table.
+
+For a direct check on the linked graphs, the starting face cycles are `0,2,7,11,3` and `0,1,4,7,12,19,18,10,6,2`, respectively. BFS distance layers from these sets give the table. The icosahedral layer proof was found independently by Gemini Neon; the analogous dodecahedral layer proof was constructed and checked separately. The lower bounds remain the archived degree-nine searches.
+
 ## Upper-bound certificates
 
 The vertices are numbered from 0 to 59 in the committed graph files. Put one chip at each of the following vertices and none elsewhere:
