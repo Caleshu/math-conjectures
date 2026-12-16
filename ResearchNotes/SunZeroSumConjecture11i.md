@@ -133,3 +133,11 @@ In the original odd sequence, taking \(m\) copies of each heavy class has sum ze
 Now take both even entries and \(2m-2\) odds. The \(A\)-count \(i\) can range from 0 to \(2m-2\), with eligibility \(ui\equiv B-E\equiv A\pmod m\). The only residue without two representatives is \(m-1\). At \(i=m-1\) the sum is \((m-1)(A+B)+2E\equiv0\pmod{4m^2}\). This gives \(A+B\equiv2(B-A)\), so \(B\equiv3A\pmod{4m^2}\). But then \(m(A+B)\equiv0\pmod{4m^2}\) implies \(m\mid A\), contradicting that \(u\equiv-A\pmod m\) is a unit.
 
 Arbitrary parity mixtures, and hence the full conjecture, remain open.
+
+### Independent check: odd walks of blocks
+
+A Claude Opus 5.5 proof attempt independently closed the two exceptional residue patterns used in the two-even proof, without checking the preceding stabilizer reduction. It also supplied this stronger block criterion for use in later cases.
+
+Form the graph whose vertices are \(m\)-term subsets of the odd positions with \(x\)-sum zero modulo \(m\), with edges between disjoint blocks. An odd closed walk in this graph suffices. If the sums on its blocks are \(ms_i\), then failure on every adjacent union gives \(s_i+s_{i+1}\equiv-1\pmod{2m}\). In particular the parities of the \(s_i\) must alternate, which is impossible on an odd closed walk. The three-disjoint-block argument is the triangle case.
+
+In particular, suppose a zero-sum \(m\)-block has counts \(c_r\) in each residue class \(r\), and each used class contains at least \(2c_r+1\) available positions. Within such a class, label \(2c_r+1\) positions cyclically, and take the \(c_r\)-position intervals starting at the multiples of \(c_r\). Consecutive intervals are disjoint, producing a closed walk of odd length \(2c_r+1\). Lengthen shorter walks by traversing an edge out and back until all have the same odd length. At each step take the union of the class-wise intervals. This produces the required odd closed walk in the block graph.
