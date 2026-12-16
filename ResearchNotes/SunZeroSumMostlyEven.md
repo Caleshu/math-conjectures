@@ -63,3 +63,7 @@ A zero-sum \(m\)-set in \(R\) suffices. Otherwise the inverse theorem gives just
 This proves the conjecture for exactly two odd entries at arbitrary even modulus.
 
 The same signed relation also gives a shorter proof for exactly one odd entry. After choosing \(B,C\), the transformed remainder has \(2m-2\) terms. It has a zero-sum \(m\)-set or is inverse-EGZ extremal \(a^{m-1}b^{m-1}\) with generating difference. In that extremal case choose \(i\) copies of \(a\) and \(m+1-i\) of \(b\) where \(i(a-b)\equiv-b\pmod m\) and \(0\le i<m\). The forbidden values \(i=0,1\) would give \(b=0,a=0\), respectively. Thus both counts are available. This supplies the third selection using either \(m\) or \(m+1\) even terms, without involving the lone odd entry.
+
+### Stronger nondivisibility in the prime one-odd case
+
+Gemini Neon independently verified that, for \(m=p\) an odd prime and one odd entry, the chosen transformed sum can be required to be nonzero modulo \(p^2\), not just modulo \(2p^2\). The signed-union proof above also gives this directly: assume all eligible transformed sums vanish modulo \(p^2\) and apply the same construction of \(B,C,W\); 2 is invertible modulo \(p^2\), so the resulting contradiction remains valid. In the original variables the output sum is consequently divisible by \(2p\) but not by \(p^2\).
