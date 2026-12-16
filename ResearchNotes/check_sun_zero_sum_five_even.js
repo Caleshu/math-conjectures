@@ -37,7 +37,7 @@ for(const m of [5,6,7,8,9,10]){
   const total=a.reduce((u,k,r)=>u+k*r,0)%m;
   function hit(r,left,s){if(left===0)return s%m===total;if(r>=m)return false;
   for(let i=0;i<=Math.min(left,a[r]);i++)if(hit(r+1,left-i,s+r*i))return true;return false;}
-  if(hit(0,m-5,0))return;
+  if(hit(0,m-6,0))return;
   function half(r,left,s){if(left===0)return s%m===0;if(r>=m)return false;
   for(let i=0;i<=Math.max(0,Math.min(left,(a[r]-1)>>1));i++)if(half(r+1,left-i,s+r*i))return true;return false;}
   if(half(0,m,0))return;
