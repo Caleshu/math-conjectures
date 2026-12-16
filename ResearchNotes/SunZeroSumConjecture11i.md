@@ -175,3 +175,40 @@ Here is the full finite endpoint check (only the deficits \(r,s\) and the at mos
 Every even entry \(E\) must have \(-E/(2v)\bmod m\) in \(Z\): this is the eligible count residue in \(I\) when adding just \(E\), and it is nonzero. Among the three even entries, two therefore have the same signed value \(z\in Z\). Select both of them and \(2m-2\) odds. Since \(A\equiv-v\bmod m\), the eligible effective count in \(J\) is \(2z-1\bmod m\). In every row the displayed \(J\) contains two representatives of this residue with difference \(m\) for each \(z\in Z\). The two sums cannot both vanish modulo \(4m^2\). This contradiction closes the three-even case.
 
 This theorem does not assert the conjecture for arbitrary mixtures.
+
+## Any fixed number of even entries, for all sufficiently large even moduli
+
+**Theorem.** Let \(t\ge1\), and let \(n=2m\) with \(m\ge10(t+1)^2\). Then Sun's Conjecture 1.1(i) holds for every sequence with exactly \(t\) even entries. In particular, the number of even entries in any counterexample at large even modulus must grow at least on the order of the square root of the modulus.
+
+Suppose every eligible selection has sum zero modulo \(4m^2\). The high-multiplicity argument above ensures that every residue class modulo \(n\) has size at most \(2m-1\). On the \(4m-1-t\) odd entries write \(a_i=1+2x_i\). If the transformed sequence has a zero-sum subsequence of length \(3m\) modulo \(m\), the three-block argument applies. Otherwise the \(k=m-1-t\) sums omit the total. For their stabilizer \(H\) of index \(d\ge2\) in \(\mathbb Z/m\), [DeVos–Goddyn–Mohar](https://www.sfu.ca/~mohar/Reprints/2009/BM09_AM220_DeVos_KneserAdditionTh.pdf#page=4) gives \(\sum_C\min(k,M_C)\le k+d-2\). If \(H\) is nontrivial then \(d\le m/2\) and \(2k>k+d-2\), so exactly one coset has at least \(k\) entries and at most \(d-2\) are outside it. With \(q=m/d\), the coset size is at least \(4m+1-t-d\ge(3d+1)q-1\): for \(d,q\ge2\), \(d+q\le m/2+2\). Subgroup EGZ gives three blocks, a contradiction.
+
+For trivial \(H\) the cap is \(2k+t-1\). Since \(k>t-1\), at most two classes have multiplicity at least \(k\); if there were just one, it would have at least \(3m+1-t>2m-1\) entries, and if there were none the cap would fail. Thus there are two heavy classes and \(j\le t-1\) outsiders. Let their sizes be \(2m-r,2m-s\), where \(r,s\ge1\) and \(r+s=1+t+j\le2t\). Their difference in the \(x_i\)-residues generates \(\mathbb Z/m\). Otherwise it has order \(2\le D\le m/2\); a multiple \(c\) of \(D\) in \([t,m-t]\) exists (take \(D\) when \(D\ge t\), otherwise the least multiple \(\ge t\)). A mixed zero-sum block taking \(c,m-c\) copies of the two classes satisfies the cyclic-interval criterion above, again a contradiction.
+
+Normalize the two \(x_i\)-residues to \(0,1\), and let \(A,B\) be the corresponding original odd lifts. The eligible selection of \(m\) from each splits both, so swaps force common lifts and \(m(A+B)\equiv0\pmod{4m^2}\). Put \(v=(B-A)/2\), which is invertible modulo \(m\); thus \(A\equiv-v\pmod m\). As in the three-even case, an outsider of normalized residue \(c\in[2,m-1]\) can be included with \(m-c\) or \(2m-c\) copies of \(B\) and the balance \(A\), making \(2m\) odds. The first count is feasible iff \(c\le m-r+1\), the second iff \(c\ge s\). At least one works and both cannot work. The outsider therefore equals \(A+w(B-A)\) modulo \(4m^2\), with \(w\in[2,s-1]\cup[2-r,-1]\). Let \(j_+,j_-\) count the positive and negative weights, and let \(M_+,M_-\) be their respective sums of absolute values; in particular \(M_\pm\ge j_\pm\), \(j_++j_-=j\) and \(M_++M_-\le2t(t-1)\).
+
+For every even entry \(E\), write \(z=- (E/2)v^{-1}\bmod m\), taking the signed representative in
+\[
+[1,r-1]\ \cup\ [1-s,-1].
+\]
+Such a representative exists because we may select \(2m\) odds without any outsiders, with \(B\)-count from \(r\) to \(2m-s\), and then add \(E\). Any nonzero residue outside the indicated signed set would occur twice in that interval, at distance \(m\). The corresponding eligible sums cannot both vanish because the change is \(m(B-A)\not\equiv0\pmod{4m^2}\).
+
+In general select \(k'\) even entries, and enough odds to make size \(2m\) if \(k'\) is even, size \(2m+1\) if \(k'\) is odd. The odd count is \(L=2m-2\lfloor k'/2\rfloor\), so the desired effective \(B\)-count modulo \(m\) is
+\[
+u=\sum_{\text{chosen evens}}z-\lfloor k'/2\rfloor .
+\]
+This follows by dividing the total sum by two and using \(A\equiv-v\pmod m\). If we include a specified set of \(h\) outsiders of total weight \(w'\), the feasible effective counts form the interval
+\[
+[w'+\max(0,L-h-2m+r),\quad w'+\min(2m-s,L-h)].
+\]
+This is just the available \(A\)- and \(B\)-multiplicity constraint. Two counts a distance \(m\) apart in the required residue would contradict failure.
+
+Let \(P_+\) and \(P_-\) count the positive and negative \(z\)'s of the \(t\) even entries.
+
+* If \(P_+>0\), choose all the positive \(z\)'s and all \(j_-\) negative outsiders. Then \(u\ge P_+-\lfloor P_+/2\rfloor>0\), and the lower endpoint is \(-M_-+\max(0,r-2\lfloor P_+/2\rfloor-j_-)\). If \(r\le P_++\lfloor P_+/2\rfloor+j_-+M_-\), both \(u\) and \(u+m\) are feasible. They clear the lower endpoint by the displayed inequality, and are below the upper endpoint by the size bound on \(m\). Therefore failure requires \(r\ge P_++\lfloor P_+/2\rfloor+j_-+M_-+1\).
+* If \(P_->0\), choose all the negative \(z\)'s and all \(j_+\) positive outsiders. Then \(u\le-P_--\lfloor P_-/2\rfloor\), and the upper endpoint is \(2m+M_+-\max(s,2\lfloor P_-/2\rfloor+j_+)\). If \(s\le P_-+\lfloor P_-/2\rfloor+M_+\), both \(u+m\) and \(u+2m\) are feasible. For the upper endpoint, also use \(2\lfloor P_-/2\rfloor+j_+\le P_-+\lfloor P_-/2\rfloor+M_+\). The lower endpoint is cleared by the size bound on \(m\). Thus failure requires \(s\ge P_-+\lfloor P_-/2\rfloor+M_++1\).
+
+For these endpoint checks, \(|u|\le2t^2\), all outsider shifts have magnitude at most \(2t(t-1)\), and the unshifted interval bounds differ from 0 and \(2m\) by at most \(2t\). Thus \(u+m\) is far from both ends whenever it is used.
+
+If both signs occur, adding the necessary inequalities gives \(r+s\ge t+2+j_-+M_-+M_+\ge t+2+j\), a contradiction. If all \(z\)'s are positive, the necessary inequality for \(r\) and \(r+s=t+1+j\) imply \(s\le j_+\). Choose no evens and all positive outsiders. Their shift makes the upper endpoint \(2m+M_+-\max(s,j_+)\ge2m\), while the lower endpoint is below \(m\). The two eligible counts \(m,2m\) give a contradiction. If all \(z\)'s are negative, the necessary inequality for \(s\) implies \(r\le j-M_+\le j_-\). With no evens and all negative outsiders, the lower endpoint is at most zero and the upper endpoint exceeds \(m\). The eligible counts 0 and \(m\) again contradict failure.
+
+This proof is uniform in \(t\) and has no finite-search step. It does not settle even moduli when the number of even entries is larger than the stated bound, nor the general odd-modulus conjecture.
