@@ -33,9 +33,11 @@ function eCert(rows){
  return r[0]<0n?-r[0]:r[0];
 }
 
-for(const {split,rows} of survivors){
+const bins={}; for(const {a,split,rows} of survivors){
+if(d===5&&a[0]<3)throw Error('survivor with at most two zeros');
+bins[a[0]]=(bins[a[0]]??0)+1;
  if(!split[0]||eCert(rows)!==BigInt(d))throw Error('missing exact certificate for '+d);
 }
 if(total!==expected[d][0]||survivors.length!==expected[d][1])throw Error('count mismatch for '+d);
-console.log({d,total,certificates:survivors.length});
+console.log({d,total,certificates:survivors.length,zeroCounts:bins});
 }
