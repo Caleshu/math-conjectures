@@ -2,7 +2,7 @@
 
 **Theorem.** The discrete graphs of the truncated icosahedron (soccer-ball graph) and truncated dodecahedron both have gonality 10.
 
-The [merged polytope searches](PolytopeGonality.md) excluded rank-one effective divisors of degree nine on both graphs. The two search chunks on each graph had exact matching coverage counts; see the [independent audit](PolytopeGonalityAudit.md#exact-size-check-for-archived-exhaustive-chunks). The lower bound is computer-assisted. This note closes both upper-bound gaps by explicit degree-ten divisors; it makes no priority claim and does not concern metric graphs.
+The [merged polytope searches](PolytopeGonality.md) excluded rank-one effective divisors of degree nine on both graphs. The two search chunks on each graph had exact matching coverage counts; see the [independent audit](PolytopeGonalityAudit.md#exact-size-check-for-archived-exhaustive-chunks). The lower bounds are computer-assisted. The soccer-ball graph also has the independent planar-dual proof below, which extends to metric graphs. The note makes no priority claim.
 
 ## A short layer-firing proof of both upper bounds
 
@@ -19,7 +19,21 @@ For the truncated icosahedron, view vertices as oriented original edges. From a 
 
 For the truncated dodecahedron, use a pair of opposite pentagonal faces $P,Q$ of the original dodecahedron. The other ten vertices form a decagon whose alternate vertices $A,B$ attach to $P,Q$ respectively, with one attachment per vertex. In the truncation the oriented-edge types are edges internal to $P$, $P\to A$, $A\to P$, $A\to B$, $B\to A$, $B\to Q$, $Q\to B$, and edges internal to $Q$. Each degree-three vertex in the original dodecahedron becomes a triangle, which gives the alternating cut sizes in the table.
 
-For a direct check on the linked graphs, the starting face cycles are `0,2,7,11,3` and `0,1,4,7,12,19,18,10,6,2`, respectively. BFS distance layers from these sets give the table. The icosahedral layer proof was found independently by Gemini Neon; the analogous dodecahedral layer proof was also independently derived by Neon and separately constructed and checked on the committed graph. The lower bounds remain the archived degree-nine searches.
+For a direct check on the linked graphs, the starting face cycles are `0,2,7,11,3` and `0,1,4,7,12,19,18,10,6,2`, respectively. BFS distance layers from these sets give the table. The icosahedral layer proof was found independently by Gemini Neon; the analogous dodecahedral layer proof was also independently derived by Neon and separately constructed and checked on the committed graph. The truncated dodecahedron lower bound still uses the archived degree-nine search.
+
+## An independent soccer-ball lower bound
+
+The [standalone checker](PolytopeGonality/check_soccer_ball_scramble.cjs) proves that the soccer-ball graph has scramble number 10 without using the degree-nine divisor enumeration. It first verifies a spherical embedding by checking edge incidences, consistent face orientations, vertex links, connectedness of the dual, and Euler characteristic two.
+
+Every minimum cut separating two connected eggs is a bond: restoring any removed edge must reconnect the two egg components, so all removed edges join those components and there can be no other components. Bonds correspond to simple cycles in the planar dual. Enumerating all dual cycles of length at most nine gives 20 maximal smaller sides, each of size 21. For each vertex pair not contained together in any of these maximal sides, take all shortest paths joining the pair as eggs (720 distinct vertex sets). No short cut can contain an egg on its smaller side, since it cannot contain both of the egg's endpoints.
+
+An exact hitting-set search finds that no nine vertices hit all 720 eggs (13,634 search nodes). It picks an unhit path and branches on the first selected available vertex of that path. It prunes only when there is an unhit path without any available vertex, too many pairwise disjoint available path sets, or insufficient total coverage by the remaining picks. The scramble order is therefore at least 10, and the degree-ten upper bound proves equality.
+
+## Metric soccer-ball graph
+
+For **all** positive edge lengths the scramble bound gives metric gonality at least 10 ([Echavarria et al., Lemma 2.15](https://arxiv.org/pdf/2103.15253#page=9)). Equality holds when each individual cut between consecutive layers has a common length on its edges, with arbitrary positive lengths for edges within layers. In particular it holds for unit lengths.
+
+For a cut with e edges all of length ℓ, take a continuous piecewise-linear function which is 0 on the prefix and (10/e)ℓ on the suffix, linear on the cut edges. Its integer slopes move the 10 chips to the next layer by the same biregularity argument. Every vertex can be reached, which suffices for rank one by [Luo's theorem](https://arxiv.org/abs/0906.2807). This does not prove the matching upper bound for arbitrary metric lengths.
 
 ## Upper-bound certificates
 
@@ -57,6 +71,6 @@ These were obtained by removing chips from the previously recorded upper-bound d
 
 ## Replay
 
-For the lower bound, run the original degree-nine search scripts and compare the archived counts. For the upper bounds, check each coordinate using
+For the soccer-ball lower bound, run `node ResearchNotes/PolytopeGonality/check_soccer_ball_scramble.cjs` from the repository root. For the truncated dodecahedron lower bound, run the original degree-nine search scripts and compare the archived counts. For the upper bounds, check each coordinate using
 `D[i] - (i == q) - degree(i) * f[i] + sum(f[j] for j adjacent to i) >= 0`
 for every target $q$ in its row. The original independent rank checker can also replay the two degree-ten divisors directly.
