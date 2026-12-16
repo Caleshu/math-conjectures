@@ -277,3 +277,11 @@ L_j=L_{j_0}+(j-j_0)D \pmod{p^3},
 where \(D\) is a unit modulo \(p\).
 
 An eligible \(p\)-term set exists by EGZ. Its sum of the integer indices \(j-j_0\) is \(kp\) with \(|k|\le\ell-1\le p-1\), and its lift sums to \(p(L_{j_0}+kD)\). If \(k\ne0\) this is nonzero even modulo \(p^2\), since \(p\mid L_{j_0}\). If \(k=0\) it is nonzero modulo \(p^3\), since \(p^2\nmid L_{j_0}\). Either way contradicts failure. This treats progression support, not arbitrary support.
+
+## Mixed blocks on dense residue support
+
+The mixed lemma also holds when the number of occupied residues is larger than \(2p/3\). The primes \(p\le11\) are already covered by the finite mixed checks, so assume \(p\ge13\). In a failure write \(S\subseteq C_p\) for the support and \(L_a\) for the constant lift in \(C_{p^3}\) of each \(a\in S\). The high-multiplicity lemma reduces to the cap \(p-2\), under which pair exchanges lift as above.
+
+For any \(q\ne0\) in \(C_p\), there are at least \(2|S|-p\ge5\) ordered pairs \((a,b)\in S^2\) with \(a-b=q\). Compare two distinct such pairs \((a,b),(c,d)\). Except when \(a=d\) or \(b=c\), they use four different residues, and \(a+d=b+c\) gives \(L_a-L_b=L_c-L_d\) by a pair exchange. For each pair there are at most two other pairs with one of the excluded coincidences. The graph of permitted comparisons is connected: if it were disconnected, each component would contain at least \(k-2\) of the \(k\ge5\) pairs. Thus \(L_a-L_b\) is a well-defined function \(\Delta(q)\) of \(q\), with \(\Delta(0)=0\).
+
+For any \(q,r\in C_p\), there is an \(a\) with \(a,a-q,a-q-r\in S\), because the three translates have complements totaling fewer than \(p\) elements. Telescoping the lifts gives \(\Delta(q+r)=\Delta(q)+\Delta(r)\). But an additive map from \(C_p\) to \(C_{p^3}\) takes values in \(p^2C_{p^3}\), whereas \(\Delta(q)\equiv q\bmod p\). This contradiction proves the claim. The remaining unrestricted mixed problem includes non-progression supports with size between four and \(2p/3\).
