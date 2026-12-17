@@ -24,3 +24,50 @@ The length-eight paths make \(A\) red-independent. Put \(X=V(K_{33})\setminus(A\
 The two-defect corollary holds because all 16 vertices on the larger shore retain at least two cross-neighbors, and at least 14 of them retain all four.
 
 **Remaining gap.** The proposition neither forces such a four-set in a hypothetical counterexample nor handles colorings that avoid it. The unrestricted \(K_{33}\) claim remains open. The note uses a hand proof; the path cases were also independently checked with all \(11^2\) ordered pairs of endpoint masks of size at least two (including the full mask).
+
+### Additional necessary conditions
+
+**Sparse deletions (computer-assisted).** A two-coloring of $K_{17}-H$ contains a monochromatic $C_9$ whenever $\Delta(H)\le 2$ and $H$ has a vertex cover of size at most three. Hence no color can induce such a graph $H$ on 17 vertices of a counterexample.
+
+Remove a vertex cover of size three (padding it if needed). On the clean $K_{14}$, apply Nikiforov–Schelp Theorem 2 with $n=9$, $\beta=4/9$. This leaves two red cliques of sizes $(5,8)$ or $(6,7)$ with a complete blue cut, and four exterior vertices. No exterior vertex can have a blue neighbor in both cliques, since a blue path of length seven between those neighbors closes through it. Assign it to a shore on which it has no blue neighbor, so it is red to all but its deleted edges there.
+
+Some enlarged shore has at least nine vertices. Choose all $s$ vertices of its core and $9-s$ assigned vertices. The forbidden core-neighbor masks have sizes at most two, each core vertex occurs in at most two masks, and at most three masks are nonempty (the vertex discarded by Theorem 2 came from the clean $K_{14}$). The following exhaustive check finds a red nine-cycle using only the core clique and the allowed cross-edges. It sorts the masks up to relabeling exterior vertices and starts every candidate cycle at core vertex zero.
+
+~~~python
+from itertools import combinations_with_replacement
+
+for s, expected in [(5, 651), (6, 1703), (7, 435), (8, 37)]:
+    choices = [m for m in range(1 << s) if m.bit_count() <= 2]
+    count = 0
+    for masks in combinations_with_replacement(choices, 9 - s):
+        if sum(bool(m) for m in masks) > 3:
+            continue
+        if any(sum((m >> j) & 1 for m in masks) > 2 for j in range(s)):
+            continue
+
+        def edge(i, j):
+            if i < s and j < s:
+                return i != j
+            if i >= s and j >= s:
+                return False
+            if i >= s:
+                i, j = j, i
+            return not (masks[j - s] & (1 << i))
+
+        def cycle(last, seen):
+            if seen == (1 << 9) - 1:
+                return edge(last, 0)
+            return any(not (seen & (1 << j)) and edge(last, j)
+                       and cycle(j, seen | (1 << j)) for j in range(1, 9))
+
+        assert cycle(0, 1), (s, masks)
+        count += 1
+    assert count == expected, (s, count)
+    print(s, count)
+~~~
+
+**An independent 16-set (hand proof).** Suppose a set of 16 vertices has no green edges. Theorem 2 with $n=9$, $\beta=2/9$ leaves red cliques of sizes seven and eight with a complete blue cut after deleting a vertex $u$. The vertex $u$ has at most one red neighbor in the size-eight clique: a red Hamilton path between two red neighbors would close a red nine-cycle. Thus $u$ has a blue neighbor there and, by the length-seven path argument, has no blue neighbors in the other clique. It joins the size-seven clique entirely in red. The resulting two red eights have a blue cut except possibly one red edge.
+
+Now take any vertex outside the 16-set. If it has blue neighbors in both shores, they can still be joined by a seven-edge blue path: if there is a missing blue edge, avoid its endpoint on a shore where that endpoint is not prescribed. The outside vertex consequently has no blue edges into at least one shore. It has at most one red edge there by the Hamilton-path argument, so at least seven green edges go into that shore. The 17 exterior vertices contribute at least 119 green edges to the cut. This does not force an independent 16-set to exist.
+
+Following the [Faudree–Schelten–Schiermeyer proof for the seven-cycle case](https://bibliotekanauki.pl/articles/743391.pdf), a potential next step is to analyze the densest color, which has at least 176 edges. These restrictions do not yet eliminate every possible such color graph and two-color complement.
