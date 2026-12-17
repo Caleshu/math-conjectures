@@ -17,3 +17,12 @@ In the distinct terminal color case there are six palette permutations left. A p
 If $|L|=2$, minimum degree three forces $xw$ to be an edge and both endpoints are cubic. For a crossing $K_{2,2}$, the argument can use either shore, so both shores would have size two. But a graph on four vertices is properly conflict-free colored by distinct vertex colors. This proves the proposition.
 
 **Remaining scope.** If both shores have at least three vertices, a cut vertex with three or four crossing edges is also impossible: after moving it across, at most two edges cross, since its total degree is at most four. Thus the only possible endpoint multiplicity patterns on either shore of a four-edge cut with both shores of size at least three are $(2,1,1)$ and $(1,1,1,1)$. This does not settle those remaining cases or the full conjecture.
+
+
+## A restriction on the next boundary type
+
+Suppose one shore $L$ has terminal multiplicities $(2,1,1)$, and both shores have at least three vertices. Denote by $x$ the doubled terminal and by $y,z$ the single terminals. Moving $x$ across the cut gives another nontrivial cut of size $2+\deg_{G[L]}(x)$. Thus $\deg_{G[L]}(x)=2$, and the new cut also has size four.
+
+The crossing edges from $y,z$ must go to distinct vertices of $R$. Otherwise, in the new partition the shore $R\cup\{x\}$ would have its four crossing edges incident two each to $x$ and the common neighbor in $R$, contrary to the proposition. Also, if $|L|\ge4$, the two old internal neighbors of $x$ cannot be $y,z$: in that case the shore $L\setminus\{x\}$ of the new cut has the forbidden $(2,2)$ pattern.
+
+In particular, when both shores of the original cut have terminal multiplicities $(2,1,1)$, their doubled terminals must be adjacent across the cut. If they were not adjacent, the doubled terminal of $R$ would be the common endpoint of the two edges from $y,z$. With the doubled terminals adjacent, the crossing graph is a path of three edges together with a disjoint edge. This identifies the remaining crossing shape in that branch but does not yet prove it reducible.
