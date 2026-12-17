@@ -318,3 +318,17 @@ assert surviving == [(131,10,13,0,26),(133,11,12,0,24)]
 ~~~
 
 Consequently the triangle-free dense block, if it exists, has order 30–33. The triangle branch is unchanged; the nine-cycle Ramsey claim remains open.
+
+### An edge ceiling outside the pentagon
+
+The following restriction holds uniformly for the remaining block orders. Let $m=b-5\ge25$ and keep the triangle-free pentagon setup. Then
+$$e(F)\le\left\lfloor (m-1)^2/4\right\rfloor+2.$$
+In particular the induced graph outside the pentagon in an order-30 block has at most 146 edges, so the pentagon must send at least 19 edges into $F$.
+
+To prove this, suppose $e(F)\ge\lfloor (m-1)^2/4\rfloor+3$. The nonbipartite triangle-free bound established above forces $F$ to be bipartite. Write its shore sizes as $a\ge p$ and let $D=ap-e(F)$. Since $p(a-1)\le\lfloor(m-1)^2/4\rfloor$, we have $p-D\ge3$. Any two vertices of the $a$-shore have at least $p-D$ common neighbors: their missing edges into the other shore are distinct. Also $a\ge13$.
+
+Any distinct $u,v$ on the $a$-shore can be joined by simple paths of lengths four and six in $F$. Choose one or two intermediate vertices on that shore, respectively, and join successive vertices of the chosen sequence by distinct common neighbors. At most three such neighbors are needed and every pair has at least three choices. If $u$ and $v$ have distinct contacts on $C$, those contacts are at cyclic distance one or two. The length-six path with the shorter arc of length one, or the length-four path with the longer arc of length three, respectively, gives a nine-cycle upon adding the two contact edges.
+
+Thus either the $a$-shore uses at most one distinct contact on $C$, or exactly one vertex on it has contacts and that vertex has two. In the former case 13 vertices from the shore and four untouched pentagon vertices contradict the four-hole two-color Ramsey rule. In the latter case remove the one contact-bearing vertex and take 12 remaining shore vertices together with all five pentagon vertices. The only edges of the block color are on the pentagon, and at least one edge within the five-set is present in another color (in fact all chords are). After forgetting all but one of the edges within the five-set, the five-hole two-color rule gives the contradiction.
+
+For $b=30,31,32,33$ the resulting bounds on $e(F)$ are $146,158,171,184$ respectively. Combining with $e(B)\ge170,173,175,176$ yields nontrivial required contact counts at orders 30 and 31 (19 and 10). The remaining lower-density cases and the triangle branch are not excluded.
