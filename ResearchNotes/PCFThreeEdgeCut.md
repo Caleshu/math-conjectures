@@ -60,10 +60,34 @@ It remains to take both shores with terminal triangles, and only the bad case of
 
 Recolor any terminal $i$ with one of the two colors unused on the triangle. Both are proper at $i$, because its entire internal neighborhood uses the other two triangle colors. At $q_i$, after temporarily removing $i$ from the neighborhood, at most one of those two colors can fail to restore a singleton, so choose the other if necessary. The neighborhood of $i$ does not change. Terminal $i+1$ now sees three different colors: the new color at $i$, the color of terminal $i-1$, and its own third internal neighbor's old color $i$. Terminal $i-1$ sees the new color at $i$ exactly once. No other neighborhood on the shore changes. Thus the shore remains proper conflict-free and still has three distinct terminal colors, but now has **no** bad addition color at $i+1$. The sole gluing obstruction is gone.
 
-This excludes every matching three-edge cut. Three-edge cuts with a repeated endpoint, and the full five-color conjecture, are not addressed here.
+This excludes every matching three-edge cut. Three-edge cuts with a repeated endpoint are dealt with in the final section. The full five-color conjecture is not settled.
 
 ### Independent checks
 
 The focused Astra run independently obtained the full matching-cut reduction. Its variant starts with a cap vertex adjacent to the three terminals on each shore. The cap forbids a monochromatic terminal triple and has a color appearing in neither the terminal colors nor the bad additions. If one capped shore has three distinct terminal colors, keep it and use the virtual-edge gadget on the opposite shore when possible. The free row from the cap prevents a full forbidden column, while the virtual edge keeps the singleton principal column to at most three forbidden cells. If both boundaries are triangles, the same recoloring above works even with a cap present: give the cap the other off-triangle color so it remains proper and is a singleton at every terminal. The proof above does not require the cap.
 
 An independent Claude Opus pass also checked that a matching three-edge cut with at most one degree-four terminal is reducible by palette permutation alone: in PCF colorings of the unaugmented shores, a degree-three terminal already sees two distinct colors and imposes no bad addition. With at most one bad addition there are at most four forbidden cells, too few for a Hall obstruction.
+
+## Full reduction, including repeated endpoints
+
+**Theorem.** In a minimum-order counterexample, every three-edge cut isolates a single degree-three vertex.
+
+By the [earlier reduction](PCFMinimumCounterexample.md), every vertex has degree three or four and there is no cut of size one or two. Consider a three-edge cut with two nontrivial shores. Each shore has at least three vertices, since a shore of size two would have at least four crossing edges. If all three edges meet a vertex, moving it to the other shore leaves a cut of size at most one, impossible. If exactly two meet a vertex $x$, moving $x$ to the other shore leaves a cut of size $1+(d(x)-2)$, so $d(x)=4$. In particular, $x$ has two internal neighbors. A shore with such a vertex has at least four vertices: a three-vertex shore has degree sum at most $2\binom{3}{2}+3=9$, impossible if one degree is four and the other two are at least three.
+
+The matching case was proved above. The remaining cases are as follows.
+
+### One repeated endpoint
+
+Write the cut edges as $xy,xz,wt$ with $x,w$ on the left and $y,z,t$ distinct on the right. Color the left shore by minimality. The two internal neighbor colors $A,B$ of $x$ are distinct by its conflict-free condition. On the right add a cap vertex adjacent to $y,z,t$ and color this smaller graph. Fix the image of the cap color as the left color of $x$. After removing the cap, restoring $xy,xz$ therefore gives $y,z$ exactly the same extra neighbor color that they had from the cap.
+
+There are 24 relabelings of the other four right colors. For $wt$, forbid the image of the color of $t$ from equaling the color of $w$ or its bad addition color; also forbid the image of the bad addition color of $t$ from equaling the color of $w$, omitting missing bad colors. Each of these at most three individual assignments rules out at most six of the 24 relabelings. If $y,z$ have the same color, their common image preserves a singleton at $x$ because $A,B$ differ. If they have distinct colors, only their images being exactly the unordered pair $\{A,B\}$ can destroy both singletons at $x$. Both $y,z$ avoid the cap color, so this rules out at most four more relabelings. At most $18+4<24$ are ruled out, and an allowed one restores all three edges.
+
+### Two repeated endpoints
+
+Up to relabeling the edges are $xy,xz,wy$, with $x$ the repeated left endpoint and $y$ the repeated right endpoint. On the left add $xw$ if not already present and color the resulting graph. Write $X,W$ for the distinct colors of $x,w$, and delete the added edge if there was one. The two internal neighbors of $x$ need not have distinct colors after this deletion.
+
+On the right attach a new vertex $p$ adjacent to $y,z$, and a new leaf $q$ adjacent to $y$. The resulting graph has maximum degree at most four and is smaller than the original graph because the left shore has at least four vertices. Color it by minimality. The condition at $p$ forces the colors of $y,z$ to differ. Recolor the leaf $q$, if necessary, to avoid the color of $p$: the color of $y$ and at most one bad addition color at $y$ are the only other excluded colors, and a leaf still sees a singleton. Thus the colors of $p,q$ are distinct.
+
+Fix the images of the colors of $p,q$ as $X,W$ respectively. Deleting $p,q$ and restoring the three cut edges then gives $y,z$ exactly their old neighbor-color multisets and preserves properness there. The color of $y$ is distinct from both fixed colors, and the color of $z$ is distinct from the color of $p$. Among the six remaining relabelings, the left condition at $w$ excludes at most two: only one extra incoming color can be bad, and properness was already ensured at $y$. At $x$, the distinct images of $y,z$ ensure a singleton automatically if its two old internal colors are equal. If they are distinct, avoid just the case where the images of $y,z$ form precisely that unordered pair. This eliminates at most two relabelings, both if the color of $z$ is free (two orders for the pair) and if it equals the color of $q$ (one fixed image for the color of $y$). Since $2+2<6$, some relabeling works. Only terminals' neighborhoods changed, so the glued coloring is proper conflict-free.
+
+Thus every nontrivial three-edge cut is reducible. The result strengthens the minimum-counterexample reduction to cuts of size at least four except for single degree-three vertices; it does **not** settle the full five-color conjecture.
