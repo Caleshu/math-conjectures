@@ -130,3 +130,27 @@ Take the uniform shore with five independent cycle vertices avoiding its contact
 For $b=33$, use $k=14,t=6$. The numerical bound $h(33,14,5)=156$ is below 176. The exceptional structure leaves an induced star forest on $m\ge27$ vertices upon deleting at most six. If its independence number $a$ is at least 17, this is impossible. Otherwise $14\le a\le16$. The forest has $m-a$ nontrivial stars, and at least $2(m-a)-a\ge6$ of them consist of a single edge: every other nontrivial star contributes at least two independent vertices. Add the missing endpoints of $17-a\le3$ isolated edges to a maximum independent set. The resulting 17-set induces only a matching of at most three edges in the block color, ruled out by the sparse-deletion lemma above. The spanning block therefore has circumference at least 14 (and at least 15 at 181 or more edges, using $k=15$).
 
 These are necessary conditions for a counterexample, not a proof that the short and long cycles force a nine-cycle.
+
+### The seven-cycle branch has a bipartite remainder
+
+Suppose the large block in a color of at least 176 edges has no triangle or five-cycle. By the preceding reduction, its shortest odd cycle has length seven. Let $C$ be any of its seven-cycles, write $b$ for the order of the block, and write $F$ for the graph left after deleting $C$, with $m=b-7$. Then $b\in\{32,33\}$ and $F$ is bipartite. At most $b-31$ vertices of $F$ have two neighbors on $C$.
+
+The cycle is chordless, as a chord would yield a shorter odd cycle. An outside vertex has at most two cycle contacts by the same odd-gap argument as above. Two contacts must have cyclic distance two: distance one or three gives a triangle or a five-cycle. Across an edge of $F$, any contacts of its two ends must be at cyclic distance three; distances zero, one, and two close a cycle of length three, nine, and five, respectively. For an outside path of length two, its endpoint contacts must have distance zero or three, since distance one gives a five-cycle and distance two gives a nine-cycle. Modulo seven no cycle vertex is at distance three from both 0 and 2, nor at distance in $\{0,3\}$ from both. Thus a two-contact vertex only sees zero-contact vertices in $F$ and does not share a neighbor of $F$ with any other contact-bearing vertex.
+
+If $t,o,z$ are the numbers of vertices having two, one, and zero contacts, there are at most $z$ edges of $F$ incident with the first group. Mantel's theorem on the other $m-t$ vertices gives the block edge bound
+$$7+2t+o+z+\lfloor(m-t)^2/4\rfloor=7+m+t+\lfloor(m-t)^2/4\rfloor.$$
+Comparing with the earlier lower bound $L(b)=176-\binom{34-b}{2}$ leaves the following possibilities:
+ 
+~~~python
+for b, expected in [(26, []), (27, []), (28, []), (29, []), (30, []),
+                    (31, [0]), (32, [0,1]), (33, [0,1,2])]:
+    m = b - 7
+    L = 176 - (34-b)*(33-b)//2
+    assert [t for t in range(m+1) if 7+m+t+(m-t)**2//4 >= L] == expected
+~~~
+
+At $b=31,32,33$, subtracting at most $7+m+t$ from $L(b)$ gives $e(F)\ge142,142,141$, respectively. If $F$ were nonbipartite, its shortest odd cycle would have length $\ell\ge7$. That cycle is chordless, each outside vertex has at most two contacts by the odd-gap argument, and the outside graph is triangle-free. Thus $e(F)\le\ell+2(m-\ell)+\lfloor(m-\ell)^2/4\rfloor$, largest at $\ell=7$. This gives 113, 124, or 135, respectively, a contradiction.
+
+Finally, an edge of $F$ between two one-contact vertices cannot lie in a four-cycle of $F$: the alternate three-edge path, two contact edges, and the length-four arc between the contacts on $C$ would give a nine-cycle. At $b=31$, $F$ is bipartite on 24 vertices with at least 142 edges, so each shore has size between 11 and 13 and at most two cross-edges are missing. Every edge lies in a four-cycle: each endpoint has at least eight other neighbors, so a cross-edge joins two of those alternative neighbors. Hence every cross pair of one-contact vertices is missing. If both shores have one-contact vertices, the product of their counts is at most two and their total at most three; if only one shore has them, there are at most 13. With $t=0$, this gives at most $7+144+13=164$ block edges, contradicting $L(31)=173$.
+
+The seven-cycle branch now has bipartite remainders on 25 or 26 vertices. Neither these two orders nor the triangle and pentagon branches are settled by this argument.
