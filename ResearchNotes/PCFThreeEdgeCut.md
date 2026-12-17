@@ -32,7 +32,7 @@ This is **not** a counterexample to the five-color conjecture. It rules out keep
 
 ## A two-terminal edge gadget gives a genuine cut reduction
 
-**Reduction.** A minimum-order counterexample has no matching three-edge cut for which some pair of edge labels has nonadjacent endpoints on both shores.
+**First reduction.** A minimum-order counterexample has no matching three-edge cut for which some pair of edge labels has nonadjacent endpoints on both shores. The next section removes the restriction entirely.
 
 Label that pair 0 and 1. On each shore add an edge joining terminals 0 and 1 (both have spare degree). The two smaller augmented graphs have proper conflict-free five-colorings by minimality. Delete the added edges, retaining the colors. The resulting patterns satisfy $A_0\ne A_1$, $B_0\ne B_1$, and, whenever defined,
 
@@ -45,3 +45,19 @@ Indeed, adding the lost neighbor's color at an endpoint reproduces the neighborh
 The patterns have diversity 2 or 3. Both diversity 2 glues by the equal-diversity test above. Both diversity 3 glues because either cyclic bad-color map would send one of 0 and 1 to the other's color, now forbidden. In the mixed case orient the shores so the left has diversity 2. After interchanging labels 0 and 1 if necessary, normalize $A=(0,1,0)$, $B=(0,1,2)$. Principal column 0 has at most four forbidden cells: the two properness entries and at most two bad-right-color entries; no bad-left-color entry can be in this column. Principal column 1 has at most three: its single properness entry, possibly $(B_2,a_2)$, and at most one bad-right-color entry. Thus neither column is full, and there is no four-row forbidden rectangle on both principal columns. The mixed-diversity test gives a compatible palette, contradicting minimality.
 
 An exhaustive replay of the gadget constraints checked 57,600 normalized records with no failure. The remaining matching three-edge cuts are those in which **each of the three pairs of labels has adjacent endpoints on at least one shore**. This update does not exclude those cuts or settle the five-color conjecture.
+
+## Full matching-cut reduction
+
+**Theorem.** A minimum-order counterexample has no matching three-edge cut.
+
+On a shore with nonadjacent terminals, choose any nonadjacent pair and use the added-edge gadget above. The two shores need not choose the same pair. On a shore whose terminals form a triangle, simply use a proper conflict-free five-coloring by minimality; its terminal colors are necessarily distinct. Thus both shores have diversity 2 or 3, and any diversity-two shore used the gadget.
+
+* If both have diversity two, the equal-diversity test glues them.
+* If one has diversity two, orient it as the left shore, and number its chosen pair 0 and 1. The mixed-case column bounds just proved require only the **left** added-edge constraints: the colors $B_i$ need to be distinct, but no condition on the right $b_i$ other than the usual $b_i\ne B_i$ is used. Hence this glues.
+* If both have diversity three and either shore used the gadget, its pair forbids a directed 3-cycle in that shore's bad-color map, irrespective of what the other shore did. Again the equal-diversity test glues them.
+
+It remains to take both shores with terminal triangles, and only the bad case of the equal-diversity test needs repair. On one shore label the vertices $0,1,2$ cyclically so their colors are $0,1,2$ and the bad addition at terminal $i$ has color $i+1$ modulo 3. Each terminal sees the other two triangle colors. Therefore its third internal neighbor $q_i$ must exist and have color $i-1$: otherwise the two triangle colors would both be singletons, or the bad addition would not be $i+1$.
+
+Recolor any terminal $i$ with one of the two colors unused on the triangle. Both are proper at $i$, because its entire internal neighborhood uses the other two triangle colors. At $q_i$, after temporarily removing $i$ from the neighborhood, at most one of those two colors can fail to restore a singleton, so choose the other if necessary. The neighborhood of $i$ does not change. Terminal $i+1$ now sees three different colors: the new color at $i$, the color of terminal $i-1$, and its own third internal neighbor's old color $i$. Terminal $i-1$ sees the new color at $i$ exactly once. No other neighborhood on the shore changes. Thus the shore remains proper conflict-free and still has three distinct terminal colors, but now has **no** bad addition color at $i+1$. The sole gluing obstruction is gone.
+
+This excludes every matching three-edge cut. Three-edge cuts with a repeated endpoint, and the full five-color conjecture, are not addressed here.
