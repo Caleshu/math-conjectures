@@ -29,3 +29,19 @@ An independent exact replay enumerated five ordered endpoint equality patterns p
 On each shore take a triangle with a private leaf at each triangle vertex. Connect corresponding triangle vertices across the shores. On each side give the triangle the cyclic colors 0, 1, 2 and give each leaf its triangle vertex's preceding color in that cycle. Each of the original shore colorings is proper conflict-free. At a boundary vertex the preceding color is repeated and the next is its sole singleton, so the bad colors on both shores form the same directed 3-cycle. No global palette permutation glues these two fixed colorings.
 
 This is **not** a counterexample to the five-color conjecture. It rules out keeping arbitrary shore colorings fixed during matching three-edge-cut gluing. A proof via this route needs compatible recolorings or a different way of choosing the initial shore colorings.
+
+## A two-terminal edge gadget gives a genuine cut reduction
+
+**Reduction.** A minimum-order counterexample has no matching three-edge cut for which some pair of edge labels has nonadjacent endpoints on both shores.
+
+Label that pair 0 and 1. On each shore add an edge joining terminals 0 and 1 (both have spare degree). The two smaller augmented graphs have proper conflict-free five-colorings by minimality. Delete the added edges, retaining the colors. The resulting patterns satisfy $A_0\ne A_1$, $B_0\ne B_1$, and, whenever defined,
+
+$$
+a_0\ne A_1,\quad a_1\ne A_0,\quad b_0\ne B_1,\quad b_1\ne B_0.
+$$
+
+Indeed, adding the lost neighbor's color at an endpoint reproduces the neighborhood color multiset in the successfully colored augmented shore. These conditions do not require the endpoint to have a singleton immediately after the added edge is deleted: the bad-addition rule still applies to an arbitrary multiset of at most three colors. All vertices off the cut retain their witnesses.
+
+The patterns have diversity 2 or 3. Both diversity 2 glues by the equal-diversity test above. Both diversity 3 glues because either cyclic bad-color map would send one of 0 and 1 to the other's color, now forbidden. In the mixed case orient the shores so the left has diversity 2. After interchanging labels 0 and 1 if necessary, normalize $A=(0,1,0)$, $B=(0,1,2)$. Principal column 0 has at most four forbidden cells: the two properness entries and at most two bad-right-color entries; no bad-left-color entry can be in this column. Principal column 1 has at most three: its single properness entry, possibly $(B_2,a_2)$, and at most one bad-right-color entry. Thus neither column is full, and there is no four-row forbidden rectangle on both principal columns. The mixed-diversity test gives a compatible palette, contradicting minimality.
+
+An exhaustive replay of the gadget constraints checked 57,600 normalized records with no failure. The remaining matching three-edge cuts are those in which **each of the three pairs of labels has adjacent endpoints on at least one shore**. This update does not exclude those cuts or settle the five-color conjecture.
