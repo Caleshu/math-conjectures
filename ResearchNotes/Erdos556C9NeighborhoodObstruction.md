@@ -193,3 +193,73 @@ A row of degree at most two misses at least $p-2$ columns, so at most two rows o
 If $a\ge13$, choose 13 vertices of this independent shore and four vertices of $C$ not contacted by it. The only red edges on this 17-set lie inside the four-set, contradicting the two-color ingredient at the start of the note. If $a=p=12$, then $D\le3$, so all vertices are high and every same-shore pair has a common neighbor. The no-shared-neighbor argument works on either shore, so each uses at most one contact. Since $t\ge1$, choose a shore containing a removed two-contact vertex and add it back to its 12 vertices in $H$. The resulting 13 vertices are still independent in $F$ and use at most three contacts, yielding the same contradiction.
 
 The remaining branches start with a triangle or a five-cycle in the large block; a proof for unrestricted colorings is still missing.
+
+### A triangle-free large block has at least 29 vertices
+
+Suppose the large block $B$ is triangle-free. It contains a shortest odd cycle $C$ of length five by the previous sections. Put $F=B-V(C)$, $m=b-5$, and let $T,O,Z$ denote the vertices with two, one or zero neighbors on $C$, with respective sizes $t,o,z$. No vertex has three neighbors on $C$ because $B$ is triangle-free. For orders $b=26,27,28$ the earlier edge floors $L$ are $148,155,161$ respectively.
+
+**Contraction rule.** An edge $xy$ of $F$ with $x\in T$ and $y\in T\cup O$ lies on no four-cycle of $F$. Indeed the two contact sets are disjoint, and each vertex of $C$ outside the contact pair of $x$ is adjacent on $C$ to one of that pair. A complementary three-edge path from $x$ to $y$ on a four-cycle would join the two adjacent contacts via two more edges. Together with the other four-edge arc on $C$ this makes a nine-cycle.
+
+**Case 1: no edge of the indicated type.** Then $T$ is independent and sends edges in $F$ only to $Z$. Write $d$ for its maximum degree in $F$ (zero for $T=\varnothing$), and $q=m-t$. The graph $F-T$ has an independent $d$-set, the neighborhood of a vertex attaining $d$ (the empty set when $d=0$). If $2d\ge q$, put $r=q-d$ and let $k$ be the independence number of the remaining $r$ vertices. Each vertex of the independent $d$-set sends at most $k$ edges to the remainder by triangle-freeness. The remainder has a vertex cover of size $r-k$, so its edge count is at most $(r-k)r$. Thus $e(F-T)\le dk+(r-k)r\le dr$. For $2d<q$ use Mantel's bound instead. This bounds $e(B)$ by $5+2t+o+\min(\lfloor m^2/4\rfloor,td+e_{\max}(F-T))$.
+
+The scan below shows that the only possibilities reaching $L$ are at $b=28$, with $(t,z,d)=(12,11,11)$ or $(13,10,10)$. In either case $o=0$, and hitting the edge floor forces every edge between $T$ and $Z$ to be present. Two distinct vertices in $T$ have simple paths of lengths four and six within that complete bipartite graph. Choose distinct cycle contacts for the endpoints. If they are at distance two on $C$, use the length-four path and length-three arc; if adjacent, use the length-six path and length-one arc. The two contact edges close a nine-cycle in either case.
+
+**Case 2: an indicated edge $xy$ exists.** Contract it in $F$ to obtain $J$ of order $n=m-1$ and size $e-1$ where $e=e(F)$. The endpoints have no common neighbor, so only the contracted edge is lost. By the contraction rule a triangle cannot be created.
+
+If $J$ is nonbipartite, let $\ell\ge5$ be the length of a shortest odd cycle. It is chordless. An outside vertex with three or more contacts would have cyclic gaps of length at least two, at least one odd, and that odd gap would have length at most $\ell-4$. Thus the gap and the two contact edges would form a shorter odd cycle. Mantel's bound on the outside then gives
+$$e-1\le \ell+2(n-\ell)+\left\lfloor(n-\ell)^2/4\right\rfloor\le \left\lfloor(n-1)^2/4\right\rfloor+1,$$
+where the middle expression is maximized at $\ell=5$. Compare this with $e\ge L-5-2m$: orders 26 and 27 are impossible, and order 28 requires $110\le e\le112$. At that order the contact deficit $2m-(2t+o)=o+2z$ is at most two, so $z\le1$ and there are at most two vertices outside $T$. No four-cycle in $F$ can contain a vertex of $T$: its two neighbors on the four-cycle would have to lie in $Z$ by the contraction rule. Nor can one avoid $T$. But four-cycle-freeness gives $\sum_v \binom{\deg_F(v)}{2}\le\binom m2$, since each pair has at most one common neighbor. For $m=23$ and $e\ge110$ Cauchy–Schwarz gives a lower bound $\tfrac12((2e)^2/23-2e)$ already greater than $\binom{23}2$. This excludes the nonbipartite contraction.
+
+If $J$ is bipartite with shore sizes $a,p$ and merged vertex on the $a$-shore, then $U=F-\{x,y\}$ has shore sizes $A=a-1,P=p$ and at most $D=ap-(e-1)$ missing cross-edges. In all rows the scan gives $D<A+P-3$ and $D<2\min(A,P)-3$. For an edge of $U$ joining two vertices of degree at least two in $U$, let $r,s\ge1$ be the sizes of their alternate neighbor sets. If that edge lies in no four-cycle, there are at least $(A-1-r)+(P-1-s)+rs\ge A+P-3$ missing edges. So every edge between vertices of degree at least two lies in a four-cycle. Also at most one vertex of $U$ has degree at most one, since two such vertices would miss at least $2\min(A,P)-3$ edges even after allowing for overlap.
+
+Delete the low-degree vertex if present; it uses at least opposite-shore size minus one missing edges and contributes at most two contacts. Among the remaining vertices, every cross-pair joining a double-contact vertex to any positive-contact vertex must be missing by the contraction rule. If the two shores have double/single counts $(t,o),(u,v)$, this costs $tu+tv+ou$ missing edges for $2(t+u)+o+v$ contacts. Allowing four contacts from $x,y$ then gives the following complete integer check.
+
+~~~python
+def M(h):
+    return h*h//4
+
+def contacts(A, P, D):
+    return max(2*(t+u)+o+v
+               for t in range(A+1) for o in range(A-t+1)
+               for u in range(P+1) for v in range(P-u+1)
+               if t*u+t*v+o*u <= D)
+
+no_edge, equality, contracted, counts = [], [], [], []
+for b, L in [(26,148), (27,155), (28,161)]:
+    m, n = b-5, b-6
+    bounds = []
+    for t in range(m+1):
+        q = m-t
+        for z in range(q+1):
+            o = q-z
+            for d in range((z if t else 0)+1):
+                f = d*(q-d) if 2*d >= q else M(q)
+                bound = 5+2*t+o+min(M(m), t*d+f)
+                bounds.append(bound)
+                if bound >= L:
+                    equality.append((b,t,z,d,bound))
+    no_edge.append(max(bounds))
+
+    bounds = []
+    for e in range(max(L-5-2*m, M(m-2)+3), M(n)+2):
+        for a in range(1,n):
+            A, P = a-1, n-a
+            D = a*P-e+1
+            if D < 0:
+                continue
+            assert D < min(A+P-3, 2*min(A,P)-3)
+            c = contacts(A,P,D)
+            if D >= P-1:
+                c = max(c, 2+contacts(A-1,P,D-P+1))
+            if D >= A-1:
+                c = max(c, 2+contacts(A,P-1,D-A+1))
+            bounds.append(9+e+c)
+    contracted.append(max(bounds))
+    counts.append(len(bounds))
+assert no_edge == [137,149,161]
+assert equality == [(28,12,11,11,161), (28,13,10,10,161)]
+assert counts == [1,20,42]
+assert contracted == [130,142,154]
+~~~
+
+Thus orders 26–28 are impossible when the large block is triangle-free. A hypothetical counterexample must still have a large block containing a triangle or a triangle-free large block of order 29–33 containing a pentagon. This does not settle the nine-cycle case.
