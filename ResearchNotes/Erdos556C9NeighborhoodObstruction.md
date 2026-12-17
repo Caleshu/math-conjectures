@@ -154,3 +154,42 @@ At $b=31,32,33$, subtracting at most $7+m+t$ from $L(b)$ gives $e(F)\ge142,142,1
 Finally, an edge of $F$ between two one-contact vertices cannot lie in a four-cycle of $F$: the alternate three-edge path, two contact edges, and the length-four arc between the contacts on $C$ would give a nine-cycle. At $b=31$, $F$ is bipartite on 24 vertices with at least 142 edges, so each shore has size between 11 and 13 and at most two cross-edges are missing. Every edge lies in a four-cycle: each endpoint has at least eight other neighbors, so a cross-edge joins two of those alternative neighbors. Hence every cross pair of one-contact vertices is missing. If both shores have one-contact vertices, the product of their counts is at most two and their total at most three; if only one shore has them, there are at most 13. With $t=0$, this gives at most $7+144+13=164$ block edges, contradicting $L(31)=173$.
 
 The seven-cycle branch now has bipartite remainders on 25 or 26 vertices. Neither these two orders nor the triangle and pentagon branches are settled by this argument.
+
+### Neither remaining seven-cycle shape is possible
+
+**Conclusion.** In a hypothetical counterexample, the large block of every color with at least 176 edges contains a triangle or a five-cycle. This closes the shortest-odd-cycle-seven branch, not the nine-cycle Ramsey problem.
+
+Suppose the block color is red and its shortest odd cycle $C$ has length seven. Use the notation of the preceding section. Delete the $t$ two-contact vertices from $F$ to give $H$, with inherited bipartition of sizes $a\ge p$. Each vertex of $H$ has at most one contact on $C$. The earlier bound of $z$ on the number of edges of $F$ incident with two-contact vertices gives $e(B)\le b+t+e(H)$. Therefore the triples $(b,t,h)$, with $h$ a lower bound on $e(H)$, are
+$(32,0,143),(32,1,142),(33,0,143),(33,1,142),(33,2,141)$.
+
+Let $D=ap-e(H)$. Using $a+p=b-7-t$ and $D\le ap-h$, the possible shore sizes satisfy
+$$ D<3(p-2),\qquad D<p+2a-7. $$
+The only possibilities with $a<13$ are $a=p=12$ and $t\ge1$, with $D\le3$. For completeness, the small integer check is:
+
+~~~python
+balanced = []
+for b, t, h in [(32,0,143), (32,1,142), (33,0,143), (33,1,142), (33,2,141)]:
+    n = b-7-t
+    for p in range(1,n//2+1):
+        a = n-p
+        M = a*p-h
+        if M < 0:
+            continue
+        assert M < min(3*(p-2), p+2*a-7)
+        if a < 13:
+            balanced.append((b,t,a,p,M))
+assert balanced == [(32,1,12,12,2), (33,2,12,12,3)]
+~~~
+
+Call a vertex on the $a$-shore high if its degree in $H$ is at least three. Two high vertices $u,v$ with different contacts on $C$ cannot share a neighbor in $H$. Otherwise the length-two path forces their contacts to be at cyclic distance three. Any length-four path in $H$ between $u$ and $v$ then closes a red nine-cycle via the contacts and the length-three arc on $C$. If no such path exists, each other vertex $w$ on the shore must miss at least $\min(d_2,d_1-1)$ columns of $H$, where $d_1=d_H(u)\ge d_2=d_H(v)\ge3$. Indeed, $w$ either misses the entire neighborhood of $v$, or has a neighbor $y$ there and must miss every neighbor $x\ne y$ of $u$ (else $u,x,w,y,v$ is the required path). Counting misses in the rows of $u,v$ as well gives
+$$
+D\ge(p-d_1)+(p-d_2)+(a-2)(d_2-1)
+\ge p+2a-7.
+$$
+The second inequality uses $d_1\le p$, $d_2\ge3$, and $a\ge3$. This contradicts the bound on $D$.
+
+A row of degree at most two misses at least $p-2$ columns, so at most two rows on the large shore have low degree. If four distinct contacts occur there, choose one witness per contact. If $k\le2$ witnesses have low degree, the other $4-k$ have pairwise disjoint neighborhoods and therefore total degree at most $p$. The four chosen rows alone miss at least $4p-(p+2k)\ge3p-4>D$, a contradiction. Thus that shore contacts at most three cycle vertices.
+
+If $a\ge13$, choose 13 vertices of this independent shore and four vertices of $C$ not contacted by it. The only red edges on this 17-set lie inside the four-set, contradicting the two-color ingredient at the start of the note. If $a=p=12$, then $D\le3$, so all vertices are high and every same-shore pair has a common neighbor. The no-shared-neighbor argument works on either shore, so each uses at most one contact. Since $t\ge1$, choose a shore containing a removed two-contact vertex and add it back to its 12 vertices in $H$. The resulting 13 vertices are still independent in $F$ and use at most three contacts, yielding the same contradiction.
+
+The remaining branches start with a triangle or a five-cycle in the large block; a proof for unrestricted colorings is still missing.
