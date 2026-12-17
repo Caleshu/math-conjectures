@@ -43,3 +43,11 @@ color:  2  3  2  0  0  0  1  1  3  3  1  0  2  2  1  0  1  1
 ```
 
 Each listed edge color avoids the original endpoint colors, and each original vertex sees a singleton. Thus this example needs four ordinary colors and seven disjoint colors. The ordinary upper bound also follows from [Jiménez et al., Proposition 1.8(ii)](https://arxiv.org/html/2308.00170): a proper odd coloring is already proper conflict-free when degrees are at most four.
+
+## Five colors when one bipartition class has degree at most two
+
+This broader formulation allows leaves and multiple length-two paths with the same endpoints; the direct argument here was supplied by Claude Opus and independently checked.
+
+Let $G$ be bipartite of maximum degree four, with each vertex of $U$ of degree at most two in bipartition $(U,V)$. On $V$ form the simple graph joining every pair that are the two neighbors of a vertex of $U$. Its maximum degree is at most four, so a greedy proper five-coloring gives each degree-two vertex of $U$ two differently colored neighbors.
+
+Now color $U$ in arbitrary order. For any $u$ there are at least three colors different from the colors of its at most two neighbors. For each vertex $v\in N(u)$ whose neighborhood is being completed by coloring $u$, at most one color is bad: among the previous at most three colors, an added color destroys all singletons only by repeating the sole singleton, or by repeating the sole existing color when there is no singleton. If no neighbor was previously colored, all colors work. There are at most two vertices $v$ to check, so one of the three proper choices works. Every nonisolated vertex of $V$ is checked at its last neighbor, and each nonisolated vertex in $U$ already has a singleton. Therefore the graph has a proper conflict-free five-coloring.
