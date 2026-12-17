@@ -1,6 +1,6 @@
 # A triangle reduction and the limits of three-edge-cut gluing
 
-**Status: partial progress, not a solution.** This note concerns ordinary proper conflict-free five-coloring in the degree-four case of [Caro, Petruševski and Škrekovski, Conjecture 6.4](https://arxiv.org/html/2203.01088#S6.Thmconjecture4). It extends the [minimum-counterexample reductions](PCFMinimumCounterexample.md). AI-assisted derivation and checking; no priority claim.
+**Status: partial progress, not a solution.** This note concerns ordinary proper conflict-free five-coloring in the degree-four case of [Caro, Petruševski and Škrekovski, Conjecture 6.4](https://arxiv.org/html/2203.01088#S6.Thmconjecture4). It extends the [minimum-counterexample reductions](PCFMinimumCounterexample.md). The three-edge-cut reduction here was derived independently; [aadrianvv's November write-up](https://github.com/aadrianvv/solved-conjectures/blob/e273a13686582651524a9e19ad5a0ecebce8cd8e/research/2026-11-25-target-shortlist/03-conflict-free-colouring.md) already reports the reduction and proves 3-connectivity. The two-vertex argument in the final section follows that earlier source. AI-assisted derivation and checking; no priority claim.
 
 ## A triangle with three degree-three vertices is reducible
 
@@ -107,3 +107,11 @@ Indeed, fix the palette on $H_1$ and identify the colors at $u,v$ in $H_2$ with 
 Consequently, if a two-vertex separator occurs in a smallest counterexample, **one augmented component must force the same color on $u,v$ in every proper conflict-free five-coloring, and the other must force different colors**. Neither side can allow both relations.
 
 For example, a side where $u,v$ have the same pair of neighbors $a,b$ always permits the different-color relation. Recolor $u,v$ with two different colors outside the colors of $a,b$. There are at least three unordered pairs to choose from. At each of $a,b$, the only possible failure is duplicating the unordered pair of its other two neighbors when they have distinct colors. This excludes at most two pairs altogether. The neighborhood conditions at $u,v$ already hold, and no other condition changes. In particular, the shared-neighbor-pair configuration cannot occur on both sides of a minimum-counterexample separator.
+
+### Completion: the earlier proof rules out the opposite forced relations
+
+This final step comes from [aadrianvv's November proof](https://github.com/aadrianvv/solved-conjectures/blob/e273a13686582651524a9e19ad5a0ecebce8cd8e/research/2026-11-25-target-shortlist/03-conflict-free-colouring.md#L57-L63). If neither smaller graph permits different colors at $u,v$, use the equal-color gluing case above. Otherwise keep a coloring with different colors on a smaller graph that permits it. In the other graph add the edge $uv$ before coloring by minimality; both augmented degrees are three, so this is permitted. Align the two terminal colors and then delete the new edge.
+
+On the unaugmented side each terminal sees two distinct colors, since it had degree two in a proper conflict-free coloring. A monochromatic pair contributed by the other side cannot destroy both singletons. If the other pair is distinct, its only failure is to coincide with the unaugmented pair. As above each terminal excludes at most two of the six relabelings fixing the terminal colors. At least two relabelings therefore work. The restored graph is proper conflict-free, a contradiction.
+
+Thus a smallest counterexample must be **3-vertex-connected**, as in the earlier write-up. No claim about forcing equality in arbitrary isolated shores is needed. The full five-color conjecture remains open.
