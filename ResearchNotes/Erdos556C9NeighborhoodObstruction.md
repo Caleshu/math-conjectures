@@ -263,3 +263,58 @@ assert contracted == [130,142,154]
 ~~~
 
 Thus orders 26–28 are impossible when the large block is triangle-free. A hypothetical counterexample must still have a large block containing a triangle or a triangle-free large block of order 29–33 containing a pentagon. This does not settle the nine-cycle case.
+
+### The triangle-free block cannot have order 29 either
+
+Keep the pentagon notation above, now with $b=29$, $m=24$, and $e(B)\ge166$. Call a cross-contact edge special if it joins a vertex of $T$ to one of $T\cup O$ in $F$. Such an edge is on no four-cycle in $F$.
+
+**Path restriction.** No simple four-edge path in $F$ joins two vertices of $T$. Label the contacts of the first endpoint $0,2$ modulo five. If a contact of the second endpoint is at distance two on $C$ from either, the three-edge arc of $C$, the two contact edges, and the path give a nine-cycle. Avoiding both distance-two possibilities leaves only label $1$, not enough for the second endpoint. In particular two vertices of $Z$ have at most two common neighbors in $T$, since three such common neighbors would make a four-edge path between two of them through the third. If there are $j=kt+r$ edges between $T$ and $Z$, where $0\le r<t$, counting pairs of $Z$-neighbors at each vertex of $T$ and balancing degrees gives $t\binom{k}{2}+rk\le z(z-1)$. Also $j\le t+z(z-1)$ by $\binom{d}{2}\ge d-1$; for $t=0$ take $j=0$.
+
+**No special edge.** In the preceding no-edge count replace $td$ by the largest $j\le td$ satisfying the balancing bound. The scan leaves only $(t,z,d)=(0,z,0)$ for $0\le z\le7$, hence $e(F)\ge137+z$. The shortest-odd-cycle bound above makes $F$ bipartite, since a nonbipartite triangle-free graph of order 24 has at most 133 edges. The unordered shore sizes are among $(10,14),(11,13),(12,12)$, with deficit $D\le ap-137$ for shore sizes $a,p$. In each case $\min(a,p)-D\ge5$. Thus every vertex has degree at least five and any same-shore pair at least five common neighbors, since the missing edges incident to that pair are distinct. Both shores have a contact-bearing vertex: there are at least 17 and the larger shore has at most 14.
+
+Any opposite-shore pair $x,y$ has simple paths of lengths three, five, and seven. For a path of length $2h+1$, choose $h$ distinct intermediate vertices in the shore of $x$, different from $x$, with the last a neighbor of $y$. Join successive vertices on that shore by distinct common neighbors avoiding $y$. The degree and common-neighbor bounds suffice for $h\le3$. Choose $x,y$ with contacts on $C$. If the contacts coincide, the length-seven path closes a nine-cycle with the two contact edges. If their distances on $C$ are one or two, use the length-three or length-five path, with the four-edge or two-edge arc, respectively.
+
+**Special edge and $e(F)\le123$.** The edge floor gives $e(F)\ge113$ and $o+2z\le10$. Remove $Z$ and discard edges internal to $O$. The graph left on $q=24-z$ vertices is triangle-free and four-cycle-free because every surviving edge is special. For each vertex, its neighbors and its distinct distance-two vertices account for at most $q-1$ vertices, so the sum of its neighbors' degrees is at most $q-1$. Summing and applying Cauchy–Schwarz gives at most $q\sqrt{q-1}/2$ edges, hence at most 57. Restoring the discarded edges adds at most $o^2/4+oz+z^2/4+t+z(z-1)$. Since $o^2/4+oz\le25-z^2$, $t\le24-z$, and $z\le5$, the total is at most $106+z^2/4-2z\le106$, a contradiction.
+
+**Special edge and $e(F)\ge124$.** Contract a special edge to form a 23-vertex triangle-free graph $J$ with $e(F)-1\ge123$ edges. The nonbipartite bound is 122, so $J$ is bipartite; Mantel gives $e(F)\le133$. Run the preceding bipartite-contraction count with these values. Only two rows admit $e(B)\ge166$, both with $D=0$. In either, the uncontracted vertices $U$ form a complete bipartite graph with at least nine vertices on each shore. Each shore contains at most one vertex of $T$ by the path restriction, and the two shores cannot both contain one: the edge between them would be special and on a four-cycle. Thus $U$ has at most $|U|+1=23$ contacts, short of the 26 and 24 contacts required in the two rows.
+
+Here are the two integer checks, reusing the functions above.
+
+~~~python
+surviving = []
+for t in range(25):
+    q = 24-t
+    for z in range(q+1):
+        for d in range((z if t else 0)+1):
+            j = t*d
+            while j:
+                k, r = divmod(j,t)
+                if t*k*(k-1)//2+r*k <= z*(z-1):
+                    break
+                j -= 1
+            f = d*(q-d) if 2*d >= q else M(q)
+            if 5+2*t+q-z+min(144,j+f) >= 166:
+                surviving.append((t,z,d))
+assert surviving == [(0,z,0) for z in range(8)]
+
+rows, surviving = 0, []
+for e in range(124,134):
+    for a in range(1,23):
+        A, P = a-1, 23-a
+        D = a*P-e+1
+        if D < 0:
+            continue
+        rows += 1
+        assert D < min(A+P-3, 2*min(A,P)-3)
+        c = contacts(A,P,D)
+        if D >= P-1:
+            c = max(c, 2+contacts(A-1,P,D-P+1))
+        if D >= A-1:
+            c = max(c, 2+contacts(A,P-1,D-A+1))
+        if 9+e+c >= 166:
+            surviving.append((e,a,P,D,c))
+assert rows == 44
+assert surviving == [(131,10,13,0,26),(133,11,12,0,24)]
+~~~
+
+Consequently the triangle-free dense block, if it exists, has order 30–33. The triangle branch is unchanged; the nine-cycle Ramsey claim remains open.
