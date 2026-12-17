@@ -4,6 +4,9 @@ These write-ups record scoped results and obstructions separately from the repos
 
 | Topic | Result |
 |---|---|
+| Proper conflict-free five-coloring, maximum degree four | [Three-edge-cut reductions](PCFThreeEdgeCut.md), [matching four-edge cuts with terminal cycles](PCFAlignedFourEdgeCut.md), and [four-edge cuts with repeated endpoints](PCFTwoCapFourEdgeCut.md). The full conjecture remains open. |
+| [Sun’s zero-sum conjecture 1.1(i)](SunZeroSumConjecture11i.md) | Includes the [case of even modulus with at most three odd entries](SunZeroSumThreeOdd.md). Unrestricted parity counts remain open. |
+| Sinclair’s radial log-concavity (Conjecture B) | [All simple matroids of rank at most four](SinclairRadialLogConcavityRankFour.md) and [a separated rank-five family](SinclairRadialLogConcavitySeparatedRankFive.md). The general conjecture remains open. |
 | [Erdős #614](Erdos614/) | Exact extremal number and equality cases throughout the ERSS band; a further range for large $k$. |
 | [Erdős #556, nine-cycle case](Erdos556C9NeighborhoodObstruction.md) | A four-vertex neighborhood restriction for hypothetical counterexamples; unrestricted colorings are not settled. |
 | [Calkin–Wilf](CalkinWilf.md) | Small-digit monotonicity, the first binary exception, eventual monotonicity for product-form digit sets, and exact lower growth below the first linear cap. |
