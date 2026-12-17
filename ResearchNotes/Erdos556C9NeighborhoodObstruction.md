@@ -97,3 +97,36 @@ assert d[32] == 175
 ~~~
 
 The densest color has at least $528/3=176$ edges, proving the reduction. The remaining case is a densest color with a nonbipartite block of order at least nine; no claimed solution of that case follows.
+
+### Sharper reduction: a short odd cycle and a long cycle in one large block
+
+In a hypothetical counterexample, every color with at least 176 edges has exactly one block of order at least 26. This block is nonbipartite and contains a cycle of length 3, 5 or 7 as well as a cycle of length at least 14 (at least 15 if the block has fewer than 33 vertices). Smaller nonbipartite blocks are not excluded.
+
+**Order.** By [Brandt's short-cycle theorem](https://doi.org/10.1016/S0166-218X(97)00032-2), a nonbipartite $C_9$-free block of order $b\ge9$ and more than $(b-1)^2/4+1$ edges must have circumference at most eight. In that case Kopylov's theorem (stated as Theorem 1.3 in [Füredi–Kostochka–Verstraëte](https://kostochk.web.illinois.edu/docs/2017/jctb16fv.pdf#page=3) with $k=9$) bounds its edge count by $\max(2b+7,4b-10)$. Thus for $9\le b\le25$ take the maximum of these and $\lfloor(b-1)^2/4\rfloor+1$ as the nonbipartite budget. Also allow $\lfloor b^2/4\rfloor$ for $b\le24$, the cutoff for bipartite blocks proved above; for $b\le8$ allow the complete graph. Substituting these budgets into the same recurrence gives 175 again:
+
+~~~python
+def budget(b):
+    if b <= 8:
+        return b*(b-1)//2
+    return max(2*b+7, 4*b-10, (b-1)**2//4+1,
+               b*b//4 if b <= 24 else 0)
+
+d = [0]
+for s in range(1, 33):
+    d.append(max(budget(b)+d[s-b+1] for b in range(2, min(25,s+1)+1)))
+assert d[32] == 175
+~~~
+
+Consequently there is a block of order $b\ge26$; two cannot fit into the 32-unit budget. All other blocks together have at most $\binom{34-b}{2}$ edges, since their total budget is at most $33-b$ and $\binom{r+1}{2}$ is superadditive in the budget $r$. For $b=26$ through 33 the resulting lower bounds on edges in the large block are 148, 155, 161, 166, 170, 173, 175, 176.
+
+**Short odd cycle.** Suppose the block's shortest odd cycle has length $\ell\ge11$. It has no chord. An outside vertex cannot have three neighbors on it: the gaps between successive neighbors are at least two (otherwise a triangle), and an odd gap plus the two edges to the outside vertex would make a shorter odd cycle. The outside graph is triangle-free, giving the edge bound $\ell+2(b-\ell)+\lfloor(b-\ell)^2/4\rfloor$. It decreases with $\ell$. At $\ell=11$, adding the other blocks' allowance gives, for $b=26$ through 33, respectively 125, 128, 132, 138, 145, 154, 164, 176.
+
+Only equality at $b=33,\ell=11$ remains. Equality means two cycle contacts per outside vertex and, by the equality case of Mantel's theorem, a copy of $K_{11,11}$ on the outside. A contact pair for one vertex has cyclic distance two: the odd arc between its contacts must have length at least nine. Across opposite outside shores any two contacts must be at cyclic distance one or three. Coincidence would give a triangle using the cross-edge, and an even arc of length at most six would close the three-edge path through the two outside vertices to a shorter odd cycle. Label one contact pair $\{0,2\}$ modulo 11; the only compatible pairs across from it are $\{1,3\}$ and $\{10,1\}$. If both occur, the only pair compatible with both is $\{0,2\}$. Hence one shore uses a uniform pair and the other uses at most three cycle vertices overall (if that other shore is uniform, interchange roles and repeat the same pair check).
+
+Take the uniform shore with five independent cycle vertices avoiding its contacts. Once those contacts are removed there is an isolated vertex and a path of order eight, so this independent 16-set exists. At least six cycle vertices have no outside neighbors in the block color. One lies outside the 16-set and has only two neighbors total, contradicting the seven-neighbor restriction for independent 16-sets. This rules out shortest odd cycle length at least 11; length nine was forbidden already.
+
+**Long cycle.** Apply [Füredi–Kostochka–Verstraëte, Theorem 1.4](https://kostochk.web.illinois.edu/docs/2017/jctb16fv.pdf#page=3). For $26\le b\le32$, use $k=15,t=7$ (so $b\ge3t$). If the circumference is below 15, either the edge count is at most $h(b,15,6)=6b-18$, strictly below every corresponding lower bound above, or the block is a subgraph of $H_{b,15,7}$. The latter has an independent set of size $b-8\ge18$, contradicting the two-color forcing on 17 vertices.
+
+For $b=33$, use $k=14,t=6$. The numerical bound $h(33,14,5)=156$ is below 176. The exceptional structure leaves an induced star forest on $m\ge27$ vertices upon deleting at most six. If its independence number $a$ is at least 17, this is impossible. Otherwise $14\le a\le16$. The forest has $m-a$ nontrivial stars, and at least $2(m-a)-a\ge6$ of them consist of a single edge: every other nontrivial star contributes at least two independent vertices. Add the missing endpoints of $17-a\le3$ isolated edges to a maximum independent set. The resulting 17-set induces only a matching of at most three edges in the block color, ruled out by the sparse-deletion lemma above. The spanning block therefore has circumference at least 14 (and at least 15 at 181 or more edges, using $k=15$).
+
+These are necessary conditions for a counterexample, not a proof that the short and long cycles force a nine-cycle.
