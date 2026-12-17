@@ -4,6 +4,8 @@
 
 Let \(S(H)\) subdivide each edge of \(H\) once. The bipartition is the set of original vertices and the set of subdivision vertices. A proper conflict-free (PCF) coloring is proper, and each nonisolated vertex has a neighbor whose color appears exactly once in its neighborhood.
 
+The ordinary five-color bound for these subdivisions follows more generally from [Ahn, Im and Oum](https://arxiv.org/abs/2208.08330), who show that the subdivision of any graph of chromatic number at most five admits a PCF five-coloring. The calculations here concern the extra cost of requiring disjoint palettes, and give short explicit colorings for the examples.
+
 ## Exact example: the once-subdivided complete graph on five vertices
 
 \(S(K_5)\) needs exactly **five** colors ordinarily, but **seven** if the palettes used on its two bipartition classes must be disjoint.
