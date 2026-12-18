@@ -4,6 +4,18 @@ These write-ups record scoped results and obstructions separately from the repos
 
 | Topic | Result |
 |---|---|
+| [Mukherjee–Ray greatest-tree threshold](MukherjeeRayGreatestTreeThreshold.md) | No greatest tree from order $2p-1$ onward; exact predicted cutoff for 6–20 leaves. |
+| [Mukherjee–Ray maximal-tree classification](MukherjeeRayMaximalFrontier.md) | All-order maximal polynomials and graph counts for six, seven, and eight leaves. |
+| [Ordered crossing for trees](TreeConnectedZeroForcingSingleCrossing.md) | Two crossings in either orientation at every order from eight; credits the earlier refutation for a fixed orientation. |
+| [Unicyclic graphs with one attachment](UnicyclicConnectedZeroForcingSingleAttachment.md) | Unimodality throughout the class; minimum of seven vertices for unicyclic failure of log-concavity. |
+| [Unicyclic extrema](UnicyclicConnectedZeroForcingExtrema.md) | No least or greatest profile when the leaf count is three less than the order (order at least five). |
+| [Subcubic dissociation equality](LiYangXuJinMinimumOrderDissociationEquality.md) | Classifies equality in inequality (3) of Li–Yang–Xu–Jin. |
+| [Exactly-once patterns](MansourExactlyOnceCompositionsMultisets.md) | Classifies all 541 length-five patterns on fixed multisets and compares inherited pattern classes across hosts. |
+| [Rational q-FiboCatalan positivity](RationalQFiboCatalanPositivity.md) | Nonnegative integer coefficients in the coprime and gcd-two cases. |
+| [So spectral uniqueness](SoSpectralUniquenessLargePrimeDyadic.md) | A large-prime dyadic family, not the unrestricted question. |
+| [Thawinrak magic positivity](ThawinrakMagicPositivityAlternate.md) | Alternate counterexample with the prior disproof credited. |
+| [Gordon game search](GordonGameSearch/) | Replayable order-23 witness with credit for the known winning color, plus a reproducible search packet. |
+| [McNew–Setty covering submultiplicativity](McNewSettyCoveringSubmultiplicativity.md) | Coprime submultiplicativity and scoped extensions, with credit for earlier exact formulas. |
 | [Tree zero-forcing unimodality](TreeZeroForcingFewLeaves.md) | Holds when the order is at least L(L−1), where L is the number of leaves; arbitrary trees remain open. |
 | [Musin’s nine-face Sperner conjecture](MusinSpernerNineFaceSharpness.md) | Nine, ten, and eleven are impossible in the two-dimensional-fiber case; at least twelve counted faces are required. |
 | [Graffiti.pc #418b](Graffiti418bVertexCoverProof.md) | Alternate vertex-cover proof of the additive path-cover bound; credits earlier full proofs and does not change the tally. |
