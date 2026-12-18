@@ -1,0 +1,15 @@
+{
+  "id": "gordon-29",
+  "source_url": "https://arxiv.org/html/2612.15582v1",
+  "source_locator": "§1.1 normal-play rules; §5.1 published prime baseline",
+  "statement": "Determine who has a winning strategy in the Gordon game on the additive group Z/29Z, and produce a replayable winning-strategy certificate.",
+  "definitions": "The counter starts at residue 0, White moves first. A step d takes tip x to x+d mod 29. The destination may never have been visited (including 0), and the directed difference d may never have been used. The player with no move loses. Scaling by White's opening gives the equivalent initial state visited={0,1}, used={1}, tip=1, Black to move.",
+  "known_checks": [
+    "Niu certifies a Black win at order 23; reproduce it as a baseline.",
+    "A Black win at 29 is one finite case. A White win at 29 disproves Isbell’s all-primes conjecture.",
+    "Naive reflection and affine reply rules fail on some earlier small orders."
+  ],
+  "plan": "Use exact negamax on visited and used masks and current residue. Independently replay all legal opponent replies. Use translation or scaling only as documented game automorphisms.",
+  "success": "A winning strategy whose legal moves and terminal positions an independent verifier validates against every opponent branch.",
+  "checkpoint": "Do not infer a win from an interrupted search. Preserve full-width memo keys, the pending search stack and branch cursors, search order, modulus, and runner version."
+}
