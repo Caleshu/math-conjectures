@@ -5,6 +5,8 @@ Conjectures I'm working on, each with an informal write-up and a formal statemen
 
 See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and reproducible checks.
 
+**[Ulfarsson’s reverse-reply conjecture](ResearchNotes/PermutationAvoidanceReverseStrategy.md) is proved in full.** The strategy wins for all sufficiently long permutations, with an explicit bound and no computer search needed for the proof.
+
 **[Chapoton’s Hochschild facet conjecture (9.2)](ResearchNotes/ChapotonHochschildFourFacets.md) is proved.** The predicted face-counting identity holds in every dimension, and exactly four facets realize it in each dimension three and up. The [separate proposed core-label-order partnership](ResearchNotes/ChapotonCorollaShuffleNotTransmuted.md) fails in every dimension three and up.
 
 **[Independent verification of Chapoton’s four corolla generating-series identities](ResearchNotes/ChapotonCorollaGeneratingSeries.md).** The Ehrhart, zeta, M-triangle, and Laplace formulas were previously proved by [Liu and Tang](https://arxiv.org/abs/2605.08968).
@@ -76,7 +78,7 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 
 | ✅ Proved (true) | ❌ Disproved (false) | ⏳ Open |
 |:-:|:-:|:-:|
-| **47** | **35** | **29** |
+| **48** | **35** | **29** |
 
 *Verification* says how a result is known. **Lean-verified**: checked by the Lean kernel. **Computer-assisted / computer-checked**: an exact computation, reproducible from the folder. **AI research**: produced by MathResearchLab's AI agents and not yet checked by a human. Treat it as a lead, not a theorem. Problems marked 🤖 were found and researched by MathResearchLab (`platform/`). New folders are picked up automatically. To change a problem's category or summary, edit `problems.toml`.
 
@@ -131,6 +133,7 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 | [Side-five modular queens: affine packings in dimensions 4 and 6](Conjectures/ModularQueensAffine54And6/) | Exactly 2,700 and 9,975,000 affine maximum subsets, respectively; does not classify nonlinear packings. | Proof in dimension 4; exact enumeration in dimension 6 |
 | [Square-free Hamiltonian cycles in every hypercube of dimension at least eight](Conjectures/HypercubeSquareFreeAllDimensions/) | Every Q_n for n ≥ 8 has a Hamiltonian cycle containing no opposite edge pair of any square. | Combinatorial induction with exact finite base checks |
 | [Sun’s Conjecture 3: truncated j-series](Conjectures/SunJTruncationLogConcavity/) | Both truncation families have strictly positive log-concavity differences on their exact degree supports, for every order. | Coefficient identity using Li’s ratio theorem; independent exact checks |
+| [Ulfarsson’s reverse-reply strategy conjecture (2.9)](Conjectures/PermutationAvoidanceReverseStrategy/) | For every k ≥ 3, reversing the opponent’s move wins for the second player whenever n ≥ k + (k+1)^2(k−1)^2 + 1. | Written combinatorial proof; not Lean-verified |
 
 ## ❌ Disproved — false
 

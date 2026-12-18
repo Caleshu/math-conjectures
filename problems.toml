@@ -565,3 +565,9 @@ title = "Blitvić–Kammoun–Steingrímsson’s five-term packing cutoff"
 category = "disproved"
 result = "Two patterns agree through five prescribed copies but differ at six, 174 versus 132. No universal finite cutoff works."
 verification = "Written counting proof and independent exact linear-extension check"
+
+[PermutationAvoidanceReverseStrategy]
+title = "Ulfarsson’s reverse-reply strategy conjecture (2.9)"
+category = "proved"
+result = "For every k ≥ 3, reversing the opponent’s move wins for the second player whenever n ≥ k + (k+1)^2(k−1)^2 + 1."
+verification = "Written combinatorial proof; not Lean-verified"
