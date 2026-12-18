@@ -571,3 +571,9 @@ title = "Ulfarsson’s reverse-reply strategy conjecture (2.9)"
 category = "proved"
 result = "For every k ≥ 3, reversing the opponent’s move wins for the second player whenever n ≥ k + (k+1)^2(k−1)^2 + 1."
 verification = "Written combinatorial proof; not Lean-verified"
+
+[McNewSettyCoveringSubmultiplicativity]
+title = "McNew–Setty’s covering-function conjecture (4.4)"
+category = "proved"
+result = "The covering function c is submultiplicative on all coprime positive integers, strictly when both factors exceed one."
+verification = "Written Chinese remainder theorem and Euler-product proof; not Lean-verified"

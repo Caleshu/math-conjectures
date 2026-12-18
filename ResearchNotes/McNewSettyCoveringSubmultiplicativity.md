@@ -1,0 +1,74 @@
+# Submultiplicativity of McNew–Setty's covering function
+
+This proves [Conjecture 4.4 of Nathan McNew and Jai Setty, *On the densities of covering numbers and abundant numbers*](https://arxiv.org/html/2507.23041#S4) for all coprime positive integers. The proof is by the Chinese remainder theorem and uniform estimates for the parts of mixed residue classes that survive the prime-modulus classes.
+
+**Theorem.** Let $r(k)$ be the greatest number of residues modulo $k$ that can be covered by choosing one residue class for every divisor $d>1$ of $k$, and put $c(k)=1+r(k)/k$. If $\gcd(m,n)=1$, then $c(mn)\le c(m)c(n)$. The inequality is strict when $m,n>1$.
+
+## CRT reduction
+
+Write $a_k=r(k)/k$, and define
+$
+w_k=\sum_{\substack{d\mid k\\d>1}}\frac1d
+       \prod_{\substack{p\mid k\\p\nmid d}}(1-1/p),
+\qquad t_k=\sum_{\substack{d\mid k\\d>1}}\frac1d,
+$
+with products over primes. For any placement of the classes for $k$, the part of any class modulo $d$ left uncovered by the placement has density at most $d^{-1}\prod_{p\mid k,\ p\nmid d}(1-1/p)$. In fact, it must avoid the selected class for every prime $p\mid k$ not dividing $d$, and these prime conditions are mutually independent and independent of the class modulo $d$ by CRT.
+
+Put $A=a_m$, $B=a_n$ and consider an arbitrary placement modulo $mn$. In the CRT product, the classes whose moduli divide either $m$ or $n$ alone are complete rows or columns. If they have densities $x\le A$, $y\le B$ separately, together they cover $x+y-xy\le A+B-AB$, by monotonicity on the unit square. Each mixed class modulo $de$, $d\mid m,\ e\mid n,\ d,e>1$, is a rectangle. The surviving part in each coordinate satisfies the preceding prime bound. The union bound over the mixed rectangles gives
+$
+a_{mn}\le A+B-AB+w_m w_n. \tag{1}
+$
+The mixed classes may choose different residues in the same coordinate; the argument uses a uniform bound for each rectangle.
+
+## Two uniform bounds
+
+For $u=a_k$, we claim
+$
+w_k\le \frac{u(2-u)}{2(1-u)}\quad(u<1),\qquad
+w_k\le\frac{5u-1}{2}\quad(u\ge21/50). \tag{2}
+$
+Put $t=t_k$. Independently choosing each residue class uniformly leaves an expected proportion $\prod_{d\mid k,\ d>1}(1-1/d)\le e^{-t}$ uncovered. Hence $u\ge1-e^{-t}$. For $u<1$ we have $w_k\le t\le-\log(1-u)$; integrating the chord bound for the convex function $1/(1-x)$ on $[0,u]$ proves the first bound.
+
+For the second bound, let $x_p=\sum_{j=1}^{v_p(k)}p^{-j}$ for $p\mid k$. Define
+$
+K=\prod_{p\mid k}(1+x_p-1/p),\qquad D=\prod_{p\mid k}(1-1/p).
+$
+Expansion gives $w_k=K-D$, and $1+t=\prod_{p\mid k}(1+x_p)$. In particular,
+$
+D(1+t)=\prod_{p\mid k}(1-p^{-v_p(k)-1})\ge\frac{1}{\zeta(2)}>\frac35.
+$
+For the other product, $1+x_p-1/p\le 1+1/[p(p-1)] = (1+p^{-3})/(1-p^{-2})$, so
+$
+K\le\frac{\zeta(2)\zeta(3)}{\zeta(6)}<1.95.
+$
+Here and below decimals are exact rationals. The last strict bound follows from $\zeta(2)<1.646,\ \zeta(3)<1.203,\ \zeta(6)>1+2^{-6}$, using sums through $25$ and $10$ with an integral tail for the first two inequalities.
+
+There is also $K\le 1.2+0.3t$. Indeed, the ratio $(1+x-1/p)/(1+x)^{2/5}$ is increasing for $x\ge0$ by differentiation, so it attains its maximum on the range at $x=1/(p-1)$. For $p=3$ this maximum is at most $1$ by $(7/6)^5<(3/2)^2$. For $p\ge5$, use
+$
+5\log(1+1/[p(p-1)])\le5/[p(p-1)]\le2/p\le2\log(p/(p-1)).
+$
+The last inequality follows by integrating $1/(1-x)\ge1$ from $0$ to $1/p$. At $p=2$ the maximum is $(3/2)/2^{2/5}>1$. These inequalities give $K\le (3/2)((1+t)/2)^{2/5}$, even if $2\nmid k$. The tangent at $t=1$ gives the stated linear bound.
+
+Combining,
+$
+w_k\le\min\{t,\ 1.2+0.3t-0.6/(1+t),\ 1.95-0.6/(1+t)\}. \tag{3}
+$
+Assume $u\ge0.42$. If $t\le0.55$, then $w_k\le0.55\le(5u-1)/2$. Otherwise it suffices to show $w_k\le F(t)=2-(5/2)e^{-t}$, since $u\ge1-e^{-t}$. The endpoint estimates $F(0.55)\ge0.55,\ F(1.35)\ge1.35,\ F(2.5)\ge43/24,\ F(4)\ge1.95$ follow by bounding $e^t$ below by its sum through degree $7$. Specifically these sums exceed $50/29,\ 50/13,\ 12,\ 50$, respectively.
+
+* On $[0.55,1.35]$, concavity of $F(t)-t$ proves $F(t)\ge t$.
+* On $[1.35,4]$, $G(t)=F(t)+0.6/(1+t)$ is concave: $G''(t)=-(5/2)e^{-t}+1.2/(1+t)^3<0$. Indeed, $e^t\le(1+t)^3$ for $0\le t\le4$ by concavity of $3\log(1+t)-t$ and the endpoint inequality $e^4<5^3$ (already $e<3$). The displayed bounds give $G(1.35)\ge1.605$, $G(2.5)\ge1.95$, and $G(4)\ge1.95$. Compare chords to get $G(t)\ge1.2+0.3t$ on $[1.35,2.5]$ and $G(t)\ge1.95$ on $[2.5,4]$.
+* On $[4,\infty)$, $F$ is increasing and $F(4)\ge1.95$.
+
+In each range (3) now gives $w_k\le F(t)$. This completes (2).
+
+## Conclusion
+
+If a factor is $1$, equality is immediate. Otherwise $A,B>0$; assume $A\ge B$. If $A+B+AB>1$, then $a_{mn}\le1<A+B+AB$. In the remaining case $A+B+AB\le1$, both $A,B<1$ and $B\le(1-A)/(1+A)$. Let $g(u)=(2-u)/(2(1-u))$, increasing on $[0,1)$. If $A\le0.42$, (2) gives $w_m w_n\le AB(79/58)^2<2AB$. If $A>0.42$, it gives
+$
+w_m w_n\le \frac{5A-1}{2}\,B\,g\!\left(\frac{1-A}{1+A}\right)
+=\frac{B(5A-1)(1+3A)}{8A}
+=2AB-\frac{B(1-A)^2}{8A}<2AB.
+$
+Applying (1) proves $a_{mn}<A+B+AB$, hence $c(mn)<c(m)c(n)$ for nontrivial coprime factors. Equivalently, $r(mn)\le nr(m)+mr(n)+r(m)r(n)$, strictly for $m,n>1$.
+
+*Provenance: the CRT-weight proof was found in a GPT‑6.3 Astra research run. The argument and all numerical inequalities were independently checked, including the boundary $A+B+AB=1$. This is a written proof, not a Lean formalization.*

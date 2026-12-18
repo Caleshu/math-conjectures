@@ -5,6 +5,8 @@ Conjectures I'm working on, each with an informal write-up and a formal statemen
 
 See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and reproducible checks.
 
+**[McNew–Setty’s covering-function conjecture](ResearchNotes/McNewSettyCoveringSubmultiplicativity.md) is proved.** The bound holds for all coprime integers, with strict inequality when both are greater than one.
+
 **[Ulfarsson’s reverse-reply conjecture](ResearchNotes/PermutationAvoidanceReverseStrategy.md) is proved in full.** The strategy wins for all sufficiently long permutations, with an explicit bound and no computer search needed for the proof.
 
 **[Chapoton’s Hochschild facet conjecture (9.2)](ResearchNotes/ChapotonHochschildFourFacets.md) is proved.** The predicted face-counting identity holds in every dimension, and exactly four facets realize it in each dimension three and up. The [separate proposed core-label-order partnership](ResearchNotes/ChapotonCorollaShuffleNotTransmuted.md) fails in every dimension three and up.
@@ -78,7 +80,7 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 
 | ✅ Proved (true) | ❌ Disproved (false) | ⏳ Open |
 |:-:|:-:|:-:|
-| **48** | **35** | **29** |
+| **49** | **35** | **29** |
 
 *Verification* says how a result is known. **Lean-verified**: checked by the Lean kernel. **Computer-assisted / computer-checked**: an exact computation, reproducible from the folder. **AI research**: produced by MathResearchLab's AI agents and not yet checked by a human. Treat it as a lead, not a theorem. Problems marked 🤖 were found and researched by MathResearchLab (`platform/`). New folders are picked up automatically. To change a problem's category or summary, edit `problems.toml`.
 
@@ -119,6 +121,7 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 | [Mandal's modified totient: at most four distinct primes](Conjectures/MandalPhiPlusFourPrimeRange/) | 4 is the only composite solution within this prime-factor range. General existence remains open. | Proof and exhaustive exact finite reduction |
 | [Mansour’s corrected length-five exactly-once classification](Conjectures/MansourLengthFiveComplete/) | All 52 patterns are classified: five nonsingleton 1-Wilf classes and 41 singleton classes. This is the corrected classification, not the original four-class claim. | All-length equivalences and exact distinguishing counts |
 | [Mansour’s length-four exactly-once classification (Research Direction 6.6)](Conjectures/MansourLengthFourExactlyOnce/) | Exactly two nontrivial 1-Wilf classes: {1121, 1211} and {1223, 1234}. The full length-four claim is proved; lengths five and higher are separate. | All-length proofs for the equivalent pairs and exact distinguishing counts for all other pairs |
+| [McNew–Setty’s covering-function conjecture (4.4)](Conjectures/McNewSettyCoveringSubmultiplicativity/) | The covering function c is submultiplicative on all coprime positive integers, strictly when both factors exceed one. | Written Chinese remainder theorem and Euler-product proof; not Lean-verified |
 | [Modular queens: exact common line sums](Conjectures/ModularQueensLineSums/) | Classifies all common queen-line sums; constructs optimal uniform partitions. | Mathematical proof |
 | [Modular queens: exact packings on small sides](Conjectures/ModularQueensExactPackings/) | Exact packing and coloring for sides 4 and 6 in every dimension d ≥ 2, and for side 5 in even dimensions; exactly seven queens fit in the side-5 cube. | Proof and exhaustive check for the side-5 cube |
 | [Propp’s 2-adic continuity question for triangular matchings (A071093)](Conjectures/ProppTriangularMatchingContinuity/) | **Proved** for every index and every modulus 2^a; the least periods are determined. | Independently audited analytic proof; exact checks for least periods |
