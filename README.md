@@ -7,6 +7,8 @@ See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and rep
 
 **[Two crossings for connected zero forcing on trees](ResearchNotes/TreeConnectedZeroForcingSingleCrossing.md).** Neither ordering works at any order eight and up; True Turing’s earlier refutation of the literal ordered claim is credited.
 
+**[Unicyclic connected zero forcing: one attachment](ResearchNotes/UnicyclicConnectedZeroForcingSingleAttachment.md).** Unimodality holds throughout this class, and the smallest unicyclic failure of log-concavity has seven vertices.
+
 **[Unicyclic connected zero forcing extrema](ResearchNotes/UnicyclicConnectedZeroForcingExtrema.md).** With $n-3$ leaves and $n\ge5$, no one graph minimizes or maximizes every coefficient. Extends the prior five-vertex example.
 
 **[Li–Yang–Xu–Jin’s dissociation equality question](ResearchNotes/LiYangXuJinMinimumOrderDissociationEquality.md) is settled.** Every equality graph has minimum order; on each pentagon its exposed dissociation vertex pairs by a bridge with the exposed vertex of another pentagon.

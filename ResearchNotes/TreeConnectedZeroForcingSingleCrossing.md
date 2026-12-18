@@ -1,6 +1,6 @@
 # Connected zero forcing polynomials can cross twice
 
-This answers [Mukherjee and Ray, Problem 6.3](https://arxiv.org/html/2611.10985v3#S6) negatively, even if one may interchange the two trees. There are examples on every number of vertices $n\ge8$. This does not concern unimodality of an individual polynomial or ordinary (not necessarily connected) zero forcing.
+This answers [Mukherjee and Ray, Problem 6.3](https://arxiv.org/html/2611.10985v3#S6) negatively, even if one may interchange the two trees. The ordered question was removed in [v4](https://arxiv.org/html/2611.10985v4#S6). There are examples on every number of vertices $n\ge8$. This does not concern unimodality of an individual polynomial or ordinary (not necessarily connected) zero forcing.
 
 Write $z_T(k)$ for the number of $k$-element connected zero forcing sets. A blue vertex with a unique white neighbor can turn that neighbor blue. A connected zero forcing set induces a connected subgraph and eventually turns the whole tree blue.
 

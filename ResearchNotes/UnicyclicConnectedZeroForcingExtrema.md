@@ -2,7 +2,7 @@
 
 For every integer $p\ge2$, among connected simple unicyclic graphs with $n=p+3$ vertices and $p$ leaves there is **neither** a coefficientwise least **nor** a coefficientwise greatest connected zero forcing polynomial.
 
-This extends the $n=5,p=2$ obstruction documented in [True Turing issue #30379](https://github.com/the-omega-institute/trureturing/issues/30379#issuecomment-6877469887) for the extrema part of [Mukherjee–Ray Problem 6.2](https://arxiv.org/html/2611.10985v3#S6) (Problem 5.2 in v1). Their public thread gives both five-vertex polynomials and reports a Lean proof ruling out a greatest graph. Here the same obstruction is proved uniformly for every $p\ge2$. This note does not address the separate unimodality question.
+This extends the $n=5,p=2$ obstruction documented in [True Turing issue #30379](https://github.com/the-omega-institute/trureturing/issues/30379#issuecomment-6877469887) for the extrema part of [Mukherjee–Ray Problem 6.2](https://arxiv.org/html/2611.10985v3#S6) (Problem 5.2 in v1; Problem 6.6 in [v4](https://arxiv.org/html/2611.10985v4#S6)). Their public thread gives both five-vertex polynomials and reports a Lean proof ruling out a greatest graph. Here the same obstruction is proved uniformly for every $p\ge2$. This note does not address the separate unimodality question.
 
 ## Proof
 
