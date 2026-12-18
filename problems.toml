@@ -635,3 +635,9 @@ title = "Bergeron–Ceballos–Küstner’s rational q-FiboCatalan positivity"
 category = "proved"
 result = "For gcd(m,n) equal to 1 or 2, the rational q-FiboCatalan polynomial has nonnegative integer coefficients."
 verification = "Written graded complete-intersection proof; independently reviewed, not Lean-verified"
+
+[TreeConnectedZeroForcingSingleCrossing]
+title = "Mukherjee–Ray connected zero forcing single crossing (Problem 6.3)"
+category = "disproved"
+result = "**No, even up to swapping the trees.** Counterexamples exist at every order n ≥ 8."
+verification = "Written counting proof; eight-vertex example checked by exhaustive enumeration"
