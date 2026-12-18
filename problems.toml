@@ -629,3 +629,9 @@ title = "Li–Yang–Xu–Jin’s dissociation equality question"
 category = "proved"
 result = "Every equality graph has minimum order; on each pentagon its exposed dissociation vertex pairs by a bridge with the exposed vertex of another pentagon."
 verification = "Written structural proof and independent review; not Lean-verified"
+
+[RationalQFiboCatalanPositivity]
+title = "Bergeron–Ceballos–Küstner’s rational q-FiboCatalan positivity"
+category = "proved"
+result = "For gcd(m,n) equal to 1 or 2, the rational q-FiboCatalan polynomial has nonnegative integer coefficients."
+verification = "Written graded complete-intersection proof; independently reviewed, not Lean-verified"
