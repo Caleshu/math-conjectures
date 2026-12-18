@@ -76,7 +76,7 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 
 | ✅ Proved (true) | ❌ Disproved (false) | ⏳ Open |
 |:-:|:-:|:-:|
-| **46** | **28** | **29** |
+| **47** | **33** | **29** |
 
 *Verification* says how a result is known. **Lean-verified**: checked by the Lean kernel. **Computer-assisted / computer-checked**: an exact computation, reproducible from the folder. **AI research**: produced by MathResearchLab's AI agents and not yet checked by a human. Treat it as a lead, not a theorem. Problems marked 🤖 were found and researched by MathResearchLab (`platform/`). New folders are picked up automatically. To change a problem's category or summary, edit `problems.toml`.
 
@@ -95,6 +95,7 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 | [Blum’s right-triangle matching divisibility (Propp Problem 30)](Conjectures/ProppRightTriangleProblem30/) | Matching count divisible by 3; exact 2-adic exponent n/4 at n ≡ 0 (mod 4), and 0 at n ≡ 3 (mod 4). | Binary adjacency proof for the remaining case; other cases by Dunkelberg |
 | [Calkin–Wilf CW7: digit sets below 4b](Conjectures/CalkinWilfSmallDigitMonotonicity/) | Exact monotonicity criterion for nontrivial digit sets containing zero and with all digits below 4b in base b. Arbitrary sets are not classified. | Mathematical proof |
 | [Chapoton’s Hochschild facet conjecture (9.2)](Conjectures/ChapotonHochschildFacets/) | Exactly four facets realize the required face-counting identity in each dimension at least three; all facets work in dimensions one and two. | Written proof; independent finite checks through dimension eight |
+| [Clarke’s effectiveness-of-dilates conjecture (8.7)](Conjectures/ClarkeEffectiveDilates/) | For an involution, an effective equivariant h*-series stays effective under every positive integer dilation. | Written representation-ring proof; known even-dilate theorem credited |
 | [Dorward’s Conjecture 4.1: unimodality for exactly one 112 pattern](Conjectures/Dorward112Unimodality/) | The coefficient sequence is unimodal at every length, proving Conjecture 4.1 as stated. The stronger Sperner claim is separate. | Mathematical proof via the isotropic Grassmannian and hard Lefschetz |
 | [Dorward’s Question 5.2: all-multiplicity Wilf equivalence](Conjectures/DorwardAllKWilf/) | Yes: the distinct patterns 1121 and 1211 have matching occurrence-count distributions at every length. More generally, reversing the two positive runs of 1 around a singleton 2 preserves all multiplicities. | Combinatorial proof by a length-preserving involution |
 | [Equi-independence number α₌(Qₙ) of the hypercube (Sagols–Morales-Luna)](Conjectures/EquiIndependenceNumberHypercube/) | Ben Barber’s Theorem 1 gives the exact maximum in every positive dimension. In particular Q₆ = 20 and Q₇ = 44. | Published proof (Barber, Theorem 1) |
@@ -137,9 +138,11 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 |---|---|---|
 | [A000364: Bala’s pure periodicity conjecture for secant numbers](Conjectures/A000364EulerOrSecant/) | Modulo 27, a(1) ≡ 1 and a(19) ≡ 10, although φ(27)=18. Pure periodicity holds exactly when no odd prime cube divides the modulus. | Prior formal refutation; checked independently |
 | [A320140: Plouffe’s weighted theta evaluation](Conjectures/A320140PlouffeThetaValue/) | The printed Gamma expression equals the reciprocal of the weighted sum; the sequence itself is correct. | Exact theta and Gamma identities; independent algebraic checker |
+| [Alkin–Khromin–Skopenkov spatial linking conjecture (4.5)](Conjectures/AlkinKhrominSkopenkovLinking45/) | Every embedding of a sufficiently large complete graph contains three disjoint triangles whose pairwise linking numbers are all even. | Written Ramsey-parity proof |
 | [Altitude of the hypercube](Conjectures/AltitudeQ4/) | **f(Q_d) = d fails for every d ≥ 4**: f(Q_d) ≤ d − ⌊d/4⌋ for all d (product bound + explicit Q_4 ordering); f(Q_3) = f(Q_4) = 3 | Lean-verified |
 | [Calkin–Wilf: unrestricted coordinate criterion](Conjectures/CalkinWilfUnrestrictedCoordinateRule/) | False as an unrestricted extension; binary digits {0,1,2,3,4,5,7,10} are monotone although the coordinate test rejects them. | Proof; exact check of binary minimality |
 | [Chapoton’s proposed Hochschild core-label-order partnership](Conjectures/ChapotonHochschildCoreLabelOrder/) | The proposed zeta and M-triangle equalities both fail in every dimension at least three. | Written proof; exact checks in dimension three |
+| [Clarke’s dimension-three obstruction question (6.7)](Conjectures/ClarkeDimensionThreeObstruction/) | No three-dimensional lattice polytope of involution type (2,0,1) has both a polynomial equivariant h*-series and an obstructing face. | Written proof using the second Ehrhart coefficient’s period |
 | [Digital anomalies (Seraj)](Conjectures/DigitalAnomalies/) | **Conjecture 4.6 false; infinitely many two-digit anomalies** (Pell family x = B²/2) | Lean-verified |
 | [Evnin: polynomial recurrence for a nonlocal quartic model](Conjectures/EvninNonlocalQuarticRecurrence/) | No fixed-width polynomial-coefficient linear recurrence for the specified Gaussian-field perturbation. The broader question for local interactions remains open. | Mathematical proof |
 | [Graffiti.pc Conjecture 138](Conjectures/Graffiti138/) | An 11-vertex tree has longest induced path of order 9, below the proposed 12; the gap is unbounded in a family of trees. | Explicit counterexample and written proof |
@@ -148,7 +151,10 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 | [Graffiti.pc Conjecture 281](Conjectures/Graffiti281/) | A 15-vertex counterexample beats the proposed total-domination bound. | Earlier disproof credited; smaller explicit witness |
 | [Graffiti.pc Conjecture 287](Conjectures/Graffiti287/) | A 27-vertex tree refutes the Havel–Hakimi total-domination bound. | Earlier disproof reported; independent explicit counterexample |
 | [Graffiti.pc Conjecture 302](Conjectures/Graffiti302/) | A 22-vertex graph disproves the even-distance bound; the gap is unbounded. | Explicit counterexample and written check |
+| [Graffiti.pc Conjecture 351](Conjectures/Graffiti351/) | A 44-vertex tree has total domination number 20 against the claimed lower bound 21. | Explicit tree and written proof |
 | [Graffiti.pc Conjecture 354](Conjectures/Graffiti354/) | A 36-vertex tree gives 14 against a proposed lower bound of 15, with an unbounded gap. | Explicit disproof and sharp asymptotic replacement bound |
+| [Graffiti.pc Conjecture 382c](Conjectures/Graffiti382c/) | A 35-vertex graph has 2-domination number 17 against a proposed upper bound of 16.5. | Explicit family and written proof |
+| [Graffiti.pc Conjecture 382d](Conjectures/Graffiti382d/) | A 21-vertex graph has 2-domination number 11 against a proposed upper bound of 10.5. | Explicit family and written proof |
 | [Graffiti.pc Conjecture 398](Conjectures/Graffiti398/) | A five-vertex graph gives 2-domination number 3 against a proposed bound of 1. | Explicit counterexample and written check |
 | [Graffiti.pc Conjecture 435](Conjectures/Graffiti435/) | The four-vertex path has 2-independence number 3 against the conjectured bound of 2. | Earlier erratum credited; independent literal counterexample |
 | [Graffiti.pc Conjecture 76](Conjectures/Graffiti76/) | An 18-vertex tree of triangles refutes the induced-tree claim. | Earlier disproof credited; independent construction |

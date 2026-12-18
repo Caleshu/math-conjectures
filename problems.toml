@@ -517,3 +517,39 @@ title = "Graffiti.pc Conjecture 138"
 category = "disproved"
 result = "An 11-vertex tree has longest induced path of order 9, below the proposed 12; the gap is unbounded in a family of trees."
 verification = "Explicit counterexample and written proof"
+
+[Graffiti351]
+title = "Graffiti.pc Conjecture 351"
+category = "disproved"
+result = "A 44-vertex tree has total domination number 20 against the claimed lower bound 21."
+verification = "Explicit tree and written proof"
+
+[Graffiti382c]
+title = "Graffiti.pc Conjecture 382c"
+category = "disproved"
+result = "A 35-vertex graph has 2-domination number 17 against a proposed upper bound of 16.5."
+verification = "Explicit family and written proof"
+
+[Graffiti382d]
+title = "Graffiti.pc Conjecture 382d"
+category = "disproved"
+result = "A 21-vertex graph has 2-domination number 11 against a proposed upper bound of 10.5."
+verification = "Explicit family and written proof"
+
+[ClarkeEffectiveDilates]
+title = "Clarke’s effectiveness-of-dilates conjecture (8.7)"
+category = "proved"
+result = "For an involution, an effective equivariant h*-series stays effective under every positive integer dilation."
+verification = "Written representation-ring proof; known even-dilate theorem credited"
+
+[ClarkeDimensionThreeObstruction]
+title = "Clarke’s dimension-three obstruction question (6.7)"
+category = "disproved"
+result = "No three-dimensional lattice polytope of involution type (2,0,1) has both a polynomial equivariant h*-series and an obstructing face."
+verification = "Written proof using the second Ehrhart coefficient’s period"
+
+[AlkinKhrominSkopenkovLinking45]
+title = "Alkin–Khromin–Skopenkov spatial linking conjecture (4.5)"
+category = "disproved"
+result = "Every embedding of a sufficiently large complete graph contains three disjoint triangles whose pairwise linking numbers are all even."
+verification = "Written Ramsey-parity proof"
