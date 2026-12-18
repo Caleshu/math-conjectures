@@ -1,0 +1,75 @@
+# Maximal connected zero forcing polynomials for six, seven and eight leaves
+
+This gives the complete coefficientwise maximal frontier at **every order** with (p=6,7,8) leaves, including the number of nonisomorphic trees attaining it. It establishes the corresponding fixed-leaf cases of Problem 6.3 and Conjecture 6.4 of [Mukherjee–Ray, arXiv:2611.10985v4](https://arxiv.org/html/2611.10985v4#S6). The authors already give finite ranges in Remark 5.21 and Example 5.22. The contribution here is the classification at all orders, including a certificate for the infinite tail. No assertion is made about arbitrary (p).
+
+## Lists and counts
+
+A profile `g:l` records the sizes of the leg groups and, respectively, the number of longer legs in each group. For example, `24:04` has two stem vertices, with 2 and 4 legs; the four legs in the second group have length one larger than the common base. With (s) groups, the base is `floor((n-s)/p)`. Every displayed profile gives a maximal polynomial. Distinct profiles in the periodic tables always give distinct polynomials.
+
+| Leaves | Periodic from order | Distinct maximal polynomials, in residue order 0 through p−1 | Nonisomorphic maximal trees, in the same order |
+|---:|---:|---|---|
+| 6 | 11 | 3, 3, 2, 2, 2, 3 | 3, 3, 2, 2, 2, 3 |
+| 7 | 13 | 4, 3, 2, 2, 2, 3, 4 | 4, 3, 2, 2, 2, 3, 4 |
+| 8 | 15 | 6, 6, 3, 3, 3, 4, 4, 6 | 9, 9, 4, 4, 5, 5, 6, 7 |
+
+### 6 leaves
+
+| Residue of n modulo 6 | Profiles in the periodic range |
+|---:|---|
+| 0 | `24:04`, `33:22`, `6:5` |
+| 1 | `24:14`, `33:23`, `6:0` |
+| 2 | `33:00`, `6:1` |
+| 3 | `33:01`, `6:2` |
+| 4 | `33:11`, `6:3` |
+| 5 | `24:03`, `33:12`, `6:4` |
+
+Earlier orders: 7: `6:0`; 8: `33:00`; 9: `33:01`; 10: `33:11`.
+
+### 7 leaves
+
+| Residue of n modulo 7 | Profiles in the periodic range |
+|---:|---|
+| 0 | `25:05`, `34:14`, `34:23`, `7:6` |
+| 1 | `25:15`, `34:24`, `7:0` |
+| 2 | `34:00`, `7:1` |
+| 3 | `34:01`, `7:2` |
+| 4 | `34:02`, `7:3` |
+| 5 | `34:03`, `34:12`, `7:4` |
+| 6 | `25:04`, `34:04`, `34:13`, `7:5` |
+
+Earlier orders: 8: `7:0`; 9: `34:00`; 10: `223:000`, `34:01`; 11: `34:02`; 12: `34:03`, `34:12`.
+
+### 8 leaves
+
+| Residue of n modulo 8 | Profiles in the periodic range |
+|---:|---|
+| 0 | `233:023`, `233:122`, `26:06`, `35:15`, `44:33`, `8:7` |
+| 1 | `233:033`, `233:123`, `26:16`, `35:25`, `44:34`, `8:0` |
+| 2 | `233:133`, `44:00`, `8:1` |
+| 3 | `233:000`, `44:01`, `8:2` |
+| 4 | `233:001`, `44:11`, `8:3` |
+| 5 | `233:011`, `35:03`, `44:12`, `8:4` |
+| 6 | `233:012`, `35:04`, `44:22`, `8:5` |
+| 7 | `233:022`, `26:05`, `35:05`, `35:14`, `44:23`, `8:6` |
+
+Earlier orders: 9: `8:0`; 10: `44:00`; 11: `233:000`; 12: `233:001`; 13: `233:011`, `35:03`; 14: `233:012`, `35:04`, `44:22`.
+
+In the earlier range, the two seven-leaf profiles at order 10 give the same polynomial; the other displayed profiles at a given order give distinct polynomials. Every maximal stem in these lists has at most three vertices. For one or two groups, there is one graph per profile. For three, the stem is a path and every group has at least two legs, so any group can occupy the center. The number of nonisomorphic choices is exactly the number of distinct (group size, longer-leg count) pairs in that profile. Distinct profiles cannot be isomorphic, since the stem and its leg lengths are intrinsic.
+
+## Reduction to profiles
+
+Use the stem product formula (Theorem 3.5 of Mukherjee–Ray) and the strict uniformization of Theorem 5.7. Write `[a]=1+x+...+x^(a-1)`. For one support group with a selected leg of length `a`, put `R` equal to the product of the other leg factors and `Q` equal to the sum of products omitting one of those other factors. Its factor is `F=x R [a]+R+[a]Q`.
+
+If a stem vertex has no attached leg, contract a stem edge incident with that vertex and use the saved vertex to lengthen the selected leg. Contraction preserves the number of leaves and the groups. In fact a stem endpoint must support at least two legs, so the vertex being removed is not a stem endpoint. Replacing its factor of `x` by the leg extension strictly increases the polynomial: the new group factor minus `x F` is `R+Q`. Uniformization can then be applied without decreasing any coefficient. Consequently every maximal tree has all stem vertices supporting legs and is uniform.
+
+For a stem with more than one vertex there must be two groups of size at least two, because its endpoints require them. Conversely every such profile is realized by a path stem with two such groups at its ends. The polynomial depends only on the groups, not the shape of the stem. Thus the finite list of possible uniform profiles is exact.
+
+## Certificate for all orders
+
+Write `n=pt+r`, `0≤r<p`, `y=x^t`. Each leg has length `t+c` for `c=-1,0,1`, and its factor is `(1-x^c y)/(1-x)`. After dividing out `x^p`, the profile polynomial has denominator `(1-x)^p` and an integer numerator in `y` with Laurent coefficients in `x`. A numerator term `v x^b y^a` contributes `v*binom(j-at-b+p-1,p-1)` to the coefficient of degree `j` if `j-at-b≥0`, and zero otherwise.
+
+Take `B=p+4`. Every shift satisfies `|b|<B`: if the base length is `t-1`, the shifts from leg factors are nonpositive and there is at most one extra `x` per group. If the base length is `t`, at most `r-s` legs have positive shift, and the at most `s` group factors can contribute at most one extra `x` each. Negative shifts never go below `-p`. For each coefficient write `j=kt+q`, `0≤q<t`. Above `t=2B`, use the two margins `q<B` and `t-1-q<B`, and the interior `q=B+u, t=2B+u+v` with `u,v≥0`. These cover all relevant indices, with harmless overlap at the interior's right endpoint. In each chamber the active numerator terms are fixed. Thus the coefficient difference is a polynomial of degree at most `p-1` in the varying integer parameters.
+
+Newton's forward-difference formula expresses each chamber polynomial in the binomial basis. Nonnegative differences at zero certify coefficientwise domination throughout each chamber. A line of positive differences (positive constant, remaining differences nonnegative) witnesses strictness for every order in the tail. Such a line in each direction proves incomparability for every pair of retained profiles. The [standalone exact-integer checker](check_mukherjee_ray_maximal_frontier.js) verifies these certificates and compares all smaller orders directly. It certifies 63, 171, and 401 discarded profiles across the residues for six, seven, and eight leaves, respectively. A separate cross-check compared direct products with the numerator extraction at 269,567 coefficient positions.
+
+The greatest-tree threshold is treated separately in [this note](MukherjeeRayGreatestTreeThreshold.md). Failure of a greatest tree does not specify the number of maximal polynomials.
