@@ -52,3 +52,33 @@ print(coefficient)
 ```
 
 *Verification:* exact computation with a counting proof. A second computation conditioned on edge labels instead of vertex labels and obtained the same coefficient using Newton forward differences. AI-assisted; not Lean-formalized or independently refereed.
+
+## Minimality within the polygon family
+
+The 13-gon is the smallest polygon with a negative Ehrhart coefficient for this construction. Every coefficient is strictly positive for n=3,…,12. At n=13 only degree 1 is negative; at n=14 degrees 2 and 3 are negative despite a positive linear coefficient. These are finite, exact claims about the full face-lattice order polytope. They do not determine what happens for all larger n.
+
+The following extension to the Python checker computes every coefficient in the ordinary monomial basis. Newton’s formula is L(t) = sum_k Δ^k L(0) binom(t,k). The code accumulates the coefficients of D! L(t) in integers by multiplying each falling factorial by t−k to obtain the next one.
+
+```python
+from math import factorial
+
+def scaled_coefficients(n):
+    D = 2 * n + 2
+    C = [crown(m, n) for m in range(D + 1)]
+    row = [sum((t - m + 1) * C[m] for m in range(t + 1))
+           for t in range(D + 1)]
+    poly, falling = [0] * (D + 1), [1]
+    for k in range(D + 1):
+        a = row[0] * (factorial(D) // factorial(k))
+        for j, b in enumerate(falling):
+            poly[j] += a * b
+        row = [q - p for p, q in zip(row, row[1:])]
+        falling = [0] + falling
+        for j in range(len(falling) - 1):
+            falling[j] -= k * falling[j + 1]
+    return poly
+
+assert all(min(scaled_coefficients(n)) > 0 for n in range(3, 13))
+for n, degrees in {13: [1], 14: [2, 3], 15: [1, 4, 5], 16: [2, 3, 6, 7]}.items():
+    assert [j for j, a in enumerate(scaled_coefficients(n)) if a < 0] == degrees
+```
