@@ -1,6 +1,6 @@
 # Nine faces do not suffice in the two-dimensional-fiber Sperner problem
 
-**Result.** Let \(n\ge 2\). For a simplicial map from a smoothly triangulated \(S^{n+2}\) to \(\partial\Delta^{n+1}\) in the nonzero class \(a_n\in\pi_{n+2}(S^n)\), every target facet has at least eleven source faces mapped onto it. The same lower bound holds for the fully labeled \((n+1)\)-simplices of a geometric triangulation of a convex \((n+3)\)-polytope with \(n+2\) colors that induces \(a_n\) on the boundary. This disproves [Musin, Conjecture 6.4](https://arxiv.org/html/2007.08715v8#S6.SS2) and answers the geometric nine-face sharpness question negatively. It also rules out ten; whether eleven is attained is open. The consecutive-dimension case is unchanged.
+**Result.** Let \(n\ge 2\). For a simplicial map from a smoothly triangulated \(S^{n+2}\) to \(\partial\Delta^{n+1}\) in the nonzero class \(a_n\in\pi_{n+2}(S^n)\), every target facet has at least twelve source faces mapped onto it. The same lower bound holds for the fully labeled \((n+1)\)-simplices of a geometric triangulation of a convex \((n+3)\)-polytope with \(n+2\) colors that induces \(a_n\) on the boundary. This disproves [Musin, Conjecture 6.4](https://arxiv.org/html/2007.08715v8#S6.SS2) and answers the geometric nine-face sharpness question negatively. It also rules out ten and eleven; whether twelve is attained is open. The consecutive-dimension case is unchanged.
 
 ## Fiber combinatorics
 
@@ -37,14 +37,42 @@ We extend the claim to \(V=10\). Use the same coordinate \(i\), active lines, an
 
 Every case gives \(E<20=2V\), so the component is a sphere, unless at most two coordinates vary.
 
+## Eleven vertices are also insufficient
+
+Assume \(C\) has eleven vertices and at least three varying coordinates. The auxiliary graph is connected by the same argument as for ten vertices: any disconnected graph would require at least twelve. The exact Euler relation is
+\[
+\chi(C)=11-\tfrac12 E+\tfrac14 F_3.
+\]
+In particular, \(E\le21\) suffices. For the tighter cases, use the following observation: if a vertex has \(d\) incident edges in one coordinate direction and at most one incident edge in other directions, at least \(d-1\) pairs in that direction are consecutive in its cyclic link. Each pair gives a distinct triangle through that vertex, since the incident edges at a corner of a rectangle have different directions.
+
+**One base coordinate changes.** The active lines lie in a coordinate plane. Let \(s\) be the number of vertices in that plane; as before \(6\le s\le8\), and each outside vertex has at most one neighbor inside. The profiles of \(i\)-line sizes and the caps for edges inside are as follows. The profiles have either at least three parts of size at least two, or exactly two such parts each of size at least three.
+
+| \(s\) | Possible line sizes (each semicolon separates profiles) | Edge cap |
+|---|---|---:|
+| 6 | \(3,3\,;\ 2,2,2\) | 9 |
+| 7 | \(4,3\,;\ 3,3,1\,;\ 3,2,2\,;\ 2,2,2,1\) | 12 |
+| 8 | \(5,3\,;\ 4,4\,;\ 4,3,1\,;\ 4,2,2\,;\ 3,3,2\,;\ 3,3,1,1\,;\ 3,2,2,1\,;\ 2,2,2,2\,;\ 2,2,2,1,1\) | 16 |
+
+Each cap follows by adding the binomial counts within lines and the matching bounds between pairs of lines. For \(s=7,8\) we get \(E\le22\), with equality only if the outside vertices form a clique of size four or three, respectively. Such a clique lies on one coordinate line. The cyclic-link observation gives a triangle entirely outside the plane, so \(\chi(C)>0\).
+
+For \(s=6\), at most fourteen edges are inside or across the plane. If \(E\ge22\), the five outside vertices span \(q\ge E-14\ge8\) edges and hence are collinear, by the five-tuple bound above. The cyclic-link observation counts at least \(2q-5\) incidences between outside vertices and triangles entirely outside; each triangle is counted at most three times. For \(E=22,23,24\), this gives at least \(4,5,5\) triangles, respectively, so \(\chi(C)>0\) in each case. The remaining possibility \(E>24\) is excluded by \(q\le10\).
+
+**At least two base coordinates change.** The active base tuples are noncollinear.
+
+- **Three active lines.** They form a path with its two ends differing in two base coordinates. The profile \(3,3,3\) gives an edge envelope of fifteen. If both extra vertices enlarge a single line, they increase the within-line envelope by seven and the matching envelopes by zero. If they enlarge two different lines, they add six within-line edges and at most one to the matching envelopes. One extra vertex off the lines adds at most three edges to the active lines, while the other adds at most three to the within-line envelope and none to the matching envelopes. If both are off the lines they add at most six edges to the active lines and one to each other. Thus \(E\le22\). There is a triangle: on a leaf the nonempty edge set paired by rectangles is the mod-two sum of triangle boundaries, as in the leaf argument. Hence \(\chi(C)>0\).
+- **Four active lines.** At most four base pairs can support matchings. With no outside vertex, the profiles \(5,2,2,2\), \(4,3,2,2\), and \(3,3,3,2\) give caps of \(21,20,21\), respectively. With one outside vertex, either \(4,2,2,2\) or \(3,3,2,2\) gives at most seventeen edges on the lines and the outside vertex adds at most four. With two or three outside vertices the auxiliary graph has no leaf: there are not two lines of size at least three. It is therefore a 4-cycle on a coordinate rectangle. Each outside vertex can meet at most two corners in the base graph, as above. The respective caps are \(14+4+1=19\) and \(12+6+3=21\).
+- **Five active lines.** The auxiliary graph has no leaf, since \(3+3+2+2+2>11\). No four base tuples are collinear: the fifth tuple would have at most one base neighbor, in contradiction to minimum degree two in the auxiliary graph. The full base adjacency graph has at most six edges. Indeed, for a degree-four vertex, the four neighbors split into coordinate groups of size at most two, with at most two edges among them. If instead maximum degree is at most three and there are at least seven edges, take a degree-three vertex. Its neighbors have at most one edge among them. At least seven edges then require that edge and all three edges from the remaining vertex to those neighbors. The chosen degree-three vertex, the remaining vertex, and the adjacent neighbor pair form an induced diamond, impossible. With no outside vertex the profile \(3,2,2,2,2\) gives \(E\le7+2\cdot6=19\). With one outside vertex, all lines have size two. Its base tuple cannot be adjacent to all five active base tuples: neighbors of a tuple split into coordinate groups with no edges between groups, whereas the active tuples induce a connected, noncollinear graph. Thus \(E\le5+2\cdot6+4=21\).
+
+In every case \(\chi(C)>0\), so \(C\) is a sphere.
+
 ## From the fiber to the lower bound
 
 By [Musin, §5.3](https://arxiv.org/html/2007.08715v8#S5.SS3), the product-framed fiber represents the stabilization of the map, and its components add in stable framed bordism. The stabilized class of \(a_n\) is nonzero for every \(n\ge2\). A sphere component contributes zero: the induced quadratic form on its first mod-two homology has Arf invariant zero.
 
-For a component with at most two varying coordinates, apply [Musin's vertex-link lemma, Lemma 3.5](https://arxiv.org/html/2007.08715v8#S3.SS3), to any fixed color vertex shared by all its counted faces. This deletes the vertex from each counted simplex, realizes the projected component as the entire fiber of a link map, and preserves its stable framed class. Because the counted simplices are exactly the deletions, every other fixed coordinate remains fixed. Iterate until the target facet is an edge (two remaining colors). The resulting fiber represents a map \(S^3\to S^1\), which is null-homotopic, so the original component contributes zero. Thus if the total count were at most ten, every component would contribute zero, contrary to the class of \(a_n\).
+For a component with at most two varying coordinates, apply [Musin's vertex-link lemma, Lemma 3.5](https://arxiv.org/html/2007.08715v8#S3.SS3), to any fixed color vertex shared by all its counted faces. This deletes the vertex from each counted simplex, realizes the projected component as the entire fiber of a link map, and preserves its stable framed class. Because the counted simplices are exactly the deletions, every other fixed coordinate remains fixed. Iterate until the target facet is an edge (two remaining colors). The resulting fiber represents a map \(S^3\to S^1\), which is null-homotopic, so the original component contributes zero. Thus if the total count were at most eleven, every component would contribute zero, contrary to the class of \(a_n\).
 
 For the geometric version, view the triangulated polytope as the base facet of a pyramid, and triangulate its remaining boundary by coning the boundary of the base from the apex. Give the apex one new color. The labeling now defines a simplicial map from the pyramid boundary to \(\partial\Delta^{n+2}\): the base uses only the old colors, and each lateral simplex misses at least one old color. Over the old-color facet there are exactly the original fully labeled faces, since the base boundary has none. Radial projection from the pyramid interior gives a smooth sphere triangulation. The map is homotopic to the suspension of the boundary labeling: on the lateral part it is the cone on that map, and on the base one may homotope relative to the boundary from the given extension to the cone extension inside the old-color simplex. Consequently it has class \(a_{n+1}\neq0\). The spherical result applies.
 
 This is a written proof using the fiber and link results in Musin's paper, not a computer enumeration or a Lean formalization.
 
-AI disclosure: the proof was developed in an OpenAI Astra API research run and independently checked and rewritten in a separate review. The extension to eleven was obtained in subsequent no-credit work. It has not been peer-reviewed.
+AI disclosure: the proof was developed in an OpenAI Astra API research run and independently checked and rewritten in a separate review. The extensions to eleven and twelve were obtained in subsequent no-credit work. It has not been peer-reviewed.
