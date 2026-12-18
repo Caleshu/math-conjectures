@@ -623,3 +623,9 @@ title = "Musin’s nine-face Sperner conjecture (6.4)"
 category = "disproved"
 result = "A nonzero class in π_(n+2)(S^n) forces at least twelve counted faces for every n ≥ 2; nine, ten, and eleven are impossible."
 verification = "Written fiber-combinatorics proof; not Lean-verified"
+
+[LiYangXuJinDissociationEquality]
+title = "Li–Yang–Xu–Jin’s dissociation equality question"
+category = "proved"
+result = "Every equality graph has minimum order; on each pentagon its exposed dissociation vertex pairs by a bridge with the exposed vertex of another pentagon."
+verification = "Written structural proof and independent review; not Lean-verified"
