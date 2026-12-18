@@ -583,3 +583,21 @@ title = "Clarke’s coefficientwise Ehrhart inequality (8.5)"
 category = "proved"
 result = "For every involution-invariant lattice polytope, the ordinary and fixed-point Ehrhart numerators satisfy both claimed coefficientwise inequalities."
 verification = "Written cone-subdivision and zonotope proof; not Lean-verified"
+
+[Graffiti393a]
+title = "Graffiti.pc Conjecture 393a"
+category = "proved"
+result = "A maximum matching gives the stated pendant-neighborhood bound for 2-domination."
+verification = "Written proof; not Lean-verified"
+
+[Graffiti393b]
+title = "Graffiti.pc Conjecture 393b"
+category = "proved"
+result = "The edge count among leaf neighbors gives the stated 2-domination bound."
+verification = "Written proof; not Lean-verified"
+
+[Graffiti393c]
+title = "Graffiti.pc Conjecture 393c"
+category = "proved"
+result = "The closed-neighborhood count around the leaves gives the stated 2-domination bound."
+verification = "Written proof; not Lean-verified"

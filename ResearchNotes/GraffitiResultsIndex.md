@@ -23,6 +23,9 @@ This index covers the repository’s checked notes on [Ermelinda DeLaViña’s W
 | [#354](../Conjectures/Graffiti354/README.md) | Counterexample | A 36-vertex tree gives 14 against a proposed lower bound of 15, with an unbounded gap. | Explicit disproof and sharp asymptotic replacement bound |
 | [#398](../Conjectures/Graffiti398/README.md) | Counterexample | A five-vertex graph gives 2-domination number 3 against a proposed bound of 1. | Explicit counterexample and written check |
 | [#416](../Conjectures/Graffiti416/README.md) | Proof | A sharp stronger inequality removes the subtraction of two. | Written proof; independent mathematical check |
+| [#393a](../Conjectures/Graffiti393a/README.md) | Proof | A maximum matching gives the stated pendant-neighborhood bound for 2-domination. | Written proof |
+| [#393b](../Conjectures/Graffiti393b/README.md) | Proof | The edge count among leaf neighbors gives the stated 2-domination bound. | Written proof |
+| [#393c](../Conjectures/Graffiti393c/README.md) | Proof | The closed-neighborhood count around the leaves gives the stated 2-domination bound. | Written proof |
 
 ## Earlier results: alternate proofs, stronger examples, and independent checks
 
