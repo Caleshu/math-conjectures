@@ -2,7 +2,7 @@
 
 **Status:** Disproved.
 
-A nonzero class in π_(n+2)(S^n) forces at least eleven counted faces for every n ≥ 2; both nine and ten are impossible. Whether eleven can be attained remains open.
+A nonzero class in π_(n+2)(S^n) forces at least twelve counted faces for every n ≥ 2; nine, ten, and eleven are impossible. Whether twelve can be attained remains open.
 
 [Full proof and source](../../ResearchNotes/MusinSpernerNineFaceSharpness.md)
 
