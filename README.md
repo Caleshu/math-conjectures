@@ -7,6 +7,8 @@ See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and rep
 
 **[Two crossings for connected zero forcing on trees](ResearchNotes/TreeConnectedZeroForcingSingleCrossing.md).** Neither ordering works at any order eight and up; True Turing’s earlier refutation of the literal ordered claim is credited.
 
+**[Mukherjee–Ray’s greatest-tree threshold](ResearchNotes/MukherjeeRayGreatestTreeThreshold.md).** No greatest tree exists from order $2p-1$ on; the conjectured exact cutoff is verified for $6\le p\le20$.
+
 **[Unicyclic connected zero forcing: one attachment](ResearchNotes/UnicyclicConnectedZeroForcingSingleAttachment.md).** Unimodality holds throughout this class, and the smallest unicyclic failure of log-concavity has seven vertices.
 
 **[Unicyclic connected zero forcing extrema](ResearchNotes/UnicyclicConnectedZeroForcingExtrema.md).** With $n-3$ leaves and $n\ge5$, no one graph minimizes or maximizes every coefficient. Extends the prior five-vertex example.
