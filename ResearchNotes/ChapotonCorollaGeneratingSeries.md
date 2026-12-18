@@ -1,6 +1,8 @@
 # Four generating-series identities for Chapoton's corollas
 
-**Result.** All four conjectural generating-series identities at the end of [Frédéric Chapoton, *On posets and polytopes attached to arbors*, §9](https://arxiv.org/pdf/2503.04247#page=35) hold. The proofs below concern these identities, not the distinct Conjecture 9.2 or the general real-rootedness conjecture for all arbor polytopes. No priority claim is made.
+**Result.** All four conjectural generating-series identities at the end of [Frédéric Chapoton, *On posets and polytopes attached to arbors*, §9](https://arxiv.org/pdf/2503.04247#page=35) hold. The proofs below concern these identities, not the distinct Conjecture 9.2 or the general real-rootedness conjecture for all arbor polytopes. 
+
+**Prior work.** [Feihu Liu and Jinlong Tang, *Proofs of four generating function conjectures for arbor polytopes*](https://arxiv.org/html/2605.08968v1) (May 2026) already proved all four identities: zeta in Theorem 2.2, the $M$-triangle in Theorem 2.6, Ehrhart in Theorem 3.1, and Laplace in Theorem 3.3. The derivations below independently recover the published results and are not a new resolution.
 
 For an ordinary corolla on $n$ vertices, the root has $n-1$ singleton leaves, and each vertex carries just one coordinate. By the arbor inequalities the polytope is
 $$Q_n=\{(x,y_1,\dots,y_{n-1}): x\ge0,\ 0\le y_i\le1,\ x+\textstyle\sum_i y_i\le n\}.$$
