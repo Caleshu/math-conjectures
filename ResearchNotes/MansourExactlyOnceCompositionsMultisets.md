@@ -85,6 +85,72 @@ assert(counts[18][id.get("12324")]===999 && counts[18][id.get("12342")]===998);
 console.log(groups.size,nontrivial,counts[18][id.get("12232")],counts[18][id.get("12322")]);
 ```
 
+## Full classification on fixed multisets: all 541 order patterns
+
+The multiset result extends beyond the 52 strings above. A classical order pattern uses each of the ranks 1 through k for some k≤5, with repetitions allowed. The 541 length-five order patterns form **exactly 273 exactly-once equivalence classes on fixed-multiset permutations**. This does not claim a complete classification of the 541 patterns on compositions of fixed sum.
+
+Reversing positions preserves the multiset and gives an occurrence bijection. There are 13 palindromes: their three free positions can have any of the 13 order patterns of length three. Reversal alone therefore gives (541+13)/2 = 277 orbits. Using the lexicographically first pattern of each reversal orbit, the only further mergers are:
+- `11121 / 11211`;
+- `12232 / 12322`;
+- `21222 / 22122`;
+- `21223 / 22123`.
+
+The first two follow from the gap switches above. The last two follow by complementing ranks in the first two and then taking reversal representatives. Indeed, for an arbitrary fixed multiset, interchange the smallest and largest distinct values, the next-smallest and next-largest, and so forth. This sends its permutations bijectively to those of a **fixed transformed multiset** and sends occurrences to occurrences of the rank complement. The original equivalence holds on the transformed multiset, so the complemented equivalence holds on the original one. Symmetry of the inventory is not needed.
+
+The checker enumerates 366 positive multiplicity vectors of total 5 through 9 on an initial alphabet of at most five ranks. The exactly-once count signatures on these vectors separate all 273 classes. For example, `21322` and `22132` separate on inventory (1,3,3,2), with counts 676 and 674. As before, the bounded enumeration only supplies separating witnesses. A multiset separation need not survive summation over inventories, which is why the full composition question is separate.
+
+```js
+const assert=(x)=>{if(!x)throw Error("certificate failed")};
+const P=[];
+for(let x=0;x<3125;x++){
+  let q=x,a=[],mask=0;
+  for(let j=0;j<5;j++){const d=q%5;q=Math.floor(q/5);a.push(d+1);mask|=1<<d;}
+  if((mask&(mask+1))===0)P.push(a.join(""));
+}
+P.sort();
+assert(P.length===541);
+const id=new Map(P.map((p,i)=>[p,i]));
+const L=new Uint16Array(3125);
+for(let k=0;k<3125;k++){
+  let q=k,a=[],mask=0;
+  for(let j=0;j<5;j++){const d=q%5;q=Math.floor(q/5);a.push(d);mask|=1<<d;}
+  a.reverse();
+  const rank=x=>{let z=1;for(let y=0;y<x;y++)z+=(mask>>y)&1;return z;};
+  L[k]=id.get(a.map(rank).join(""));
+}
+const M=new Map(), w=[], occ=new Uint8Array(541), seen=[];
+function visit(n,mask,key,alphabet){
+  if(w.length<n){
+    for(let x=0;x<alphabet;x++){w.push(x);visit(n,mask|(1<<x),key+10**x,alphabet);w.pop();}
+    return;
+  }
+  if(mask!==(1<<alphabet)-1)return;
+  if(!M.has(key))M.set(key,new Uint32Array(541));
+  const out=M.get(key);
+  for(let a=0;a<n-4;a++)for(let b=a+1;b<n-3;b++)
+  for(let c=b+1;c<n-2;c++)for(let d=c+1;d<n-1;d++)for(let e=d+1;e<n;e++){
+    const p=L[625*w[a]+125*w[b]+25*w[c]+5*w[d]+w[e]];
+    if(occ[p]===0)seen.push(p);
+    if(occ[p]<2)occ[p]++;
+  }
+  for(const p of seen){if(occ[p]===1)out[p]++;occ[p]=0;}
+  seen.length=0;
+}
+for(let a=1;a<=5;a++)for(let n=5;n<=9;n++)visit(n,0,0,a);
+assert(M.size===366);
+const G=new Map(), can=p=>[p,[...p].reverse().join("")].sort()[0];
+for(let i=0;i<P.length;i++){
+  const sig=Array.from(M.values(),r=>r[i]).join(",");
+  if(!G.has(sig))G.set(sig,new Set());
+  G.get(sig).add(can(P[i]));
+}
+const pairs=[...G.values()].filter(g=>g.size>1).map(g=>[...g].sort().join("/")).sort();
+assert(G.size===273);
+assert(pairs.join(",")==="11121/11211,12232/12322,21222/22122,21223/22123");
+assert(M.get(2331)[id.get("21322")]===676 && M.get(2331)[id.get("22132")]===674);
+console.log({size:M.size,classes:G.size,pairs});
+```
+
 ## Relation to prior work
 
 [Jelínek and Mansour, *Wilf-Equivalence on k-ary Words, Compositions, and Parking Functions*, EJC 16 (2009), R58](https://www.combinatorics.org/ojs/index.php/eljc/article/view/v16i1r58), Lemma 2.4, proves content-preserving equivalence for **avoidance** of patterns with one minimum, one maximum, and the rest middle letters. It does not give the exactly-once result above. Full occurrence distributions are not equal: on the fixed multiset `{1,1,2,2,2,2,3}`, exactly-two counts for `12232` and `12322` are 6 and 5, respectively. See also [Jelínek, Mansour, Ramírez and Shattuck (2022)](https://arxiv.org/abs/2111.06185) for avoidance of pairs of patterns in the two host settings, a different question.
