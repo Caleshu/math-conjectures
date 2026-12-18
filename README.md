@@ -5,6 +5,8 @@ Conjectures I'm working on, each with an informal write-up and a formal statemen
 
 See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and reproducible checks.
 
+**[A 13-gon answers an Ehrhart-positivity question negatively](ResearchNotes/PolygonOrderPolytopeEhrhartCounterexample.md).** The order polytope of its full face lattice has a negative linear Ehrhart coefficient, answering Lundström and Saud Maia Leite’s Question 6.4.
+
 **[Graffiti.pc Conjecture 138](ResearchNotes/Graffiti138SquaredDegreeDistanceCounterexample.md) is false.** An 11-vertex tree has largest induced path of order 9 against the proposed lower bound of 12. The construction gives an unbounded gap even among trees.
 
 **[Graffiti.pc Conjecture 217: an alternate proof](ResearchNotes/Graffiti217StructuralProof.md).** A structural argument replaces the classification of 39 degree sequences. Kenta Kitamura’s earlier Lean proof settled the conjecture; this is not a new solve.
