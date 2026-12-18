@@ -4,6 +4,8 @@
 
 This is about the **whole face lattice**, including the minimum and maximum, not just the crown of vertices and edges. It neither addresses the separate face-vector log-concavity conjecture nor claims priority.
 
+**Prior work.** [True Turing’s proof and certificate](https://the-omega-institute.github.io/trureturing-mdbook/Problems/crown-order-polytope-ehrhart-nonnegativity.html) publicly gave the same full-face-lattice 13-gon counterexample and exactly the same coefficient by December 1, 2026. This note independently verifies that witness and additionally checks all coefficients of the smaller polygons to establish that 13 is the smallest polygon in this family with a negative coefficient. No priority claim is made for that additional check.
+
 ## Exact counting
 
 Write the vertices of an n-gon cyclically as v₀,…,v_{n−1}, and let eᵢ join vᵢ and v_{i+1} (indices modulo n). The face lattice has a bottom element, these vertices and edges, and a top element. The only required inequalities among the middle elements are vᵢ ≤ eᵢ and v_{i+1} ≤ eᵢ. The Ehrhart count L(t) is the number of weakly order-preserving integer assignments in {0,…,t} to this lattice.
