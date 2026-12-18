@@ -98,4 +98,25 @@ For example, \(r(10)=7\). In a maximizing placement, the classes modulo \(2,5\) 
 
 This uses disjoint prime-power classes to address arbitrary \(m\). For almost-covering \(m\), the one-row reduction is already in McNew–Setty, Lemma 4.9 and equation (12); the first-nonzero-digit arrangement at the almost-covering threshold is used in their proof of Theorem 4.6. This extension does not constitute a second conjecture resolution.
 
-*Provenance: the CRT-weight proof was found in a GPT‑6.3 Astra research run. The argument and all numerical inequalities were independently checked, including the boundary $A+B+AB=1$. The exact prime-power extension was derived separately in a no-credit follow-up and checked against small exhaustive instances. These are written proofs, not Lean formalizations.*
+## Closed forms for several prime factors
+
+Write \(N=\prod_{i=1}^k p_i^{a_i}\) with distinct primes \(p_i\) and \(a_i\ge1\). Put
+\[
+A_i=\sum_{j=1}^{a_i}p_i^{-j},\qquad
+B_t=\sum_{j=1}^t(-1)^{j+1}{t\brace j},
+\]
+where \({t\brace j}\) counts partitions of a \(t\)-element set into \(j\) nonempty blocks. If every \(p_i>2^{k-1}\), then the complementary-Bell upper bound of [McNew–Setty, Lemma 4.10 and equation (10)](https://arxiv.org/html/2507.23041#S4.SS2) is attained:
+\[
+\frac{r(N)}{N}=\sum_{\varnothing\ne I\subseteq\{1,\dots,k\}}B_{|I|}\prod_{i\in I}A_i.
+\]
+In particular, for two distinct odd prime powers the fraction is \(A_1+A_2\), with no restriction on the exponents or relative sizes of the primes. For three distinct primes at least five the fraction is \(A_1+A_2+A_3-A_1A_2A_3\).
+
+To attain the bound, call the set of prime indices dividing a modulus its *support*. In the \(i\)-th CRT coordinate, assign each of the \(2^{k-1}\) supports containing \(i\) a distinct nonzero digit \(b_i\) in base \(p_i\). For a divisor with support \(I\) and \(p_i\)-exponent \(j_i>0\), use the class \(b_i(I)p_i^{j_i-1}\pmod{p_i^{j_i}}\) in coordinate \(i\in I\), unconstrained elsewhere. This specifies the location and value of the first nonzero base-\(p_i\) digit from the units end. If distinct moduli share some prime, either their supports differ and the tags disagree there, or their supports agree and their exponents differ in at least one shared prime. In either case the chosen residue classes are disjoint. If a family of moduli is pairwise coprime, its intersection has density equal to the product of the reciprocals of the moduli, by CRT. Thus ordinary inclusion–exclusion on the constructed classes has exactly the pairwise-coprime terms in the upper bound. Grouping by the union of their supports gives the displayed formula: a partition into \(j\) blocks corresponds to \(j\) mutually coprime moduli, and summing the choices of each prime exponent contributes \(A_i\). In particular, \(r(45)=29\), \(r(385)=166\), and \(r(46189)=12839\) (for \(46189=11\cdot13\cdot17\cdot19\)).
+
+For the remaining two-prime case, let \(p\) be odd, \(a,b\ge1\), and \(G=1+p+\cdots+p^{a-1}\). Then
+\[
+r(2^b p^a)=2^bp^a-\max\{0,\ p^a-(b+1)G\}.
+\]
+The \(b\) pure power-of-two classes cover at most \(2^b-1\) rows. The \(b+1\) divisors of the form \(2^j p^h\) at level \(h\) contribute at most \((b+1)p^{a-h}\) points in any one uncovered row. Replacing the pure power-of-two classes by an almost-covering that leaves this particular row preserves everything already covered; [McNew–Setty's Lemma 4.9](https://arxiv.org/html/2507.23041#S4.SS1) gives the same reduction. If \(b+1\le p-1\), assign a different nonzero digit in base \(p\) to each \(j\), use the corresponding first-nonzero-digit classes at all levels, and align them to the remaining row. This attains the sum of individual capacities. If \(b+1\ge p\), the \(p\) classes \(2^j p\) for \(j=0,\ldots,p-1\) fill all \(p\) residues in the remaining row at the first level, the classical [Sun covering construction](https://arxiv.org/abs/math/0601017). The threshold case \(b+1=p-1\) is the almost-covering family already in McNew–Setty's Theorem 4.6. This records the closed form and its relation to the prior constructions, not a new claim about their priority.
+
+*Provenance: the CRT-weight proof was found in a GPT‑6.3 Astra research run. The argument and all numerical inequalities were independently checked, including the boundary $A+B+AB=1$. The exact prime-power extension and the attainment construction were developed in separate no-credit follow-ups, with exact finite checks. These are written proofs, not Lean formalizations.*
