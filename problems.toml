@@ -577,3 +577,9 @@ title = "McNew–Setty’s covering-function conjecture (4.4)"
 category = "proved"
 result = "The covering function c is submultiplicative on all coprime positive integers, strictly when both factors exceed one."
 verification = "Written Chinese remainder theorem and Euler-product proof; not Lean-verified"
+
+[ClarkeCoefficientwiseEhrhart]
+title = "Clarke’s coefficientwise Ehrhart inequality (8.5)"
+category = "proved"
+result = "For every involution-invariant lattice polytope, the ordinary and fixed-point Ehrhart numerators satisfy both claimed coefficientwise inequalities."
+verification = "Written cone-subdivision and zonotope proof; not Lean-verified"
