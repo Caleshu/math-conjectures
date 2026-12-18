@@ -4,6 +4,8 @@
 
 Let $P_n$ be the coordinatewise corolla poset, and let $S_n$ be the core-label order of the Hochschild lattice. By [Mühle, *Hochschild lattices and shuffle lattices*, Theorem 1.3](https://arxiv.org/pdf/2008.13247#page=2), $S_n$ is isomorphic to Greene’s shuffle lattice $\operatorname{Shuf}(n-1,1)$.
 
+For the corolla generating-series identities used below, see [Feihu Liu and Jinlong Tang, *Proofs of four generating function conjectures for arbor polytopes*](https://arxiv.org/html/2605.08968v1), Theorems 2.2, 2.6, and 3.1.
+
 ## Zeta polynomials disagree
 
 The zeta polynomial at 3 counts weak comparable pairs. By [Mühle’s Theorem 5.9, quoting Greene](https://arxiv.org/pdf/2008.13247#page=16),
