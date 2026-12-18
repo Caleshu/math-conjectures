@@ -7,7 +7,6 @@ See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and rep
 
 **[Musin’s nine-face Sperner conjecture (6.4)](ResearchNotes/MusinSpernerNineFaceSharpness.md) is false.** In the two-dimensional-fiber case, at least twelve fully labeled faces are necessary.
 
-**[Clarke’s coefficientwise Ehrhart conjecture (8.5)](ResearchNotes/ClarkeCoefficientwiseEhrhart.md) is proved.** The two ordinary-versus-fixed numerator bounds hold for all involution-invariant lattice polytopes, without an effectiveness assumption.
 
 **[McNew–Setty’s covering-function conjecture](ResearchNotes/McNewSettyCoveringSubmultiplicativity.md) is proved.** The bound holds for all coprime integers, with strict inequality when both are greater than one.
 
@@ -84,7 +83,7 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 
 | ✅ Proved (true) | ❌ Disproved (false) | ⏳ Open |
 |:-:|:-:|:-:|
-| **56** | **36** | **29** |
+| **54** | **36** | **29** |
 
 *Verification* says how a result is known. **Lean-verified**: checked by the Lean kernel. **Computer-assisted / computer-checked**: an exact computation, reproducible from the folder. **AI research**: produced by MathResearchLab's AI agents and not yet checked by a human. Treat it as a lead, not a theorem. Problems marked 🤖 were found and researched by MathResearchLab (`platform/`). New folders are picked up automatically. To change a problem's category or summary, edit `problems.toml`.
 
@@ -103,8 +102,6 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 | [Blum’s right-triangle matching divisibility (Propp Problem 30)](Conjectures/ProppRightTriangleProblem30/) | Matching count divisible by 3; exact 2-adic exponent n/4 at n ≡ 0 (mod 4), and 0 at n ≡ 3 (mod 4). | Binary adjacency proof for the remaining case; other cases by Dunkelberg |
 | [Calkin–Wilf CW7: digit sets below 4b](Conjectures/CalkinWilfSmallDigitMonotonicity/) | Exact monotonicity criterion for nontrivial digit sets containing zero and with all digits below 4b in base b. Arbitrary sets are not classified. | Mathematical proof |
 | [Chapoton’s Hochschild facet conjecture (9.2)](Conjectures/ChapotonHochschildFacets/) | Exactly four facets realize the required face-counting identity in each dimension at least three; all facets work in dimensions one and two. | Written proof; independent finite checks through dimension eight |
-| [Clarke’s coefficientwise Ehrhart inequality (8.5)](Conjectures/ClarkeCoefficientwiseEhrhart/) | For every involution-invariant lattice polytope, the ordinary and fixed-point Ehrhart numerators satisfy both claimed coefficientwise inequalities. | Written cone-subdivision and zonotope proof; not Lean-verified |
-| [Clarke’s effectiveness-of-dilates conjecture (8.7)](Conjectures/ClarkeEffectiveDilates/) | For an involution, an effective equivariant h*-series stays effective under every positive integer dilation. | Written representation-ring proof; known even-dilate theorem credited |
 | [Dorward’s Conjecture 4.1: unimodality for exactly one 112 pattern](Conjectures/Dorward112Unimodality/) | The coefficient sequence is unimodal at every length, proving Conjecture 4.1 as stated. The stronger Sperner claim is separate. | Mathematical proof via the isotropic Grassmannian and hard Lefschetz |
 | [Dorward’s Question 5.2: all-multiplicity Wilf equivalence](Conjectures/DorwardAllKWilf/) | Yes: the distinct patterns 1121 and 1211 have matching occurrence-count distributions at every length. More generally, reversing the two positive runs of 1 around a singleton 2 preserves all multiplicities. | Combinatorial proof by a length-preserving involution |
 | [Equi-independence number α₌(Qₙ) of the hypercube (Sagols–Morales-Luna)](Conjectures/EquiIndependenceNumberHypercube/) | Ben Barber’s Theorem 1 gives the exact maximum in every positive dimension. In particular Q₆ = 20 and Q₇ = 44. | Published proof (Barber, Theorem 1) |
@@ -228,6 +225,8 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 
 - [A000247: Unit-primitive matrix identity](Conjectures/A000247N2N/): Resolved by a short walk count; listed as a reference identity, not as a new research result.
 - [A000332: Adamson’s generating-function product](Conjectures/A000332BinomialCoefficientBinomial/): Resolved by telescoping the finite geometric sums; listed as a reference identity.
+- [Clarke’s coefficientwise Ehrhart inequality (8.5)](Conjectures/ClarkeCoefficientwiseEhrhart/): Alternate cone-subdivision and zonotope proof; Jaime Nistal’s earlier proof uses a twisted lattice bipyramid.
+- [Clarke’s effectiveness-of-dilates conjecture (8.7)](Conjectures/ClarkeEffectiveDilates/): Independent representation-ring derivation; Jaime Nistal’s earlier odd-dilate proof and Stapledon’s even-dilate result are credited.
 - [Erdős #614: ERSS-range research note](Conjectures/Erdos614ERSSBand/): Partial result on Erdős #614: exact value and equality cases for k+2 ≤ n ≤ 2k. The full problem remains open.
 - [Handoff from a parallel session](Conjectures/Handoff2026-11/): Kuca/Finch V(a,b), U(a,b) cases, Litt's game, knight sequence; unverified here
 

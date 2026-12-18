@@ -1,5 +1,7 @@
 # Clarke’s coefficientwise Ehrhart inequality
 
+**Attribution.** [Jaime Nistal’s December 2 proof](https://github.com/n1stal/conjecture-lab/blob/c85ab629424449be7e2cb2d0ebf5023759b76997/PalomarPackages/ClarkeEffectiveDilates/PROOF.md#4-conjecture-85-exact-reduction-to-the-balanced-prior-case) already establishes the full inequality by reduction to Clarke’s balanced case through a twisted lattice bipyramid. The cone-subdivision and zonotope argument below is an alternate proof, not a first resolution.
+
 This proves [Oliver Clarke, Conjecture 8.5 in *The equivariant Ehrhart theory of polytopes with order-two symmetries: Part II*](https://arxiv.org/html/2610.17988v1#S8.SS3), including the cases where the equivariant series is not polynomial or effective.
 
 Let $P$ be a lattice polytope preserved by a lattice involution $\sigma$, and let $p,q$ be the dimensions of the positive and negative eigenspaces on the real span of its homogenized cone. Let $h_P^*$ be the ordinary Ehrhart numerator and $H=(1-t^2)^p\operatorname{Ehr}(P^\sigma,t)$ the fixed-locus numerator, using the true fixed lattice. For polynomials write $\succeq$ for coefficientwise comparison. We prove $(1+t)^{p-q}h_P^*\succeq H$ if $p\ge q$, and $h_P^*\succeq(1+t)^{q-p}H$ otherwise.
