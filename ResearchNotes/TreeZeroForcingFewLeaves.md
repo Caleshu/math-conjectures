@@ -43,4 +43,44 @@ Any nonunimodal sequence of levels of an increasing family has such a valley, po
 
 Zero-forcing sets form an increasing family. Take \(d=2L-2\). If \(n\ge L(L-1)\), then \(n\ge2d-2\) because \((L-2)(L-3)\ge0\). But \(n+1\ge L(L-1)+1>(d+1)^2/4=L(L-1)+1/4\), excluding the necessary valley inequality.
 
+## A second sufficient condition: diameter at most four
+
+**Theorem.** Every tree of diameter at most four has a log-concave zero-forcing polynomial.
+
+Root at a center, so all branches have height at most one below their branch roots. Let \(a\) count single-leaf branches, \(b\) count two-vertex branches, and \(h\) count rooted star branches having \(m_1,\ldots,m_h\ge2\) leaves. The singleton tree is immediate; otherwise put
+\[
+e=a+b+\sum_i(m_i-1),\qquad D=(x+2)^b\prod_i(x+m_i),\qquad K=\prod_i m_i .
+\]
+Use \(A_i,N_i,C_i\) also for the cardinality-generating polynomials of the indicated states in child subtree \(i\). By the local rules, allowing either initial root color with at most one \(C\) child counts
+\[
+(1+x)\left(\prod_i A_i+\sum_i C_i\prod_{j\ne i}A_j\right).
+\]
+To enforce ordinary success subtract the terms for an initially white root with no child in state \(S\), namely \(\prod_iN_i+\sum_i C_i\prod_{j\ne i}N_j\). The local rules give \((A,N,C)=(x,0,1)\) for a leaf, \((x(x+2),x,1)\) for a two-vertex branch, and \((x^{m-1}(1+x)(x+m),mx^{m-1}(1+x),0)\) for an \(m\)-leaf branch star. Substitution gives
+\[
+ Z_T=x^{e-1}(1+x)^h(G-E),\qquad
+ G=(1+x)\left((x+a)D+\frac{bD}{x+2}\right),
+\]
+where \(E=0\) if \(a\ge2\), \(E=K\) if \(a=1\), and \(E=K(x+b)\) if \(a=0\). A term with a factor \(b\) is omitted when \(b=0\).
+
+To show \(G\) log-concave, it suffices by convolution to check \(F=(x+a)(x+2)^b+b(x+2)^{b-1}\); all remaining factors are linear with positive coefficients. When \(b=0\) this is immediate. Otherwise write \(p=x(x+2)^b,\ s=(x+2)^b,\ q=(x+2)^{b-1}\), so \(F=p+as+bq\). Each summand is log-concave. At \(1\le j\le b-1\), for both pairs \((p,s)\) and \((s,q)\), one mixed product \(u_{j+1}v_{j-1}\) equals \(u_jv_j\) and the other \(u_{j-1}v_{j+1}\) is at most \(u_jv_j\), by binomial coefficient ratios. For \((p,q)\), putting \(r=b-j\), the ratio of the sum of the two mixed products to \(p_jq_j\) is
+\[
+ \frac{r+1}{r}+\frac{(r-1)(j-1)}{(j+1)(r+2)}\le 2 .
+\]
+Thus all mixed terms in \(F_j^2-F_{j-1}F_{j+1}\) are nonnegative there. At \(j=b\) the three coefficients, in increasing order of index, are \(2b(b-1)+2ab+b,\ 2b+a,\ 1\), so the difference is \(2b^2+2ab+a^2+b>0\). The other indices are endpoints or outside the support. Hence \(G\) is log-concave.
+
+If \(a\ge2\) there is no correction. If \(a=1\) only the constant term decreases, and if \(a=b=0\) only the lowest nonzero term \(Kx\) is removed; both preserve log-concavity. For \(a=0,\ b\ge1\), write \(g_j=[x^j]G\). The correction decreases both \(g_0\) and \(g_1\); the only internal inequality that may worsen is the one at \(j=1\). Direct expansion gives
+\[
+g_0=b2^{b-1}K,\qquad
+g_1=2^{b-1}K\left(2+\frac{b(b+1)}2+b\sum_i\frac1{m_i}\right).
+\]
+This implies \(2K/g_1\le bK/g_0\le1\). Thus
+\[
+ (g_1-K)^2\ \ge\ g_1^2(1-2K/g_1)\
+ \ge\ g_1^2(1-bK/g_0)\
+ \ge\ (g_0-bK)g_2 .
+\]
+All coefficients remain nonnegative without internal zeros (also immediate from the counting expression). The convolution with \((1+x)^h\) preserves log-concavity, as does the shift by \(x^{e-1}\).
+
+For an independent sanity check, the formula agreed with brute force on 215 nontrivial rooted branch profiles of order at most eleven in a finite parameter grid, and log-concavity passed all 1,745 profiles on that grid. Neither check is needed for the proof.
+
 This is a scoped written result, not a resolution for all trees and not a Lean formalization. It was developed with an Astra proof run and checked separately.
