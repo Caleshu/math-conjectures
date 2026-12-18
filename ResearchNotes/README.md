@@ -4,6 +4,7 @@ These write-ups record scoped results and obstructions separately from the repos
 
 | Topic | Result |
 |---|---|
+| [Graffiti.pc #418b](Graffiti418bVertexCoverProof.md) | Alternate vertex-cover proof of the additive path-cover bound; credits earlier full proofs and does not change the tally. |
 | Proper conflict-free five-coloring, maximum degree four | [Three-edge-cut reductions](PCFThreeEdgeCut.md), [matching four-edge cuts with terminal cycles](PCFAlignedFourEdgeCut.md), and [four-edge cuts with repeated endpoints](PCFTwoCapFourEdgeCut.md). The full conjecture remains open. |
 | [Sun’s zero-sum conjecture 1.1(i)](SunZeroSumConjecture11i.md) | Includes the [case of even modulus with at most three odd entries](SunZeroSumThreeOdd.md). Unrestricted parity counts remain open. |
 | Sinclair’s radial log-concavity (Conjecture B) | [All simple matroids of rank at most four](SinclairRadialLogConcavityRankFour.md) and [a separated rank-five family](SinclairRadialLogConcavitySeparatedRankFive.md). The general conjecture remains open. |
