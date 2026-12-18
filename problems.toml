@@ -499,3 +499,21 @@ title = "Graffiti.pc Conjecture 435"
 category = "disproved"
 result = "The four-vertex path has 2-independence number 3 against the conjectured bound of 2."
 verification = "Earlier erratum credited; independent literal counterexample"
+
+[ChapotonHochschildFacets]
+title = "Chapoton’s Hochschild facet conjecture (9.2)"
+category = "proved"
+result = "Exactly four facets realize the required face-counting identity in each dimension at least three; all facets work in dimensions one and two."
+verification = "Written proof; independent finite checks through dimension eight"
+
+[ChapotonHochschildCoreLabelOrder]
+title = "Chapoton’s proposed Hochschild core-label-order partnership"
+category = "disproved"
+result = "The proposed zeta and M-triangle equalities both fail in every dimension at least three."
+verification = "Written proof; exact checks in dimension three"
+
+[Graffiti138]
+title = "Graffiti.pc Conjecture 138"
+category = "disproved"
+result = "An 11-vertex tree has longest induced path of order 9, below the proposed 12; the gap is unbounded in a family of trees."
+verification = "Explicit counterexample and written proof"

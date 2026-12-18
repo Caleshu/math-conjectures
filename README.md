@@ -76,7 +76,7 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 
 | ✅ Proved (true) | ❌ Disproved (false) | ⏳ Open |
 |:-:|:-:|:-:|
-| **45** | **26** | **29** |
+| **46** | **28** | **29** |
 
 *Verification* says how a result is known. **Lean-verified**: checked by the Lean kernel. **Computer-assisted / computer-checked**: an exact computation, reproducible from the folder. **AI research**: produced by MathResearchLab's AI agents and not yet checked by a human. Treat it as a lead, not a theorem. Problems marked 🤖 were found and researched by MathResearchLab (`platform/`). New folders are picked up automatically. To change a problem's category or summary, edit `problems.toml`.
 
@@ -94,6 +94,7 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 | [A393036: Riedel’s distinct cycle-size mean](Conjectures/A393036DistinctInitialCycleSizes/) | Mean number of distinct cycle sizes is asymptotic to √(2n) under the initial-interval condition. | Written asymptotic proof; exact recurrence spot checks |
 | [Blum’s right-triangle matching divisibility (Propp Problem 30)](Conjectures/ProppRightTriangleProblem30/) | Matching count divisible by 3; exact 2-adic exponent n/4 at n ≡ 0 (mod 4), and 0 at n ≡ 3 (mod 4). | Binary adjacency proof for the remaining case; other cases by Dunkelberg |
 | [Calkin–Wilf CW7: digit sets below 4b](Conjectures/CalkinWilfSmallDigitMonotonicity/) | Exact monotonicity criterion for nontrivial digit sets containing zero and with all digits below 4b in base b. Arbitrary sets are not classified. | Mathematical proof |
+| [Chapoton’s Hochschild facet conjecture (9.2)](Conjectures/ChapotonHochschildFacets/) | Exactly four facets realize the required face-counting identity in each dimension at least three; all facets work in dimensions one and two. | Written proof; independent finite checks through dimension eight |
 | [Dorward’s Conjecture 4.1: unimodality for exactly one 112 pattern](Conjectures/Dorward112Unimodality/) | The coefficient sequence is unimodal at every length, proving Conjecture 4.1 as stated. The stronger Sperner claim is separate. | Mathematical proof via the isotropic Grassmannian and hard Lefschetz |
 | [Dorward’s Question 5.2: all-multiplicity Wilf equivalence](Conjectures/DorwardAllKWilf/) | Yes: the distinct patterns 1121 and 1211 have matching occurrence-count distributions at every length. More generally, reversing the two positive runs of 1 around a singleton 2 preserves all multiplicities. | Combinatorial proof by a length-preserving involution |
 | [Equi-independence number α₌(Qₙ) of the hypercube (Sagols–Morales-Luna)](Conjectures/EquiIndependenceNumberHypercube/) | Ben Barber’s Theorem 1 gives the exact maximum in every positive dimension. In particular Q₆ = 20 and Q₇ = 44. | Published proof (Barber, Theorem 1) |
@@ -138,8 +139,10 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 | [A320140: Plouffe’s weighted theta evaluation](Conjectures/A320140PlouffeThetaValue/) | The printed Gamma expression equals the reciprocal of the weighted sum; the sequence itself is correct. | Exact theta and Gamma identities; independent algebraic checker |
 | [Altitude of the hypercube](Conjectures/AltitudeQ4/) | **f(Q_d) = d fails for every d ≥ 4**: f(Q_d) ≤ d − ⌊d/4⌋ for all d (product bound + explicit Q_4 ordering); f(Q_3) = f(Q_4) = 3 | Lean-verified |
 | [Calkin–Wilf: unrestricted coordinate criterion](Conjectures/CalkinWilfUnrestrictedCoordinateRule/) | False as an unrestricted extension; binary digits {0,1,2,3,4,5,7,10} are monotone although the coordinate test rejects them. | Proof; exact check of binary minimality |
+| [Chapoton’s proposed Hochschild core-label-order partnership](Conjectures/ChapotonHochschildCoreLabelOrder/) | The proposed zeta and M-triangle equalities both fail in every dimension at least three. | Written proof; exact checks in dimension three |
 | [Digital anomalies (Seraj)](Conjectures/DigitalAnomalies/) | **Conjecture 4.6 false; infinitely many two-digit anomalies** (Pell family x = B²/2) | Lean-verified |
 | [Evnin: polynomial recurrence for a nonlocal quartic model](Conjectures/EvninNonlocalQuarticRecurrence/) | No fixed-width polynomial-coefficient linear recurrence for the specified Gaussian-field perturbation. The broader question for local interactions remains open. | Mathematical proof |
+| [Graffiti.pc Conjecture 138](Conjectures/Graffiti138/) | An 11-vertex tree has longest induced path of order 9, below the proposed 12; the gap is unbounded in a family of trees. | Explicit counterexample and written proof |
 | [Graffiti.pc Conjecture 247](Conjectures/Graffiti247/) | A two-hub construction refutes the bound in every regular degree at least seven. | Earlier disproof credited; improved degree threshold |
 | [Graffiti.pc Conjecture 267](Conjectures/Graffiti267/) | The sharp distance-to-total-domination ratio is two, even at arbitrarily large prescribed girth. | Earlier disproof credited; sharp extension |
 | [Graffiti.pc Conjecture 281](Conjectures/Graffiti281/) | A 15-vertex counterexample beats the proposed total-domination bound. | Earlier disproof credited; smaller explicit witness |
@@ -216,6 +219,8 @@ platform/                      MathResearchLab: web app for finding, recording a
 ```
 
 ## Adding a conjecture
+
+When adding a fully resolved problem, publish its proof or counterexample, `Conjectures/` entry, `problems.toml` status, and regenerated counts together. Keep partial results and independent rechecks of already resolved problems labeled separately; do not add them to the totals as fresh resolutions.
 
 ```sh
 scripts/new-conjecture.sh MyConjecture "My Conjecture"
