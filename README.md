@@ -7,9 +7,9 @@ See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and rep
 
 **[Chapoton’s Hochschild facet conjecture (9.2)](ResearchNotes/ChapotonHochschildFourFacets.md) is proved.** The predicted face-counting identity holds in every dimension, and exactly four facets realize it in each dimension three and up. The [separate proposed core-label-order partnership](ResearchNotes/ChapotonCorollaShuffleNotTransmuted.md) fails in every dimension three and up.
 
-**[Chapoton’s four corolla generating-series identities](ResearchNotes/ChapotonCorollaGeneratingSeries.md) are proved.** Direct counting and integration give the Ehrhart, zeta, M-triangle, and Laplace formulas proposed in §9.
+**[Independent verification of Chapoton’s four corolla generating-series identities](ResearchNotes/ChapotonCorollaGeneratingSeries.md).** The Ehrhart, zeta, M-triangle, and Laplace formulas were previously proved by [Liu and Tang](https://arxiv.org/abs/2605.08968).
 
-**[A 13-gon answers an Ehrhart-positivity question negatively](ResearchNotes/PolygonOrderPolytopeEhrhartCounterexample.md).** The order polytope of its full face lattice has a negative linear Ehrhart coefficient, answering Lundström and Saud Maia Leite’s Question 6.4.
+**[Independent verification of a 13-gon Ehrhart counterexample](ResearchNotes/PolygonOrderPolytopeEhrhartCounterexample.md).** [True Turing previously certified the same negative coefficient](https://the-omega-institute.github.io/trureturing-mdbook/Problems/crown-order-polytope-ehrhart-nonnegativity.html). The linked checker also confirms all smaller polygons have positive coefficients.
 
 **[Graffiti.pc Conjecture 138](ResearchNotes/Graffiti138SquaredDegreeDistanceCounterexample.md) is false.** An 11-vertex tree has largest induced path of order 9 against the proposed lower bound of 12. The construction gives an unbounded gap even among trees.
 
