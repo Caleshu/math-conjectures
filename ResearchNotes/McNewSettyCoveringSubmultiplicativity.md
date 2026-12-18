@@ -71,4 +71,31 @@ w_m w_n\le \frac{5A-1}{2}\,B\,g\!\left(\frac{1-A}{1+A}\right)
 $
 Applying (1) proves $a_{mn}<A+B+AB$, hence $c(mn)<c(m)c(n)$ for nontrivial coprime factors. Equivalently, $r(mn)\le nr(m)+mr(n)+r(m)r(n)$, strictly for $m,n>1$.
 
-*Provenance: the CRT-weight proof was found in a GPT‑6.3 Astra research run. The argument and all numerical inequalities were independently checked, including the boundary $A+B+AB=1$. This is a written proof, not a Lean formalization.*
+## Exact value after adjoining a sufficiently large prime power
+
+The same grid yields an exact formula in a different direction: fix any positive integer \(m\) and adjoin a prime power \(p^a\), with \(p\nmid m\), \(a\ge1\), and \(p>\tau(m)\). For a choice of one residue class modulo each divisor \(d>1\) of \(m\), let \(U\subseteq\mathbb Z/m\mathbb Z\) be its covered set. For every \(d\mid m\), including \(1\), put
+\[
+s_d(U)=\max_{b\bmod d}|\{x\notin U:x\equiv b\pmod d\}|,
+\qquad S(U)=\sum_{d\mid m}s_d(U).
+\]
+Then
+\[
+r(mp^a)=\max_U\left[p^a|U|+\frac{p^a-1}{p-1}S(U)\right].
+\]
+The maximum ranges over placements for \(m\) alone; it does not require enumerating placements for the larger modulus.
+
+To prove the formula, fix \(U\) and apply CRT to \(m\) and \(p^a\). The moduli dividing \(m\) cover \(p^a|U|\) residues. Every other modulus has the form \(dp^j\), \(d\mid m\), \(1\le j\le a\); its extra contribution is at most \(s_d(U)p^{a-j}\). To attain all these bounds simultaneously, associate the \(\tau(m)\) divisors \(d\) with distinct nonzero digits \(b_d\in\{1,\ldots,p-1\}\). For the modulus \(dp^j\), use the residue modulo \(d\) attaining \(s_d(U)\) in the first CRT coordinate and the class \(b_dp^{j-1}\bmod p^j\) in the second. The latter classes have disjoint supports in \(\mathbb Z/p^a\mathbb Z\): they specify the position and value of the first nonzero base-\(p\) digit, reading from the units digit. Thus the extra contributions do not overlap.
+
+If \(p\ge1+\sigma(m)\) (still with \(p\nmid m\)), define \(S_*(m)=\max_{|U|=r(m)}S(U)\) over such placements. Since \(S(U)\le\sum_{d\mid m}m/d=\sigma(m)\), the entire second term is strictly less than \(p^a\); a loss of even one covered residue in \(U\) cannot pay. Hence
+\[
+r(mp^a)=p^a r(m)+\frac{p^a-1}{p-1}S_*(m)
+\quad\text{and}\quad
+\lim_{a\to\infty}\frac{r(mp^a)}{mp^a}
+=\frac{r(m)}m+\frac{S_*(m)}{m(p-1)}.
+\]
+
+For example, \(r(10)=7\). In a maximizing placement, the classes modulo \(2,5\) cover six residues and the class modulo \(10\) adds one. The three uncovered residues have the same parity and are distinct modulo \(5\). Thus \(S_*(10)=3+3+1+1=8\). Every placement covers at least six residues and contains a whole parity class. For \(|U|=6\) the score is \(S(U)=4+4+1+1=10\). The gain of two units in \(S\) cannot offset a loss of \(p^a\). Consequently \(r(10p^a)=7p^a+8(p^a-1)/(p-1)\) for all primes \(p\ge7\); for instance, \(r(70)=57\).
+
+This uses disjoint prime-power classes to address arbitrary \(m\). For almost-covering \(m\), the one-row reduction is already in McNew–Setty, Lemma 4.9 and equation (12); the first-nonzero-digit arrangement at the almost-covering threshold is used in their proof of Theorem 4.6. This extension does not constitute a second conjecture resolution.
+
+*Provenance: the CRT-weight proof was found in a GPT‑6.3 Astra research run. The argument and all numerical inequalities were independently checked, including the boundary $A+B+AB=1$. The exact prime-power extension was derived separately in a no-credit follow-up and checked against small exhaustive instances. These are written proofs, not Lean formalizations.*
