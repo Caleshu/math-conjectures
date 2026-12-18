@@ -5,6 +5,8 @@ Conjectures I'm working on, each with an informal write-up and a formal statemen
 
 See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and reproducible checks.
 
+**[Musin’s nine-face Sperner conjecture (6.4)](ResearchNotes/MusinSpernerNineFaceSharpness.md) is false.** In the two-dimensional-fiber case, at least ten fully labeled faces are necessary.
+
 **[Clarke’s coefficientwise Ehrhart conjecture (8.5)](ResearchNotes/ClarkeCoefficientwiseEhrhart.md) is proved.** The two ordinary-versus-fixed numerator bounds hold for all involution-invariant lattice polytopes, without an effectiveness assumption.
 
 **[McNew–Setty’s covering-function conjecture](ResearchNotes/McNewSettyCoveringSubmultiplicativity.md) is proved.** The bound holds for all coprime integers, with strict inequality when both are greater than one.
@@ -82,7 +84,7 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 
 | ✅ Proved (true) | ❌ Disproved (false) | ⏳ Open |
 |:-:|:-:|:-:|
-| **56** | **35** | **29** |
+| **56** | **36** | **29** |
 
 *Verification* says how a result is known. **Lean-verified**: checked by the Lean kernel. **Computer-assisted / computer-checked**: an exact computation, reproducible from the folder. **AI research**: produced by MathResearchLab's AI agents and not yet checked by a human. Treat it as a lead, not a theorem. Problems marked 🤖 were found and researched by MathResearchLab (`platform/`). New folders are picked up automatically. To change a problem's category or summary, edit `problems.toml`.
 
@@ -179,6 +181,7 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 | [Inscribed squares in hypercube Hamiltonian cycles (Sagols–Morales-Luna)](Conjectures/HypercubeSquares/) | **False**; square-free Hamiltonian cycle of Q_8 (also Q_9, Q_10); true for n ≤ 6 | Lean-verified |
 | [Leading KL coefficient in genus-zero Bruhat intervals (PatternMiner B.6.1)](Conjectures/LeadingKLCoefficientGenus/) 🤖 | **False**: a connected, uncompressible genus-zero interval of length 13 has leading coefficient four. | Explicit witness; independently computed exactly |
 | [Mansour’s proposed length-five exactly-once list (Research Direction 6.6)](Conjectures/MansourLengthFiveProposedList/) | The list misses {12232, 12322}. The corrected classification has five nonsingleton classes, not four. | Counterexample by a bijection; exact counts distinguish it from the listed classes |
+| [Musin’s nine-face Sperner conjecture (6.4)](Conjectures/MusinSpernerNineFaceSharpness/) | A nonzero class in π_(n+2)(S^n) forces at least ten counted faces for every n ≥ 2; nine is impossible even for spherical maps. | Written fiber-combinatorics proof; not Lean-verified |
 | [Order sequences of equal-order simple groups (Cameron–Dey Q8.5)](Conjectures/OrderSequenceSimple/) | **Answered: no**; PSp(6,5) and Ω(7,5) (also PSp(8,3), Ω(9,3)) have incomparable order sequences | Computer-assisted (GAP, cross-checked) |
 | [Parity vectors of Hamiltonian cycles of Qₙ are the balanced vectors (Sagols–Morales-Luna)](Conjectures/ParityVectors/) 🤖 | The 'if' direction is false: in $Q_3$ with $k=4$ the balanced vector 0011 is never a parity vector (for $k=2^{n-1}$ every parity vector alternates) | Elementary proof + exhaustive computer check (n ≤ 4) |
 | [Propp’s 110001 tiling pattern modulo four (all-order extension)](Conjectures/ProppAztec110001ModuloFour/) | Orders 1–8 are 2 modulo 4 as observed in §5, but order 9 is 0 modulo 4. | Symmetry reduction and independently cross-checked exact enumeration |

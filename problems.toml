@@ -619,3 +619,9 @@ title = "Graffiti.pc Conjecture 412e"
 category = "proved"
 result = "A leaf swap in a maximum independent set proves the support-neighborhood degree bound."
 verification = "Written proof; not Lean-verified"
+
+[MusinSpernerNineFaceSharpness]
+title = "Musin’s nine-face Sperner conjecture (6.4)"
+category = "disproved"
+result = "A nonzero class in π_(n+2)(S^n) forces at least ten counted faces for every n ≥ 2; nine is impossible even for spherical maps."
+verification = "Written fiber-combinatorics proof; not Lean-verified"
