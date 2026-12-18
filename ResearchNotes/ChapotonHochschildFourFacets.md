@@ -6,7 +6,7 @@
 
 In the $F$-triangle for a distinguished facet $C$, a face contributes $X$ for each vertex outside $C$ and $Y$ for each vertex in $C$, including the empty face with weight $1$. Let $M_n$ denote the corolla $M$-triangle. Chapoton’s transmutation, equation (25), and the $M$-to-$F$ conversion, equation (56), compose to give
 $$T_n(X,Y)=(1+Y)^n M_n\bigl(1+X,1/(1+Y)\bigr).$$
-Indeed the intermediate substitution is $(U,V)=(Y/(Y-X),(Y-X)/(1+Y))$, for which $1-UV=1/(1+Y)$ and $(1-V)/(1-UV)=1+X$. Applying this to the [corolla $M$-series](ChapotonCorollaGeneratingSeries.md#m-triangle-series), with $A=1+X+Y$, $B=1+2X$, gives
+Indeed the intermediate substitution is $(U,V)=(Y/(Y-X),(Y-X)/(1+Y))$, for which $1-UV=1/(1+Y)$ and $(1-V)/(1-UV)=1+X$. Applying this to the corolla $M$-series ([Feihu Liu and Jinlong Tang, *Proofs of four generating function conjectures for arbor polytopes*](https://arxiv.org/html/2605.08968v1), Theorem 2.6; see also the [direct derivation](ChapotonCorollaGeneratingSeries.md#m-triangle-series)), with $A=1+X+Y$, $B=1+2X$, gives
 $$\sum_{n\ge0}T_ns^n
 =\frac{(1-(1+X)s)(1-Xs)}{(1-As)(1-Bs)}.$$
 The numerator differs from $1-Bs$ by $X(1+X)s^2$, so $T_0=1$, $T_1=A$, and
