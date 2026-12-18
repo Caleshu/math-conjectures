@@ -82,7 +82,7 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 
 | ✅ Proved (true) | ❌ Disproved (false) | ⏳ Open |
 |:-:|:-:|:-:|
-| **53** | **35** | **29** |
+| **56** | **35** | **29** |
 
 *Verification* says how a result is known. **Lean-verified**: checked by the Lean kernel. **Computer-assisted / computer-checked**: an exact computation, reproducible from the folder. **AI research**: produced by MathResearchLab's AI agents and not yet checked by a human. Treat it as a lead, not a theorem. Problems marked 🤖 were found and researched by MathResearchLab (`platform/`). New folders are picked up automatically. To change a problem's category or summary, edit `problems.toml`.
 
@@ -121,6 +121,9 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 | [Graffiti.pc Conjecture 393a](Conjectures/Graffiti393a/) | A maximum matching gives the stated pendant-neighborhood bound for 2-domination. | Written proof; not Lean-verified |
 | [Graffiti.pc Conjecture 393b](Conjectures/Graffiti393b/) | The edge count among leaf neighbors gives the stated 2-domination bound. | Written proof; not Lean-verified |
 | [Graffiti.pc Conjecture 393c](Conjectures/Graffiti393c/) | The closed-neighborhood count around the leaves gives the stated 2-domination bound. | Written proof; not Lean-verified |
+| [Graffiti.pc Conjecture 412a](Conjectures/Graffiti412a/) | The bipartite strengthening follows by adding private leaves to an independent set outside the support neighborhood. | Written proof; not Lean-verified |
+| [Graffiti.pc Conjecture 412b](Conjectures/Graffiti412b/) | Swapping leaves for degree-two support vertices proves the bipartite strengthening. | Written proof; not Lean-verified |
+| [Graffiti.pc Conjecture 412e](Conjectures/Graffiti412e/) | A leaf swap in a maximum independent set proves the support-neighborhood degree bound. | Written proof; not Lean-verified |
 | [Graffiti.pc Conjecture 416](Conjectures/Graffiti416/) | A sharp stronger inequality removes the subtraction of two. | Written proof; independent mathematical check |
 | [Kuca's conjecture, V(2,5)](Conjectures/KucaV25/) | **Proved** for n = 5: even terms are 2, 10, 52 (period 694 from 2131) | Computer-assisted; Lean formalization in progress |
 | [Local Irregularity Conjecture, subcubic](Conjectures/LocalIrregularity/) | **Proved, sharp**: every decomposable subcubic graph has a locally irregular edge-coloring with at most three colors. | Independent proof audit; Lean-checked local certificates |

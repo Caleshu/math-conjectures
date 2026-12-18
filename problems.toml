@@ -601,3 +601,21 @@ title = "Graffiti.pc Conjecture 393c"
 category = "proved"
 result = "The closed-neighborhood count around the leaves gives the stated 2-domination bound."
 verification = "Written proof; not Lean-verified"
+
+[Graffiti412a]
+title = "Graffiti.pc Conjecture 412a"
+category = "proved"
+result = "The bipartite strengthening follows by adding private leaves to an independent set outside the support neighborhood."
+verification = "Written proof; not Lean-verified"
+
+[Graffiti412b]
+title = "Graffiti.pc Conjecture 412b"
+category = "proved"
+result = "Swapping leaves for degree-two support vertices proves the bipartite strengthening."
+verification = "Written proof; not Lean-verified"
+
+[Graffiti412e]
+title = "Graffiti.pc Conjecture 412e"
+category = "proved"
+result = "A leaf swap in a maximum independent set proves the support-neighborhood degree bound."
+verification = "Written proof; not Lean-verified"

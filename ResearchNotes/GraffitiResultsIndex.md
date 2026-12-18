@@ -26,6 +26,9 @@ This index covers the repository’s checked notes on [Ermelinda DeLaViña’s W
 | [#393a](../Conjectures/Graffiti393a/README.md) | Proof | A maximum matching gives the stated pendant-neighborhood bound for 2-domination. | Written proof |
 | [#393b](../Conjectures/Graffiti393b/README.md) | Proof | The edge count among leaf neighbors gives the stated 2-domination bound. | Written proof |
 | [#393c](../Conjectures/Graffiti393c/README.md) | Proof | The closed-neighborhood count around the leaves gives the stated 2-domination bound. | Written proof |
+| [#412a](../Conjectures/Graffiti412a/README.md) | Proof | The bipartite strengthening follows by adding private leaves to an independent set outside the support neighborhood. | Written proof |
+| [#412b](../Conjectures/Graffiti412b/README.md) | Proof | Swapping leaves for degree-two support vertices proves the bipartite strengthening. | Written proof |
+| [#412e](../Conjectures/Graffiti412e/README.md) | Proof | A leaf swap in a maximum independent set proves the support-neighborhood degree bound. | Written proof |
 
 ## Earlier results: alternate proofs, stronger examples, and independent checks
 
@@ -44,5 +47,7 @@ This index covers the repository’s checked notes on [Ermelinda DeLaViña’s W
 | [#325](../Conjectures/Graffiti325/README.md) | Proof | The hypothesis forces every minimal total dominating set to have size two. | Earlier positive report credited; independent proof |
 | [#348](../Conjectures/Graffiti348/README.md) | Proof | A stronger total-domination bound holds with sharp equality families. | Earlier proof credited; independent proof and sharpness |
 | [#435](../Conjectures/Graffiti435/README.md) | Counterexample | The four-vertex path has 2-independence number 3 against the conjectured bound of 2. | Earlier erratum credited; independent literal counterexample |
+
+| [#412f](Graffiti412CriticalIndependentSets.md#412f-the-general-bound-fails-the-bipartite-strengthening-holds) | Prior counterexample; bipartite proof | The general inequality fails even with a leaf; its bipartite refinement holds. | Written proof and explicit example; old disproof credited |
 
 One additional lead not counted here: [Ronak Patel’s prior Lean-certified counterexample to #166](https://github.com/ronak14p/wowii-166-lean), which our literature check rediscovered. Unresolved runs and partial cases are not listed as resolutions.

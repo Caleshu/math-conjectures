@@ -1,0 +1,27 @@
+# Critical independent sets near leaves: Graffiti.pc 412a, 412b, 412e and 412f
+
+These AI-assisted written arguments address the statements in [DeLaViña's *Written on the Wall II*](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/index.html). No Lean verification or priority is claimed.
+
+Let $G$ be a connected simple graph on more than two vertices. Let $P$ be its leaves, $S=N(P)$ its support vertices, and $W=N(S)$, where $N$ is the union of open neighborhoods. Let $D_2$ be the degree-two vertices. Let $H$ be the union of the largest critical independent sets. An independent set $I$ is critical if it maximizes $|I|-|N(I)|$ over all independent sets, including the empty set. Write $c$, $c_L$, $\alpha$, $\Delta$ and $\mu$ for component count, largest component order, independence number, maximum degree and matching number, respectively; use zero for the maximum degree and largest component order of the empty graph.
+
+Two facts simplify the arguments. First, $P\subseteq H$: take a largest critical independent set $I$, a leaf $\ell\notin I$ and its support $s$. If $s\notin I$, adding $\ell$ increases the size and adds at most one neighbor, so it cannot lower the critical difference. This contradicts the largest size of $I$. If $s\in I$, replacing $s$ by $\ell$ drops $\ell$ from the neighborhood and adds at most $s$, so gives a largest critical independent set containing $\ell$. Consequently $|H|\ge |P|\ge |S|\ge c_L(G[S])$, the general part of 412a and 412b already noted in the catalogue.
+
+Second, for bipartite $G$, $H$ is the union of all maximum independent sets. Indeed, bipartite graphs are König–Egerváry and every maximum independent set is critical by [Levit and Mandrescu](https://arxiv.org/abs/0906.4609). Also, there is a maximum independent set containing all leaves: replace each selected support by one of its leaf neighbors, then add any remaining leaves. These swaps preserve independence since the graph has order greater than two and each chosen leaf has only the support as neighbor.
+
+## 412a: vertices outside the support neighborhood
+
+Assume $G$ is bipartite. Write $m=c_L(G[S])$, and take a largest independent set $J$ in $G[V(G)\setminus W]$. For $m=0$, $|H|\ge\alpha(G)\ge |J|$. For $m\ge2$, every vertex of a largest support component $C$ lies in $W$, so no member of $C$ is in $J$. Choose one private leaf per support in $C$. The leaves are distinct, lie in $W$, and have no edges to $J$, so $\alpha(G)\ge |J|+m$. For $m=1$, if $|J|<\alpha(G)$ then $|H|\ge |J|+1$. Otherwise $J\subseteq H$ and any leaf belongs to $H\setminus J$ because every leaf lies in $W$. Thus in each case $|H|\ge c_L(G[S])+\alpha(G[V(G)\setminus W])$.
+
+## 412b: degree-two vertices
+
+Assume $G$ is bipartite and now take $J$ maximum independent in $G[D_2]$. The same $m=0$ and $m=1$ arguments apply, because $J$ excludes all leaves. If $m\ge2$, fix a largest support component $C$. One leaf per support in $C$, together with $J\setminus C$, gives an independent set, so $\alpha(G)\ge m+|J\setminus C|$. Choose a maximum independent set $I$ containing all leaves; it contains no support. Each vertex $v\in J\cap C$ has precisely two neighbors: a leaf and another support in $C$. Swapping that leaf for $v$ in $I$ makes another maximum independent set. It follows that $J\cap C\subseteq H\setminus I$, so $|H|\ge |I|+|J\cap C|\ge m+|J|$, as claimed.
+
+## 412e: maximum degree in the support neighborhood
+
+Assume $G$ is bipartite. Let $d=\Delta(G[W])$. If $d=0$, then $|H|\ge\alpha(G)\ge1$. Otherwise choose $v\in W$ realizing $d$ in $G[W]$. Its opposite bipartition class $R$ has at least $d$ members. If $\alpha(G)>d$ the bound follows. If not, $|R|=\alpha(G)=d$, so $R\subseteq H$. Because $v\in W$, one of its neighbors $s\in R$ is a support. Replace $s$ in $R$ by any leaf adjacent to it. The new maximum independent set adds a vertex of $H$ outside $R$. Therefore $|H|\ge d+1$.
+
+## 412f: the general bound fails; the bipartite strengthening holds
+
+The general assertion $|H|\ge\mu(G[V(G)\setminus S])$ already has prior counterexamples with no leaves, including $K_3$ in [this earlier verification record](https://github.com/Kuberwastaken/c5-k4/blob/main/results/verification.md#412f--verdict-kill-technically-true-under-the-authors-stated-convention-but-worthless-). The following example also has a nonempty leaf set and nonempty $H$. Attach a single leaf at vertex $s$ of $K_m$, $m\ge5$. The leaf by itself has critical difference zero. Any independent set containing a clique vertex has size at most two and has at least $m-1$ neighbors, so has negative difference. Hence $H$ consists of the one leaf. Deleting $s$ leaves $K_{m-1}$ and an isolate, with matching number $\lfloor(m-1)/2\rfloor\ge2$.
+
+For the bipartite assertion let $F=G[V(G)\setminus S]$. Taking a maximum independent set in $G$ containing all leaves shows that $\alpha(F)=\alpha(G)$. Every maximum independent set of $F$ therefore lies in $H$. For a component $K$ of $F$, its maximum independent sets have union of size at least $1+\mu(K)$: if $\alpha(K)>\mu(K)$ this follows from one such set. In the remaining case, König's theorem gives $|V(K)|=2\mu(K)$, so $K$ has a perfect matching and both of its bipartition classes are maximum independent sets. Together they have size $2\mu(K)\ge1+\mu(K)$. The choices are independent across components, so summing gives $|H|\ge c(F)+\mu(F)$. This proves the bipartite refinement without adding a new disproof to the repository counter.
