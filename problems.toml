@@ -637,7 +637,7 @@ result = "For gcd(m,n) equal to 1 or 2, the rational q-FiboCatalan polynomial ha
 verification = "Written graded complete-intersection proof; independently reviewed, not Lean-verified"
 
 [TreeConnectedZeroForcingSingleCrossing]
-title = "Mukherjee–Ray connected zero forcing single crossing (Problem 6.3)"
-category = "disproved"
-result = "**No, even up to swapping the trees.** Counterexamples exist at every order n ≥ 8."
+title = "Two crossings for connected zero forcing on trees (Mukherjee–Ray 6.3)"
+category = "notes"
+result = "True Turing previously refuted the ordered claim. Stronger counterexamples rule out either ordering for every n ≥ 8."
 verification = "Written counting proof; eight-vertex example checked by exhaustive enumeration"

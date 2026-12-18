@@ -5,7 +5,9 @@ Conjectures I'm working on, each with an informal write-up and a formal statemen
 
 See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and reproducible checks.
 
-**[Mukherjee–Ray’s connected zero forcing single-crossing question](ResearchNotes/TreeConnectedZeroForcingSingleCrossing.md) has a negative answer.** Two trees on each order eight and up have coefficient differences with signs −, +, −.
+**[Two crossings for connected zero forcing on trees](ResearchNotes/TreeConnectedZeroForcingSingleCrossing.md).** Neither ordering works at any order eight and up; True Turing’s earlier refutation of the literal ordered claim is credited.
+
+**[Unicyclic connected zero forcing extrema](ResearchNotes/UnicyclicConnectedZeroForcingExtrema.md).** With $n-3$ leaves and $n\ge5$, no one graph minimizes or maximizes every coefficient. Extends the prior five-vertex example.
 
 **[Li–Yang–Xu–Jin’s dissociation equality question](ResearchNotes/LiYangXuJinMinimumOrderDissociationEquality.md) is settled.** Every equality graph has minimum order; on each pentagon its exposed dissociation vertex pairs by a bridge with the exposed vertex of another pentagon.
 
@@ -91,7 +93,7 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 
 | ✅ Proved (true) | ❌ Disproved (false) | ⏳ Open |
 |:-:|:-:|:-:|
-| **56** | **37** | **29** |
+| **56** | **36** | **29** |
 
 *Verification* says how a result is known. **Lean-verified**: checked by the Lean kernel. **Computer-assisted / computer-checked**: an exact computation, reproducible from the folder. **AI research**: produced by MathResearchLab's AI agents and not yet checked by a human. Treat it as a lead, not a theorem. Problems marked 🤖 were found and researched by MathResearchLab (`platform/`). New folders are picked up automatically. To change a problem's category or summary, edit `problems.toml`.
 
@@ -160,7 +162,6 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 
 | Problem | Result | Verification |
 |---|---|---|
-| [Mukherjee–Ray connected zero forcing single crossing (Problem 6.3)](Conjectures/TreeConnectedZeroForcingSingleCrossing/) | **No, even up to swapping the trees.** Counterexamples exist at every order n ≥ 8. | Written counting proof; eight-vertex example checked by exhaustive enumeration |
 | [A000364: Bala’s pure periodicity conjecture for secant numbers](Conjectures/A000364EulerOrSecant/) | Modulo 27, a(1) ≡ 1 and a(19) ≡ 10, although φ(27)=18. Pure periodicity holds exactly when no odd prime cube divides the modulus. | Prior formal refutation; checked independently |
 | [A320140: Plouffe’s weighted theta evaluation](Conjectures/A320140PlouffeThetaValue/) | The printed Gamma expression equals the reciprocal of the weighted sum; the sequence itself is correct. | Exact theta and Gamma identities; independent algebraic checker |
 | [Alkin–Khromin–Skopenkov spatial linking conjecture (4.5)](Conjectures/AlkinKhrominSkopenkovLinking45/) | Every embedding of a sufficiently large complete graph contains three disjoint triangles whose pairwise linking numbers are all even. | Written Ramsey-parity proof |
@@ -240,6 +241,8 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 - [Clarke’s effectiveness-of-dilates conjecture (8.7)](Conjectures/ClarkeEffectiveDilates/): Independent representation-ring derivation; Jaime Nistal’s earlier odd-dilate proof and Stapledon’s even-dilate result are credited.
 - [Erdős #614: ERSS-range research note](Conjectures/Erdos614ERSSBand/): Partial result on Erdős #614: exact value and equality cases for k+2 ≤ n ≤ 2k. The full problem remains open.
 - [Handoff from a parallel session](Conjectures/Handoff2026-11/): Kuca/Finch V(a,b), U(a,b) cases, Litt's game, knight sequence; unverified here
+
+- [Two crossings for connected zero forcing on trees](Conjectures/TreeConnectedZeroForcingSingleCrossing/): Stronger orientation-independent counterexamples to a previously refuted claim.
 
 <!-- problems:end -->
 

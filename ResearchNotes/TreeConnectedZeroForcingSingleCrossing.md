@@ -4,6 +4,8 @@ This answers [Mukherjee and Ray, Problem 6.3](https://arxiv.org/html/2611.10985v
 
 Write $z_T(k)$ for the number of $k$-element connected zero forcing sets. A blue vertex with a unique white neighbor can turn that neighbor blue. A connected zero forcing set induces a connected subgraph and eventually turns the whole tree blue.
 
+The literal ordered version was [already refuted by True Turing](https://the-omega-institute.github.io/trureturing-mdbook/Blueprint/D5/S3/Combinatorics/Graph/ZeroForcing/ConnectedForcingCrossingRefutation.html) using the four-vertex path and star. Our result is the stronger orientation-independent obstruction: even interchanging the trees cannot give a single crossing. This note is not counted as a new resolution of the printed question.
+
 ## Two trees of order $n$
 
 * $A_n$: Start with a path on $n-5$ vertices. At its left endpoint attach new pendant paths of lengths $1,1$; at its right endpoint attach new pendant paths of lengths $1,2$.
