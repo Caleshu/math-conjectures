@@ -5,6 +5,8 @@ Conjectures I'm working on, each with an informal write-up and a formal statemen
 
 See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and reproducible checks.
 
+**[Chapoton’s Hochschild facet conjecture (9.2)](ResearchNotes/ChapotonHochschildFourFacets.md) is proved.** The predicted face-counting identity holds in every dimension, and exactly four facets realize it in each dimension three and up.
+
 **[Chapoton’s four corolla generating-series identities](ResearchNotes/ChapotonCorollaGeneratingSeries.md) are proved.** Direct counting and integration give the Ehrhart, zeta, M-triangle, and Laplace formulas proposed in §9.
 
 **[A 13-gon answers an Ehrhart-positivity question negatively](ResearchNotes/PolygonOrderPolytopeEhrhartCounterexample.md).** The order polytope of its full face lattice has a negative linear Ehrhart coefficient, answering Lundström and Saud Maia Leite’s Question 6.4.
