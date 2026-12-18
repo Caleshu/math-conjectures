@@ -1,0 +1,13 @@
+# Graffiti.pc Conjecture 382e is false
+
+[DeLaViña’s Written on the Wall II, #382e](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/) asks whether every connected graph of order greater than two satisfies γ₂ ≤ Maxine + γ. Here γ is the domination number, γ₂ requires two selected neighbors at every unselected vertex, and Maxine is the largest number of vertices that can survive repeated deletion of a current maximum-degree vertex, over all choices of ties, until no edges remain.
+
+**Construction.** Form H from four disjoint triangles {sⱼ,pⱼ⁰,pⱼ¹} (j=1,…,4) and a disjoint clique A with one vertex a_σ for each binary word σ of length four. Join a_σ to pⱼ^(σⱼ) for each j, with no other cross edges. Form G by adding one apex u adjacent to every vertex of H. Then G has 29 vertices and 224 edges, and γ(G)=1.
+
+**Maxine is four.** The apex is the unique vertex of degree 28 and is deleted first. If r clique vertices remain and all four triangles are intact, a clique vertex has degree r+3; each port has degree at most 2+min(8,r), strictly less than r+3. The sⱼ have degree two. Thus every deletion order removes all of A before any triangle vertex. The remaining four disjoint triangles each leave one vertex.
+
+**The domination number of H is five.** Every dominating set meets each triangle because the closed neighborhood of sⱼ is its triangle. If a set takes exactly one vertex in each triangle and nothing else, choose σ so that a_σ avoids each of the selected ports (the opposite bit at every selected port, arbitrary otherwise). This clique vertex is undominated. Four ports, one in each triangle, plus one clique vertex do dominate.
+
+**The 2-domination number of G is six.** A 2-dominating set containing u needs a dominating set of H in addition, and six vertices of that form suffice. If a 2-dominating set avoids u and has at most five vertices, it must meet every triangle, and a triangle represented only once must be represented by sⱼ: otherwise sⱼ sees at most one selected neighbor. If a clique vertex is selected, all four triangles are represented by their sⱼ. The sole selected clique vertex cannot supply a second neighbor to all eight unselected ports. If no clique vertex is selected, at most one triangle has two selected vertices; each a_σ therefore sees at most one selected port. Both cases are impossible.
+
+Thus 6 = γ₂(G) > Maxine(G)+γ(G) = 5. The known inequality with α in place of Maxine is not challenged. Independent checks enumerated all maximum-degree deletion choices (67,007 distinct induced states) and checked dominating sets by cardinality. The research attempt was produced with Claude and the argument and exact values were independently checked here. No literature-priority or Lean claim.

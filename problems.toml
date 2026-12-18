@@ -553,3 +553,15 @@ title = "Alkin–Khromin–Skopenkov spatial linking conjecture (4.5)"
 category = "disproved"
 result = "Every embedding of a sufficiently large complete graph contains three disjoint triangles whose pairwise linking numbers are all even."
 verification = "Written Ramsey-parity proof"
+
+[Graffiti382e]
+title = "Graffiti.pc Conjecture 382e"
+category = "disproved"
+result = "A 29-vertex graph has 2-domination number 6, but Maxine plus domination equals 5."
+verification = "Explicit graph, written proof, and independent exhaustive check"
+
+[PatternPackingFirstFive]
+title = "Blitvić–Kammoun–Steingrímsson’s five-term packing cutoff"
+category = "disproved"
+result = "Two patterns agree through five prescribed copies but differ at six, 174 versus 132. No universal finite cutoff works."
+verification = "Written counting proof and independent exact linear-extension check"

@@ -76,7 +76,7 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 
 | ✅ Proved (true) | ❌ Disproved (false) | ⏳ Open |
 |:-:|:-:|:-:|
-| **47** | **33** | **29** |
+| **47** | **35** | **29** |
 
 *Verification* says how a result is known. **Lean-verified**: checked by the Lean kernel. **Computer-assisted / computer-checked**: an exact computation, reproducible from the folder. **AI research**: produced by MathResearchLab's AI agents and not yet checked by a human. Treat it as a lead, not a theorem. Problems marked 🤖 were found and researched by MathResearchLab (`platform/`). New folders are picked up automatically. To change a problem's category or summary, edit `problems.toml`.
 
@@ -140,6 +140,7 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 | [A320140: Plouffe’s weighted theta evaluation](Conjectures/A320140PlouffeThetaValue/) | The printed Gamma expression equals the reciprocal of the weighted sum; the sequence itself is correct. | Exact theta and Gamma identities; independent algebraic checker |
 | [Alkin–Khromin–Skopenkov spatial linking conjecture (4.5)](Conjectures/AlkinKhrominSkopenkovLinking45/) | Every embedding of a sufficiently large complete graph contains three disjoint triangles whose pairwise linking numbers are all even. | Written Ramsey-parity proof |
 | [Altitude of the hypercube](Conjectures/AltitudeQ4/) | **f(Q_d) = d fails for every d ≥ 4**: f(Q_d) ≤ d − ⌊d/4⌋ for all d (product bound + explicit Q_4 ordering); f(Q_3) = f(Q_4) = 3 | Lean-verified |
+| [Blitvić–Kammoun–Steingrímsson’s five-term packing cutoff](Conjectures/PatternPackingFirstFive/) | Two patterns agree through five prescribed copies but differ at six, 174 versus 132. No universal finite cutoff works. | Written counting proof and independent exact linear-extension check |
 | [Calkin–Wilf: unrestricted coordinate criterion](Conjectures/CalkinWilfUnrestrictedCoordinateRule/) | False as an unrestricted extension; binary digits {0,1,2,3,4,5,7,10} are monotone although the coordinate test rejects them. | Proof; exact check of binary minimality |
 | [Chapoton’s proposed Hochschild core-label-order partnership](Conjectures/ChapotonHochschildCoreLabelOrder/) | The proposed zeta and M-triangle equalities both fail in every dimension at least three. | Written proof; exact checks in dimension three |
 | [Clarke’s dimension-three obstruction question (6.7)](Conjectures/ClarkeDimensionThreeObstruction/) | No three-dimensional lattice polytope of involution type (2,0,1) has both a polynomial equivariant h*-series and an obstructing face. | Written proof using the second Ehrhart coefficient’s period |
@@ -155,6 +156,7 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 | [Graffiti.pc Conjecture 354](Conjectures/Graffiti354/) | A 36-vertex tree gives 14 against a proposed lower bound of 15, with an unbounded gap. | Explicit disproof and sharp asymptotic replacement bound |
 | [Graffiti.pc Conjecture 382c](Conjectures/Graffiti382c/) | A 35-vertex graph has 2-domination number 17 against a proposed upper bound of 16.5. | Explicit family and written proof |
 | [Graffiti.pc Conjecture 382d](Conjectures/Graffiti382d/) | A 21-vertex graph has 2-domination number 11 against a proposed upper bound of 10.5. | Explicit family and written proof |
+| [Graffiti.pc Conjecture 382e](Conjectures/Graffiti382e/) | A 29-vertex graph has 2-domination number 6, but Maxine plus domination equals 5. | Explicit graph, written proof, and independent exhaustive check |
 | [Graffiti.pc Conjecture 398](Conjectures/Graffiti398/) | A five-vertex graph gives 2-domination number 3 against a proposed bound of 1. | Explicit counterexample and written check |
 | [Graffiti.pc Conjecture 435](Conjectures/Graffiti435/) | The four-vertex path has 2-independence number 3 against the conjectured bound of 2. | Earlier erratum credited; independent literal counterexample |
 | [Graffiti.pc Conjecture 76](Conjectures/Graffiti76/) | An 18-vertex tree of triangles refutes the induced-tree claim. | Earlier disproof credited; independent construction |
