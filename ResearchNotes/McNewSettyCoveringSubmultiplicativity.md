@@ -71,6 +71,26 @@ w_m w_n\le \frac{5A-1}{2}\,B\,g\!\left(\frac{1-A}{1+A}\right)
 $
 Applying (1) proves $a_{mn}<A+B+AB$, hence $c(mn)<c(m)c(n)$ for nontrivial coprime factors. Equivalently, $r(mn)\le nr(m)+mr(n)+r(m)r(n)$, strictly for $m,n>1$.
 
+## Increasing the exponent of a prime already present
+
+The coprimality hypothesis in Conjecture 4.4 excludes a basic case: multiplying \(m\) by a power of a prime that already divides \(m\). There is a stronger, additive bound for this case. Write \(m=p^a q\) with \(a\ge1\), \(\gcd(p,q)=1\), and let \(b\ge1\). Then
+\[
+0\le c(mp^b)-c(m)
+ \le \frac{K(q)}{p^a}\frac{1-p^{-b}}{p-1}
+ < c(p^b)-1,\qquad
+K(q)=\prod_{\ell\mid q,\ \ell\text{ prime}}
+ \left(1+\sum_{j=2}^{v_\ell(q)}\ell^{-j}\right).
+\]
+In particular \(c(mp^b)<c(m)c(p^b)\) in this noncoprime setting. This does not assert unrestricted submultiplicativity for two arbitrary noncoprime integers.
+
+To see this, consider any placement for \(mp^b\). Its classes with moduli dividing \(m\) cover density at most \(r(m)/m\). We can include one class for every such modulus, since adding classes cannot lower coverage. Each new modulus has the form \(p^{a+h}d\) for \(1\le h\le b\) and \(d\mid q\). Any part of its chosen class not already covered must at least avoid the chosen prime-modulus classes for all primes \(\ell\mid q\) with \(\ell\nmid d\). These conditions are independent of the new class and of each other, by CRT. The union bound therefore gives an extra density at most
+\[
+\sum_{h=1}^{b}p^{-a-h}\sum_{d\mid q}\frac{1}{d}
+     \prod_{\ell\mid q,\ \ell\nmid d}(1-1/\ell)
+ =p^{-a}\frac{1-p^{-b}}{p-1}K(q).
+\]
+The last identity follows by factoring the divisor sum, including the constant term \(1-1/\ell\) and the exponent-one term \(1/\ell\). The estimate \(K(q)<1.95\) was proved above, so \(K(q)/p^a<1\). For the power \(p^b\) alone, \(c(p^b)-1=\sum_{h=1}^{b}p^{-h}\) by counting the disjoint classes with first nonzero digit equal to one. Finally \(c(mp^b)\ge c(m)\) by using a maximal placement for \(m\) unchanged at the larger period.
+
 ## Exact value after adjoining a sufficiently large prime power
 
 The same grid yields an exact formula in a different direction: fix any positive integer \(m\) and adjoin a prime power \(p^a\), with \(p\nmid m\), \(a\ge1\), and \(p>\tau(m)\). For a choice of one residue class modulo each divisor \(d>1\) of \(m\), let \(U\subseteq\mathbb Z/m\mathbb Z\) be its covered set. For every \(d\mid m\), including \(1\), put
@@ -130,4 +150,4 @@ r(2^b p^a)=2^bp^a-\max\{0,\ p^a-(b+1)G\}.
 \]
 The \(b\) pure power-of-two classes cover at most \(2^b-1\) rows. The \(b+1\) divisors of the form \(2^j p^h\) at level \(h\) contribute at most \((b+1)p^{a-h}\) points in any one uncovered row. Replacing the pure power-of-two classes by an almost-covering that leaves this particular row preserves everything already covered; [McNew–Setty's Lemma 4.9](https://arxiv.org/html/2507.23041#S4.SS1) gives the same reduction. If \(b+1\le p-1\), assign a different nonzero digit in base \(p\) to each \(j\), use the corresponding first-nonzero-digit classes at all levels, and align them to the remaining row. This attains the sum of individual capacities. If \(b+1\ge p\), the \(p\) classes \(2^j p\) for \(j=0,\ldots,p-1\) fill all \(p\) residues in the remaining row at the first level, the classical [Sun covering construction](https://arxiv.org/abs/math/0601017). The threshold case \(b+1=p-1\) is the almost-covering family already in McNew–Setty's Theorem 4.6. This records the closed form and its relation to the prior constructions, not a new claim about their priority.
 
-*Provenance: the CRT-weight proof was found in a GPT‑6.3 Astra research run. The argument and all numerical inequalities were independently checked, including the boundary $A+B+AB=1$. The prime-power reduction was derived in a no-credit follow-up. The general complementary-Bell attainment and its cyclic tags were independently rediscovered in a follow-up and are prior results of Fang, as credited above. The correction to the upper-bound source does not affect the Conjecture 4.4 proof in the first part of this note. These are written proofs, not Lean formalizations.*
+*Provenance: the CRT-weight proof was found in a GPT‑6.3 Astra research run. The argument and all numerical inequalities were independently checked, including the boundary $A+B+AB=1$. The two prime-power extensions were derived in no-credit follow-ups. The general complementary-Bell attainment and its cyclic tags were independently rediscovered in a follow-up and are prior results of Fang, as credited above. The correction to the upper-bound source does not affect the Conjecture 4.4 proof in the first part of this note. These are written proofs, not Lean formalizations.*
