@@ -2,7 +2,9 @@
 
 This follows up on Toufik Mansour's suggestion to test the length-five set-partition classification in two other settings. An occurrence here is an **order-isomorphic subsequence**: the chosen indices are increasing, and every equality and strict inequality among the selected values agrees with the pattern. The host is either a permutation of a fixed multiset of positive integers or an integer composition of a fixed sum.
 
-**Theorem.** Among the 52 pattern strings from the set-partition study (the restricted growth words of length five), there are exactly **48 exactly-once equivalence classes** in each setting. The same three classes are nonsingletons:
+The full length-five classification is **273 classes among 541 order patterns in each setting**, as proved below. The following restricted list states the result for the patterns from the original set-partition study.
+
+**Restricted theorem.** Among the 52 pattern strings from the set-partition study (the restricted growth words of length five), there are exactly **48 exactly-once equivalence classes** in each setting. The same three classes are nonsingletons:
 - `{11121, 11211, 12111}`;
 - `{11221, 12211}`;
 - `{12232, 12322}`.
@@ -87,7 +89,7 @@ console.log(groups.size,nontrivial,counts[18][id.get("12232")],counts[18][id.get
 
 ## Full classification on fixed multisets: all 541 order patterns
 
-The multiset result extends beyond the 52 strings above. A classical order pattern uses each of the ranks 1 through k for some k≤5, with repetitions allowed. The 541 length-five order patterns form **exactly 273 exactly-once equivalence classes on fixed-multiset permutations**. This does not claim a complete classification of the 541 patterns on compositions of fixed sum.
+The multiset result extends beyond the 52 strings above. A classical order pattern uses each of the ranks 1 through k for some k≤5, with repetitions allowed. The 541 length-five order patterns form **exactly 273 exactly-once equivalence classes on fixed-multiset permutations**. The next section shows that the same complete classification holds after summing over inventories.
 
 Reversing positions preserves the multiset and gives an occurrence bijection. There are 13 palindromes: their three free positions can have any of the 13 order patterns of length three. Reversal alone therefore gives (541+13)/2 = 277 orbits. Using the lexicographically first pattern of each reversal orbit, the only further mergers are:
 - `11121 / 11211`;
@@ -97,7 +99,7 @@ Reversing positions preserves the multiset and gives an occurrence bijection. Th
 
 The first two follow from the gap switches above. The last two follow by complementing ranks in the first two and then taking reversal representatives. Indeed, for an arbitrary fixed multiset, interchange the smallest and largest distinct values, the next-smallest and next-largest, and so forth. This sends its permutations bijectively to those of a **fixed transformed multiset** and sends occurrences to occurrences of the rank complement. The original equivalence holds on the transformed multiset, so the complemented equivalence holds on the original one. Symmetry of the inventory is not needed.
 
-The checker enumerates 366 positive multiplicity vectors of total 5 through 9 on an initial alphabet of at most five ranks. The exactly-once count signatures on these vectors separate all 273 classes. For example, `21322` and `22132` separate on inventory (1,3,3,2), with counts 676 and 674. As before, the bounded enumeration only supplies separating witnesses. A multiset separation need not survive summation over inventories, which is why the full composition question is separate.
+The checker enumerates 366 positive multiplicity vectors of total 5 through 9 on an initial alphabet of at most five ranks. The exactly-once count signatures on these vectors separate all 273 classes. For example, `21322` and `22132` separate on inventory (1,3,3,2), with counts 676 and 674. As before, the bounded enumeration only supplies separating witnesses. A multiset separation need not survive summation over inventories, so the composition theorem needs its own witnesses.
 
 ```js
 const assert=(x)=>{if(!x)throw Error("certificate failed")};
@@ -150,6 +152,24 @@ assert(pairs.join(",")==="11121/11211,12232/12322,21222/22122,21223/22123");
 assert(M.get(2331)[id.get("21322")]===676 && M.get(2331)[id.get("22132")]===674);
 console.log({size:M.size,classes:G.size,pairs});
 ```
+
+## Full classification on compositions of fixed sum
+
+**Theorem.** The 541 length-five order patterns form exactly **273 exactly-once classes on integer compositions of fixed total**. Patterns are equivalent if their numbers of exactly-once compositions agree at every positive total. The classification is the same if the counts are indexed by both total and number of parts, rather than by total alone.
+
+**Equalities.** For each total, sum the fixed-multiset exactly-once counts over inventories of that total. The per-inventory equalities established above prove equality after summation, including the two rank-complement pairs. The rank-complement step need not preserve the sum of each transformed inventory: it proves equality *on each original inventory* by applying an already established equality to the two counts on the same transformed inventory. The resulting equivalences therefore hold for every total, with or without conditioning on number of parts.
+
+**Inequalities.** [The exact checker](check_mansour_fixed_sum_exactly_once.js) starts with one representative of each of the 273 candidate classes. At each total from 5 through 25 it enumerates all compositions, separates candidates by their counts, and discards classes already shown distinct from all others. The cumulative numbers of distinct signatures at totals 20 through 25 are 211, 231, 250, 262, 270, and 273. Thus all inequivalences are proved by finite witnesses. Since these counts aggregate over number of parts, a separation also witnesses inequality for at least one number of parts at the same total.
+
+| Last pair separated | Exactly-once composition counts at total 25 |
+|---|---:|
+| `12345` versus `32154` | 63,403 vs 63,405 |
+| `24134` versus `24314` | 72,646 vs 72,647 |
+| `34124` versus `34214` | 81,588 vs 81,587 |
+
+**Enumeration details.** The program lists inventories by nondecreasing partitions of the total. For each inventory it enumerates the distinct orders of its letters; it visits only the lexicographically lesser word in a reversal pair, then counts both orientations, or just one for a palindrome. Once actual letter values are assigned to the ranks of a candidate subsequence, the greedy earliest occurrence is coordinatewise earliest. An alternate occurrence exists exactly when some greedy coordinate can move right without crossing the next greedy coordinate (or right of the final greedy coordinate). In one direction the move directly makes a second occurrence. In the other, the last coordinate where any alternate occurrence differs can move right with its successor unchanged. Counts are capped at two, including when combining the separate choices of actual letter values. This test concerns subsequences, not contiguous blocks. An independent direct five-index enumeration of 2,361,960 concrete matching cases over three letters checked the capped matching routine. An independent backward scan reproduced the six counts in the table.
+
+Run with `node ResearchNotes/check_mansour_fixed_sum_exactly_once.js`. No model or dependencies are needed.
 
 ## Relation to prior work
 

@@ -10,7 +10,7 @@ These write-ups record scoped results and obstructions separately from the repos
 | [Unicyclic graphs with one attachment](UnicyclicConnectedZeroForcingSingleAttachment.md) | Unimodality throughout the class; minimum of seven vertices for unicyclic failure of log-concavity. |
 | [Unicyclic extrema](UnicyclicConnectedZeroForcingExtrema.md) | No least or greatest profile when the leaf count is three less than the order (order at least five). |
 | [Subcubic dissociation equality](LiYangXuJinMinimumOrderDissociationEquality.md) | Classifies equality in inequality (3) of Li–Yang–Xu–Jin. |
-| [Exactly-once patterns](MansourExactlyOnceCompositionsMultisets.md) | Classifies all 541 length-five patterns on fixed multisets and compares inherited pattern classes across hosts. |
+| [Exactly-once patterns](MansourExactlyOnceCompositionsMultisets.md) | Classifies all 541 length-five order patterns into 273 exactly-once classes for fixed multisets and fixed-sum compositions. |
 | [Rational q-FiboCatalan positivity](RationalQFiboCatalanPositivity.md) | Nonnegative integer coefficients in the coprime and gcd-two cases. |
 | [So spectral uniqueness](SoSpectralUniquenessLargePrimeDyadic.md) | A large-prime dyadic family, not the unrestricted question. |
 | [Thawinrak magic positivity](ThawinrakMagicPositivityAlternate.md) | Alternate counterexample with the prior disproof credited. |

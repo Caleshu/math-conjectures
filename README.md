@@ -17,7 +17,7 @@ See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and rep
 
 **[Li–Yang–Xu–Jin’s dissociation equality question](ResearchNotes/LiYangXuJinMinimumOrderDissociationEquality.md) is settled.** Every equality graph has minimum order; on each pentagon its exposed dissociation vertex pairs by a bridge with the exposed vertex of another pentagon.
 
-**[Mansour’s exactly-once extension](ResearchNotes/MansourExactlyOnceCompositionsMultisets.md).** The 541 length-five ordered patterns fall into 273 classes on fixed multisets; the original 52 patterns fall into 48 classes in both host settings.
+**[Mansour’s exactly-once extension](ResearchNotes/MansourExactlyOnceCompositionsMultisets.md).** All 541 length-five order patterns fall into 273 exactly-once classes both on fixed multisets and on compositions of fixed total.
 
 **[Bergeron–Ceballos–Küstner’s rational q-FiboCatalan positivity](ResearchNotes/RationalQFiboCatalanPositivity.md) is proved.** The coefficients are dimensions of the graded pieces of a finite complete intersection.
 
