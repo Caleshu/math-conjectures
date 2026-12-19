@@ -19,6 +19,7 @@ These write-ups record scoped results and obstructions separately from the repos
 | [McNew–Setty covering submultiplicativity](McNewSettyCoveringSubmultiplicativity.md) | Coprime submultiplicativity and scoped extensions, with credit for earlier exact formulas. |
 | [Tree zero-forcing unimodality](TreeZeroForcingFewLeaves.md) | Holds when the order is at least L(L−1), where L is the number of leaves; arbitrary trees remain open. |
 | [Musin’s nine-face Sperner conjecture](MusinSpernerNineFaceSharpness.md) | Nine, ten, and eleven are impossible in the two-dimensional-fiber case; at least twelve counted faces are required. |
+| [Ulrigg’s genus-two dot-product route](UlriggGenusTwoDotProducts.md) | Exact alternating toroidal-core search at orders 20 and 22; dual reduction for the planar case. |
 | [Graffiti.pc #418b](Graffiti418bVertexCoverProof.md) | Alternate vertex-cover proof of the additive path-cover bound; credits earlier full proofs and does not change the tally. |
 | Proper conflict-free five-coloring, maximum degree four | [Three-edge-cut reductions](PCFThreeEdgeCut.md), [matching four-edge cuts with terminal cycles](PCFAlignedFourEdgeCut.md), and [four-edge cuts with repeated endpoints](PCFTwoCapFourEdgeCut.md). The full conjecture remains open. |
 | [Sun’s zero-sum conjecture 1.1(i)](SunZeroSumConjecture11i.md) | Includes the [case of even modulus with at most three odd entries](SunZeroSumThreeOdd.md). Unrestricted parity counts remain open. |
