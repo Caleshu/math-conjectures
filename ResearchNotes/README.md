@@ -8,7 +8,7 @@ These write-ups record scoped results and obstructions separately from the repos
 | [Mukherjee–Ray maximal-tree classification](MukherjeeRayMaximalFrontier.md) | All-order maximal polynomials and graph counts for six, seven, and eight leaves. |
 | [Ordered crossing for trees](TreeConnectedZeroForcingSingleCrossing.md) | Two crossings in either orientation at every order from eight; credits the earlier refutation for a fixed orientation. |
 | [Unicyclic graphs with one attachment](UnicyclicConnectedZeroForcingSingleAttachment.md) | Unimodality for one attachment, exact one-leaf extrema, triangle path attachments, and minimum order seven for unicyclic failure of log-concavity. |
-| [Unicyclic extrema](UnicyclicConnectedZeroForcingExtrema.md) | No least or greatest profile when the leaf count is three less than the order (order at least five). |
+| [Unicyclic extrema](UnicyclicConnectedZeroForcingExtrema.md) | Complete least/greatest existence classification for every feasible order and leaf count. |
 | [Subcubic dissociation equality](LiYangXuJinMinimumOrderDissociationEquality.md) | Classifies equality in inequality (3) of Li–Yang–Xu–Jin. |
 | [Exactly-once patterns](MansourExactlyOnceCompositionsMultisets.md) | Classifies all 541 length-five order patterns into 273 exactly-once classes for fixed multisets and fixed-sum compositions. |
 | [Rational q-FiboCatalan positivity](RationalQFiboCatalanPositivity.md) | Nonnegative integer coefficients in the coprime and gcd-two cases. |
