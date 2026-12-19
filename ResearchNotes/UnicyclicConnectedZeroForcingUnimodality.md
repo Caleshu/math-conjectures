@@ -22,3 +22,29 @@ For order 18 the checker instead identifies rooted trees with the same order, pa
 node check_unicyclic_unimodality.js
 node check_unicyclic_unimodality.js --compact
 ```
+
+## Arbitrary bundles of leaves around the cycle
+
+**Theorem.** Start with a cycle and, at each vertex independently, attach either no leaves or at least two leaves. The connected zero forcing polynomial is unimodal, with no restriction on the lengths of gaps or the sizes of the leaf bundles.
+
+Call cycle vertices with leaves occupied. An occupied vertex must initially be selected, since otherwise the connected initial set leaves its two pendant leaves unseeded, and that vertex cannot force either. The bare cycle and the case of one occupied vertex were treated above or in the single-attachment note. Assume at least two occupied vertices. Let $m$ be the cycle length and $L_i$ the lengths of the maximal nonempty runs of bare vertices. The normalized local factor of a bundle of $g$ leaves is $g+x$ after removing $x^{g-1}$ (the root itself is counted in the cycle degree). The constant term corresponds to omitting one leaf, the $x$ term to selecting all leaves. Set $P=\prod(g+x)$, and let $Q_i$ be the product $P$ with the two factors bounding run $i$ replaced by their constants. True Turing’s arc formula gives the normalized polynomial
+$$
+W=x^mP+\sum_i\left(P\sum_{t=1}^{L_i}(L_i-t+1)x^{m-t}-Q_i x^{m-L_i}\right).
+$$
+Indeed an omitted interval lies inside one bare run. The only forbidden local choices have both selected endpoints blocked, possible only when the entire run is omitted. The bounding occupied vertices are distinct. The retained arc always has at least two vertices.
+
+Consider the first-difference polynomial $(1-x)W$. Below degree $m$, each run contributes $P$ on the shifts $m-L_i$ through $m-1$, less $Q_i$ on shift $m-L_i$ and plus $Q_i$ on the next shift. These terms are coefficientwise nonnegative after combining the first two since $P\ge Q_i$. Write $B=\sum_i L_i$. At degree $m+j$ with $j\ge0$ the coefficient is
+$$
+(1-B)P_j-P_{j-1}+
+\sum_i\left(\sum_{\ell=1}^{L_i-1}P_{j+\ell}
+ +P_{j+L_i}-(Q_i)_{j+L_i}+(Q_i)_{j+L_i-1}\right).
+$$
+All polynomials are padded by zero outside their support. For $0\le j\le\deg P$, divide by the positive $P_j$. Then $-P_{j-1}/P_j$ and each $P_{j+\ell}/P_j$ are nonincreasing in $j$ by log-concavity. For endpoints with sizes $g,h$, put $R=P/((g+x)(h+x))$. The last three terms in each summand combine to $(g+h+gh)R_{j+L_i-1}+R_{j+L_i-2}$. If $L_i\ge2$, both are forward offsets of $R$. For every $a\ge0$, $R_{j+a}/P_j$ is nonincreasing: multiply through by $P_jP_{j+1}$, expand $P_j=ghR_j+(g+h)R_{j-1}+R_{j-2}$, and apply log-concavity of $R$ to each term. The inequalities extend across end zeros because its support is an interval.
+
+For $L_i=1$, the numerator weights on $(R_j,R_{j-1},R_{j-2})$ are $(g+h+gh,1,0)$ and the denominator weights are $(gh,g+h,1)$. The ratios of corresponding weights decrease. For $u<v$ in $\{0,1,2\}$, log-concavity gives $R_{j+1-u}R_{j-v}\le R_{j-u}R_{j+1-v}$. Pairing the $(u,v)$ and $(v,u)$ terms in the cross-product proves the desired ratio is nonincreasing, also with end zeros. Thus the entire normalized difference is nonincreasing across $0\le j\le\deg P$. The final difference at $j=\deg P+1$ is negative and all later differences are zero. It follows that $W$ is unimodal, and the removed monomial does not affect this.
+
+**Extension.** Orient attached trees away from the cycle. The same conclusion holds if each nonbare cycle root has an attached rooted tree that is not an endpoint-rooted path, and each of its children whose descendant tree is an endpoint-rooted path is a leaf. Every nonbare vertex must then be selected; an unseeded branching attachment cannot be forced through its root from outside. Every non-path child at such a cycle root must also be selected. Its rooted polynomial factors out of every admissible local state: select its root, every branching descendant (a vertex with at least two children), and the paths connecting them; then at each such selected vertex select prefixes on terminal paths with at most one empty prefix. The resulting factors are monomials and the log-concave restricted path or starlike factors of [Mukherjee–Ray, §3–4](https://arxiv.org/html/2611.10985v4#S4). For a one-child terminal factor they are just geometric sums. Their product has no internal zeros. Convolving a unimodal nonnegative sequence with a log-concave nonnegative sequence with interval support preserves unimodality: the first differences of the former have a positive part to the left of their negative part, and the log-concavity cross-product inequalities show that the ratio of these convolved parts is nonincreasing wherever both are positive. The convolution therefore cannot rise again after a decline.
+
+After removing this common factor, a mandatory root has either $g\ge1$ leaf children (exactly the two states already used) or no leaf children (permanently free). A bare run bordered by a permanently free root has $Q_i=0$; in that case its contribution to the normalized first-difference ratio is a sum of forward ratios of $P$, still nonincreasing. This gives the stated extension. If there is only one nonbare root we can instead use the single-attachment result.
+
+The [direct checker](check_unicyclic_leaf_bundles.js) compares formula counts to exact subset enumeration and forcing simulation, and checks unimodality, for 296 profiles on at most 12 vertices. This is an independent check of the formula, not a premise of the proof.
