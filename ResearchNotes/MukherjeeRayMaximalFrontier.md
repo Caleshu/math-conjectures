@@ -98,3 +98,15 @@ The bracket is irreducible. Otherwise $M^2-4x^2[g-(g-1)x]$ is a square in $\math
 Normalize irreducible factors to constant coefficient one in $y$. The quadratic coefficient of a mixed factor is $x^{2c+2}/[g-(g-1)x]$. Its nonzero pole determines $g$, and its numerator exponent determines $c$. The linear coefficient then determines $M$, hence $v$ and $u$. Likewise the normalized linear factor for a homogeneous group of size $g\ge2$ has linear coefficient $-x^{c+1}/[g-(g-1)x]$ with a nonzero pole, which determines $g$ and $c$ and separates it from all elementary factors $E_d$. Remove the elementary factors supplied by the recovered groups. The residual elementary factors are exactly $E_{c+1}$ from the size-one groups, so their shifts are recovered too. This recovers the entire multiset. The reverse direction is the stem product formula.
 
 This sufficient threshold need not be sharp. An exact enumeration across all residues at $t=2p+1$, for $5\le p\le12$, checked 13,788 realizable profiles without a collision; the proof does not depend on the enumeration. The [small-order equality classification below the greatest-tree cutoff](MukherjeeRayGreatestTreeThreshold.md#equality-classification-every-greatest-tree-below-the-cutoff) is separate.
+
+## Pointwise monotonicity in the leaf count fails
+
+Let $m_{n,p}$ count the different maximal polynomials at order $n$ and leaf count $p$. Distinct maximal polynomials are incomparable. [Conjecture 6.5](https://arxiv.org/html/2611.10985v4#S6) predicts an increasing tendency as $p$ grows. It cannot be strengthened to eventual pointwise monotonicity at fixed $n$: for each of three consecutive leaf-count comparisons there are arbitrarily large orders at which increasing the leaf count reduces the number of maximal polynomials.
+
+| Leaf counts compared | Orders, for integers $j\ge0$ | Counts before and after |
+|---|---|---|
+| $5\to6$ | $20+30j$ | $3\to2$ |
+| $6\to7$ | $18+42j$ | $3\to2$ |
+| $7\to8$ | $27+56j$ | $4\to3$ |
+
+The first row uses the authors' Proposition 5.17 for five leaves (three at residue zero, two at every other residue), together with the six-leaf table above. The other rows use the tables above directly. Each progression preserves both residues of its first order, and all orders are in the stated periodic ranges. In contrast, the averages over all residues for $p=5,6,7,8$ are $11/5,5/2,20/7,35/8$, respectively, which are increasing. This observation rules out the pointwise reading only; it does not settle a residue-averaged or asymptotic-growth interpretation of Conjecture 6.5.
