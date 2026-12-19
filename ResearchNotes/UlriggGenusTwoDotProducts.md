@@ -1,6 +1,6 @@
 # Checks on Ulrigg's genus-two dot-product route
 
-[Austin Ulrigg, arXiv:2612.12823v1, Section 5](https://arxiv.org/html/2612.12823v1#S5) isolates two possibilities for his dot-product construction in genus two: one toroidal attachment to a toroidal graph obtained by contracting one edge of a snark, or two toroidal attachments to a planar graph obtained by contracting two disjoint edges of a snark. The second, planar-core possibility is ruled out below for all such cores. The first, toroidal-core possibility remains open; this note also gives an exhaustive finite search for small alternating toroidal cores.
+[Austin Ulrigg, arXiv:2612.12823v1, Section 5](https://arxiv.org/html/2612.12823v1#S5) isolates two possibilities for his dot-product construction in genus two: one toroidal attachment to a toroidal graph obtained by contracting one edge of a snark, or two toroidal attachments to a planar graph obtained by contracting two disjoint edges of a snark. The second, planar-core possibility is ruled out below for all such cores. The first, toroidal-core possibility remains open only for alternating attachments; this note also gives an exhaustive finite search for small alternating toroidal cores.
 
 ## Alternating toroidal cores: no candidate at orders 20 or 22
 
@@ -18,7 +18,7 @@ SHA-256 hashes of the inputs, in that order:
 - b80c7200e7f42c7c48813db421b96f73770d5addd9e9618667297891e23d789b
 - 9c2521f020e5965c071c5f1190169aaad4db2d413a2d71f23c7cf56f823abfe3
 
-This search does not exclude nonalternating toroidal cores or larger snarks. It does not assume the toroidal attachment itself must be one of the small snarks.
+This finite search alone does not exclude nonalternating toroidal cores or larger snarks; the nonalternating case is resolved separately below. It does not assume the toroidal attachment itself must be one of the small snarks.
 
 ## Two planar alternating contractions: an equivalent dual problem
 
@@ -55,6 +55,18 @@ Their weighted sum is zero and the only negative coefficient is at $(3,3)$. Ther
 For the two-quadrilateral formulation above, each dual flow corresponds to four labeled proper vertex colorings by translation. Consequently **at least one fifth** of those colorings use precisely three colors on both quadrilaterals, even when the quadrilaterals share vertices or an edge. As independent finite checks of the counting identity, a triangular prism with one side face triangulated gives 72 good labeled colorings out of 168 (adjacent quadrilaterals), and a cube with its four side faces triangulated gives 96 out of 168 (disjoint quadrilaterals). The proof does not depend on these checks.
 
 This is an AI-assisted proof using a Kempe-switch counting argument and the established zero-/one-crossing theorems. It does not assume that a two-crossing drawing of an arbitrary cubic graph is colorable; the opposite-pair restorations are at two local vertices of a planar core. No priority claim is made.
+
+## A toroidal core must have alternating attachments
+
+**Proposition.** Let (Y) be a bridgeless cubic graph. If (Y/uv) has a polyhedral torus embedding and the two darts from each original endpoint are consecutive at the merged vertex, then (Y) is Tait colorable.
+
+**Proof.** Write (w) for the contracted vertex and label its four darts (e_1,e_2,e_3,e_4) cyclically, with original groups ({e_1,e_2}) and ({e_3,e_4}). Let (F_i) be the face between (e_i) and (e_{i+1}), with subscripts modulo four. All four faces are distinct because each facial boundary is a cycle. Opposite faces (F_1,F_3) and (F_2,F_4) share only (w): they share no dart there, and sharing an edge away from (w) as well as (w) would violate polyhedrality.
+
+Split (w) in a disk, adding (uv). The four affected faces remain disks with simple boundaries. Each neighboring face pair continues to meet in its original common edge, with the corresponding endpoint of that edge renamed. The formerly opposite pair (F_1,F_3) is now disjoint; (F_2,F_4) meet exactly in (uv). Intersections with faces avoiding (w) are unchanged. The restored embedding of (Y) is therefore polyhedral.
+
+For completeness, these intersection conditions imply representativity at least three. A simple closed curve meeting the graph only at one vertex lies otherwise in a single face and contracts there. If it meets the graph at two distinct vertices, its two open arcs lie either in the same face or in two faces containing both vertices. In the second case those faces intersect exactly in their common edge between the vertices, and their closed disks glued along that edge form a disk containing the curve. Curves disjoint from the graph also lie in a face. Thus none of these curves is essential. The toroidal representativity-three theorem of [Inoue et al.](https://arxiv.org/html/2505.07002#S1.SS1) gives a nowhere-zero four-flow; for a cubic graph this is a Tait coloring. This proves the proposition.
+
+Consequently only the **alternating** one-attachment toroidal case in Ulrigg's route remains open. The argument is independent of girth and cyclic edge-connectivity restrictions. This is a scoped reduction, not a resolution of the genus-two question.
 
 ## Independent exact-cover search for the remaining toroidal case
 
