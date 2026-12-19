@@ -306,3 +306,26 @@ Use the exchanges above, including the equality $F(4,1)=L_2^2$. In any maximal p
 * **If $s=q+1$**, then $d=3-r$ is one, two, or three. If there were an $L_4$ and no marked group, balancing would give $p\ge3s$, impossible. If there were an $L_4$ with a marked group, there could be only one marked group because the available marked defect is at most $d+1\le4$. Its size is at least four, so $b\ge2$. Defect four forces $b=2,c=3$, hence $F(5,2)$, excluded by the exchange $F(5,2)\to L_2F(3,1)$. There is therefore no $L_4$ or larger single, and there must be an $L_3$: in its absence every group's contribution to $d-s$ is nonnegative (singles of sizes one and two give one and zero; marked groups give $2+b-c\ge0$), but $d-s<0$. Balancing then excludes $L_1$. Since each marked group has size at least three and must have defect at most three, its only possibility is $(3,1)$. The exchange $L_2^3\to L_3F(3,1)$ excludes three $L_2$ factors. Thus for $d=1,2$ the unique possible maximal product is $L_2^dL_3^{s-d}$, and for $d=3$ it is $F(3,1)L_3^{s-2}$. Both forms are realizable on a path stem since all group sizes are at least two.
 
 In each case every maximal product in the finite relaxation equals the displayed realizable product, so it is greatest. Multiplying by $x^p$ and combining with the previous cutoff theorem proves Conjecture 6.1. These comparisons were also checked against all 14,777 relaxed profiles at $9\le p\le20$, $1\le s\le q+1$; the proof itself is uniform.
+
+## Equality classification: every greatest tree below the cutoff
+
+The existence statement can be strengthened to a classification of the trees attaining the greatest polynomial. Let $p=3q+r\ge6$, with $0\le r\le2$, and write $s=n-p$. A group $(g,b)$ means $g$ legs attached to one stem vertex, with $b$ of length two and $g-b$ of length one. Use
+$T=(3,0)$, $V=(2,0)$, $A=(3,1)$, $B=(4,2)$, and $C=(4,1)$ as profile symbols.
+
+| Order parameter | Remainder | All attachment multisets |
+|---|---:|---|
+| $1\le s\le q$ | any | $(a,0)^{s-e}(a+1,0)^e$, where $a=\lfloor p/s\rfloor$ and $e=p-as$ |
+| $s=q+1$ | $0$ | $AT^{q-1}$ |
+| $s=q+1$ | $1$ | $V^2T^{q-1}$ or $CT^{q-1}$ |
+| $s=q+1$ | $2$ | $VT^q$ |
+| $s=q+2$ | $0$ | $A^2T^{q-2}$ |
+| $s=q+2$ | $1$ | $BT^{q-1}$ |
+| $s=q+2$ | $2$ | $VAT^{q-1}$ |
+
+For each multiset take **any** tree on the corresponding number of stem vertices and assign one group to each vertex. Every group has size at least two, so every vertex of a nonsingleton stem has degree at least three in the constructed tree. The singleton stem in the first row is the star center. The stem and the attached legs are recoverable from the resulting tree, so repetitions come exactly from isomorphisms of the vertex-colored stems.
+
+**Necessity.** Strictness in [Theorem 5.7](https://arxiv.org/html/2611.10985v4#S5.SS2) excludes nonuniform maximizers. The greatest polynomial has nonzero degree-$p$ coefficient, excluding any unsupported stem vertex. The normalized product of any maximizer is greatest even in the relaxed profile family, by the proofs above; it therefore cannot admit any of their strict exchanges. The sole equality used in reaching the displayed normal forms is $F(4,1)=(x+2)^2$: replace every $C$ by two $V$ before applying the strict exchanges. Conversely the normalized multiset can be undone only where it has at least two $V$ factors. This happens solely at $r=1$, $s=q+1$, with exactly one possible pair. Both profiles are realizable and have the same polynomial. The argument covers $p\ge9$; for $p=6,7,8$ the same table follows by the finite profile calculation below.
+
+**Finite certificate for the small leaf counts.** Enumerate the sorted lists $(g_i,b_i)$ with $g_i\ge1$, $0\le b_i\le g_i$, $\sum_i g_i=p$, $\sum_i(1+b_i)=s$. Retain one-group lists and those with at least two groups of size at least two, exactly the compact realizable lists by the path-stem criterion above. For each list multiply the displayed local factors by exact integer convolution and retain every product equal to the componentwise coefficient maxima. In increasing order $s=1,2,3,4$, the numbers of lists compared are $(1,3,6,11)$ for $p=6$, $(1,3,8,16)$ for $p=7$, and $(1,4,10,23)$ for $p=8$. Applying the same certificate through $p=24$ compared 162,479 lists, and gave exactly the profiles in the table. These extra checks are not needed for the argument for $p\ge9$.
+
+For example, at $p=10$, $n=14$, the profile with two $V$ groups gives four inequivalent placements on the four-vertex path and two on the four-vertex star. The alternative $C$ profile gives two placements on the three-vertex path. Thus there are exactly eight nonisomorphic greatest trees at this order. The classification is restricted to the existence range; it does not classify merely maximal trees above the cutoff (Problem 6.3).
