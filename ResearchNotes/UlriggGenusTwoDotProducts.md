@@ -1,6 +1,6 @@
 # Checks on Ulrigg's genus-two dot-product route
 
-[Austin Ulrigg, arXiv:2612.12823v1, Section 5](https://arxiv.org/html/2612.12823v1#S5) isolates two possibilities for his dot-product construction in genus two: one toroidal attachment to a toroidal graph obtained by contracting one edge of a snark, or two toroidal attachments to a planar graph obtained by contracting two disjoint edges of a snark. Neither possibility is settled here. This note gives an exhaustive finite search for alternating toroidal cores and an exact coloring reformulation for the planar case.
+[Austin Ulrigg, arXiv:2612.12823v1, Section 5](https://arxiv.org/html/2612.12823v1#S5) isolates two possibilities for his dot-product construction in genus two: one toroidal attachment to a toroidal graph obtained by contracting one edge of a snark, or two toroidal attachments to a planar graph obtained by contracting two disjoint edges of a snark. The second, planar-core possibility is ruled out below for all such cores. The first, toroidal-core possibility remains open; this note also gives an exhaustive finite search for small alternating toroidal cores.
 
 ## Alternating toroidal cores: no candidate at orders 20 or 22
 
@@ -26,4 +26,32 @@ Let $Y'$ be a proposed planar core in the two-contraction case, with both orders
 
 Then the cubic expansion $Y$ is Tait colorable **if and only if** the dual has a proper four-coloring in which each of these two facial four-cycles sees exactly three colors. To see this, regard the colors as $\mathbb F_2^2$. A proper face coloring gives a nowhere-zero flow by taking differences across primal edges. Conversely on the sphere any such flow integrates to face colors: the sum around each dual face is zero by conservation, and dual facial boundaries generate all dual cycles. A Tait coloring of the cubic expansion contracts to such a nowhere-zero flow. At an alternating vertex the two opposite darts in the cyclic order will go to one new cubic vertex, so the color of the new edge must be their sum. It is nonzero exactly when the two dart colors differ; the sum on the other side then agrees by conservation. On a properly colored dual four-cycle, differences on opposite edges differ exactly when the four boundary colors sum to a nonzero element of $\mathbb F_2^2$, which is precisely the exactly-three-color condition. This argument applies at both vertices at once, also if they are adjacent in $Y'$.
 
-This leaves a concrete simultaneous four-color extension problem. Merely choosing opposite corner pairs that can be identified without creating loops does **not** prove it: enforcing a distinct color on the other opposite pair needs an additional constraint, and inserting both diagonals in a four-face is not generally planar.
+This yields a concrete simultaneous four-color extension problem, solved by the counting argument below. Merely choosing opposite corner pairs that can be identified without creating loops does **not** prove it: enforcing a distinct color on the other opposite pair needs an additional constraint, and inserting both diagonals in a four-face is not generally planar.
+
+## The two-attachment branch is impossible
+
+**Theorem.** If contracting two disjoint edges of a bridgeless cubic graph produces a planar graph, the original graph is Tait colorable. In particular, the two-attachment branch of [Ulrigg §5](https://arxiv.org/html/2612.12823v1#S5) cannot occur for any choice of snarks. The one-attachment toroidal branch is not decided here.
+
+**Proof.** Fix a plane embedding of the contracted core $G$. If at least one of its two degree-four vertices has a nonalternating cyclic order, restoring the original endpoint groups there is planar. Restoring at the other vertex makes at most one crossing, confined to a small disk. The result is bridgeless, so it is Tait colorable by the Four Color Theorem (zero crossings) or by Jaeger's theorem (one crossing; see [Edwards–Sanders–Seymour–Thomas, §2](https://web.math.princeton.edu/~pds/papers/cubxx/paper.pdf)).
+
+It remains to handle two alternating orders. For a nowhere-zero flow with values in $K=\mathbb F_2^2$, at a degree-four vertex the multiplicity of each nonzero value is even. Classify its cyclic boundary patterns up to exchanging distinct values $A,B$ by
+$2=AAAA$, $3\in\{AABB,ABBA\}$, $4=ABAB$.
+Thus an alternating restoration has nonzero connector exactly in state 3. The labels also give the number of distinct colors on the corresponding dual four-face when it is a cycle. We show that a flow with states $(3,3)$ exists.
+
+**One-vertex identity.** Let $J$ be any plane graph with only one degree-four vertex $v$ and all other vertices of degree two or three. If $N_i$ counts its nowhere-zero $K$-flows of state $i$ at $v$, then $2N_2-N_3+N_4=0$. To see this, fix distinct nonzero $A,B$ and cut out a small disk at $v$. For a prescribed pattern using only $A,B$, their subgraph pairs the four boundary points by paths: at every interior vertex it has degree zero or two. The paths lie in a disk, so point 1 pairs with 2 or 4, not 3. Switch $A,B$ on its path. This is an involution, preserving the subgraph, that exchanges the set of flows with pattern $AAAA$ or $ABAB$ with the set with pattern $BBAA$ or $BAAB$. With fixed $A,B$, the first two counts are $N_2/3$ and $N_4/6$. Each of the last two is the count for one of the two state-3 cyclic types divided by six, by global color symmetry; their sum is $N_3/6$. This proves the identity, also when a resolution has no flows.
+
+**Two-vertex identity.** Write $p,q$ for the degree-four vertices of $G$, and $\Omega$ for all its nowhere-zero $K$-flows. It is nonempty: contraction preserves bridgelessness (an edge in a cycle either remains in a closed trail or becomes a loop), so a proper four-coloring of the loopless plane dual gives a flow. Denote the state at $v$ by $i_v$ and put $s=(2,-1,1)$, indexed by $2,3,4$. There are two adjacent pairings of the four darts at $q$. Replacing $q$ by two degree-two vertices for either pairing is planar and permits exactly those flows in which the two values in each pair agree. Counting over both smoothings gives multiplicity $m=(2,1,0)$. Alternatively, join the two replacement vertices by a connector. Both adjacent splits are planar, and each extends a flow uniquely when the two values in each pair differ (their sum is the connector). The split multiplicity is $n=(0,1,2)$. These local modifications do not change the cyclic data at $p$, even if $p,q$ are adjacent.
+
+Apply the one-vertex identity at $p$ to all four plane graphs, assigning each smoothing weight $3/2$ and each split weight $1/2$. It gives $\sum_{\phi\in\Omega}s(i_p)w(i_q)=0$, where $w=(3m+n)/2=(3,2,1)$. Interchange $p,q$ and add. The resulting coefficients of the state-pair counts, in order $2,3,4$, are:
+
+| | 2 | 3 | 4 |
+|---|---:|---:|---:|
+| 2 | 12 | 1 | 5 |
+| 3 | 1 | -4 | 1 |
+| 4 | 5 | 1 | 2 |
+
+Their weighted sum is zero and the only negative coefficient is at $(3,3)$. Therefore at least $|\Omega|/5$ flows have that state pair. Each extends across both opposite-pair connectors with nonzero values, and at each restored cubic vertex the three values are distinct. This is a Tait coloring of the original graph. $\square$
+
+For the two-quadrilateral formulation above, each dual flow corresponds to four labeled proper vertex colorings by translation. Consequently **at least one fifth** of those colorings use precisely three colors on both quadrilaterals, even when the quadrilaterals share vertices or an edge. As independent finite checks of the counting identity, a triangular prism with one side face triangulated gives 72 good labeled colorings out of 168 (adjacent quadrilaterals), and a cube with its four side faces triangulated gives 96 out of 168 (disjoint quadrilaterals). The proof does not depend on these checks.
+
+This is an AI-assisted proof using a Kempe-switch counting argument and the established zero-/one-crossing theorems. It does not assume that a two-crossing drawing of an arbitrary cubic graph is colorable; the opposite-pair restorations are at two local vertices of a planar core. No priority claim is made.
