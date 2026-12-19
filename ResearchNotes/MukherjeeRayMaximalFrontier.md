@@ -1,6 +1,6 @@
 # Maximal connected zero forcing polynomials for six, seven and eight leaves
 
-This gives the complete coefficientwise maximal frontier at **every order** with (p=6,7,8) leaves, including the number of nonisomorphic trees attaining it. It establishes the corresponding fixed-leaf cases of Problem 6.3 and Conjecture 6.4 of [Mukherjee–Ray, arXiv:2611.10985v4](https://arxiv.org/html/2611.10985v4#S6). The authors already give finite ranges in Remark 5.21 and Example 5.22. The contribution here is the classification at all orders, including a certificate for the infinite tail. No assertion is made about arbitrary (p).
+This gives the complete coefficientwise maximal frontier at **every order** with (p=6,7,8) leaves, including the number of nonisomorphic trees attaining it. It establishes the corresponding fixed-leaf cases of Problem 6.3 and Conjecture 6.4 of [Mukherjee–Ray, arXiv:2611.10985v4](https://arxiv.org/html/2611.10985v4#S6). The authors already give finite ranges in Remark 5.21 and Example 5.22. The contribution here is the classification at all orders, including a certificate for the infinite tail. The frontier tables concern only these three leaf counts. The final section gives a polynomial-equality criterion for arbitrary leaf count at sufficiently large orders.
 
 ## Lists and counts
 
@@ -73,3 +73,28 @@ Take `B=p+4`. Every shift satisfies `|b|<B`: if the base length is `t-1`, the sh
 Newton's forward-difference formula expresses each chamber polynomial in the binomial basis. Nonnegative differences at zero certify coefficientwise domination throughout each chamber. A line of positive differences (positive constant, remaining differences nonnegative) witnesses strictness for every order in the tail. Such a line in each direction proves incomparability for every pair of retained profiles. The [standalone exact-integer checker](check_mukherjee_ray_maximal_frontier.js) verifies these certificates and compares all smaller orders directly. It certifies 63, 171, and 401 discarded profiles across the residues for six, seven, and eight leaves, respectively. A separate cross-check compared direct products with the numerator extraction at 269,567 coefficient positions.
 
 The greatest-tree threshold is treated separately in [this note](MukherjeeRayGreatestTreeThreshold.md). Failure of a greatest tree does not specify the number of maximal polynomials.
+
+## Equal maximal polynomials at large orders, for every leaf count
+
+**Theorem.** Let $p\ge5$ and $n=pt+r$ with $0\le r<p$ and $t>2p$. Two compact uniform trees with these parameters have the same connected zero forcing polynomial if and only if their multisets of leg groups, including the lengths within each group, agree. In particular this holds for all coefficientwise maximal trees, by the strict reductions above. Stem arrangements can differ. This settles the equality criterion in [Problem 6.3](https://arxiv.org/html/2611.10985v4#S6) at large orders, but does not identify or count the maximal profiles for general $p$.
+
+For the nontrivial direction, encode the numerator as above in $x,y$, with $y=x^t$. Set $E_c=1-x^c y$, where a leg of length $t+c$ has normalized factor $E_c/(1-x)$. A group with shifts $c_1,\ldots,c_g$ contributes the numerator
+$$
+x\prod_j E_{c_j}+(1-x)\sum_i\prod_{j\ne i} E_{c_j}.
+$$
+The exponents $b$ in the full numerator's monomials $x^b y^a$ lie between $-p$ and $p$. Indeed, with $k$ groups the shorter length is $t-1$ or $t$, since $1\le k\le p$. In the former case all leg shifts are nonpositive and the group prefactors supply at most $k$ positive powers. In the latter there are only $r-k$ legs of positive shift and at most $k$ extra positive powers from prefactors. In either case at most $p$ leg factors can contribute a negative power. The intervals $[at-p,at+p]$ are disjoint for $t>2p$, so equality after the substitution forces equality of the two-variable numerators.
+
+Work in the unique factorization ring $\mathbb Q(x)[y]$. A homogeneous group of size $g$ and shift $c$ gives
+$$
+E_c^{\,g-1}\big[g-(g-1)x-x^{c+1}y\big].
+$$
+A mixed group with $u$ shorter and $v$ longer legs, $u,v>0$ and $g=u+v$, has shorter shift $c$. Put $z=x^c y$; its factor is
+$$
+(1-z)^{u-1}(1-xz)^{v-1}\big[x^2z^2-M(x)z+g-(g-1)x\big],
+\qquad M(x)=v+(1+u-v)x+(1-u)x^2.
+$$
+The bracket is irreducible. Otherwise $M^2-4x^2[g-(g-1)x]$ is a square in $\mathbb Q(x)$, hence a polynomial square $H^2$. Choose $H(0)=v$. Then $M+H$ is nonzero at zero, so $(M-H)(M+H)=4x^2[g-(g-1)x]$ forces $M-H$ to be a constant multiple of $x^2$, and $M+H$ a constant multiple of $g-(g-1)x$. Comparing the constant and linear terms in $M$ gives $1+u-v=-v(g-1)/g$, or $1+u=v/g$, impossible.
+
+Normalize irreducible factors to constant coefficient one in $y$. The quadratic coefficient of a mixed factor is $x^{2c+2}/[g-(g-1)x]$. Its nonzero pole determines $g$, and its numerator exponent determines $c$. The linear coefficient then determines $M$, hence $v$ and $u$. Likewise the normalized linear factor for a homogeneous group of size $g\ge2$ has linear coefficient $-x^{c+1}/[g-(g-1)x]$ with a nonzero pole, which determines $g$ and $c$ and separates it from all elementary factors $E_d$. Remove the elementary factors supplied by the recovered groups. The residual elementary factors are exactly $E_{c+1}$ from the size-one groups, so their shifts are recovered too. This recovers the entire multiset. The reverse direction is the stem product formula.
+
+This sufficient threshold need not be sharp. An exact enumeration across all residues at $t=2p+1$, for $5\le p\le12$, checked 13,788 realizable profiles without a collision; the proof does not depend on the enumeration. The [small-order equality classification below the greatest-tree cutoff](MukherjeeRayGreatestTreeThreshold.md#equality-classification-every-greatest-tree-below-the-cutoff) is separate.
