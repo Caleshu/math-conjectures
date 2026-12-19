@@ -25,7 +25,7 @@ See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and rep
 
 **[Bergeron–Ceballos–Küstner’s rational q-FiboCatalan positivity](ResearchNotes/RationalQFiboCatalanPositivity.md) is proved.** The coefficients are dimensions of the graded pieces of a finite complete intersection.
 
-**[Musin’s nine-face Sperner conjecture (6.4)](ResearchNotes/MusinSpernerNineFaceSharpness.md) is false.** In the two-dimensional-fiber case, at least twelve fully labeled faces are necessary.
+**[Musin’s nine-face Sperner conjecture (6.4)](ResearchNotes/MusinSpernerNineFaceSharpness.md) is false.** In the two-dimensional-fiber case, at least twelve fully labeled faces are necessary; the [four-sphere case requires at least thirteen](ResearchNotes/MusinSpernerFourSphereThirteen.md).
 
 
 **[McNew–Setty’s covering-function conjecture](ResearchNotes/McNewSettyCoveringSubmultiplicativity.md) is proved.** The bound holds for all coprime integers, with strict inequality when both are greater than one.
