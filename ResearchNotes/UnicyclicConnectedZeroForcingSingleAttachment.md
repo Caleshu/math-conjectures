@@ -32,6 +32,33 @@ For zero or one arm the local factor is $1$ or a string of ones. For two arms it
 
 Take $c=5$, $L=2$. The formula gives $(5,7,10,8,5,1)$ in degrees $2$ through $7$, and $7^2<5\cdot10$. To certify minimal order, [the companion checker](check_unicyclic_connected_zero_forcing.py) enumerates every $n$-edge subset of the complete graph for each $3\le n\le6$, keeps the connected graphs, and tries every nonempty starting set. A connected $n$-vertex graph with $n$ edges is unicyclic, so this search covers the full smaller-order domain. The respective labeled graph counts are $1,15,222,3660$; none fails log-concavity. The checker also independently verifies the seven-vertex polynomial.
 
+## One leaf: all coefficientwise extrema
+
+**Theorem.** Fix an order $n\ge4$. Among connected unicyclic graphs with exactly one leaf, the triangle with a pendant path has the unique least polynomial in coefficientwise order. The maximal polynomials are precisely the cycle-with-path graphs whose cycle lengths run from $\min(n-1,\lfloor(n+2)/2\rfloor+1)$ to $n-1$, inclusive. In particular there is a greatest polynomial exactly for $4\le n\le6$.
+
+Indeed, exactly one path can leave the unique cycle, and there is no branching off the cycle, since each off-cycle branch terminates in a leaf. Let $c$ be the cycle length, $L=n-c$, and $a_d(c)$ the coefficient of $x^d$. The path formula above gives
+$$
+a_d(c)=\begin{cases}
+c+\displaystyle\sum_{j=\max(2,d-L)}^{d-1}j,&2\le d<c,\\
+1+\displaystyle\sum_{j=\max(2,d-L)}^{c-1}j,&c\le d\le n,
+\end{cases}
+$$
+where empty sums are zero. For $c=3$ this gives $3$ for $2\le d<n$ and $1$ for $d=n$. Every $c\ge4$ has $a_d(c)\ge c$ for $2\le d<n$: in the second line the summation includes $c-1$. This proves the least claim.
+
+If $c<n-1$, increasing $c$ by one decreases $L$ by one. For $2\le d<c$, the difference is $1$ when $d-L<2$ and $1-(d-L)$ otherwise. For $c\le d\le n$, it is $c$ when $d-L<2$ and $c-(d-L)$ otherwise: at $d=c$ the constant increases by $c$; above $c$ the upper summation limit adds the term $c$. Hence when $c\le L+2$, the larger cycle strictly dominates (the degree-two coefficient increases).
+
+If $c\ge L+3$, choose $d=L+2<c$. For any larger cycle $c+u\le n-1$, the coefficient difference at this degree is $u-(2+3+\cdots+(u+1))<0$: since $u\le L-1$, each removed term lies in the original sum. Smaller cycles cannot dominate either, since $a_2(c)=c$. This proves the maximal list including the endpoint $c=n-1$. The list has just one element exactly for $n\le6$.
+
+## Triangle with a path at each vertex
+
+Attach a path with $L_i$ off-cycle vertices to vertex $i$ of a triangle for $i=1,2,3$; trivial paths are allowed. Let $A_i=1+x+\cdots+x^{L_i}$ and let $k$ count the nontrivial paths. If all three cycle vertices are selected, every choice of three prefixes works. If just two are selected, any prefixes work unless both selected vertices have nontrivial paths with empty prefixes. In that excluded case neither endpoint can force into the cycle or start its own path. Otherwise an endpoint with no remaining uncolored path neighbor (after extending any colored prefix) forces the third vertex; the paths then finish. Consequently
+$$
+Z(x)/x^2=x A_1A_2A_3+A_1A_2+A_1A_3+A_2A_3-\binom{k}{2}.
+$$
+The positive part is the connected forcing polynomial of the starlike tree with three leg lengths $L_i+1$, divided by $x^3$: the center is mandatory, and one chooses positive prefixes on at least two legs. By [Mukherjee and Ray, §4](https://arxiv.org/html/2611.10985v4#S4), it is log-concave with no internal zeros. Subtracting $\binom{k}{2}$ from the constant coefficient weakens the only affected log-concavity inequality and leaves the constant positive or zero. Thus $Z$ is log-concave. This does not cover arbitrary rooted trees at the three vertices.
+
+Direct forcing agrees with these formulas for all 55 one-leaf graphs through order 13 and all 53 unordered triangle path-length triples with total off-cycle order at most nine. Direct polynomial comparison also agrees with the one-leaf maximal list through order 150. The arguments above are independent of these finite checks.
+
 ## Relation to prior work
 
 [True Turing's general polynomial formula](https://www.trureturing.org/research/mukherjee-ray-2026-unicyclic-connected-zero-forcing-polynomial/) and [nine-vertex log-concavity counterexample](https://the-omega-institute.github.io/trureturing-mdbook/Blueprint/D5/S3/Combinatorics/Graph/ZeroForcing/UnicyclicLogConcavityRefutation.html) predate this note. This note gives a unimodality and log-concavity classification for one attachment vertex, and sharpens the least order for non-log-concavity to seven. It does not show or refute unimodality for arbitrary unicyclic graphs. The distinct [coefficientwise extrema obstruction](UnicyclicConnectedZeroForcingExtrema.md) concerns comparing different graphs.

@@ -11,7 +11,7 @@ See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and rep
 
 **[Mukherjee–Ray maximal-tree frontiers](ResearchNotes/MukherjeeRayMaximalFrontier.md).** Complete all-order lists and periodic counts for six, seven, and eight leaves.
 
-**[Unicyclic connected zero forcing: one attachment](ResearchNotes/UnicyclicConnectedZeroForcingSingleAttachment.md).** Unimodality holds throughout this class, and the smallest unicyclic failure of log-concavity has seven vertices.
+**[Unicyclic connected zero forcing: one attachment](ResearchNotes/UnicyclicConnectedZeroForcingSingleAttachment.md).** Unimodality holds for every single attachment, the one-leaf maximal polynomials are classified, and the smallest unicyclic failure of log-concavity has seven vertices.
 
 **[Unicyclic connected zero forcing extrema](ResearchNotes/UnicyclicConnectedZeroForcingExtrema.md).** With $n-3$ leaves and $n\ge5$, no one graph minimizes or maximizes every coefficient. Extends the prior five-vertex example.
 
