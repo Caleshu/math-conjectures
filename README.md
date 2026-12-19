@@ -15,6 +15,8 @@ See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and rep
 
 **[Unicyclic connected zero forcing: one attachment](ResearchNotes/UnicyclicConnectedZeroForcingSingleAttachment.md).** Unimodality holds for every single attachment, the one-leaf maximal polynomials are classified, and the smallest unicyclic failure of log-concavity has seven vertices.
 
+**[Unicyclic unimodality](ResearchNotes/UnicyclicConnectedZeroForcingUnimodality.md).** Proved for equal pendant paths on any cycle and certified for all graphs through order eighteen. The general question remains open.
+
 **[Unicyclic connected zero forcing extrema](ResearchNotes/UnicyclicConnectedZeroForcingExtrema.md).** Complete fixed-order, fixed-leaf-count classification: with at least two leaves, no graph minimizes or maximizes every coefficient. Credits the prior five-vertex case.
 
 **[Li–Yang–Xu–Jin’s dissociation equality question](ResearchNotes/LiYangXuJinMinimumOrderDissociationEquality.md) is settled.** Every equality graph has minimum order; on each pentagon its exposed dissociation vertex pairs by a bridge with the exposed vertex of another pentagon.
