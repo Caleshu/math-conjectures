@@ -647,3 +647,9 @@ title = "Mukherjee–Ray’s exact greatest-tree cutoff (6.2)"
 category = "proved"
 result = "The exact cutoff is p + 3 + floor(p/3) for every leaf count p ≥ 6."
 verification = "Written proof with exact small cases; not Lean-verified"
+
+[MukherjeeRayGreatestTreeNoGaps]
+title = "Mukherjee–Ray’s no-gaps conjecture (6.1)"
+category = "proved"
+result = "A greatest tree exists at every feasible order before the cutoff, and never at or above it."
+verification = "Written proof using the cutoff exchanges; not Lean-verified"

@@ -4,7 +4,7 @@ These write-ups record scoped results and obstructions separately from the repos
 
 | Topic | Result |
 |---|---|
-| [Mukherjee–Ray greatest-tree threshold](MukherjeeRayGreatestTreeThreshold.md) | Full proof of Conjecture 6.2: exact cutoff p + 3 + floor(p/3) for every p ≥ 6. |
+| [Mukherjee–Ray greatest-tree threshold](MukherjeeRayGreatestTreeThreshold.md) | Full proofs of 6.1 and 6.2: exact cutoff for every p ≥ 6, with no gaps below it. |
 | [Mukherjee–Ray maximal-tree classification](MukherjeeRayMaximalFrontier.md) | All-order maximal polynomials and graph counts for six, seven, and eight leaves. |
 | [Ordered crossing for trees](TreeConnectedZeroForcingSingleCrossing.md) | Two crossings in either orientation at every order from eight; credits the earlier refutation for a fixed orientation. |
 | [Unicyclic graphs with one attachment](UnicyclicConnectedZeroForcingSingleAttachment.md) | Unimodality for one attachment, exact one-leaf extrema, triangle path attachments, and minimum order seven for unicyclic failure of log-concavity. |

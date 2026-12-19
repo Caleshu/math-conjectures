@@ -9,6 +9,8 @@ See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and rep
 
 **[Mukherjee–Ray’s greatest-tree threshold](ResearchNotes/MukherjeeRayGreatestTreeThreshold.md).** Proves Conjecture 6.2: the exact threshold is p + 3 + floor(p/3) for every leaf count p ≥ 6.
 
+**[Mukherjee–Ray’s no-gaps conjecture](ResearchNotes/MukherjeeRayGreatestTreeThreshold.md#no-gaps-below-the-cutoff-conjecture-61).** A greatest tree exists at every feasible order before the cutoff.
+
 **[Mukherjee–Ray maximal-tree frontiers](ResearchNotes/MukherjeeRayMaximalFrontier.md).** Complete all-order lists and periodic counts for six, seven, and eight leaves.
 
 **[Unicyclic connected zero forcing: one attachment](ResearchNotes/UnicyclicConnectedZeroForcingSingleAttachment.md).** Unimodality holds for every single attachment, the one-leaf maximal polynomials are classified, and the smallest unicyclic failure of log-concavity has seven vertices.
@@ -99,7 +101,7 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 
 | ✅ Proved (true) | ❌ Disproved (false) | ⏳ Open |
 |:-:|:-:|:-:|
-| **57** | **36** | **29** |
+| **58** | **36** | **29** |
 
 *Verification* says how a result is known. **Lean-verified**: checked by the Lean kernel. **Computer-assisted / computer-checked**: an exact computation, reproducible from the folder. **AI research**: produced by MathResearchLab's AI agents and not yet checked by a human. Treat it as a lead, not a theorem. Problems marked 🤖 were found and researched by MathResearchLab (`platform/`). New folders are picked up automatically. To change a problem's category or summary, edit `problems.toml`.
 
@@ -149,6 +151,7 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 | [Mansour’s length-four exactly-once classification (Research Direction 6.6)](Conjectures/MansourLengthFourExactlyOnce/) | Exactly two nontrivial 1-Wilf classes: {1121, 1211} and {1223, 1234}. The full length-four claim is proved; lengths five and higher are separate. | All-length proofs for the equivalent pairs and exact distinguishing counts for all other pairs |
 | [McNew–Setty’s covering-function conjecture (4.4)](Conjectures/McNewSettyCoveringSubmultiplicativity/) | The covering function c is submultiplicative on all coprime positive integers, strictly when both factors exceed one. | Written Chinese remainder theorem and Euler-product proof; not Lean-verified |
 | [Mukherjee–Ray’s exact greatest-tree cutoff (6.2)](Conjectures/MukherjeeRayGreatestTreeThreshold/) | The exact cutoff is p + 3 + floor(p/3) for every leaf count p ≥ 6. | Written proof with exact small cases; not Lean-verified |
+| [Mukherjee–Ray’s no-gaps conjecture (6.1)](Conjectures/MukherjeeRayGreatestTreeNoGaps/) | A greatest tree exists at every feasible order before the cutoff, and never at or above it. | Written proof using the cutoff exchanges; not Lean-verified |
 | [Modular queens: exact common line sums](Conjectures/ModularQueensLineSums/) | Classifies all common queen-line sums; constructs optimal uniform partitions. | Mathematical proof |
 | [Modular queens: exact packings on small sides](Conjectures/ModularQueensExactPackings/) | Exact packing and coloring for sides 4 and 6 in every dimension d ≥ 2, and for side 5 in even dimensions; exactly seven queens fit in the side-5 cube. | Proof and exhaustive check for the side-5 cube |
 | [Propp’s 2-adic continuity question for triangular matchings (A071093)](Conjectures/ProppTriangularMatchingContinuity/) | **Proved** for every index and every modulus 2^a; the least periods are determined. | Independently audited analytic proof; exact checks for least periods |
