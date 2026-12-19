@@ -402,4 +402,4 @@ $$
 \boxed{\#\{\text{source triangles mapped bijectively onto the fixed facet}\}\ge13.}
 $$
 
-This establishes nonattainment at twelve, not attainment at thirteen or the ultimate sharp minimum. It does not improve the established twelve-face lower bound in higher sphere dimensions or for straight triangulations of convex 5-polytopes. In particular, the pyramid reduction for that geometric question increases the source and target dimensions by one.
+This establishes nonattainment at twelve, not attainment at thirteen or the ultimate sharp minimum. The [subsequent extension](MusinSpernerThirteen.md) carries the lower bound of thirteen to all higher sphere dimensions and to the geometric case.

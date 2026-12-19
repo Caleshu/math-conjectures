@@ -1,8 +1,8 @@
 # Nine faces do not suffice in the two-dimensional-fiber Sperner problem
 
-**Result.** Let \(n\ge 2\). For a simplicial map from a smoothly triangulated \(S^{n+2}\) to \(\partial\Delta^{n+1}\) in the nonzero class \(a_n\in\pi_{n+2}(S^n)\), every target facet has at least twelve source faces mapped onto it. The same lower bound holds for the fully labeled \((n+1)\)-simplices of a geometric triangulation of a convex \((n+3)\)-polytope with \(n+2\) colors that induces \(a_n\) on the boundary. This disproves [Musin, Conjecture 6.4](https://arxiv.org/html/2007.08715v8#S6.SS2) and answers the geometric nine-face sharpness question negatively. It also rules out ten and eleven; whether twelve is attained is open. The consecutive-dimension case is unchanged.
+**Result.** Let \(n\ge 2\). For a simplicial map from a smoothly triangulated \(S^{n+2}\) to \(\partial\Delta^{n+1}\) in the nonzero class \(a_n\in\pi_{n+2}(S^n)\), every target facet has at least twelve source faces mapped onto it. The same lower bound holds for the fully labeled \((n+1)\)-simplices of a geometric triangulation of a convex \((n+3)\)-polytope with \(n+2\) colors that induces \(a_n\) on the boundary. This disproves [Musin, Conjecture 6.4](https://arxiv.org/html/2007.08715v8#S6.SS2) and answers the geometric nine-face sharpness question negatively. It also rules out ten and eleven; the stronger result below also rules out twelve. The consecutive-dimension case is unchanged.
 
-**Four-sphere follow-up.** The lower bound improves to [thirteen](MusinSpernerFourSphereThirteen.md) for sphere maps $S^4\to S^2$. The geometric bound and the bounds in higher dimensions remain as stated above.
+**Stronger follow-up.** The [four-sphere proof](MusinSpernerFourSphereThirteen.md) and the [higher-dimensional extension](MusinSpernerThirteen.md) rule out twelve as well, for all sphere dimensions covered here and for the geometric problem. Attainment at thirteen is open.
 
 ## Fiber combinatorics
 
