@@ -7,7 +7,7 @@ See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and rep
 
 **[Two crossings for connected zero forcing on trees](ResearchNotes/TreeConnectedZeroForcingSingleCrossing.md).** Neither ordering works at any order eight and up; True Turing’s earlier refutation of the literal ordered claim is credited.
 
-**[Mukherjee–Ray’s greatest-tree threshold](ResearchNotes/MukherjeeRayGreatestTreeThreshold.md).** No greatest tree exists from order $2p-1$ on; the conjectured exact cutoff is verified for $6\le p\le20$.
+**[Mukherjee–Ray’s greatest-tree threshold](ResearchNotes/MukherjeeRayGreatestTreeThreshold.md).** Proves the conjectured upper bound for every leaf count; the cutoff is exact for 6–20 leaves.
 
 **[Mukherjee–Ray maximal-tree frontiers](ResearchNotes/MukherjeeRayMaximalFrontier.md).** Complete all-order lists and periodic counts for six, seven, and eight leaves.
 

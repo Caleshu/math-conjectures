@@ -4,7 +4,7 @@ These write-ups record scoped results and obstructions separately from the repos
 
 | Topic | Result |
 |---|---|
-| [Mukherjee–Ray greatest-tree threshold](MukherjeeRayGreatestTreeThreshold.md) | No greatest tree from order $2p-1$ onward; exact predicted cutoff for 6–20 leaves. |
+| [Mukherjee–Ray greatest-tree threshold](MukherjeeRayGreatestTreeThreshold.md) | Conjectured upper bound for all leaf counts; exact cutoff for 6–20 leaves. |
 | [Mukherjee–Ray maximal-tree classification](MukherjeeRayMaximalFrontier.md) | All-order maximal polynomials and graph counts for six, seven, and eight leaves. |
 | [Ordered crossing for trees](TreeConnectedZeroForcingSingleCrossing.md) | Two crossings in either orientation at every order from eight; credits the earlier refutation for a fixed orientation. |
 | [Unicyclic graphs with one attachment](UnicyclicConnectedZeroForcingSingleAttachment.md) | Unimodality throughout the class; minimum of seven vertices for unicyclic failure of log-concavity. |
