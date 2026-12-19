@@ -1,8 +1,8 @@
-# A linear cutoff for greatest connected zero forcing polynomials
+# The exact cutoff for greatest connected zero forcing polynomials
 
 [Sanjay Mukherjee and Papi Ray, arXiv:2611.10985v4](https://arxiv.org/html/2611.10985v4#S6), show in Theorem 5.16 that for each fixed leaf count $p\ge5$, sufficiently large trees with $p$ leaves have no coefficientwise greatest connected zero forcing polynomial. Write $N_s(p)$ for the least order from which this nonexistence holds at every larger order.
 
-**Theorem.** For every $p\ge5$, there is no coefficientwise greatest tree on $n$ vertices with $p$ leaves when $n\ge2p-1$. In particular, $N_s(p)\le2p-1$. Furthermore, the predicted value $N_s(p)=p+3+\lfloor p/3\rfloor$ holds for every $6\le p\le32$, by the finite exact certificates below and the analytic upper bound. The formula for unrestricted $p$ remains open.
+**Theorem.** For every $p\ge5$, there is no coefficientwise greatest tree on $n$ vertices with $p$ leaves when $n\ge2p-1$. In particular, $N_s(p)\le2p-1$. For every $p\ge6$, the exact value is $N_s(p)=p+3+\lfloor p/3\rfloor$. This proves Conjecture 6.2. The proof establishes existence one vertex below this cutoff and nonexistence at all larger orders.
 
 ## Proof of the linear bound
 
@@ -90,3 +90,208 @@ $$
 The authors give finite data for $p=6,7,8$; the linear bound closes the larger-order tail for those values, and the finite certificate covers the remaining leaf counts through 20. The argument uses their uniformization and stem–leg formulas; see also [True Turing’s earlier eventual nonexistence bound](https://the-omega-institute.github.io/trureturing-mdbook/Blueprint/D5/S3/Combinatorics/Graph/ZeroForcing/GreatestTreeObstruction.html).
 
 For the additional leaf counts 21–32, the checker compares the explicit candidate above to every compact uniform profile at order one below the cutoff. Compact profiles suffice by the [strict stem contraction argument](MukherjeeRayMaximalFrontier.md#reduction-to-profiles): any unsupported stem vertex can be removed and its saved vertex used to lengthen a leg, strictly improving the polynomial. After finitely many such contractions, uniformization yields a compact uniform dominator. The candidate passed **1,432,153** compact-profile comparisons across these twelve boundaries. The largest boundary has 44 vertices, so each coefficient is an integer less than $2^{53}$ and the exact integer comparisons fit in JavaScript numbers. The analytic upper theorem handles all orders above the boundary.
+
+## Proof of boundary greatestness for arbitrary leaf count
+
+Use the compact uniform profiles and the local polynomial $F$ defined above. The following argument was developed with GPT-6.3 Astra and checked independently. Here “strict improvement” means coefficientwise nonnegative difference with at least one strictly positive coefficient. An independent finite check is linked at the end; it is not used in this argument.
+
+### 1. Setup and elementary exchanges
+
+Put
+
+$$
+s=q+2\ge5,\qquad d=3s-p\in\{4,5,6\},\qquad
+\delta(g,b)=3(1+b)-g.
+$$
+
+Thus the total defect is $d$. Write
+
+$$
+L_j=x+j,\quad (u,v,t,w)=(L_1,L_2,L_3,L_4),
+\quad A=F(3,1)=x^2+3x+3,\quad B=F(4,2)=u(A+1).
+$$
+
+
+Relax the compact-profile problem by dropping the stem-realizability condition, retaining both conserved sums and $g\ge1,\ 0\le b\le g$. This is a finite family, so every product is dominated by some maximal product. Fix an arbitrary maximal product. We will show it necessarily equals the proposed winner.
+
+All exchanges below preserve both sums. A nonzero coefficientwise nonnegative local gain contradicts maximality, since all other factors have nonnegative coefficients. Also, choose a representation without $(4,1)$, possible because $F(4,1)=v^2$.
+
+For $b\ge1$, write
+
+$$
+c=g-b,\qquad Q=x^2+(c+1)x+g,\qquad F(g,b)=u^{b-1}Q.
+$$
+
+For $c\ge4$, replace $(g,b)$ by $(3,0),(g-3,b-1)$. The new product minus the old is $2g-9$ when $b=1$, and $u^{b-2}[(2g-9)+(2g-2b-7)x]$ when $b\ge2$. Thus it is strictly improving. Consequently
+
+$$
+c\le3,\qquad b=1\implies g\le3.
+\tag{1}
+$$
+
+
+Call the $b=0$ factors singles. Balancing two singles $L_hL_k$ to $L_{h-1}L_{k+1}$ gains $h-k-1$ when $h\ge k+2$. Thus their indices differ by at most one.
+
+Moreover, if $b\ge1$ and $h>g$, then
+
+$$
+L_{h-1}F(g+1,b)-L_hF(g,b)
+=u^{b-1}\big[(h-1-g)+(h-1-c)x\big]\ge_{\mathrm{coeff}}0.
+$$
+
+Hence every positive-$b$ group has $g$ at least as large as every single index.
+
+### 2. The key exchanges: eliminate large singles
+
+Suppose a single $L_h$ with $h\ge4$ occurs. There must be a positive-$b$ group, since otherwise balancing would imply $p\ge3s$. Choose such a group $F(g,b)$. By the preceding conclusions,
+
+$$
+g\ge h\ge4,\qquad b\ge2.
+$$
+
+
+The following two exchanges are the main step. The last column gives the new product minus the old one, divided by $u^{b-2}$.
+
+
+$$
+\begin{array}{c|c|l}
+\text{Old}&\text{New}&\text{Gain}/u^{b-2}\\ \hline
+L_hF(g,b),\ h\ge5
+&tL_{h-2}F(g-1,b-1)
+&4Q-t^2+(h-5)(2Q-t)\\
+w^2F(g,b)
+&t^3F(g-1,b-1)
+&(3x+11)Q-t^3
+\end{array}
+$$
+
+
+These identities follow immediately from $F(g-1,b-1)=u^{b-2}(Q-1)$.
+
+Both gains are coefficientwise nonnegative and not zero. Indeed, $2Q-t\ge_{\mathrm{coeff}}0$, and
+
+$$
+\begin{aligned}
+4Q-t^2&=3x^2+(4c-2)x+4g-9,\\
+(3x+11)Q-t^3
+&=2x^3+(3c+5)x^2+(3g+11c-16)x+11g-27.
+\end{aligned}
+$$
+
+For $c\ge1$ this is immediate. For $c=0$, we have $b=g\ge4$, so a factor $u$ is available from $u^{b-2}$. The two displayed polynomials are respectively coefficientwise bounded below by
+
+$$
+3x^2-2x+7,\qquad 2x^3+5x^2-4x+17,
+$$
+
+both of which have coefficientwise positive products with $u$.
+
+It follows that **no single has index greater than four, and at most one single has index four.**
+
+### 3. Exhaust the bounded-defect residuals
+
+We use the following small exact exchanges, each verified by expansion:
+
+
+$$
+\begin{array}{c|c|l}
+\text{Old}&\text{New}&\text{New}-\text{Old}\\ \hline
+v^3&tA&1\\
+F(5,2)&vA&1\\
+F(6,3)&A^2&2x+3\\
+wB&tvA&x^2+x+2\\
+wF(5,3)&tA^2&x^3+2x^2+6x+7\\
+tF(3,2)&A^2&x^2\\
+v^2A&tB&x\\
+vB&A^2&1
+\end{array}
+\tag{2}
+$$
+
+The exchanges preserve both conserved sums and give a nonzero coefficientwise nonnegative difference. Thus none of the old subprofiles can occur.
+
+**First exclude a remaining $w$.** All other singles must then be $t$. Every positive-$b$ group has $g\ge4,\ b\ge2$, and by (1),
+
+$$
+\delta(g,b)=3+2b-c\ge2b\ge4.
+$$
+
+Their total defect is $d+1\le7$, so there is exactly one such group. Its defect lies between five and seven, leaving only
+
+$$
+(g,b)=(4,2),(5,3),(6,3).
+$$
+
+All three are excluded by (2), using the accompanying $w$ for the first two. Therefore all singles are now among $u,v,t$.
+
+**Next, at least one $t$ must occur.** Otherwise consider each group's contribution to
+
+$$
+d-s=\sum_i\big[\delta(g_i,b_i)-(1+b_i)\big]\le1.
+$$
+
+For singles $u,v$, these contributions are respectively $1,0$. For positive-$b$ groups the contribution is
+
+$$
+2+b-c\ge1,
+$$
+
+with equality possible only for $A$: this follows from (1) and the exclusion of $F(5,2)$ in (2).
+
+Thus there is at most one non-$v$ group, necessarily $u$ or $A$. There are at most two $v$'s by (2). Consequently $s\le4$, contradicting $s\ge5$.
+
+**Finally classify the remaining groups.** The presence of $t$ excludes $u$ by balancing and forces $g\ge3$ for every positive-$b$ group. All defects are nonnegative, so each is at most six. By (1):
+
+- $b\ge4$ is impossible.
+- $b=3$ requires $(6,3)$, excluded by (2).
+- $b=2$ allows $g=3,4,5$, but $tF(3,2)$ and $F(5,2)$ are excluded by (2).
+- $b=1$ requires $g=3$.
+
+The only remaining factors are therefore
+
+$$
+\begin{array}{c|rrrr}
+\text{Factor}&t&v&A&B\\ \hline
+\text{Defect}&0&1&3&5
+\end{array}
+$$
+
+with $v^3,v^2A,vB$ forbidden by (2). Solving the total-defect constraint now gives exactly
+
+$$
+\boxed{
+P_{s,d}=
+\begin{cases}
+t^{s-4}A^2,&d=6,\\
+t^{s-3}B,&d=5,\\
+t^{s-3}vA,&d=4.
+\end{cases}}
+$$
+
+
+### 4. Greatestness and the cutoff
+
+Every maximal product in the relaxed finite family equals $P_{s,d}$. It is therefore a **greatest** product, not merely a maximal one. Each displayed product is realized by the admissible path-stem profile described above.
+
+Multiplying by $x^p$ and using the compact reduction above proves greatestness at
+
+$$
+n=p+\lfloor p/3\rfloor+2
+$$
+
+for every $p\ge9$.
+
+The upper-bound proof above excludes greatest trees at every larger order. The earlier exact certificates cover $p=6,7,8$. Together these prove the cutoff for every $p\ge6$. The argument for $p\ge9$ is uniform and uses no finite screen.
+
+The [independent reduced-profile checker](check_mukherjee_ray_reduced_profiles.js) checks 149,408 exact polynomial comparisons, covering all boundary profiles through 59 leaves under the separate normal-form reduction. This provides corroboration rather than a premise of the general proof.
+
+
+### Reduction used by the independent finite checker
+
+Write $k$ for the number of groups and $B_0$ for the number of length-two legs, so $k+B_0=q+2$. With $y=1+x$, $z=1/y$ and $a=g-b-1$, the factor is $y^{1+b}(1+az+bz^2)$, including $b=0$. The following transformations preserve the overall exponent of $y$.
+
+* If $b>0$ and there are at least three short legs, split $a=a_1+a_2$ with both $a_i\ge1$, and split $b-1=b_1+b_2$ with both $b_i\ge0$. The new groups have $g_i=a_i+b_i+1$. The gain after removing the common power of $y$ is $(a_1a_2-1)z^2+(a_1b_2+a_2b_1)z^3+b_1b_2z^4$. Terms above the common power have zero coefficient. These groups both have at least two legs, so no required endpoint is lost.
+* Balance two unmarked groups whose sizes differ by more than one. For a marked group $(g,b)$ and an unmarked group $(h,0)$, moving a short leg from marked to unmarked when $g>h+b$ gives normalized gain $(g-b-h-1)z^2+bz^3$. When $h>g$, move in the reverse direction: the normalized gain is $(h-g+b-1)z^2-bz^3$, nonnegative after multiplying by the removed power $y^{b+2}$ since $h-g+b-1\ge b$. If the donor drops from size two to one, the receiving group becomes size two, so endpoint eligibility is preserved.
+* Each move strictly improves the product or reduces $B_0$ in case of a tied split. Hence a dominant reduced profile exists, with at most two short legs in each marked group, balanced unmarked sizes, and $h\le g\le h+b$ in every mixed pair.
+
+For fixed $B_0$, if $q>\max(10,5B_0+1)$, there are at least $q+2-2B_0$ unmarked groups. Their smallest size cannot be at least four: then $p\ge4k$ would imply $q\le4B_0+r-8$ where $r=p-3q$. If $B_0\ge3$, a smallest size at most two would force unmarked sizes at most three and marked sizes $g\le2+b$, giving $p-3k\le B_0-m$ for the positive number $m$ of marked groups, contrary to $p-3k=r+3B_0-6$. For $B_0\le2$ a smallest size one would give $p\le2k+B_0\le2q+4$; with smallest size two there are at most six unmarked twos, since marked excess over three is at most $B_0$. If the smallest size is three, the number of unmarked fours is at most $r+3B_0-6$. In all cases in this range a removable unmarked triple exists: the number of unmarked groups exceeds both two and the number of nontriples. Removing that group preserves realizability and divides both the competitor and the proposed greatest product by $3+x$. It reduces $q$ by one. The checker compares only the finite reduced cores remaining after such removals, using exact BigInt arithmetic. For $p\le59$, $B_0\le q+1\le20$, so its bound covers the stated range.

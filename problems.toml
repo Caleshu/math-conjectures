@@ -641,3 +641,9 @@ title = "Two crossings for connected zero forcing on trees (Mukherjee–Ray 6.3)
 category = "notes"
 result = "True Turing previously refuted the ordered claim. Stronger counterexamples rule out either ordering for every n ≥ 8."
 verification = "Written counting proof; eight-vertex example checked by exhaustive enumeration"
+
+[MukherjeeRayGreatestTreeThreshold]
+title = "Mukherjee–Ray’s exact greatest-tree cutoff (6.2)"
+category = "proved"
+result = "The exact cutoff is p + 3 + floor(p/3) for every leaf count p ≥ 6."
+verification = "Written proof with exact small cases; not Lean-verified"
