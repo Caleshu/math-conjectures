@@ -29,3 +29,18 @@ function run(){for(let p=6;p<=20;p++){
  console.log([p,N,checked,low.length,win.g,win.k,win.b]);
 }}
 run();
+
+const expectedAdditional = [9077,11238,13797,28658,35245,43044,87745,107349,130474,261553,318440,385533];
+for(let p=21;p<=32;p++){
+ const q=Math.floor(p/3),r=p%3,n=p+q+2;
+ const g=r===0?Array(q).fill(3):r===1?[...Array(q-1).fill(3),4]:[2,...Array(q).fill(3)];
+ const b=r===0?[...Array(q-2).fill(0),1,1]:r===1?[...Array(q-1).fill(0),2]:[...Array(q).fill(0),1];
+ const w=g.map((k,i)=>factor(k,b[i],1)).reduce(mul,[1]);
+ let compared=0;
+ for(const o of polys(n,p,true)){
+  compared++;
+  if(o.z.some((v,i)=>!Number.isSafeInteger(v)||v>w[i]))throw Error("boundary comparison failed: "+p);
+ }
+ if(compared!==expectedAdditional[p-21]||w.some(v=>!Number.isSafeInteger(v)))throw Error("boundary profile count or arithmetic: "+p);
+ console.log({leaves:p,cutoff:n+1,compared});
+}
