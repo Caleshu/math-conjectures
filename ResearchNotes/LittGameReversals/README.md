@@ -1,6 +1,6 @@
 # Two reversals in Litt's game
 
-**Resolved:** the existence part of [Vaios Laschos, arXiv:2612.29309v1, Section 12, Question 2](https://arxiv.org/html/2612.29309v1#S12). The uniform-bound part is not claimed here. No literary priority or formal verification claim.
+**Resolved:** both parts of [Vaios Laschos, arXiv:2612.29309v1, Section 12, Question 2](https://arxiv.org/html/2612.29309v1#S12). Multiple reversals exist, but every fixed word length has a finite uniform bound on the number of reversals, independent of alphabet size and positive letter probabilities. No literary priority or formal verification claim.
 
 Toss a coin with heads probability 293/1000. Alice counts HTTTTH and Bob counts TTHHTT, including overlapping occurrences in the same string. Both words have the same probability in any six-toss window.
 
@@ -10,8 +10,12 @@ Toss a coin with heads probability 293/1000. Alice counts HTTTTH and Bob counts 
 | 100 | 0.390601188873 | 0.390623187117 | Bob |
 | 500 | 0.452980713445 | 0.452980465930 | Alice |
 
-Exact integer arithmetic establishes the three signs; the displayed probabilities are rounded. [Standalone checker](check.py). The [paper source](paper.tex) additionally proves that, by varying the bias, a second or later reversal can be delayed arbitrarily far, using Laschos's Theorem 23 at the critical bias 1−1/√2.
+Exact integer arithmetic establishes the three signs; the displayed probabilities are rounded. [Standalone checker](check.py). The [original short paper source](paper.tex) additionally proves that, by varying the bias, a second or later reversal can be delayed arbitrarily far, using Laschos's Theorem 23 at the critical bias 1−1/√2.
 
 An independent elementary construction from the grant-funded Astra run gives consecutive reversals at lengths 21, 22, 23 using words 011022220110 and 121200001212, with letter probabilities (80,639,81)/800. The proof counts pairs of occurrences, requiring neither a numerical search nor an asymptotic theorem. Exact checker reproduces its normalized leads as well.
 
-The note credits Laschos for his word pair and asymptotic theorem. The results were developed with AI assistance and independently checked using exact arithmetic. No claim of exactly two reversals or a bound on their number.
+The note credits Laschos for his word pair and asymptotic theorem. The results were developed with AI assistance and independently checked using exact arithmetic. No claim of exactly two reversals or a sharp numerical bound.
+
+## Full result: a uniform bound
+
+The [expanded paper](full-paper.tex) proves existence of a finite uniform bound for each word length. Its proof uses a marked overlap generating function, an elementary spectral lower bound on the singular scale, uniform coefficient asymptotics with a discrete Chebyshev argument for long horizons, and linear independence of rare-word scaling profiles to control the transition region. The grant candidate's difficult exceptional degeneration is eliminated by the independent spectral path estimate. The all-regime written proof was independently audited; no Lean or human referee verification is claimed.

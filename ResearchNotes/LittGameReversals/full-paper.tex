@@ -1,0 +1,591 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb}
+\setlength{\textwidth}{6.2in}
+\setlength{\oddsidemargin}{0.15in}
+\setlength{\topmargin}{-0.25in}
+\setlength{\textheight}{9in}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\EE}{\mathbb E}
+\newcommand{\lead}{d_n}
+\title{Multiple Reversals and Uniform Bounds in Litt's Game}
+\author{Andrew Caleshu\\ \small AI-assisted research note}
+\date{December 20, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We answer both parts of Question 2 in Section 12 of Laschos's
+\emph{Finite-horizon win probabilities in Litt's game} affirmatively.
+For a coin with heads probability $293/1000$, two equally probable
+six-letter patterns exchange the advantage at least twice. In fact,
+the second exchange can happen arbitrarily late for the same pair of
+words, upon varying the bias. We also give a three-letter example
+in which the two reversals occur on consecutive additional draws,
+proved by elementary overlap counting. Finally, for each fixed word length we prove a finite universal bound on the number of reversals, valid for all finite alphabets and all positive letter laws.
+\end{abstract}
+
+\section{The game}
+Let $A,B$ be distinct words of length $\ell$ with equal probability
+$\pi>0$ under an independent, identically distributed letter law.
+In the same random string of length $n$, let $N_A,N_B$ count all
+occurrences of the words, including overlapping occurrences. Write
+\[
+d_n=\PP(N_B>N_A)-\PP(N_A>N_B).
+\]
+A reversal means a change of sign after omitting zeros. Laschos
+\cite{laschos}, Section 12, Question 2, asks whether there can be
+multiple reversals, and whether their number is bounded in terms of
+$\ell$. We give two constructions and then prove the uniform boundedness theorem.
+
+\section{A biased coin}
+Take $A=\mathtt{HTTTTH}$, $B=\mathtt{TTHHTT}$, as in
+\cite[Section 10]{laschos}. Put $h=\PP(H)$ and $t=1-h$; both words
+have probability $\pi=h^2t^4$.
+
+\noindent\textbf{Theorem 1.}
+At $h=293/1000$, $d_{10}<0$, $d_{100}>0$, and $d_{500}<0$.
+Moreover, for every $M$ there is a rational $h$ such that the
+second or a later reversal occurs after $M$.
+
+\medskip
+\noindent\emph{Proof of the explicit example.}
+Let $F_n(s,k)$ be the integer weight of strings with last
+$\min(n,5)$ letters $s$ and score difference $k=N_B-N_A$.
+Start with $F_0(\varnothing,0)=1$.
+Appending $c\in\{H,T\}$ gives weight $w_H=293$ or $w_T=707$.
+If $sc$ has length six, set $\delta(sc)$ equal to $1$ for $B$,
+$-1$ for $A$, and zero otherwise; for shorter strings set it to zero.
+For each state, add $w_c F_n(s,k)$ to
+\[
+F_{n+1}\bigl(\operatorname{suffix}_5(sc),\,k+\delta(sc)\bigr).
+\]
+The recurrence counts exactly by induction. Hence
+\[
+d_n=1000^{-n}\sum_{s,k}\operatorname{sgn}(k)F_n(s,k).
+\]
+The following values are displayed rounded, but the signs were
+verified using integer arithmetic; the accompanying checker
+computes the exact numerators and verifies the total mass $1000^n$.
+\[
+\begin{array}{r|rr|r}
+n & \PP(N_A>N_B) & \PP(N_B>N_A) & d_n\\ \hline
+10 & .094680956503 & .093760534559 & -9.2042194\,10^{-4}\\
+100 & .390601188873 & .390623187117 & +2.1998244\,10^{-5}\\
+500 & .452980713445 & .452980465930 & -2.4751503\,10^{-7}
+\end{array}
+\]
+The strict inequalities imply at least two reversals.
+
+\medskip
+\noindent\emph{Proof of arbitrarily late reversals.}
+For a word $X$, a proper self-overlap of shift $s$ means that
+its suffix of length $\ell-s$ equals its prefix of that length.
+The associated overlap polynomial sums $z^s$ times the probability
+of the appended $s$ letters. For our two words the difference is
+\[
+a(z)-b(z)=-h^2t^2z^4+ht^3(t-h)z^5.
+\]
+This is the formula in \cite[Section 10]{laschos}, which also gives
+$d_{10}=-\pi h^2t^2<0$ for every $0<h<1$.
+Set $h_*=1-1/\sqrt{2}$. At this value,
+\[
+a(z)-b(z)=u(z^5-z^4),\qquad u=h_*^2(1-h_*)^2>0.
+\]
+The polynomial has a simple zero at $z=1$ and positive derivative
+there. Laschos's Theorem 23, equation (11.2), implies that the
+eventual sign of $d_n$ is positive at $h_*$. Fix an integer
+$N>\max(M,10)$ with $d_N(h_*)>0$.
+The finite-horizon probability difference is a polynomial in $h$,
+so $d_N(h)>0$ for all $h$ in a neighborhood of $h_*$.
+Choose rational $h>h_*$ sufficiently close. Now
+\[
+a(1)-b(1)=ht^2(1-4h+2h^2)<0.
+\]
+By the same theorem, $d_n(h)<0$ for all sufficiently large $n$.
+Together with $d_{10}(h)<0$ and $d_N(h)>0$, this proves both
+existence of multiple reversals and the asserted unbounded delay.
+\hfill$\square$
+
+\section{An elementary consecutive-reversal construction}
+The following independent example needs neither computation nor
+asymptotics. Let the probabilities of $0,1,2$ be
+$x=80/800$, $y=639/800$, $q=81/800$. Take
+\[
+A=\mathtt{011022220110},\qquad B=\mathtt{121200001212}.
+\]
+Each contains four copies of each letter, with
+$\pi=(xyq)^4$. Their proper borders (nonempty equal prefixes
+and suffixes) are $0110,0$ for $A$ and $1212,12$ for $B$.
+Neither word properly overlaps the other. Thus the self-overlap
+shifts are $8,11$ for $A$ and $8,10$ for $B$.
+No two occurrences can start fewer than eight positions apart.
+At $n<28$, therefore, there are at most two occurrences in total.
+
+For $K=N_A-N_B$, equal word probabilities give $\EE K=0$.
+Consequently $d_n=\EE(K-\operatorname{sgn}K)$; when at most
+two occurrences exist this is precisely
+$\PP(N_A=2)-\PP(N_B=2)$. Distinct pairs of starting positions
+for two occurrences of one word are disjoint events here.
+Nonoverlapping pairs have the same probability $\pi^2$
+for both words, so cancel.
+An overlapping pair at shift $s$ contributes $\pi^2$ divided
+by the probability of its common border. There are
+$(n-12-s+1)_+$ placements, where $v_+=\max(v,0)$.
+
+Put $C=\pi^2/(yq)>0$ and
+\[
+R=\frac{q^2-x^2}{x^2yq}=\frac{16100}{51759},
+\qquad S=\frac{yq}{x}=\frac{51759}{64000}.
+\]
+Using the full border lists just given,
+\[
+\frac{d_n}{C}=(n-19)_+R-(n-21)_+ +(n-22)_+ S,\qquad n<28.
+\]
+In particular,
+\[
+\begin{array}{r|r|c}
+n&d_n/C&\text{Favored player}\\ \hline
+21&32200/51759&B\\
+22&-3459/51759&A\\
+23&175442081/3312576000&B
+\end{array}
+\]
+The three strict signs establish consecutive reversals. Since
+$R>0$, $3R<1$, and $4R+S>2$ strictly, continuity also yields
+an open family of such letter laws.
+\hfill$\square$
+
+
+\section{A uniform bound for the number of reversals}
+We now answer the second part of Laschos's Question 2.
+
+\medskip
+\noindent\textbf{Theorem 2.}
+For each $\ell$ there exists a finite integer $M_\ell$ such that
+every pair of distinct, equally probable words of length $\ell$
+over any finite alphabet, with all letters drawn independently
+from a positive law, has at most $M_\ell$ sign reversals.
+Here zeros in the lead sequence are omitted.
+The bound is qualitative, not an explicit sharp number.
+
+\subsection{A coefficient formula}
+We use $p$ for the common word probability. Let $a,b$ be the
+proper self-overlap polynomials as above, and $c,e$ the analogous
+cross-overlap polynomials from $A$ to $B$ and from $B$ to $A$.
+Define
+\begin{align*}
+w&=1-z,& P&=a-b,\\
+L&=1+a+b-c-e,& q&=pz^\ell/w,\\
+U&=a+ab-ce+qL,& V&=b+ab-ce+qL,\\
+T&=1+U+V,& \Delta&=T^2-4UV.
+\end{align*}
+\[
+\Delta=(1+a+b)^2-4ce+4qL.
+\]
+
+In this section $L,U,V$ are our auxiliary functions, not the
+notation in \cite{laschos}. Set
+\[
+H=\frac{2}{\sqrt{\Delta}(T+\sqrt{\Delta})},\qquad
+K=\frac{L}{w^2}H,
+\]
+where the square root is $1$ at $z=0$. Then
+\begin{equation}
+\sum_{n\ge0}d_n z^n=pz^\ell P(z)K(z).                 \tag{1}
+\end{equation}
+To see this, let $u$ mark an occurrence of $A$ and $u^{-1}$ one
+of $B$. Put $X=u-1$ and $Y=u^{-1}-1$, so $XY=-X-Y$.
+Expand the marked word enumerator by selecting a subset of the
+occurrences. Consecutive selected occurrences of a fixed ordered
+pair have shift generating function $a+q,b+q,c+q,e+q$
+respectively: proper overlaps specify the appended letters,
+while disjoint occurrences contribute $q$.
+Compatibility of consecutive windows implies compatibility of
+all windows, since they have the same length. The leftmost
+selected occurrence contributes $pz^\ell$; the unmarked prefix
+and suffix contribute $w^{-2}$. Thus summing ordered selected
+occurrences using the two-by-two geometric matrix series gives
+\[
+\begin{gathered}
+ D_0=\begin{pmatrix}X&0\\0&Y\end{pmatrix},\qquad
+ R_0=\begin{pmatrix}a+q&c+q\\e+q&b+q\end{pmatrix},\\
+ \frac1w+\frac{pz^\ell}{w^2}(X,Y)(I-R_0D_0)^{-1}
+ \binom{1}{1}.
+ \end{gathered}
+\]
+Inverting the matrix and using $XY=-X-Y$ gives
+$w^{-1}+pz^\ell Lw^{-2}(X+Y)/(T-Uu-V/u)$.
+Write $g_k=[u^k](T-Uu-V/u)^{-1}$ as a formal Laurent series
+in $u$ with coefficients in power series in $z$.
+The functional assigning coefficient $u^k$ the weight
+$-\operatorname{sgn}(k)$, applied to $(X+Y)\sum_k g_ku^k$,
+telescopes to $g_1-g_{-1}$.
+The Laurent kernel has $g_0=1/\sqrt{\Delta}$ and
+$g_1/g_0=2U/(T+\sqrt{\Delta})$,
+$g_{-1}/g_0=2V/(T+\sqrt{\Delta})$ (these follow from the
+quadratic recurrence for the $g_k$). As $U-V=P$, (1) follows.
+
+\subsection{Compactness and a lower bound for the singular scale}
+If $P=0$, (1) gives no reversals. At fixed $\ell$, merge all
+letters not used in the two words into one symbol: the occurrence
+process is unchanged. The case $\ell=1$ has $P=0$. There are therefore finitely many word
+pairs up to relabeling, with at most $2\ell+1$ letters.
+It suffices to consider a fixed pair which admits a law with
+$P\ne0$ and equal word probabilities. Write
+\[
+\delta=L(1),\qquad r=p\delta.
+\]
+We first prove that for this fixed pair there are $C>0,D>0$
+such that
+\begin{equation}
+\delta\ge C p^D \qquad(p>0).                          \tag{2}
+\end{equation}
+
+Use the order-$\ell-1$ de Bruijn transition matrix $M(u)$,
+whose state is the last $\ell-1$ letters. Appending a letter
+has its probability as weight, multiplied by $u$ or $u^{-1}$
+if it completes $A$ or $B$. Unmarked transitions have
+$\det(I-zM(1))=1-z$: after $\ell-1$ steps all rows of the
+transition matrix power are equal. The marked matrix differs
+in just the two target transitions. The rank-two determinant
+identity yields
+\[
+\det(I-zM(u))
+=w\left(1-U X-VY\right)=w(T-Uu-V/u).
+\]
+Indeed the two-by-two matrix in the determinant lemma has
+entries $a+q,c+q,e+q,b+q$, by summing the paths from one
+completed occurrence to the next designated occurrence
+(the positive shift is counted, without forbidding intermediate
+occurrences). Its determinant is the same two-by-two determinant
+used in the marked enumerator. Taking $z=1$ yields
+\begin{equation}
+\det(I-M(u))=p\delta(2-u-u^{-1}).                      \tag{3}
+\end{equation}
+For $u=-1$, the matrix is real with every eigenvalue of modulus
+at most one, by its absolute row sums. The determinant on the
+left is nonnegative, using conjugate roots in pairs and real
+roots in $[-1,1]$. Thus $\delta\ge0$.
+
+There is a directed cycle, using only the letters occurring in
+$A$ or $B$, on which the difference of the two occurrence counts
+is nonzero. Otherwise every periodic string has balanced counts.
+For any proper period $s$ of $A$, repeat its first $s$ letters
+periodically. The cyclic walk of length $s$ includes an
+occurrence of $A$, so must also include $B$.
+Thus $B$ has period $s$, and the two appended blocks at shift
+$s$ have the same multiset of letters (each is a rotation
+of one period). Interchanging $A,B$ gives all their proper
+periods and overlap weights identically equal, contradicting
+the existence of a law with $P\ne0$.
+
+Fix such a cycle of length $s$, with imbalance $k\ne0$,
+and a base state $y$. Fix a unit complex $u$ of infinite
+multiplicative order, with $c_0=|1-u^k|>0$.
+Let $\lambda$ be any eigenvalue of $M(u)$, choose an eigenvector
+$v$ with $\|v\|_\infty=1$, and a state $x$ with $|v_x|=1$.
+A path of length $m$ has marker phase $\phi$ and endpoint $b$;
+the average of $\phi v_b$ over random paths from $x$
+is $\lambda^m v_x$. Since $|\phi v_b|\le1$,
+\[
+\mathbb E|\phi v_b-v_x|^2\le 2(1-\operatorname{Re}\lambda^m)
+\le 2m|1-\lambda|.
+\]
+Let $m=\ell-1$. A path from $x$ to $y$ obtained by appending
+the letters of $y$ has probability at least $p^m$, since each
+letter used by the words has probability at least $p$.
+The same path followed by the fixed cycle has probability at
+least $p^{m+s}$. Both end at $y$, with phases differing by
+$u^k$. Applying the last inequality to each individual path
+and using the triangle inequality after phase rotation gives
+\[
+c_0\le
+ \bigl(\sqrt{2m}+\sqrt{2(m+s)}\bigr)
+ \sqrt{\frac{|1-\lambda|}{p^{m+s}}}.
+\]
+Taking the product of the resulting lower bounds for
+$|1-\lambda|$ over all eigenvalues in (3) proves (2),
+with constants depending only on the fixed pair. This argument
+also applies if the unused merged letter has probability zero.
+
+One further estimate is useful for sequences with $p\to0$:
+\begin{equation}
+a,b,ce=O(p^{1/\ell})\quad\hbox{coefficientwise}.         \tag{4}
+\end{equation}
+For a proper period $j$, the appended block is a cyclic shift
+of the period block. If its probability is $v$, the word
+probability is at least $v^\ell$, since the word consists of
+at most $\ell$ whole or partial repetitions of the period.
+Thus $v\le p^{1/\ell}$. A product of two cross-overlap terms
+describes an $A$--$B$--$A$ chain. If its total shift is less
+than $\ell$, it is a self-overlap of $A$;
+otherwise the appended letters contain a full copy of $A$,
+with probability at most $p$. There are only boundedly many
+terms, proving (4).
+
+\subsection{The late-horizon region}
+For each fixed nonnegative integer $j$ define
+\[
+u_j(n)=[z^n](1-z)^j K(z).
+\]
+Consider any convergent sequence of laws on the compact
+probability simplex for the fixed word pair, with $p>0$.
+The following estimate holds along that sequence whenever
+$nr\to\infty$:
+\begin{equation}
+u_j(n)=\frac{\delta}{2 r^{3/2}}
+ \frac{n^{-j-1/2}}{\Gamma(1/2-j)}(1+o(1)).             \tag{5}
+\end{equation}
+We give the uniformity details, since pointwise asymptotics
+would not prove a uniform bound.
+
+Choose a fixed $\theta$ with $\pi/2<\theta<\pi$.
+For $|\arg w|\le\theta$ and $|w|\le\eta r$, with sufficiently
+small fixed $\eta>0$, bounded polynomial derivatives give
+\[
+qL=r/w+O(p),\quad
+\Delta=4r/w+O(1),\quad T=2r/w+O(1).
+\]
+Also $L=\delta+O(w)$. With the branch positive for small
+positive $w$, these imply
+\begin{equation}
+K=\frac{\delta}{2r^{3/2}}w^{-1/2}
+ \bigl(1+O(\sqrt{|w|/r})\bigr).                        \tag{6}
+\end{equation}
+
+We justify a common continuation region
+$|z|<1+\varepsilon,\ |\arg(1-z)|<\theta$.
+If $p$ stays bounded away from zero, then (2) does likewise
+for $r$. For $|z|<1$ the determinant in (3) before evaluation
+at $1$ is nonzero for every $|u|=1$, by the spectral radius
+bound. For $|z|=1$, $z\ne1$, an eigenvalue $z^{-1}$ of
+$M(u)$ would force equality in the triangle inequality along
+every positive-probability transition. Normalize a corresponding eigenvector to maximum modulus one,
+and start at a state attaining that modulus. Every positive-weight
+path of length $m$ then has its phased endpoint equal to
+$(z^{-1})^m$ times the starting coordinate, by equality in
+the convex-average bound. Some used symbol has a constant word
+which is neither target: the only exception would be two
+constant words on two symbols, for which the equal-probability
+condition gives $P=0$ at every admissible law. Append $\ell-1$
+copies of this symbol, and compare this path with the same path
+followed by one unmarked constant loop. Their endpoint and phase
+are the same, forcing $z=1$.
+Thus the determinant is nonzero also on the closed unit circle
+away from $1$, including at the limiting law.
+For the Laurent quadratic $T-Uu-V/u$, multiplication by $u$
+gives a polynomial with exactly one zero inside $|u|=1$,
+as at $z=0$, and the other outside (allowing infinity).
+This excludes a discriminant zero and a zero of
+$T+\sqrt{\Delta}$ on the branch selected at zero.
+Compactness away from $1$ and (6) give the claimed continuation.
+
+If $p\to0$, then on bounded $z$ sets $qL=r/w+O(p)$ and (4)
+holds uniformly. On the scale $w=ry$, the limits of $\Delta$
+and $T+\sqrt{\Delta}$ are
+\[
+1+4/y,\qquad 1+2/y+\sqrt{1+4/y}.
+\]
+They are nonzero for $y\ne0$ in the sector: the first possible
+zero is $y=-4$ and squaring a hypothetical equality of the
+second to zero gives $4/y^2=0$.
+The branches agree on the positive axis.
+For $|w|\gg r$ the functions $U,V$ are uniformly small.
+These observations and the small-sector estimate (6) give
+continuation throughout the same type of dented disk. In
+either limiting regime we have there, for $|w|\ge\eta r$,
+\begin{equation}
+|K(z)|\le C_1\,\frac{\delta+|w|}{|w|^2},               \tag{7}
+\end{equation}
+with a fixed constant along the converging sequence. This follows
+from the bounded inverse of $\sqrt\Delta(T+\sqrt\Delta)$
+on the intermediate compact scaled annulus and outside it.
+
+Here are explicit coefficient bounds. Compare $w^jK(z)$
+with $A_0w^{j-1/2}$, where $A_0=\delta/(2r^{3/2})$.
+Deform the Cauchy contour to the rays $\arg w=\pm\theta$,
+joined by the arc $|w|=1/n$, and closed on a circle of radius
+$1+\varepsilon'$ in $z$, with $0<\varepsilon'<\varepsilon$.
+On the rays, $|z|^{-n}\le \exp(-c n|w|)$.
+Near $1$, (6) bounds the difference by
+$O(A_0 r^{-1/2}|w|^j)$; the integral over the two rays and
+the inner arc is $O(A_0 r^{-1/2}n^{-j-1})$.
+Relative to $A_0n^{-j-1/2}$ this is $O((nr)^{-1/2})$.
+On the remaining rays set $|w|=rv$ in (7), giving
+\[
+C_2\delta r^{j-1}\!
+ \int_\eta^\infty (v^{j-2}+p v^{j-1})
+ e^{-c nr v}\,dv.
+\]
+The same exponentially small estimate, with $v^{j-1/2}$
+as the integrand's power, holds for the subtracted leading
+term. The outer circular arc is exponentially small in $n$.
+Indeed $\delta\ge r$ (as $p\le1$) and $nr\ge1$ in this
+regime, so normalization by $A_0n^{-j-1/2}$ costs at most
+a fixed power of $n$. Finally
+$[z^n](1-z)^{j-1/2}=
+n^{-j-1/2}/\Gamma(1/2-j)(1+O(1/n))$
+by the generalized binomial formula and Stirling's formula.
+This proves (5).
+
+\subsection{A discrete sign-variation bound on the tail}
+Write $\nabla f(n)=f(n+1)-f(n)$. The coefficient definition gives
+$\nabla^i u_j(n)=u_{j+i}(n+i)$ exactly.
+For $0\le k\le\ell-1$ consider
+\[
+W_k(n)=\det(u_j(n+i))_{0\le i,j\le k}.
+\]
+By replacing rows with forward differences and applying (5),
+then factoring positive powers of $n$ and $A_0$ from rows and
+columns, the leading determinant is proportional to
+\[
+\det\left(\frac1{\Gamma(1/2-i-j)}\right)_{0\le i,j\le k}.
+\]
+This is nonzero: the gamma recurrence writes its $(i,j)$
+entry as $(-1)^i(j+1/2)_i/\Gamma(1/2-j)$, where
+$(x)_i=x(x+1)\cdots(x+i-1)$ is a monic polynomial of degree
+$i$. The remaining determinant is a Vandermonde determinant
+at the distinct points $j+1/2$.
+Thus along our converging sequence, all initial $W_k(n)$
+are nonzero with fixed signs for $nr\ge M$ for some $M$,
+after dropping finitely many parameters. Otherwise there
+would be a subsequence with $nr\to\infty$ violating (5).
+
+We recall the elementary discrete criterion behind this argument.
+If every initial Casoratian of $f_0,\ldots,f_k$ is nonzero
+with fixed sign on a consecutive integer tail, then every
+linear combination has at most $k$ sign changes there.
+Divide by the fixed-sign $f_0$ and take differences.
+The initial determinants for
+$\nabla(f_1/f_0),\ldots,\nabla(f_k/f_0)$ are the corresponding
+original determinants divided by products of consecutive
+$f_0$ values, as is seen by dividing the rows and subtracting
+each preceding row, starting from the bottom.
+Induction proves the criterion: if a sequence has $s$
+sign changes after zeros are omitted, its forward difference
+has at least $s-1$. Indeed between each two nonzero samples
+of opposite signs, some difference has the sign of the net
+change, and these signs alternate. The constant case is
+immediate.
+Since $P$ is a polynomial of degree at most $\ell-1$, the
+coefficients of $PK$ belong to the span of
+$u_0,\ldots,u_{\ell-1}$. Hence the region $nr\ge M$
+contains at most $\ell-1$ sign changes.
+
+\subsection{The transition region when words are rare}
+It remains to control $n\to\infty$, $p\to0$, $nr$ bounded.
+Estimate (2) is the key to treating all possible degenerations
+at once. Choose $\alpha=1/(10\ell^2)$ and put $R=p^{-\alpha}$.
+On $|z|\le R$ the polynomials $a,b,ce$ tend uniformly to
+zero by (4) and their bounded degrees. Also $qL$ is uniformly
+small for $|z|\ge2$ because it is $O(p R^{2\ell-2})$ there.
+For $|z|\le2$, $qL=r/w+O(p)$, so $U,V$ are uniformly small
+outside $|w|\le Cr$ with a sufficiently large fixed $C>4$.
+Thus the branch in the definition of $K$ is analytic outside
+that small disk throughout the expanding disk $|z|\le R$.
+We deform the coefficient contour to the outer circle
+$|z|=R$ minus the positively oriented small circle about $1$.
+
+With $w=ry$, on $|y|=C$ we have
+$L(1-ry)/\delta=1+O(p)$ and $qL\to1/y$, irrespective of
+whether $\delta$ tends to zero. Define
+\[
+h(y)=\frac{2}{
+ \sqrt{1+4/y}\,(1+2/y+\sqrt{1+4/y})},
+\qquad
+f_j(t)=\frac{1}{2\pi i}\oint_{|y|=C}
+ y^{j-2}h(y)e^{ty}\,dy,
+\]
+with the branch tending to $1$ at infinity.
+For any fixed $j,m\ge0$, coefficient extraction gives
+\begin{equation}
+\frac{\nabla^m u_j(n)}{\delta r^{j+m-1}}
+   = f_j^{(m)}(nr)+o(1),                               \tag{8}
+\end{equation}
+uniformly along sequences $n\to\infty$ with $nr$ in a compact
+interval, including zero. In detail, for $m=0$, substitution
+on the small circle gives $w^jK\,dz$ divided by
+$\delta r^{j-1}$ tending to $-y^{j-2}h(y)\,dy$; the minus
+sign is canceled by the orientation of the subtracted contour.
+The factor $(1-ry)^{-n-1}$ differs from $e^{nry}$ by $o(1)$
+uniformly for bounded $nr$.
+The outer circle's contribution is bounded by a fixed power
+of $p^{-1}$ times $p^{\alpha n}$, and (2) ensures that even
+after dividing by $\delta r^{j-1}$ it tends to zero.
+For $m>0$ apply the exact difference identity to $u_{j+m}(n+m)$,
+noting $mr\to0$ and $f_j^{(m)}=f_{j+m}$.
+This establishes (8).
+
+The entire functions $f_0,\ldots,f_{\ell-1}$ are linearly
+independent. Indeed, direct rationalization gives
+\[
+y^{-2}h(y)=\frac12
+ \left(\frac{y+2}{\sqrt{y(y+4)}}-1\right).
+\]
+If a linear combination of the functions vanished identically,
+the coefficients of all negative Laurent powers at infinity
+of a nonzero polynomial times $y^{-2}h(y)$ would vanish,
+by taking all derivatives at $t=0$ under the integral.
+The product would be a polynomial. But the square-root branch
+at $y=0$ or $-4$ cannot be removed by a nonzero polynomial:
+multiplication changes a half-integer local exponent by an
+integer. This is a contradiction.
+
+Expand $P(z)=\sum_{j=0}^{\ell-1} b_j(1-z)^j$.
+For $P\ne0$ normalize by
+$B_*=\max_j |b_j|r^j>0$, and pass to a subsequence on which
+$\beta_j=b_j r^j/B_*$ converges to $\beta_j^*$, at least
+one of modulus $1$. With $v_n=[z^n]PK(z)$, (8) implies
+\[
+\frac{r}{\delta B_*}\, r^{-m}\nabla^m v_n
+    = F^{(m)}(nr)+o(1),\qquad
+F(t)=\sum_j\beta_j^* f_j(t).
+\]
+By independence $F$ is not identically zero.
+At every $t\in[0,M]$ some derivative of $F$ is nonzero.
+Choose a finite cover of this compact interval by neighborhoods
+on which a chosen derivative has fixed nonzero sign, and
+partition $[0,M]$ into finitely many subintervals subordinate
+to the cover. Formula (8) implies for sufficiently large
+parameters and $n$ that the corresponding discrete difference
+has that fixed sign on each subinterval.
+Repeated application of the discrete Rolle argument bounds
+the number of sign changes of $v_n$ on each by the order of
+that derivative; at most one extra change is charged per
+join. This bound is uniform along the chosen subsequence,
+and covers the entire transition region.
+
+\subsection{Conclusion of the proof}
+Suppose no uniform bound exists for the fixed $\ell$.
+Choose examples with at least $i^2$ sign changes and discard
+their first $i$ coefficients, so the remaining variation is
+unbounded. Pass to a subsequence with fixed word pair and
+convergent probabilities. If $p$ is bounded away from zero,
+(2) gives $r$ bounded away from zero, and the late-horizon
+bound covers the entire remaining tail. If $p\to0$, the
+late-horizon bound covers $nr\ge M$ and the transition
+argument covers $nr\le M$ with $n\ge i-\ell\to\infty$.
+The fixed shift and positive factor in (1) do not affect
+variation. Both cases contradict unbounded variation.
+There are only finitely many word pairs, so a uniform
+$M_\ell$ exists. \hfill$\square$
+
+\section*{Scope and reproducibility}
+The binary example uses Laschos's original word pair and his
+long-string theorem; tuning the bias across $h_*$ yields the new
+delay argument. The three-letter example is proved directly.
+Neither construction claims that precisely two reversals occur
+over all horizons, or determines the sharp universal bound on their number. Theorem 2 establishes existence of a bound.
+
+The exact checker and \LaTeX\ source are in the research notes
+directory \texttt{LittGameReversals} of the GitHub repository
+\texttt{Caleshu/math-conjectures}.
+The work was developed with substantial AI assistance and
+independently checked using exact computations, review of the quoted theorem, and a separate AI-assisted mathematical audit of the uniform estimates. It has not been independently refereed or
+formalized in Lean.
+
+\begin{thebibliography}{9}
+\bibitem{laschos} V. Laschos, \emph{Finite-horizon win probabilities
+in Litt's game}, arXiv:2612.29309v1, December 17, 2026,
+Sections 10--12.
+\end{thebibliography}
+\end{document}

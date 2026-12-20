@@ -653,3 +653,9 @@ title = "Mukherjee–Ray’s no-gaps conjecture (6.1)"
 category = "proved"
 result = "A greatest tree exists at every feasible order before the cutoff, and never at or above it."
 verification = "Written proof using the cutoff exchanges; not Lean-verified"
+
+[LittGameReversals]
+title = "Laschos’s Litt-game reversal question (Section 12, Question 2)"
+category = "proved"
+result = "Both parts affirmative: multiple reversals and arbitrary delay; a finite universal number of reversals at each fixed word length."
+verification = "Exact examples; independently audited analytic proof; not Lean-verified"
