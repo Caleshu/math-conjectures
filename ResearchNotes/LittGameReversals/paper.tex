@@ -1,0 +1,178 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb}
+\setlength{\textwidth}{6.2in}
+\setlength{\oddsidemargin}{0.15in}
+\setlength{\topmargin}{-0.25in}
+\setlength{\textheight}{9in}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\EE}{\mathbb E}
+\newcommand{\lead}{d_n}
+\title{Two Reversals in Litt's Game}
+\author{Andrew Caleshu\\ \small AI-assisted research note}
+\date{December 20, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We answer the first part of Question 2 in Section 12 of Laschos's
+\emph{Finite-horizon win probabilities in Litt's game} affirmatively.
+For a coin with heads probability $293/1000$, two equally probable
+six-letter patterns exchange the advantage at least twice. In fact,
+the second exchange can happen arbitrarily late for the same pair of
+words, upon varying the bias. We also give a three-letter example
+in which the two reversals occur on consecutive additional draws,
+proved by elementary overlap counting.
+\end{abstract}
+
+\section{The game}
+Let $A,B$ be distinct words of length $\ell$ with equal probability
+$\pi>0$ under an independent, identically distributed letter law.
+In the same random string of length $n$, let $N_A,N_B$ count all
+occurrences of the words, including overlapping occurrences. Write
+\[
+d_n=\PP(N_B>N_A)-\PP(N_A>N_B).
+\]
+A reversal means a change of sign after omitting zeros. Laschos
+\cite{laschos}, Section 12, Question 2, asks whether there can be
+multiple reversals, and whether their number is bounded in terms of
+$\ell$. This note answers the first question. The second is separate.
+
+\section{A biased coin}
+Take $A=\mathtt{HTTTTH}$, $B=\mathtt{TTHHTT}$, as in
+\cite[Section 10]{laschos}. Put $h=\PP(H)$ and $t=1-h$; both words
+have probability $\pi=h^2t^4$.
+
+\noindent\textbf{Theorem 1.}
+At $h=293/1000$, $d_{10}<0$, $d_{100}>0$, and $d_{500}<0$.
+Moreover, for every $M$ there is a rational $h$ such that the
+second or a later reversal occurs after $M$.
+
+\medskip
+\noindent\emph{Proof of the explicit example.}
+Let $F_n(s,k)$ be the integer weight of strings with last
+$\min(n,5)$ letters $s$ and score difference $k=N_B-N_A$.
+Start with $F_0(\varnothing,0)=1$.
+Appending $c\in\{H,T\}$ gives weight $w_H=293$ or $w_T=707$.
+If $sc$ has length six, set $\delta(sc)$ equal to $1$ for $B$,
+$-1$ for $A$, and zero otherwise; for shorter strings set it to zero.
+For each state, add $w_c F_n(s,k)$ to
+\[
+F_{n+1}\bigl(\operatorname{suffix}_5(sc),\,k+\delta(sc)\bigr).
+\]
+The recurrence counts exactly by induction. Hence
+\[
+d_n=1000^{-n}\sum_{s,k}\operatorname{sgn}(k)F_n(s,k).
+\]
+The following values are displayed rounded, but the signs were
+verified using integer arithmetic; the accompanying checker
+computes the exact numerators and verifies the total mass $1000^n$.
+\[
+\begin{array}{r|rr|r}
+n & \PP(N_A>N_B) & \PP(N_B>N_A) & d_n\\ \hline
+10 & .094680956503 & .093760534559 & -9.2042194\,10^{-4}\\
+100 & .390601188873 & .390623187117 & +2.1998244\,10^{-5}\\
+500 & .452980713445 & .452980465930 & -2.4751503\,10^{-7}
+\end{array}
+\]
+The strict inequalities imply at least two reversals.
+
+\medskip
+\noindent\emph{Proof of arbitrarily late reversals.}
+For a word $X$, a proper self-overlap of shift $s$ means that
+its suffix of length $\ell-s$ equals its prefix of that length.
+The associated overlap polynomial sums $z^s$ times the probability
+of the appended $s$ letters. For our two words the difference is
+\[
+a(z)-b(z)=-h^2t^2z^4+ht^3(t-h)z^5.
+\]
+This is the formula in \cite[Section 10]{laschos}, which also gives
+$d_{10}=-\pi h^2t^2<0$ for every $0<h<1$.
+Set $h_*=1-1/\sqrt{2}$. At this value,
+\[
+a(z)-b(z)=u(z^5-z^4),\qquad u=h_*^2(1-h_*)^2>0.
+\]
+The polynomial has a simple zero at $z=1$ and positive derivative
+there. Laschos's Theorem 23, equation (11.2), implies that the
+eventual sign of $d_n$ is positive at $h_*$. Fix an integer
+$N>\max(M,10)$ with $d_N(h_*)>0$.
+The finite-horizon probability difference is a polynomial in $h$,
+so $d_N(h)>0$ for all $h$ in a neighborhood of $h_*$.
+Choose rational $h>h_*$ sufficiently close. Now
+\[
+a(1)-b(1)=ht^2(1-4h+2h^2)<0.
+\]
+By the same theorem, $d_n(h)<0$ for all sufficiently large $n$.
+Together with $d_{10}(h)<0$ and $d_N(h)>0$, this proves both
+existence of multiple reversals and the asserted unbounded delay.
+\hfill$\square$
+
+\section{An elementary consecutive-reversal construction}
+The following independent example needs neither computation nor
+asymptotics. Let the probabilities of $0,1,2$ be
+$x=80/800$, $y=639/800$, $q=81/800$. Take
+\[
+A=\mathtt{011022220110},\qquad B=\mathtt{121200001212}.
+\]
+Each contains four copies of each letter, with
+$\pi=(xyq)^4$. Their proper borders (nonempty equal prefixes
+and suffixes) are $0110,0$ for $A$ and $1212,12$ for $B$.
+Neither word properly overlaps the other. Thus the self-overlap
+shifts are $8,11$ for $A$ and $8,10$ for $B$.
+No two occurrences can start fewer than eight positions apart.
+At $n<28$, therefore, there are at most two occurrences in total.
+
+For $K=N_A-N_B$, equal word probabilities give $\EE K=0$.
+Consequently $d_n=\EE(K-\operatorname{sgn}K)$; when at most
+two occurrences exist this is precisely
+$\PP(N_A=2)-\PP(N_B=2)$. Distinct pairs of starting positions
+for two occurrences of one word are disjoint events here.
+Nonoverlapping pairs have the same probability $\pi^2$
+for both words, so cancel.
+An overlapping pair at shift $s$ contributes $\pi^2$ divided
+by the probability of its common border. There are
+$(n-12-s+1)_+$ placements, where $v_+=\max(v,0)$.
+
+Put $C=\pi^2/(yq)>0$ and
+\[
+R=\frac{q^2-x^2}{x^2yq}=\frac{16100}{51759},
+\qquad S=\frac{yq}{x}=\frac{51759}{64000}.
+\]
+Using the full border lists just given,
+\[
+\frac{d_n}{C}=(n-19)_+R-(n-21)_+ +(n-22)_+ S,\qquad n<28.
+\]
+In particular,
+\[
+\begin{array}{r|r|c}
+n&d_n/C&\text{Favored player}\\ \hline
+21&32200/51759&B\\
+22&-3459/51759&A\\
+23&175442081/3312576000&B
+\end{array}
+\]
+The three strict signs establish consecutive reversals. Since
+$R>0$, $3R<1$, and $4R+S>2$ strictly, continuity also yields
+an open family of such letter laws.
+\hfill$\square$
+
+\section*{Scope and reproducibility}
+The binary example uses Laschos's original word pair and his
+long-string theorem; tuning the bias across $h_*$ yields the new
+delay argument. The three-letter example is proved directly.
+Neither construction claims that precisely two reversals occur
+over all horizons, or determines a universal bound on their number.
+
+The exact arithmetic checker and \LaTeX\ source are available in
+the GitHub repository
+\texttt{Caleshu/math-conjectures}, in the research notes directory
+\texttt{LittGameReversals}.
+The work was developed with substantial AI assistance and
+independently checked by exact computations and review of the
+quoted theorem. It has not been independently refereed or
+formalized in Lean.
+
+\begin{thebibliography}{9}
+\bibitem{laschos} V. Laschos, \emph{Finite-horizon win probabilities
+in Litt's game}, arXiv:2612.29309v1, December 17, 2026,
+Sections 10--12.
+\end{thebibliography}
+\end{document}
