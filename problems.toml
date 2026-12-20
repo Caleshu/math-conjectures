@@ -621,7 +621,7 @@ verification = "Written proof; not Lean-verified"
 [MusinSpernerNineFaceSharpness]
 title = "Musin’s nine-face Sperner conjecture (6.4)"
 category = "disproved"
-result = "At least [fifteen counted faces for every n ≥ 2](ResearchNotes/MusinSpernerFifteen.md), including geometric convex polytopes; at least [eighteen for smooth S⁴ → S²](ResearchNotes/MusinFourSphereEighteen.md)."
+result = "At least [sixteen counted faces for every n ≥ 2](ResearchNotes/MusinSpernerSixteen.md), including geometric convex polytopes; at least [eighteen for smooth S⁴ → S²](ResearchNotes/MusinFourSphereEighteen.md)."
 verification = "Written proof and exact enumeration; not Lean-verified"
 
 [LiYangXuJinDissociationEquality]
