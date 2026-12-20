@@ -1,0 +1,155 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newcommand{\cmob}{\operatorname{Mob}^{*}_{\mu}}
+\newcommand{\mob}{\operatorname{Mob}_{\mu}}
+\title{Completely mobile mutual visibility in convex segment disjointness graphs}
+\author{Andrew Caleshu}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+We determine the completely mobile mutual-visibility number of the segment disjointness graph of every convex polygon with at least five vertices. The ordinary and completely mobile numbers agree except for polygons with 12 through 16 vertices, for which complete mobility costs one additional hole. The general argument uses explicit exchanges of labeled robots and the finite cases are certified by reproducible exact computations. More generally, six holes suffice for complete mobility in the segment disjointness graph of any planar set containing 14 points in convex position.
+\end{abstract}
+
+\section{Introduction}
+Let $P$ be a finite planar point set in general position, and let $D(P)$ have as vertices all closed segments joining two points of $P$, two being adjacent precisely when disjoint. If $P$ has $n$ points, put $N=\binom n2$. Write $C_n$ for a set of $n$ points in convex position. A set of occupied vertices has mutual visibility if every pair of occupied vertices is connected by a shortest path whose internal vertices are unoccupied. A legal move slides one robot along an edge to a vacant vertex, maintaining mutual visibility. Complete mobility requires each individual labeled robot to visit every vertex. We denote the largest number of such robots by $\cmob(G)$, following the variant introduced by Shallcross et al.~\cite{shallcross}.
+
+Ndjatchi et al.~\cite[Theorem 1.2]{ndjatchi} determine $\mob(D(C_n))=N-5$ for $n\ge12$, giving the ordinary mobile numbers for smaller $n$ in their Table 1. They raise the question of complete mobility in Section 8, item 4. We give the exact convex case.
+\begin{theorem}\label{main}
+For $N=\binom n2$ and $n\ge12$,
+\[
+\cmob(D(C_n))=\begin{cases}
+N-6 & 12\le n\le16,\\
+N-5 & n\ge17.
+\end{cases}
+\]
+For $n=5,6,7,8,9,10,11$, respectively, the completely mobile numbers are $4,8,12,19,28,38,49$.
+\end{theorem}
+The proof for $n\ge19$ is geometric and uses no computation. A uniform bound of six holes, valid even for nonconvex sets with a convex 14-point subset, supplies the lower bound for $14\le n\le16$. The remaining small cases are checked exactly in Section~\ref{finite}; source code is supplied with the paper.
+
+\section{Five holes for large convex polygons}
+Call a vacant vertex a hole. In a convex polygon every side meets another spanned segment only at a common endpoint. Consequently, if five holes are pairwise disjoint sides, any two intersecting occupied segments together meet at most four of them. A fifth hole is a common neighbor, providing a shortest path of length two. Such a matching of sides is always an admissible hole set.
+
+We first show how to transfer the holes between matchings of sides without moving particular robots.
+\begin{lemma}\label{transfer}
+If $n\ge19$, any two matchings of five sides avoiding a prescribed set of at most two sides can be transformed into each other by legal moves involving only sides and avoiding the prescribed sides.
+\end{lemma}
+\begin{proof}
+Let $H$ be the current matching of five holes, $F$ the target matching. Choose $f\in F\setminus H$. Until all sides of $H$ are disjoint from $f$, do the following. Choose a side $h\in H$ meeting $f$. It cannot belong to $F$ since $F$ is a matching. The ten endpoints of $H$ meet at most 15 polygon sides (each pair of endpoints belonging to a hole accounts for three sides), and because $f$ meets a member of $H$, adjoining its endpoints forbids at most one additional side. Thus at most 16 sides meet the endpoints of $H\cup\{f\}$. Since $n\ge19$, at least one side $b$ avoids all those endpoints and both prescribed sides. Slide the robot on $b$ into $h$, replacing $h$ by $b$ in the hole set. The new hole set is a matching, and there is one fewer hole meeting $f$.
+
+When all current holes are disjoint from $f$, choose any $h\in H\setminus F$ and slide the robot on $f$ into $h$. This introduces $f$ as a hole and preserves every hole already in $F$. Repetition gives the target. Every slide is along an edge and leaves five disjoint side holes.
+\end{proof}
+
+\begin{lemma}\label{swap}
+Suppose $E=\{h,a,f_1,f_2,f_3,f_4\}$ consists of six pairwise disjoint polygon sides, and $x$ is an occupied segment disjoint from all six. Initially the holes are $a,f_1,\ldots,f_4$. If all endpoints of $f_1,\ldots,f_4$ lie strictly on one side of the line through $x$, or if $x$ is itself a polygon side, then the robots on $x$ and $h$ can be exchanged while returning to the initial hole set.
+\end{lemma}
+\begin{proof}
+Move the robot on $x$ to $a$, the robot on $h$ to $x$, and then the robot on $a$ to $h$. All three slides are along edges. After the second and third slides the holes are five disjoint sides. After the first slide the holes are $x,f_1,\ldots,f_4$. If $x$ is a polygon side these too are five disjoint sides. Otherwise, consider any intersecting pair of occupied segments. If the pair meets all four side holes then its four endpoints occur on four different side holes, since each side is clean and the four sides have disjoint endpoints. All endpoints are strictly on one side of the line through $x$, so both segments avoid $x$. In either case at least one hole is disjoint from the pair. The intermediate configuration is therefore mutually visible.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{main} for $n\ge19$]
+Fix initially five pairwise disjoint side holes $H_0$. All other segments carry robots. We describe return sequences that realize enough transpositions to make the group of permutations of the occupied positions transitive.
+
+First take any two initially occupied sides $x,y$. Delete their endpoints from the boundary cycle. If $r\le4$ vertices are deleted, the remaining paths have a total matching number at least $(n-2r)/2$ (round up if needed), which is at least $6$ for $n\ge19$. Choose the six sides of $E$ in such a matching. Transfer $H_0$ to $E\setminus\{h\}$ by Lemma~\ref{transfer}, avoiding $x,y$. Apply Lemma~\ref{swap} to exchange the robots on $h,x$, then $h,y$, then $h,x$ again. This exchanges just the robots on $x$ and $y$. Reverse the transfer. Since $x,y$ were untouched by the transfer, the resulting permutation is a transposition of the two original side robots.
+
+Next let $x$ be any diagonal. Its endpoints split the other $n-2$ vertices into two open boundary arcs. The longer arc contains at least $\lceil(n-2)/2\rceil\ge9$ vertices. Choose four disjoint sides on the first eight vertices of this arc, forming $f_1,\ldots,f_4$. Choose two more disjoint sides $h,a$ from the remaining vertices of the two arcs; these exist because after the eight used vertices are removed, the two paths together have $n-10\ge9$ vertices, hence matching number at least $(n-12)/2\ge3$. All six sides are disjoint from $x$. Transfer the five holes to $E\setminus\{h\}$, swap $x,h$ by Lemma~\ref{swap}, then reverse the transfer. The transfer uses only polygon sides, so this is a transposition of the original diagonal robot with some original side robot.
+
+All initially occupied side positions are thus in one orbit under legal return permutations, and every diagonal position belongs to that orbit. Finally for each original hole $f$, there exists a polygon side $g$ disjoint from every hole (at most 15 sides meet the endpoints of $H_0$). The slide $g\to f$ and its reverse are legal. Every robot can be sent first to the occupied position $g$ and then to $f$. This gives a finite sequence in which each robot visits every vertex, as in the return-permutation criterion of Shallcross et al.~\cite[Lemma 6.1]{shallcross}. Thus $N-5$ robots suffice. The reverse inequality follows from the ordinary mobile upper bound of Ndjatchi et al.~\cite[Theorem 1.2]{ndjatchi}.
+\end{proof}
+
+\section{A general six-hole bound}
+\begin{lemma}\label{reservoir}
+Let $G$ be a finite simple graph containing a set $E$ of $2d+3$ vertices, where every vertex has at most $d$ nonneighbors in $E$ other than itself. Then $\cmob(G)\ge |V(G)|-(2d+2)$.
+\end{lemma}
+\begin{proof}
+Any configuration with at least $2d+1$ empty vertices in $E$ is mutually visible: two nonadjacent occupied vertices miss at most $2d$ of those holes, so have a common neighbor among them. Start with a robot on a home vertex $h\in E$, the other vertices of $E$ empty, and all vertices outside $E$ occupied. The induced graphs $G[E]$ and $G[E\setminus\{a\}]$ for any $a\in E$ are connected, since their minimum degrees exceed half their orders minus one. The home robot can tour $E$.
+
+For a robot on $x\notin E$, choose two distinct neighbors $a,b$ in $E\setminus\{h\}$. Slide $x\to a$, route the home robot from $h$ to $b$ in $G[E\setminus\{a\}]$, slide $b\to x$, and route $a$ back to $h$ in $G[E]$. Throughout there are at most two occupied vertices in $E$. Thus a legal return sequence exchanges the robots on $x$ and $h$. Such exchanges generate a transitive permutation group of the initially occupied positions, and every original hole can be visited in a tour of $E$. Hence the configuration is completely mobile.
+\end{proof}
+\begin{theorem}\label{general}
+If $P$ contains 14 points in convex position, then $\cmob(D(P))\ge\binom n2-6$.
+\end{theorem}
+\begin{proof}
+Choose seven alternate sides of the convex hull of the 14-point subset as $E$. A spanned segment not itself one of the polygon sides intersects the boundary at at most two points; at each such point it meets at most one selected side because selected sides are disjoint. A polygon side meets at most its two neighboring sides other than itself. Thus every segment meets at most two selected sides other than itself, and Lemma~\ref{reservoir} applies with $d=2$.
+\end{proof}
+In particular six holes suffice for all sufficiently large planar point sets by the Erd\H{o}s--Szekeres theorem~\cite{erdos}. This bound does not require the entire point set to be convex.
+
+\section{Exact finite certificates}\label{finite}
+All calculations use only integer indices. In a convex polygon cyclically numbered $0,\ldots,n-1$, segments $(i,j)$ and $(k,l)$ ($i<j$, $k<l$) are disjoint exactly when their endpoints are distinct and the truth values of $i<k<j$ and $i<l<j$ coincide. Thus the graph is determined without numerical geometry.
+
+\subsection{A central diagonal cannot be a hole for $12\le n\le16$}
+Put $x=(0,\lfloor n/2\rfloor)$. For each intersecting pair $u,v$ different from $x$ with no common neighbor $x$, let
+\[
+B_{u,v}=\{u,v\}\cup\{z:z\text{ is disjoint from both }u\text{ and }v\}.
+\]
+The diameter is two for these orders by \cite[Lemma 2.2]{ndjatchi} and its cited diameter theorem. Hence a candidate hole set consisting of $x$ and four other segments is admissible exactly when those four meet every $B_{u,v}$. The condition accounts also for a pair of which one member is a hole. Exhaustively enumerating the four-element subsets of the other $N-1$ segments gives:
+\begin{center}
+\begin{tabular}{rrr}
+\toprule
+$n$ & $\binom{N-1}{4}$ tested & admissible\\
+\midrule
+12&677040&0\\
+13&1353275&0\\
+14&2555190&0\\
+15&4598126&0\\
+16&7940751&0\\
+\bottomrule
+\end{tabular}
+\end{center}
+The zero-admissibility conclusion is independently reproduced by two implementations. One directly enumerates all four-element subsets; the other branches on an unmet $B_{u,v}$, adding one of its members and stopping at four. Since no admissible five-hole set contains $x$, its original robot could never leave $x$ in such a configuration, precluding complete mobility. With the ordinary upper bound $N-5$, the completely mobile number is at most $N-6$.
+
+\subsection{Positive finite certificates}
+For completeness we describe the return-permutation test used for $5\le n\le13$. Compute all graph distances. For a proposed hole set, every occupied pair must have a shortest path with all internal vertices among the holes. For distance two this is the hitting condition just described; for larger distances enumerate shortest paths using decreasing distance from the destination. Starting from an admissible hole set, breadth-first search the graph of reachable hole sets by all legal slides. Store a labeling reached along the first route to each hole set. When a legal slide reaches a previously stored hole set, the current labeling followed by the reverse of the stored route gives a return permutation of the original robots. Merge the labels identified by that permutation in a disjoint-set structure. Once all labels are in one orbit and every original hole has been occupied, the starting configuration is completely mobile. Indeed one can first use a return permutation to put any specified robot in the position of a robot that visited a particular vertex, then replay that route.
+
+The following are sufficient positive searches; the entries list the visited hole sets and accepted slides at the stopping time. Every row reaches one orbit, and every original hole is occupied. For $5\le n\le11$ the hole counts match the ordinary upper bounds in \cite[Table 1]{ndjatchi}; for $12,13$ they combine with the central-diagonal exclusion.
+\begin{center}
+\begin{tabular}{rrrrr}
+\toprule
+$n$ & holes & robots & states & slides\\
+\midrule
+5&6&4&20&44\\
+6&7&8&38&99\\
+7&9&12&105&313\\
+8&9&19&70&287\\
+9&8&28&91&602\\
+10&7&38&632&6784\\
+11&6&49&248&2143\\
+12&6&60&529&1075\\
+13&6&72&676&1453\\
+\bottomrule
+\end{tabular}
+\end{center}
+For $n=17,18$, directly replay the geometric strategy of Section 2 with initial hole sides $(0,1)$, $(2,3)$, $(4,5)$, $(6,7)$ and $(8,9)$. The finite checker constructs transfers, performs every individual slide, and verifies that each exchange induces the intended transposition, checking mutual visibility of each encountered hole set. It successfully produces the following certificates even though Lemma~\ref{transfer} only guarantees buffers in general from $n=19$:
+\begin{center}
+\begin{tabular}{rrrrr}
+\toprule
+$n$ & robots & transpositions & slides & distinct hole sets\\
+\midrule
+17&131&185&3063&445\\
+18&148&213&3401&480\\
+\bottomrule
+\end{tabular}
+\end{center}
+For each of these orders the side transpositions and the diagonal-to-side transpositions generate a transitive group, and the checker verifies reachability of each original hole. Theorem~\ref{general} gives the lower bound for $14\le n\le16$. Together with the exclusions above and the general proof for $n\ge19$, this completes the proof of Theorem~\ref{main}.
+
+\section{Conclusion}
+The convex case shows that complete mobility can coincide with ordinary mobility eventually, even when only five holes are available. It also supplies a finite interval where an extra hole is necessary. The corresponding exact numbers for double chains and arbitrary point sets, and the ordinary nine-hole question of Ndjatchi et al.~\cite[Question 7.7]{ndjatchi}, remain distinct problems.
+
+\paragraph{Reproducibility and AI assistance.}
+The proof, manuscript and checkers were developed with AI assistance. The exact arithmetic programs independently replay the positive witnesses and verify the negative finite cases. Source files accompanying this draft are available at \href{https://github.com/Caleshu/math-conjectures/tree/main/ResearchNotes/CompletelyMobileConvexSegments}{the accompanying GitHub directory}. No claim of formal verification in a proof assistant is made.
+
+\begin{thebibliography}{9}
+\bibitem{ndjatchi} C. Ndjatchi, T. Ibarra-P\'erez, H. S\'eka, H. C. Correa-Aguado and V. H. Carrera-Escobedo,
+Mobile mutual-visibility of disjointness graphs of segments differs from the static visibility variants,
+\href{https://arxiv.org/abs/2612.29284v1}{arXiv:2612.29284v1}, 2026.
+\bibitem{shallcross} E. Shallcross, J. Tuite, A. Evans, A. Krishnakumar and S. Boshar,
+Solution to some conjectures on mobile position problems,
+\href{https://arxiv.org/abs/2507.16622v1}{arXiv:2507.16622v1}, 2025.
+\bibitem{erdos} P. Erd\H{o}s and G. Szekeres,
+A combinatorial problem in geometry, Compositio Math. 2 (1935), 463--470.
+\end{thebibliography}
+\end{document}

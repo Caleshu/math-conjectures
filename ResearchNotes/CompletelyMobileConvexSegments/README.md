@@ -1,0 +1,16 @@
+# Completely mobile mutual visibility of convex segment disjointness graphs
+
+**Exact result for every convex polygon**, addressing the completely mobile variant raised in [Ndjatchi et al., arXiv:2612.29284v1, Section 8 item 4](https://arxiv.org/html/2612.29284v1#S8). Write N = n(n-1)/2. The completely mobile mutual-visibility number is N−6 for 12 ≤ n ≤ 16 and N−5 for n ≥ 17. For n = 5,6,7,8,9,10,11 it is respectively 4,8,12,19,28,38,49, exactly the ordinary mobile number from the source.
+
+The [manuscript](paper.tex) proves the upper range n ≥ 19 analytically using three-slide exchanges of labeled robots and reconfiguration of disjoint boundary side holes. It also proves that six holes suffice whenever a general-position planar set contains a convex 14-point subset. The remaining orders are finite exact certificates. The five-hole obstruction is particularly simple: in orders 12–16 no admissible five-hole set can contain a central diagonal.
+
+## Reproducibility
+
+These programs do not require external libraries.
+
+- `node check-small-all.js`: constructs a completely mobile configuration for each n = 5–13 at its claimed bound. Computes exact shortest paths, checks every slide, and merges return-permutation orbits. The reported one orbit and coverage of every original hole certify complete rather than ordinary mobility.
+- `node check-central-hole.js`: independently excludes five-hole configurations containing the central diagonal for n = 12–16 via exact branching on unsatisfied visibility constraints (also gives witnesses for n = 17,18).
+- `g++ -O3 -std=c++17 check-central-hole-independent.cpp -o check-central; ./check-central`: checks every four-element supplement to that diagonal, independently of the branching implementation. Counts: 677040, 1353275, 2555190, 4598126, 7940751, all with zero admissible.
+- `node check-five-holes.js`: replays explicit boundary and diagonal robot transpositions at n = 17,18,19,20,23, checking all encountered hole sets. The first two orders close the finite gap in the analytic proof; the other three are sanity checks.
+
+No claim is made about exact complete mobility in general nonconvex point sets or double chains, nor about the separate ordinary mobility Question 7.7. This is a scoped full theorem, not a resolution of all Section 8. AI-assisted written proof and exact computer verification, not Lean-formalized or peer-reviewed.

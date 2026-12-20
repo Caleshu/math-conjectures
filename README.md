@@ -5,6 +5,8 @@ Conjectures I'm working on, each with an informal write-up and a formal statemen
 
 See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and reproducible checks.
 
+**[Completely mobile convex segment disjointness graphs](ResearchNotes/CompletelyMobileConvexSegments/).** Exact number for every convex polygon: five holes suffice from 17 vertices, whereas six are necessary and sufficient for 12–16.
+
 **[Two crossings for connected zero forcing on trees](ResearchNotes/TreeConnectedZeroForcingSingleCrossing.md).** Neither ordering works at any order eight and up; True Turing’s earlier refutation of the literal ordered claim is credited.
 
 **[Mukherjee–Ray’s greatest-tree threshold](ResearchNotes/MukherjeeRayGreatestTreeThreshold.md).** Proves Conjecture 6.2: the exact threshold is p + 3 + floor(p/3) for every leaf count p ≥ 6.

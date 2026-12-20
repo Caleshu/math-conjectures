@@ -4,6 +4,7 @@ These write-ups record scoped results and obstructions separately from the repos
 
 | Topic | Result |
 |---|---|
+| [Completely mobile convex segment disjointness graphs](CompletelyMobileConvexSegments/) | Exact completely mobile number for every convex polygon; six-hole bound for general planar sets containing a convex 14-point subset. |
 | [Mukherjee–Ray greatest-tree threshold](MukherjeeRayGreatestTreeThreshold.md) | Full proofs of 6.1 and 6.2: exact cutoff for every p ≥ 6, with no gaps below it. |
 | [Mukherjee–Ray maximal-tree classification](MukherjeeRayMaximalFrontier.md) | All-order maximal polynomials and graph counts for six, seven, and eight leaves. |
 | [Ordered crossing for trees](TreeConnectedZeroForcingSingleCrossing.md) | Two crossings in either orientation at every order from eight; credits the earlier refutation for a fixed orientation. |
