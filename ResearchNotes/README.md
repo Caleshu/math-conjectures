@@ -5,7 +5,7 @@ These write-ups record scoped results and obstructions separately from the repos
 | Topic | Result |
 |---|---|
 | [Completely mobile convex segment disjointness graphs](CompletelyMobileConvexSegments/) | Exact completely mobile number for every convex polygon; six-hole bound for any convex 14-point subset [sharp five-hole threshold at 17 full-hull vertices, exact with at most three interior points](CompletelyMobileConvexSegments/full-hull-threshold.md), and [complete classification for every double chain of order at least five](CompletelyMobileConvexSegments/double-chains.md). |
-| [Ordinary mobility: nine convex points suffice](CompletelyMobileConvexSegments/ordinary-nonagon.md) | Analytic N−9 lower bound for any point set containing a convex nonagon; Question 7.7 remains open in general. |
+| [Ordinary mobility: nine and eleven convex points](CompletelyMobileConvexSegments/ordinary-nonagon.md) | Analytic N−9 for a convex nonagon and sharp uniform N−6 for a convex eleven-point subset, arbitrary additional points; Question 7.7 remains open in general. |
 | [Mukherjee–Ray greatest-tree threshold](MukherjeeRayGreatestTreeThreshold.md) | Full proofs of 6.1 and 6.2: exact cutoff for every p ≥ 6, with no gaps below it. |
 | [Mukherjee–Ray maximal-tree classification](MukherjeeRayMaximalFrontier.md) | All-order maximal polynomials and graph counts for six, seven, and eight leaves. |
 | [Ordered crossing for trees](TreeConnectedZeroForcingSingleCrossing.md) | Two crossings in either orientation at every order from eight; credits the earlier refutation for a fixed orientation. |

@@ -23,3 +23,36 @@ Suppose two distinct occupied segments intersect and meet every hole in $H'$. Th
 Hence $H'$ is admissible. Reverse the slide to restore $H$, and perform the same two moves for each of the other eight sides after cyclic relabeling. Every segment outside $H$ was occupied at the beginning; every side in $H$ is occupied at some moment. The number of robots is $N-9$ throughout. This proves the claim. ∎
 
 No computation or assumption about the positions of points outside the chosen nonagon is needed. The result is AI-assisted and has not undergone external peer review. The general Question 7.7 remains unresolved; the completely mobile classification in the accompanying manuscript is a separate result.
+
+
+## Sharp six-hole bound from eleven convex points
+
+**Theorem.** If \(P\) contains an eleven-point subset in convex position, then
+\[
+\operatorname{Mob}_{\mu}(D(P))\geq N-6.
+\]
+This is sharp as a uniform bound over such point sets: [Table 1 of Ndjatchi et al.](https://arxiv.org/html/2612.29284v1#S6) gives 49 robots out of 55 for the pure convex eleven-gon. The new assertion allows arbitrary additional points, including outside the chosen polygon. The source's Theorem 1.1(b) gives \(N-5\) for twelve convex points.
+
+**Side-run lemma.** Choose a proper subset of the sides of a convex polygon with vertices in \(P\) as holes. Split the chosen sides into maximal cyclic runs of consecutive sides, with lengths \(k_1,\dots,k_r\). If
+\[
+\sum_{j=1}^{r}\lceil k_j/2\rceil\geq 5,
+\]
+the holes are admissible.
+
+Indeed, a segment not lying along a polygon side meets its boundary in at most two points. General position excludes a segment overlapping a polygon side unless it is that side itself; in that case, if the side is occupied, only its two endpoints can meet selected sides. Any such contact point can meet at most two selected sides, and when it meets two, they belong to the same run. Meeting every selected side in run \(j\) therefore takes at least \(\lceil k_j/2\rceil\) contact points belonging to that run. An occupied pair supplies at most four contact points in total and hence cannot meet every hole. Lemma 2.2(a) of the source now gives admissibility.
+
+**Proof of the theorem.** Number the eleven sides \(0,\dots,10\) cyclically. Initially leave the six sides \(0,1,2,4,6,8\) empty, and occupy every other segment. In each row slide the robot on the first side to the second; sides are disjoint exactly when they are neither equal nor consecutive cyclically.
+
+| Slide | Holes after slide | Run lengths |
+|---|---|---|
+| initial | 0,1,2,4,6,8 | 3,1,1,1 |
+| 7 to 1 | 0,2,4,6,7,8 | 3,1,1,1 |
+| 9 to 6 | 0,2,4,7,8,9 | 3,1,1,1 |
+| 3 to 8 | 0,2,3,4,7,9 | 3,1,1,1 |
+| 5 to 2 | 0,3,4,5,7,9 | 3,1,1,1 |
+| 1 to 4 | 0,1,3,5,7,9 | 2,1,1,1,1 |
+| 2 to 0 | 1,2,3,5,7,9 | 3,1,1,1 |
+
+Each origin is occupied and each destination empty immediately before its slide; each pair of sides is nonconsecutive. The sum in the side-run lemma equals five at every step, so every placement is admissible. The destinations are exactly the six initial holes. All other segments were visited initially. Thus \(N-6\) robots achieve ordinary mobile mutual visibility. ∎
+
+The entire certificate is explicit, with no search needed. This stronger bound does not assert complete mobility or settle Question 7.7 for every point set.
