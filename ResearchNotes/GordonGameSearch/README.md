@@ -26,3 +26,16 @@ python3 render_proof_job.py gordon-29.json
 ```
 
 The template carries the exact statement, definitions, known results, stopping condition, and a resume checkpoint. A model worker should return a proof, a replayable witness, or a precise partial record, not an invented file operation. For compute-heavy questions, keep actual solver checkpoints outside the prompt and feed the next run only the verified findings and useful frontier. Do not blindly retry server failures or pay to rediscover a prior solution.
+
+## Optional COPS source-packet reader
+
+Use [`cops_packet_canary.py`](cops_packet_canary.py) only for explicitly source-aware tasks. It reads a small line window from an immutable Git blob; when an absolute path to a locally reviewed COPS v0.15.0 entry point is supplied, it compares COPS's raw bytes with direct Git. Any mismatch, nonzero exit, diagnostic, or timeout falls back to the direct Git bytes. If the direct read fails, it returns no partial excerpt. The metadata receipt goes to stderr, not the proof prompt.
+
+```sh
+python3 ResearchNotes/GordonGameSearch/cops_packet_canary.py \
+  . 5be0d28fb8e49ff9b78a2dcad0e74c4a25b429f9 \
+  ResearchNotes/CompletelyMobileConvexSegments/ordinary-octagon.md 3 5 \
+  /absolute/path/to/reviewed-cops/cops.py
+```
+
+The pinned blob must be present locally. Omitting the optional COPS argument uses direct Git. Tested against two ranges of the Mansour note at `b992c79ee370cbc755a1eaff06001a0fd8d03827` (3–5 and 156–176), with successful COPS reads, a missing COPS entry point, and COPS disabled; all six outputs matched ordinary Git exactly. The first live source-aware geometry packet used 833 bytes (octagon note, lines 3–5) from the 13,467-byte blob and was accepted by the focused Lab worker on Dec. 20, 2026. This is adoption for one packet, not a global worker install or a benchmark of token savings. Preserve full source, proofs and raw checker logs. Never add these excerpts to a deliberately source-blind proof or independent review.
