@@ -2,8 +2,8 @@
 
 **Status:** Disproved.
 
-A nonzero class in π_(n+2)(S^n) forces at least thirteen counted faces for every n ≥ 2, both on smoothly triangulated spheres and in the geometric convex-polytope setting. Whether thirteen can be attained remains open.
+A nonzero class in π_(n+2)(S^n) forces at least fourteen counted faces for every n ≥ 2, including in the geometric convex-polytope setting. In the smooth spherical case S⁴ → S², at least seventeen are necessary. Neither lower bound is shown to be attained.
 
-[Proof and reproducible certificate](../../ResearchNotes/MusinSpernerThirteen.md)
+[Proof and reproducible certificate](../../ResearchNotes/MusinFourSphereSeventeen.md)
 
-**Verification:** Written proof with two finite enumerations; not Lean-verified.
+**Verification:** Written proof and exact enumeration; not Lean-verified.

@@ -2,7 +2,7 @@
 
 **Theorem.** For every \(n\geq2\), a simplicial map from a smoothly triangulated \(S^{n+2}\) to \(\partial\Delta^{n+1}\) representing the nonzero class in \(\pi_{n+2}(S^n)\) has at least thirteen source \((n+1)\)-simplices over each target facet. The same lower bound holds for fully labeled \((n+1)\)-simplices in a geometrically triangulated convex \((n+3)\)-polytope whose boundary labeling induces that class.
 
-The proof combines the [twelve-face bound](MusinSpernerNineFaceSharpness.md), the [four-sphere exclusion of twelve](MusinSpernerFourSphereThirteen.md), and two reproducible finite enumerations. This improves the quantitative bound for [Musin's Conjecture 6.4](https://arxiv.org/html/2007.08715v8#S6.SS2), already disproved by the earlier bound. Attainment at thirteen is not established. This AI-assisted proof has not been peer reviewed or Lean-formalized.
+The proof combines the [twelve-face bound](MusinSpernerNineFaceSharpness.md), the [four-sphere exclusion of twelve](MusinSpernerFourSphereThirteen.md), and two reproducible finite enumerations. This improves the quantitative bound for [Musin's Conjecture 6.4](https://arxiv.org/html/2007.08715v8#S6.SS2), already disproved by the earlier bound. A [stronger follow-up](MusinFourSphereSeventeen.md) now excludes thirteen in all dimensions. This AI-assisted proof has not been peer reviewed or Lean-formalized.
 
 ## 1. Fiber reductions
 

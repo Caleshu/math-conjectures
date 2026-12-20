@@ -25,7 +25,7 @@ See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and rep
 
 **[Bergeron–Ceballos–Küstner’s rational q-FiboCatalan positivity](ResearchNotes/RationalQFiboCatalanPositivity.md) is proved.** The coefficients are dimensions of the graded pieces of a finite complete intersection.
 
-**[Musin’s nine-face Sperner conjecture (6.4)](ResearchNotes/MusinSpernerNineFaceSharpness.md) is false.** In the two-dimensional-fiber case, [at least thirteen fully labeled faces are necessary](ResearchNotes/MusinSpernerThirteen.md), including for geometric convex polytopes.
+**[Musin’s nine-face Sperner conjecture (6.4)](ResearchNotes/MusinSpernerNineFaceSharpness.md) is false.** In the two-dimensional-fiber case, [at least fourteen fully labeled faces are necessary](ResearchNotes/MusinFourSphereSeventeen.md), including for geometric convex polytopes. The smooth four-sphere case needs at least seventeen.
 
 
 **[McNew–Setty’s covering-function conjecture](ResearchNotes/McNewSettyCoveringSubmultiplicativity.md) is proved.** The bound holds for all coprime integers, with strict inequality when both are greater than one.
@@ -202,7 +202,7 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 | [Inscribed squares in hypercube Hamiltonian cycles (Sagols–Morales-Luna)](Conjectures/HypercubeSquares/) | **False**; square-free Hamiltonian cycle of Q_8 (also Q_9, Q_10); true for n ≤ 6 | Lean-verified |
 | [Leading KL coefficient in genus-zero Bruhat intervals (PatternMiner B.6.1)](Conjectures/LeadingKLCoefficientGenus/) 🤖 | **False**: a connected, uncompressible genus-zero interval of length 13 has leading coefficient four. | Explicit witness; independently computed exactly |
 | [Mansour’s proposed length-five exactly-once list (Research Direction 6.6)](Conjectures/MansourLengthFiveProposedList/) | The list misses {12232, 12322}. The corrected classification has five nonsingleton classes, not four. | Counterexample by a bijection; exact counts distinguish it from the listed classes |
-| [Musin’s nine-face Sperner conjecture (6.4)](Conjectures/MusinSpernerNineFaceSharpness/) | A nonzero class in π_(n+2)(S^n) forces [at least thirteen counted faces](ResearchNotes/MusinSpernerThirteen.md) for every n ≥ 2. | Written proof with two finite checkers; not Lean-verified |
+| [Musin’s nine-face Sperner conjecture (6.4)](Conjectures/MusinSpernerNineFaceSharpness/) | [At least fourteen counted faces are necessary for every n ≥ 2, including geometric convex polytopes; at least seventeen for smooth S⁴ → S².](ResearchNotes/MusinFourSphereSeventeen.md) | Written proof and exact enumeration; not Lean-verified |
 | [Order sequences of equal-order simple groups (Cameron–Dey Q8.5)](Conjectures/OrderSequenceSimple/) | **Answered: no**; PSp(6,5) and Ω(7,5) (also PSp(8,3), Ω(9,3)) have incomparable order sequences | Computer-assisted (GAP, cross-checked) |
 | [Parity vectors of Hamiltonian cycles of Qₙ are the balanced vectors (Sagols–Morales-Luna)](Conjectures/ParityVectors/) 🤖 | The 'if' direction is false: in $Q_3$ with $k=4$ the balanced vector 0011 is never a parity vector (for $k=2^{n-1}$ every parity vector alternates) | Elementary proof + exhaustive computer check (n ≤ 4) |
 | [Propp’s 110001 tiling pattern modulo four (all-order extension)](Conjectures/ProppAztec110001ModuloFour/) | Orders 1–8 are 2 modulo 4 as observed in §5, but order 9 is 0 modulo 4. | Symmetry reduction and independently cross-checked exact enumeration |
