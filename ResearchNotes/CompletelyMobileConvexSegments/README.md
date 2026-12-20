@@ -14,3 +14,6 @@ These programs do not require external libraries.
 - `node check-five-holes.js`: replays explicit boundary and diagonal robot transpositions at n = 17,18,19,20,23, checking all encountered hole sets. The first two orders close the finite gap in the analytic proof; the other three are sanity checks.
 
 No claim is made about exact complete mobility in general nonconvex point sets or double chains, nor about the separate ordinary mobility Question 7.7. This is a scoped full theorem, not a resolution of all Section 8. AI-assisted written proof and exact computer verification, not Lean-formalized or peer-reviewed.
+
+
+**Extension:** [Sharp full-hull threshold](full-hull-threshold.md): five holes suffice whenever the full hull has at least 17 vertices, including arbitrarily many interior points. The value is exact with at most one interior point, and the uniform threshold 17 is sharp.
