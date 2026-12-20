@@ -1,0 +1,287 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=1in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}{Corollary}
+\newcommand{\diss}{\operatorname{diss}}
+\title{Equality graphs for the sharp subcubic dissociation bound}
+\author{Andrew Caleshu}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+We classify the connected triangle-free subcubic graphs
+attaining equality in the bound \(12\alpha\geq7\diss-2\) of
+Li, Yang, Xu, and Jin. A structural refinement of their auxiliary
+inequality forces all equality graphs to have minimum order \(16t+2\).
+An explicit construction answers the joining question in Section~8 of
+their preprint. The key observation is that deleting one vertex on each
+pentagon gives a forest with a perfect matching for every choice of
+deleted vertices. Parity on bridge cuts then forces the vertices
+outside the pentagons to induce disjoint edges.
+\end{abstract}
+
+A dissociation set is a set inducing maximum degree at most one, and
+\(\diss(G)\) is the largest size of such a set.
+Call a graph subcubic if its maximum degree is at most three.
+Li et al.~\cite{LYXJ} prove
+\(12\alpha(G)\geq7\diss(G)-2\) for connected triangle-free subcubic
+graphs. For \(\diss(G)=12t+2\), their Theorem~7.1 gives the minimum
+order \(16t+2\) among equality graphs and shows that at that order
+there are exactly \(2t\) cycles, all vertex-disjoint pentagons.
+They ask which joins give equality.
+
+\section{The minimum-order construction}
+\begin{theorem}\label{thm}
+Fix \(t\geq1\). A connected triangle-free subcubic graph of order
+\(16t+2\) has \(\alpha(G)=7t+1\) and \(\diss(G)=12t+2\) if and only if
+it can be built as follows.
+\begin{enumerate}
+\item Take \(2t\) disjoint pentagons and \(3t+1\) disjoint edges.
+Write each pentagon in the cyclic order \(x,w,y,b,a\).
+\item Pair the pentagons and join the two \(w\)-vertices in each pair.
+\item From each vertex \(x\) and \(y\), add exactly one edge going
+either to an endpoint of one of the \(3t+1\) disjoint edges or to
+a vertex \(a\) or \(b\) on a different pentagon. Keep all vertex
+degrees at most three. Require that contracting each pentagon and
+each of the \(3t+1\) edges gives a tree, counting parallel edges
+if they arise.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+Suppose first that \(G\) has the stated parameters. By Theorem~7.1 of
+\cite{LYXJ}, its only cycles are \(2t\) vertex-disjoint pentagons.
+For every maximum dissociation set \(D\), the graph \(G[D]\) is
+a matching without isolated vertices and \(R=V(G)\setminus D\)
+is independent with every vertex of degree three. Each pentagon
+contains at most three vertices of \(D\); since \(|R|=4t\), it
+contains exactly two vertices of \(R\), and \(R\) has no
+vertices off the pentagons. Label each pentagon \(x,w,y,b,a\)
+with \(x,y\) in \(R\).
+
+For any set \(S\) consisting of one vertex per pentagon,
+\(G-S\) is a forest on \(14t+2\) vertices with independence number
+at most \(7t+1\). By K\H{o}nig's theorem it has a perfect matching.
+Now let \(e\) be a bridge incident to a pentagon, and let \(U\)
+be one side of its cut. Every pentagon lies wholly on one side.
+If \(k\) pentagons lie in \(U\), then
+\(|U\setminus S|=|U|-k\) for every such \(S\).
+Choose \(S\) to contain a cycle endpoint of \(e\). The cut has
+no remaining crossing edge, so a perfect matching forces
+\(|U|-k\) even. For any other transversal \(S\) with \(e\) still
+present, a perfect matching cannot use \(e\), because it would
+be the only crossing edge of an even cut. Therefore in any
+perfect matching of \(G-S\) no bridge incident to any pentagon
+is used. In particular the vertices off the pentagons induce
+a graph with a perfect matching. All those vertices are in \(D\),
+so their induced graph is exactly a disjoint union of \(3t+1\) edges.
+
+On each pentagon \(a,b\) are matched to one another in \(G[D]\),
+while \(w\) must be matched by a bridge. The possible partners in
+\(D\) are only other \(w\)-vertices: all off-cycle vertices and
+all \(a,b\) vertices are already matched in \(G[D]\). Thus the
+\(w\)-bridges pair the pentagons. Each \(x,y\) must use one external
+edge since it has degree three. It cannot meet another vertex in
+\(R\) or a saturated \(w\). All remaining bridges are of exactly
+the types in step~3. The quotient is a tree because the graph
+was connected and every edge between contracted pieces is a bridge.
+
+Conversely, a graph built by the displayed rules is connected,
+triangle-free and subcubic. An independent set uses at most two
+vertices on each pentagon and one per off-cycle edge, giving
+\(\alpha(G)\le 7t+1\). A dissociation set uses at most three
+vertices per pentagon. Taking \(w,a,b\) from each pentagon
+and both endpoints of every off-cycle edge attains the resulting
+upper bound \(12t+2\): the selected edges are exactly the
+\(ab\)-edges, the \(w\)-bridges, and the off-cycle edges.
+The bound of Li et al.\ now gives \(\alpha(G)\ge 7t+1\).
+\end{proof}
+
+\begin{corollary}
+At least \(2t+2\) of the off-cycle edges are pendant two-vertex
+paths. For \(t=1\) the extremal graph is unique, and for \(t=2\)
+there are exactly three extremal graphs up to isomorphism.
+\end{corollary}
+\begin{proof}
+Contract the pairs of joined pentagons, as well as all the off-cycle
+edges. The resulting tree has \(t\) nodes of the first type and
+\(3t+1\) nodes of the second, and no edges between nodes of the
+second type. The sum of the degrees of the second type is at
+most \(4t\). These nodes therefore have a total of at most
+\(t-1\) degree units above one, leaving at least \(2t+2\) of
+them as leaves.
+
+For \(t=1\), all four off-cycle edges are pendant and the
+construction is unique. For \(t=2\), either the two paired-pentagon
+nodes have a direct edge and every off-cycle node is a leaf,
+or exactly one off-cycle node has degree two and joins them.
+In the direct case the join runs from a port \(x\) or \(y\) to an
+\(a\) or \(b\). In the other case the two joins can land on the same
+endpoint of the off-cycle edge or on opposite endpoints.
+Swapping the two pentagons in a pair and reflecting either
+pentagon about \(w\) show that each of these three types gives
+a single isomorphism class after all unused ports are filled
+by pendant paths. The direct case has one more bridge between
+pentagons than the other cases; the two indirect cases are
+distinguished by whether a vertex off the pentagons has degree
+three.
+\end{proof}
+
+For \(t=0\) the only equality graph is \(K_2\), as already noted
+in \cite{LYXJ}. The next section rules out equality at larger orders.
+
+
+\section{Every equality graph has minimum order}
+The remaining equality question in Section~8 can also be reduced to
+the preceding construction. The following refinement of the auxiliary
+inequality of Li et al.\ supplies the needed order restriction.
+
+For a connected graph \(H\) and an edge-disjoint family \(\mathcal Q\)
+of squares, set
+\[
+\Phi(H,\mathcal Q)=6\alpha(H)-3|V(H)|+|E(H)|-|\mathcal Q|+1.
+\]
+By Lemma~4.1 of \cite{LYXJ}, \(\Phi\geq0\). Call a pair tight
+when \(\Phi=0\). We claim that every tight pair has a partition
+into copies of \(K_4\), each containing a specified square, and
+that its quotient multigraph consists of a tree plus extra edges
+closing edge-disjoint paths of that tree. More precisely, each
+extra edge, together with its tree path, is the image of a specified
+cross-block square. A path of length one gives two parallel edges
+whose endpoints in each block are distinct. Edges not on any
+specified square are either chords of the internal squares or
+external edges of the tree.
+
+We prove this by induction on \(|V(H)|+|E(H)|\).
+For a complete graph of order \(n\), using
+\(|\mathcal Q|\leq |E(H)|/4\) gives
+\(\Phi\geq 7-3n+3n(n-1)/8\); this is positive for \(n\geq5\).
+Direct checking for smaller complete graphs leaves only the
+marked \(K_4\). For a noncomplete graph of order at most four,
+\(\alpha\geq2\) gives \(\Phi>0\).
+
+Call a vertex mandatory if it belongs to every maximum independent
+set. For a mandatory vertex \(v\), let \(d\) be its degree,
+\(s\) the number of specified squares containing it, and \(c\) the
+number of components of \(H-v\). Remove \(v\) and discard its \(s\)
+squares. The sum of the component potentials is
+\(\Phi-4-d+s+c\), because \(\alpha(H-v)=\alpha(H)-1\).
+Moreover \(c\leq d-s\): each component contains a neighbor of \(v\),
+and each square through \(v\) identifies a disjoint pair of neighbors
+lying in the same component. Consequently a connected pair with
+a mandatory vertex has potential at least four (also true for \(K_1\)).
+In particular, tight pairs have no mandatory vertex.
+
+Call an edge critical if its deletion increases independence number.
+If a tight graph has a bridge, a critical bridge would have endpoints
+mandatory in their respective sides, since otherwise maximum
+independent sets on the two sides could be combined while avoiding
+one endpoint. The sum of the potentials of the sides of a critical
+bridge is \(\Phi+6=6\), contradicting the lower bound four on each.
+For a noncritical bridge the sum is exactly \(\Phi\), so both sides
+are tight. Apply induction and join their quotient trees by the bridge.
+
+Next suppose a noncritical nonbridge edge \(e\) exists. It lies on a
+specified square, since otherwise deleting it decreases \(\Phi\)
+by one. Delete \(e\) and discard that square. The resulting pair
+remains tight. By induction, the other three edges of the discarded
+square form an unmarked path. Along this path the external edges map
+to distinct tree edges, so the quotient path, ignoring steps
+inside a block, cannot backtrack or revisit a vertex. It is nonempty:
+the unmarked internal edges of one \(K_4\) form a matching.
+Restoring \(e\) therefore closes a nonempty tree path, which shares
+no edge with any previously specified cross-block square. If the
+path has length one, the two other steps must lie inside different
+blocks, since consecutive unmarked internal edges are impossible.
+Thus the parallel attachments use distinct vertices at each end.
+This preserves all the inductive assertions.
+
+It remains to exclude a noncomplete tight graph with every edge
+critical. The cutvertex and neighborhood consequences of
+Section~5.1, Claims~1--2 of \cite{LYXJ}, follow solely from
+criticality: deletion of a vertex leaves a connected graph,
+no vertex has a clique neighborhood, and no nonadjacent vertices
+have nested neighborhoods. For any \(v\), deleting it and discarding
+its \(s(v)\) squares leaves a pair of potential \(3-d(v)+s(v)\)
+because \(v\) is not mandatory. Hence \(d(v)-s(v)\leq3\).
+If \(d(v)-s(v)\leq2\) for every vertex, the vertex types and
+random independent-set construction in Sections~5.1--5.4 of
+\cite{LYXJ} apply with \(P=\varnothing\). Indeed, their strict
+inequality (11) is precisely \(d-s<3\) in that setting, and
+the other hypotheses used in Claims~3--5 are the just-established
+neighborhood exclusions and minimum degree two. Their estimate
+\(24\alpha(H)\geq 12|V(H)|-4|E(H)|+4|\mathcal Q|\)
+then implies \(\Phi\geq1\), impossible.
+
+Thus take \(v\) with \(d-s=3\). The pair on \(H-v\) is tight;
+the inductive block description applies. Since the specified squares
+are edge-disjoint, \(2s\leq d\), so \(d\leq6\).
+In each block start with the list of its four vertices, removing
+neighbors of \(v\). At most six entries are removed overall.
+A choice in a neighboring block forbids at most one vertex of the
+current block, including across parallel edges by the distinct-endpoint
+condition. If no independent transversal of the remaining lists
+exists, take a minimal induced collection of \(r\) blocks with
+this property. Its simple quotient is connected and each list
+has size at most its degree there: otherwise choose a transversal
+on the other blocks, then extend at that block. The quotient is
+a cactus, so at most \(3(r-1)/2\) edges occur (each simple cycle
+consumes at least two spanning-tree edges). The number of removed
+entries is at least \(4r-3(r-1)=r+3\), hence \(r\leq3\).
+
+If \(r=3\), the only case within six deletions is a triangle of
+blocks, with two choices in each. No one of its three sides can have
+a parallel edge, because the quotient is formed by closing
+edge-disjoint tree paths. Each side therefore forbids at most one
+of four equally likely pairs; choosing independently, the union
+bound on failure is \(3/4\). This gives a transversal.
+If \(r=1\), a block has all four vertices adjacent to \(v\).
+The \(s\) squares discarded at \(v\) give edge-disjoint unmarked
+two-edge paths in \(H-v\), with distinct endpoints among its
+neighbors. None of these paths can join two vertices of one block:
+inside a block unmarked edges form a matching, and leaving and
+returning would require traversing the same unmarked tree edge twice.
+Thus at least \(s\) neighbors of \(v\) must be outside that block,
+whereas only \(d-4=s-1\) are available.
+Finally, if \(r=2\), we can assume both lists nonempty (the empty
+case was excluded), so both are singletons. This uses all six
+deletions, \(d=6\) and \(s=3\). The three unmarked two-edge paths
+then all join the same two blocks. Their projections must traverse
+the unique tree path between those blocks, contrary to edge-disjointness.
+In every case an obstruction is impossible. Adding \(v\) to the
+transversal gives an independent set larger than \(\alpha(H-v)\),
+contradicting the fact that \(v\) is not mandatory. This completes
+the structural induction.
+
+In particular, in a tight pair the independence number equals
+the number of blocks: the upper bound is immediate from their
+being cliques, and the same minimal-list argument with no removed
+entries gives the lower bound. Thus
+\[
+|V(H)|=4\alpha(H).
+\]
+Now let \(G\) attain equality in (3) of \cite{LYXJ}, with \(t\geq1\).
+For a maximum dissociation set \(D\), Theorem~7.1 and the
+equality conditions in Section~4 give the tight auxiliary graph
+\(H\) on \(R=V(G)\setminus D\) with no auxiliary isolated-set vertices.
+Equality in the independence estimate gives
+\(\alpha(G)=|E(G[D])|+\alpha(H)\).
+Since \(|E(G[D])|=6t+1\) and \(\alpha(G)=7t+1\), we have
+\(\alpha(H)=t\) and \(|R|=4t\). Therefore
+\(|V(G)|=16t+2\). Theorem~\ref{thm} now characterizes every
+connected triangle-free subcubic equality graph for (3), not only
+minimum-order ones. The case \(t=0\) is \(K_2\).
+
+\paragraph{Research disclosure.} This manuscript was developed with
+AI-assisted mathematical exploration and checking. It is a written
+proof draft, not peer-reviewed or Lean-formalized.
+
+\begin{thebibliography}{1}
+\bibitem{LYXJ}
+P.~Li, K.~Yang, M.~Xu, and W.~Jin,
+\emph{Sharp bounds relating the independence and dissociation
+numbers of subcubic graphs}, arXiv:2612.26071v1, 2026.
+\url{https://arxiv.org/abs/2612.26071v1}
+\end{thebibliography}
+\end{document}
