@@ -1,4 +1,6 @@
-# Completely mobile mutual visibility of convex segment disjointness graphs
+# Completely mobile mutual visibility of segment disjointness graphs
+
+**[Consolidated manuscript](completely-mobile-segment-disjointness.tex).** The nine-page article includes both exact classifications (all convex polygons and all double chains), the sharp full-hull threshold, and the general six-hole bound. The earlier convex-only manuscript remains preserved as `paper.tex`.
 
 **Exact result for every convex polygon**, addressing the completely mobile variant raised in [Ndjatchi et al., arXiv:2612.29284v1, Section 8 item 4](https://arxiv.org/html/2612.29284v1#S8). Write N = n(n-1)/2. The completely mobile mutual-visibility number is N−6 for 12 ≤ n ≤ 16 and N−5 for n ≥ 17. For n = 5,6,7,8,9,10,11 it is respectively 4,8,12,19,28,38,49, exactly the ordinary mobile number from the source.
 
