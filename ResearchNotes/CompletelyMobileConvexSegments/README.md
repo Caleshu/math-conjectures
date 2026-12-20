@@ -13,7 +13,9 @@ These programs do not require external libraries.
 - `g++ -O3 -std=c++17 check-central-hole-independent.cpp -o check-central; ./check-central`: checks every four-element supplement to that diagonal, independently of the branching implementation. Counts: 677040, 1353275, 2555190, 4598126, 7940751, all with zero admissible.
 - `node check-five-holes.js`: replays explicit boundary and diagonal robot transpositions at n = 17,18,19,20,23, checking all encountered hole sets. The first two orders close the finite gap in the analytic proof; the other three are sanity checks.
 
-No claim is made about exact complete mobility in general nonconvex point sets or double chains, nor about the separate ordinary mobility Question 7.7. This is a scoped full theorem, not a resolution of all Section 8. AI-assisted written proof and exact computer verification, not Lean-formalized or peer-reviewed.
+No claim is made about exact complete mobility for arbitrary nonconvex point sets, nor about the separate ordinary mobility Question 7.7. This is a scoped full theorem, not a resolution of all Section 8. AI-assisted written proof and exact computer verification, not Lean-formalized or peer-reviewed.
 
 
-**Extension:** [Sharp full-hull threshold](full-hull-threshold.md): five holes suffice whenever the full hull has at least 17 vertices, including arbitrarily many interior points. The value is exact with at most one interior point, and the uniform threshold 17 is sharp.
+**Extension:** [Sharp full-hull threshold](full-hull-threshold.md): five holes suffice whenever the full hull has at least 17 vertices, including arbitrarily many interior points. The value is exact with at most three interior points, and the uniform threshold 17 is sharp.
+
+**Extension:** [Double chains](double-chains.md): the completely mobile number is exactly N−5 for all double chains of order at least 19, including nonconvex examples with only four hull vertices. The proof is analytic and covers all splits.
