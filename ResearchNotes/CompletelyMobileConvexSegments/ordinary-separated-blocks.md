@@ -1,14 +1,14 @@
 # Improved universal bounds for ordinary mobile mutual visibility
 
 **Scope:** For every set (P) of (n) points in general position, putting $N=\binom{n}{2}$, we obtain
-$
+$$
 \operatorname{Mob}_{\mu}(D(P))\ge
 \begin{cases}
 N-5,&n\ge965,\\
 N-7,&124\le n<965,\\
 N-9,&33\le n<124.
 \end{cases}
-$
+$$
 The first bound is sharp uniformly over point sets, by the convex examples in Theorem 1.2 of [Ndjatchi et al., arXiv:2612.29284v1](https://arxiv.org/html/2612.29284v1). Their universal nine-hole bound began at 412 and their five-hole bound at 80,940. Question 7.7 is thus reduced to orders 10 through 32 (orders 5–9 were already established). This is ordinary mobility, not complete mobility of each labeled robot.
 
 ## A separation lemma
@@ -20,9 +20,9 @@ Process each triple of blocks in increasing x-order, once. For the current left 
 ## Holes and legal moves
 
 Use (k=3,4,5) blocks. Designate (5-k) *heavy* blocks, at the extremes of the x-order (both extremes if two are needed; the left extreme if one is needed), and (2k-5) *light* blocks. The heavy blocks have final size seven, and the light blocks final size four. Thus the separation lemma requires
-$
+$$
 \sum_i(1+(s_i-1)2^r) = k+15\cdot2^{\binom{k-1}{2}},
-$
+$$
 giving 33, 124 and 965 respectively. Ignore any surplus points for choosing blocks; the conclusions below apply to **all** segments of (P).
 
 In each heavy block choose a convex quadrilateral among the five points closest in x to the other blocks. Existence follows from the elementary five-point convex-quadrilateral lemma: if the five-point hull has fewer than four vertices, its hull is a triangle with two points inside, and two outer vertices on the same side of the line through the interior pair form a convex quadrilateral with that pair. Take the four sides of the chosen quadrilateral as holes, and the segment between the remaining two outermost points as a spare, disjoint from every side by x-separation. In a light block choose the segment between its first two points as a hole and between its last two as a spare.

@@ -87,14 +87,14 @@ This agrees with \cite[Section 10]{laschos}, which also gives
 $d_{10}=-p h^2t^2<0$ for every $0<h<1$. To see this directly, by ten tosses there can be at most two occurrences because the minimum compatible shift is three. Equal expected counts imply $d_{10}=\PP(N_A=2)-\PP(N_B=2)$ as in Section 3. Only the shift-four $B$-pair fits, with probability $ph^2t^2$.
 Set $h_*=1-1/\sqrt{2}$. At this value,
 \[
-a(z)-b(z)=u(z^5-z^4),\qquad u=h_*^2(1-h_*)^2>0.
+a(z)-b(z)=c_*(z^5-z^4),\qquad c_*=h_*^2(1-h_*)^2>0.
 \]
 The polynomial has a simple zero at $z=1$ and positive derivative
 there. Laschos's Theorem 23, equation (11.2), in version 1 implies that the
 eventual sign of $d_n$ is positive at $h_*$. This also follows independently
 from the coefficient formula and fixed-law asymptotics proved in
-Section 4: if $P(1)=0$ and $P'(1)>0$, the leading term of
-$[z^n]P(z)K(z)$ is $-P'(1)u_1(n)>0$, since
+Section 4 (take a constant sequence of laws in Case 1 of the uniform continuation lemma): if $P(1)=0$ and $P'(1)>0$, the leading term of
+$[z^n]P(z)K(z)$ is $-P'(1)\kappa_1(n)>0$, since
 $\Gamma(-1/2)<0$. Fix an integer
 $N>\max(M,10)$ with $d_N(h_*)>0$.
 The finite-horizon probability difference is a polynomial in $h$,
@@ -103,7 +103,7 @@ Choose rational $h>h_*$ sufficiently close. Now
 \[
 a(1)-b(1)=ht^2(1-4h+2h^2)<0.
 \]
-Now the leading term is $P(1)u_0(n)<0$ by the same coefficient asymptotics, agreeing with Laschos's theorem. Thus $d_n(h)<0$ for all sufficiently large $n$.
+Now the leading term is $P(1)\kappa_0(n)<0$ by the same coefficient asymptotics, agreeing with Laschos's theorem. Thus $d_n(h)<0$ for all sufficiently large $n$.
 Together with $d_{10}(h)<0$ and $d_N(h)>0$, this proves both
 existence of multiple reversals and the asserted unbounded delay.
 \hfill$\square$
@@ -160,7 +160,7 @@ an open family of such letter laws.
 
 
 \section{A uniform bound for the number of reversals}
-We now answer the second part of Laschos's Question 2. The proof has two time scales. First, a marked generating function isolates the polynomial $P=a-b$ in a scalar kernel. A finite-state spectral estimate controls the singular scale $r=p\delta$ even when words are extremely rare. For $nr$ large, a square-root singularity gives a discrete Chebyshev system of tail coefficients. For $p\to0$ and bounded $nr$, a contour rescaling gives a finite-dimensional space of entire functions, whose zeros are locally controlled by derivatives. Compactness combines the two regimes. Neither step assumes the letter probabilities stay away from zero.
+We now answer the second part of Laschos's Question 2. The proof has two time scales. First, a marked generating function isolates the polynomial $P=a-b$ in a scalar kernel. A finite-state spectral estimate controls the singular scale $r=p\delta$ even when words are extremely rare. For $nr$ large, a square-root singularity gives a discrete Chebyshev system of tail coefficients. For $p\to0$ and bounded $nr$, a contour rescaling gives a finite-dimensional space of entire functions, whose zeros are locally controlled by derivatives. Compactness combines the two regimes. Neither step assumes the letter probabilities stay away from zero. The coefficient formula is in Section 4.1, the spectral estimate in Section 4.2, and the late-horizon continuation and sign bound in Sections 4.3--4.4. Section 4.5 handles the rare-word transition regime.
 
 \medskip
 \noindent\textbf{Theorem 2.}
@@ -377,7 +377,7 @@ terms, proving (4). The separate polynomials $c,e$ need not vanish: only their p
 \subsection{The late-horizon region}
 For each fixed nonnegative integer $j$ define
 \[
-u_j(n)=[z^n](1-z)^j K(z).
+\kappa_j(n)=[z^n](1-z)^j K(z).
 \]
 Fix a convergent sequence of admissible probability vectors
 $\mathbf p_i$ for this fixed word pair, and let all quantities with index
@@ -440,24 +440,24 @@ same phase and endpoint. The equality on paths of the two
 lengths forces $\lambda=1$, contrary to $z\ne1$.
 
 We next make the root choice precise. Put
-$W(z,u)=Tu-Uu^2-V$ for $z\ne1$. By the determinant formula,
-$W$ has no zero on $|u|=1$ for $z$ in the closed unit disk
+$\mathcal W(z,u)=Tu-Uu^2-V$ for $z\ne1$. By the determinant formula,
+$\mathcal W$ has no zero on $|u|=1$ for $z$ in the closed unit disk
 apart from $1$. Its number of zeros inside $|u|=1$ is one
 by the argument principle along the segment from $z=0$
-(where $W=u$); boundary points other than $1$ follow by continuity.
+(where $\mathcal W=u$); boundary points other than $1$ follow by continuity.
 This works even if the degree drops: it counts the finite zeros
 in the disk, independent of any zero at infinity. Thus the unique
-interior zero $\beta(z)$ is simple and analytic, represented by
+interior zero $\xi(z)$ is simple and analytic, represented by
 \[
-\beta(z)=\frac{1}{2\pi i}\oint_{|u|=1}
-          u\frac{\partial W(z,u)/\partial u}{W(z,u)}\,du .
+\xi(z)=\frac{1}{2\pi i}\oint_{|u|=1}
+          u\frac{\partial \mathcal W(z,u)/\partial u}{\mathcal W(z,u)}\,du .
 \]
-The expression $\sigma=T-2U\beta$ squares to $\Delta$ by the
-equation $W(z,\beta)=0$, equals $1$ at $z=0$, and is nonzero:
-otherwise $\beta$ would be a multiple zero when $U\ne0$;
+The expression $\sigma=T-2U\xi$ squares to $\Delta$ by the
+equation $\mathcal W(z,\xi)=0$, equals $1$ at $z=0$, and is nonzero:
+otherwise $\xi$ would be a multiple zero when $U\ne0$;
 when $U=0$, the polynomial must have degree one and $T\ne0$.
-Moreover $T+\sigma=2(T-U\beta)\ne0$. If it were zero,
-$W(z,\beta)=0$ would force $V=0$, in which case the unique
+Moreover $T+\sigma=2(T-U\xi)\ne0$. If it were zero,
+$\mathcal W(z,\xi)=0$ would force $V=0$, in which case the unique
 interior root is $0$ and $T\ne0$.
 
 Choose a fixed $d>0$ sufficiently small that $|w|\le 3d$ lies
@@ -486,18 +486,18 @@ On the scaled compact sector-annulus
 $\eta/2\le|y|\le 2Y_0$, $|\arg y|\le\theta_0$, where $w=r_i y$,
 (4) and $qL=1/y+O(p_i)$ give uniformly
 \[
-\Delta_i\longrightarrow D(y)=1+4/y,\quad
+\Delta_i\longrightarrow \Delta_0(y)=1+4/y,\quad
 T_i\longrightarrow T_0(y)=1+2/y .
 \]
-The analytic square root of $D(y)$ is the branch positive for
+The analytic square root of $\Delta_0(y)$ is the branch positive for
 positive real $y$; the potential zero at $y=-4$ is outside
 the sector (it corresponds to $z=1+4r_i$ in the excluded
-wedge). Neither $D(y)$ nor $T_0(y)+\sqrt{D(y)}$ vanishes
+wedge). Neither $\Delta_0(y)$ nor $T_0(y)+\sqrt{\Delta_0(y)}$ vanishes
 on this annulus; the latter, if zero, would after squaring
 give $4/y^2=0$. Their moduli have strictly positive minima
 on the compact annulus. For large $i$, the analytic square root
 of $\Delta_i$ there is
-$\sqrt{D(y)}\sqrt{1+(\Delta_i-D(y))/D(y)}$, taking the
+$\sqrt{\Delta_0(y)}\sqrt{1+(\Delta_i-\Delta_0(y))/\Delta_0(y)}$, taking the
 second factor near $1$. The chosen denominator is therefore
 uniformly bounded away from zero.
 
@@ -508,7 +508,7 @@ and $i$. Thus $\Delta_i$ stays in a fixed small disk about $1$,
 and its square root near $1$ has $T_i+\sigma_i$ uniformly
 bounded away from zero. These branches match on overlapping
 regions by the positive real $w$ branch and the limit
-$\sqrt{D(y)}\to1$ as $y$ grows along the positive real axis.
+$\sqrt{\Delta_0(y)}\to1$ as $y$ grows along the positive real axis.
 Together with (5) near $w=0$, this constructs an analytic
 branch on the same fixed dented disk, despite $r_i\to0$.
 The bounded inverse of the denominator for $|w|\ge\eta r_i$
@@ -519,7 +519,7 @@ For every sequence of indices $i_k\to\infty$ and integers $n_k$
 with $n_k r_{i_k}\to\infty$, and for each fixed $j\ge0$, the ratio
 in the following estimate tends to $1$:
 \begin{equation}
-u_{j,i_k}(n_k)=\frac{\delta_{i_k}}{2r_{i_k}^{3/2}}
+\kappa_{j,i_k}(n_k)=\frac{\delta_{i_k}}{2r_{i_k}^{3/2}}
  \frac{n_k^{-j-1/2}}{\Gamma(1/2-j)}(1+o(1)).             \tag{7}
 \end{equation}
 The same statement holds for a fixed law as $n\to\infty$.
@@ -558,10 +558,10 @@ The errors just estimated, divided by the nonzero leading coefficient, tend to z
 
 \subsection{A discrete sign-variation bound on the tail}
 Write $\nabla f(n)=f(n+1)-f(n)$. The coefficient definition gives
-$\nabla^i u_j(n)=u_{j+i}(n+i)$ exactly.
+$\nabla^i \kappa_j(n)=\kappa_{j+i}(n+i)$ exactly.
 For $0\le k\le\ell-1$ consider
 \[
-W_k(n)=\det(u_j(n+i))_{0\le i,j\le k}.
+\mathcal C_k(n)=\det(\kappa_j(n+i))_{0\le i,j\le k}.
 \]
 By replacing rows with forward differences and applying (7),
 then factoring positive powers of $n$ and $A_0$ from rows and
@@ -574,7 +574,7 @@ entry as $(-1)^i(j+1/2)_i/\Gamma(1/2-j)$, where
 $(x)_i=x(x+1)\cdots(x+i-1)$ is a monic polynomial of degree
 $i$. The remaining determinant is a Vandermonde determinant
 at the distinct points $j+1/2$.
-For each $k$, the determinant after dividing by the positive factors converges to the displayed nonzero constant. Consequently there are $M>0$ and $i_0$ such that for every $i\ge i_0$ and every integer $n$ with $nr_i\ge M$, all initial $W_k(n)$ are nonzero with their limiting signs. If not, for each increasing integer $h$ choose a violating index $i\ge h$ and $nr_i\ge h$, and pass to a subsequence with one fixed offending $k$ (only finitely many exist). That contradicts (7).
+For each $k$, the determinant after dividing by the positive factors converges to the displayed nonzero constant. Consequently there are $R_{\rm tail}>0$ and $i_0$ such that for every $i\ge i_0$ and every integer $n$ with $nr_i\ge R_{\rm tail}$, all initial $\mathcal C_k(n)$ are nonzero with their limiting signs. If not, for each increasing integer $h$ choose a violating index $i\ge h$ and $nr_i\ge h$, and pass to a subsequence with one fixed offending $k$ (only finitely many exist). That contradicts (7).
 
 We recall the elementary discrete criterion behind this argument.
 If every initial Casoratian of $f_0,\ldots,f_k$ is nonzero
@@ -583,9 +583,11 @@ linear combination has at most $k$ sign changes there.
 Divide by the fixed-sign $f_0$ and take differences.
 The initial determinants for
 $\nabla(f_1/f_0),\ldots,\nabla(f_k/f_0)$ are the corresponding
-original determinants divided by products of consecutive
-$f_0$ values, as is seen by dividing the rows and subtracting
-each preceding row, starting from the bottom.
+original determinants divided by
+$f_0(n)f_0(n+1)\cdots f_0(n+k)$ (for the determinant of
+size $(k+1)\times(k+1)$ in the original system). Divide each of the $k+1$
+rows by its $f_0$ value, subtract the preceding row starting
+from the bottom, and expand along the first column.
 Induction proves the criterion: if a sequence has $s$
 sign changes after zeros are omitted, its forward difference
 has at least $s-1$. Indeed between each two nonzero samples
@@ -594,7 +596,7 @@ change, and these signs alternate. The constant case is
 immediate.
 Since $P$ is a polynomial of degree at most $\ell-1$, the
 coefficients of $PK$ belong to the span of
-$u_0,\ldots,u_{\ell-1}$. Hence the region $nr\ge M$
+$\kappa_0,\ldots,\kappa_{\ell-1}$. Hence the region $nr\ge R_{\rm tail}$
 contains at most $\ell-1$ sign changes.
 
 \subsection{The transition region when words are rare}
@@ -628,7 +630,7 @@ with the branch tending to $1$ at infinity.
 \begin{lemma}[Uniform transition asymptotics]
 For any fixed $j,m\ge0$, along every sequence $i_k\to\infty$, $p_{i_k}\to0$, $n_k\to\infty$ with $n_kr_{i_k}$ bounded, coefficient extraction gives (with the indices suppressed)
 \begin{equation}
-\frac{\nabla^m u_j(n)}{\delta r^{j+m-1}}
+\frac{\nabla^m \kappa_j(n)}{\delta r^{j+m-1}}
    = f_j^{(m)}(nr)+o(1),                               \tag{8}
 \end{equation}
 including when $nr\to0$.
@@ -642,7 +644,7 @@ uniformly for bounded $nr$.
 The outer circle's contribution is bounded by a fixed power
 of $p^{-1}$ times $p^{\alpha n}$, and (2) ensures that even
 after dividing by $\delta r^{j-1}$ it tends to zero.
-For $m>0$ apply the exact difference identity to $u_{j+m}(n+m)$,
+For $m>0$ apply the exact difference identity to $\kappa_{j+m}(n+m)$,
 noting $mr\to0$ and $f_j^{(m)}=f_{j+m}$.
 This establishes (8). \hfill$\square$
 
@@ -672,10 +674,10 @@ one of modulus $1$. With $v_n=[z^n]PK(z)$, (8) implies
 F(t)=\sum_j\beta_j^* f_j(t).
 \]
 By independence $F$ is not identically zero.
-At every $t\in[0,M]$ some derivative of $F$ is nonzero.
+At every $t\in[0,R_{\rm tail}]$ some derivative of $F$ is nonzero.
 Choose a finite cover of this compact interval by neighborhoods
 on which a chosen derivative has fixed nonzero sign, and
-partition $[0,M]$ into finitely many subintervals subordinate
+partition $[0,R_{\rm tail}]$ into finitely many subintervals subordinate
 to the cover. Formula (8) implies uniformly for all sufficiently large indices and sufficiently large $n$ with $nr$ in a chosen subinterval that the corresponding scaled discrete difference has that fixed sign. Indeed a failure of this assertion would give a sequence of indices and horizons tending to infinity with bounded $nr$, contradicting (8) and the positive lower bound for the absolute value of the derivative on the closed subinterval.
 Repeated application of the discrete Rolle argument bounds
 the number of sign changes of $v_n$ on each by the order of
@@ -686,13 +688,12 @@ and covers the entire transition region.
 \subsection{Conclusion of the proof}
 Suppose no uniform bound exists for the fixed $\ell$.
 Choose examples with at least $i^2$ sign changes and discard
-their first $i$ coefficients, so the remaining variation is
-unbounded (any count growing faster than $i$ by an unbounded amount suffices). Pass to a subsequence with fixed word pair and
+their first $i$ coefficients. These contain at most $i-1$ sign changes; including the boundary change, at most $i$ are lost, leaving at least $i^2-i$ changes. Pass to a subsequence with fixed word pair and
 convergent probabilities. If $p$ is bounded away from zero,
 (2) gives $r$ bounded away from zero, and the late-horizon
 bound covers the entire remaining tail. If $p\to0$, the
-late-horizon bound covers $nr\ge M$ and the transition
-argument covers $nr\le M$ with $n\ge i-\ell\to\infty$.
+late-horizon bound covers $nr\ge R_{\rm tail}$ and the transition
+argument covers $nr\le R_{\rm tail}$ with $n\ge i-\ell\to\infty$.
 The fixed shift and positive factor in (1) do not affect
 variation. Both cases contradict unbounded variation.
 There are only finitely many word pairs, so a uniform
@@ -705,9 +706,9 @@ delay argument. The three-letter example is proved directly.
 Neither construction claims that precisely two reversals occur
 over all horizons, or determines the sharp universal bound on their number. Theorem 2 establishes existence of a bound.
 
-The exact checker and \LaTeX\ source are in the research notes
-directory \texttt{LittGameReversals} of the GitHub repository
-\texttt{Caleshu/math-conjectures}.
+The exact checker and \LaTeX\ source are in the GitHub repository\par
+\noindent\texttt{Caleshu/math-conjectures}, in the directory\par
+\noindent\texttt{ResearchNotes/LittGameReversals/}.\par
 The work was developed with substantial AI assistance. The examples are checked by exact computations; the analytic arguments have been reviewed only with AI assistance and have not been human-refereed or formalized in Lean.
 
 \appendix
@@ -716,7 +717,7 @@ The original checker is \texttt{check.py} in the directory
 \texttt{ResearchNotes/LittGameReversals/} of repository
 \texttt{Caleshu/math-conjectures}, pinned to the commit
 \begin{center}\texttt{b103f58da59de4d7b1bf24ad7ff33af1843b0851}.\end{center}
-Running it with Python 3.12.16 reproduces both certificate tables.
+Running it with Python 3.12.16 reproduces the coin certificate table; the ternary example also has an exact closed-form calculation in Section 3.
 For the coin example let $D_n=1000^n d_n$. The following SHA-256
 digests are of the ASCII decimal signed integer $D_n$, without a
 trailing newline or leading plus sign (compute \texttt{str(D\_n)}).
@@ -753,3 +754,4 @@ in Litt's game}, arXiv:2612.29309v1, December 17, 2026,
 Sections 10--12.
 \end{thebibliography}
 \end{document}
+
