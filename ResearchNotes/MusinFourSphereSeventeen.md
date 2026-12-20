@@ -1,5 +1,7 @@
 # At least seventeen triangles over a facet of a nonzero four-sphere map
 
+**Update.** A [follow-up](MusinFourSphereEighteen.md) rules out seventeen as well for the smooth four-sphere.
+
 **Theorem.** Let a smoothly triangulated four-sphere map simplicially to the boundary of a tetrahedron, and suppose its class in π₄(S²) is nonzero. At least seventeen source triangles map bijectively onto each target triangle.
 
 This is a new proof for the base sphere case, not an attainment claim. Together with the already checked [reduction of any thirteen-face witness to the base case](MusinThirteenFourSphereReduction.md), it gives at least fourteen in all spherical dimensions in Musin's codimension-two question, and at least fourteen for the geometric polytopes by [the pyramid comparison](https://arxiv.org/html/2007.08715v8#S2.SS1). The argument here does not transfer the full seventeen to higher dimensions. The sharp bound is still unknown.
