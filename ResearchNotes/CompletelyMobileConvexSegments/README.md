@@ -18,4 +18,4 @@ No claim is made about exact complete mobility for arbitrary nonconvex point set
 
 **Extension:** [Sharp full-hull threshold](full-hull-threshold.md): five holes suffice whenever the full hull has at least 17 vertices, including arbitrarily many interior points. The value is exact with at most three interior points, and the uniform threshold 17 is sharp.
 
-**Extension:** [Double chains](double-chains.md): the completely mobile number is exactly N−5 for all double chains of order at least 19, including nonconvex examples with only four hull vertices. The proof is analytic and covers all splits.
+**Extension:** [Double chains](double-chains.md): the completely mobile number is determined for every double chain of order at least five, including nonconvex examples with only four hull vertices. The value is N−5 at every order at least 14, with exact small-order exceptions; the proof is analytic for orders at least 19.
