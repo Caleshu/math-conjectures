@@ -1,6 +1,6 @@
 # A narrower search for exactly fifteen in Musin's problem
 
-The published [uniform lower bound of fifteen](MusinSpernerFifteen.md) and [base-case eighteen-face result](MusinFourSphereEighteen.md) are unchanged. This filter shows a fifteen-face witness must have **exactly four active colors, and at least one of them binary**. In particular it descends to an S⁵ → S³ witness by Musin's fixed vertex-link reduction, but this does not exhibit or exclude one.
+**Update.** The [sixteen-face theorem](MusinSpernerSixteen.md) completed the exclusion using the reduction below. The [base-case eighteen-face result](MusinFourSphereEighteen.md) remains unchanged. At the intermediate stage recorded here, this filter showed that any hypothetical fifteen-face witness must have **exactly four active colors, and at least one of them binary**, and would descend to an S⁵ → S³ witness by Musin's fixed vertex-link reduction.
 
 Use the published compression/edge/Euler test on each exact actual alphabet profile B (allowing compression to shrink its sizes). For q from 5 to 7 and all sorted B with sum at most fifteen, nothing even passes the preliminary capped-edge and incident-rectangle test. The case q≤3 descends to the base case as before. For q=4, strengthen the published relaxation:
 
