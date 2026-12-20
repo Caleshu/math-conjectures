@@ -2,7 +2,7 @@
 
 **Result.** Let \(n\ge 2\). For a simplicial map from a smoothly triangulated \(S^{n+2}\) to \(\partial\Delta^{n+1}\) in the nonzero class \(a_n\in\pi_{n+2}(S^n)\), every target facet has at least twelve source faces mapped onto it. The same lower bound holds for the fully labeled \((n+1)\)-simplices of a geometric triangulation of a convex \((n+3)\)-polytope with \(n+2\) colors that induces \(a_n\) on the boundary. This disproves [Musin, Conjecture 6.4](https://arxiv.org/html/2007.08715v8#S6.SS2) and answers the geometric nine-face sharpness question negatively. It also rules out ten and eleven; the stronger result below also rules out twelve. The consecutive-dimension case is unchanged.
 
-**Stronger follow-up.** The [four-sphere proof](MusinSpernerFourSphereThirteen.md) and the [higher-dimensional extension](MusinSpernerThirteen.md) rule out twelve as well, for all sphere dimensions covered here and for the geometric problem. Attainment at thirteen is open.
+**Stronger follow-up.** The [four-sphere proof](MusinSpernerFourSphereThirteen.md) and the [higher-dimensional extension](MusinSpernerThirteen.md) rule out twelve as well, for all sphere dimensions covered here and for the geometric problem. Subsequent work raises the lower bound to [sixteen in every covered dimension](MusinSpernerSixteen.md), including the geometric case, and [eighteen for the smooth four-sphere](MusinFourSphereEighteen.md). Attainment of these latest bounds remains open.
 
 ## Fiber combinatorics
 
