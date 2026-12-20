@@ -1,8 +1,8 @@
 # Eighteen triangles are necessary over a facet of a nonzero four-sphere map
 
-**Update.** A [separate proof](MusinSpernerFifteen.md) now gives a uniform lower bound of fifteen, including the geometric case.
+**Update.** The [latest separate proof](MusinSpernerSixteen.md) gives a uniform lower bound of sixteen, including the geometric case.
 
-This strengthens the [seventeen-face theorem](MusinFourSphereSeventeen.md) by excluding exactly seventeen. It does not show eighteen is attainable, nor raise the existing uniform lower bound of fourteen across all dimensions, including geometric triangulations.
+This strengthens the [seventeen-face theorem](MusinFourSphereSeventeen.md) by excluding exactly seventeen. It does not show eighteen is attainable, nor itself raise the general lower bound; the later [sixteen-face theorem](MusinSpernerSixteen.md) handles all dimensions, including geometric triangulations.
 
 ## Reduction to one component
 
