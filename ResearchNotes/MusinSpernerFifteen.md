@@ -1,6 +1,6 @@
 # Fifteen faces are necessary in every dimension
 
-**Theorem.** In [Musin’s two-dimensional-fiber case](https://arxiv.org/html/2007.08715v8#S6.SS2), any nonzero simplicial representative on a smoothly triangulated sphere has at least fifteen counted faces over each target facet. The same bound holds for geometrically triangulated convex polytopes under the corresponding nonzero boundary class. The [stronger four-sphere bound of eighteen](MusinFourSphereEighteen.md) is unchanged. Attainment is not proved.
+**Theorem.** In [Musin’s two-dimensional-fiber case](https://arxiv.org/html/2007.08715v8#S6.SS2), any nonzero simplicial representative on a smoothly triangulated sphere has at least fifteen counted faces over each target facet. The same bound holds for geometrically triangulated convex polytopes under the corresponding nonzero boundary class. The [stronger four-sphere bound of eighteen](MusinFourSphereEighteen.md) is unchanged. The subsequent [sixteen-face theorem](MusinSpernerSixteen.md) rules out fifteen in every dimension; attainment of the latest bounds remains open.
 
 ## Reduction to four or more active colors
 
