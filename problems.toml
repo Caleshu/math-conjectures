@@ -703,3 +703,9 @@ title = "Mira-Albanés Conjecture 6.6: averaged acyclic-orientation matching det
 category = "proved"
 result = "Real-rooted for every finite graph; multivariate determinant average is real stable. Supported weighted matching representation (zeros allowed)."
 verification = "Written proof via block derivatives and discrete-label limit; exact 150 checks; not Lean-verified."
+
+[CycleWilfNontrivial]
+title = "Elizalde–Quail–Rombach, Question 7.1: nontrivial cycle-Wilf equivalence"
+category = "proved"
+result = "Two six-label patterns have the same cycle-avoidance counts for every size, but are not related by the trivial symmetries."
+verification = "Written all-order bijection; independently checked through size eight; not Lean-verified"

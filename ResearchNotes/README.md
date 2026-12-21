@@ -4,6 +4,7 @@ These write-ups record scoped results and obstructions separately from the repos
 
 | Topic | Result |
 |---|---|
+| [Nontrivial cycle-Wilf equivalence](CycleWilfNontrivial.md) | Elizalde–Quail–Rombach Question 7.1, full affirmative answer by a cycle-support-preserving bijection. [Article](CycleWilfNontrivial.tex), [checker](check-cycle-wilf.js). |
 | [Real-rooted averaged orientation determinants](AverageMatchingRealRooted.md) | Mira-Albanés Conjecture 6.6 for every graph; stronger multivariate stability. [Article](AverageMatchingRealRooted.tex), [checker](check-block-determinants.py). |
 | [Quantitative timing of the last Litt-game reversal](LittGameReversals/late-reversal-timing.md) | For Laschos’s coin pair, the last reversal is $(\sqrt2-1)/(8\delta)+O(1)$ at excess bias $\delta$ over the critical bias. Independent quantitative refinement; not a new resolution of the earlier question. [Exact checker](LittGameReversals/check-late-reversal.js). |
 | [Rajchgot-index generating-function denominator](RajchgotDenominator.md) | Dugan–Park–Selover equation (6) proved for all nonnegative deficit pairs, with a finite numerator procedure. [Article](RajchgotDenominator.tex), [checker](check-rajchgot-denominator.js). |
