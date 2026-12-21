@@ -25,3 +25,5 @@ No claim is made about exact complete mobility for arbitrary nonconvex point set
 **Ordinary mobility:** [Separated-block construction](ordinary-separated-blocks.md) improves the universal nine-hole threshold from 412 to 33, gives seven holes from 124, and sharp worst-case five holes from 965. Question 7.7 remains open for orders 10–32.
 
 **Ordinary octagonal hull:** [Eight full-hull vertices suffice for nine holes](ordinary-octagon.md), even at orders 10–24 excluded from the source's general eight-hull threshold. Analytic proof and independent exact replay.
+
+**[Nested-layer reservoir obstruction](layer-reservoir-obstruction.md).** An exact ten-point example with seven hull vertices requires peak nonboundary hole counts 6, 4 and 3 for reservoir budgets 10, 11 and 12, respectively. Exact replay corrects the Lab's restricted classification and confirms a successful nine-hole walk; this does not settle Question 7.7 generally. [Reproducible checker](check-layer-reservoir.js).
