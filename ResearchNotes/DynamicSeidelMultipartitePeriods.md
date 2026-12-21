@@ -2,7 +2,7 @@
 
 **Theorem.** For every integer k≥2 there exists a complete multipartite graph having exactly floor(5k/2)−1 parts on at most (45/2)k² vertices whose dynamic Seidel switching orbit under a residue-zero rule has period exactly k, both on labels and up to isomorphism, with no transient. Period one is of course possible. For any fixed modulus m and any ℓ-part complete multipartite starting graph, the period is at most 2^(min(m,ℓ)−1). Thus periods can be arbitrarily large when the number of parts and modulus vary, but not when the modulus is fixed.
 
-This is a response to the multipartite direction in [Gervacio and Detablan, *Dynamic Seidel Switching*, §8](https://arxiv.org/html/2612.27647v1#S8), distinct from their open path-period formula. The general minimum-part function remains open. We also determine the entire eventual-period spectra for four and five parts: respectively {1,2} and {1,2,4}, for labeled graphs and up to isomorphism. In particular the minimum number of parts is five for period four, and six for period three.
+This is a response to the multipartite direction in [Gervacio and Detablan, *Dynamic Seidel Switching*, §8](https://arxiv.org/html/2612.27647v1#S8), distinct from their open path-period formula. The general minimum-part function remains open. We determine the entire spectra through ten parts and sharp minima for periods 3, 4, 5, 6 and 8, on labels and up to isomorphism. The minimum part count is not monotone in the desired period. The construction also extends to every larger exact part count.
 
 ## Part-size dynamics
 
@@ -110,3 +110,42 @@ Every possible multiplicity partition is represented up to renaming the classes,
 For attainability, period one is realized by equal-sized parts (the graph is regular). For $\ell=4,5$, period two is witnessed by $\ell-1$ singleton parts and one part of size $\ell-1$, under $T_{0,\ell-1}$: the large part is isolated and then rejoined; the connected and disconnected states are not isomorphic. The twelve-vertex witness above gives exact period four with five parts. Every isomorphism period divides the labeled period, so these witnesses and upper bounds prove both spectra. The earlier arbitrary-period construction with $k=3$ gives period three using exactly six parts, while the five-part and at-most-four-part upper bounds exclude it below six. Thus six is sharp.
 
 The Astra grant run suggested these spectra but stopped at its output limit before proving all cases. This separate symbolic certificate closes the missing cases. It does not claim a computer-free proof of the five-part upper bound. The general spectrum and minimum part count for larger periods remain open.
+
+
+## Complete spectra through ten parts and nonmonotone minimum counts
+
+The same exhaustive symbolic argument extends to six through ten parts; the certificate is [check-dynamic-seidel-6-to-10.js](check-dynamic-seidel-6-to-10.js). The following totals count every multiplicity partition, retained recursive visit (including terminal repeats), and pruned transition. The upper bound is modulus-independent; the retained leaves need not all correspond to realizable parameters.
+
+| Parts | Partitions | Nodes | Pruned | Period 1 | Period 2 | Period 3 | Period 4 | Period 6 |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 6 | 11 | 968 | 3073 | 226 | 287 | 1 | 39 | 0 |
+| 7 | 15 | 2612 | 10698 | 522 | 776 | 8 | 143 | 0 |
+| 8 | 22 | 7026 | 35140 | 1419 | 1895 | 36 | 427 | 5 |
+| 9 | 30 | 19891 | 118081 | 4394 | 4732 | 140 | 1157 | 64 |
+| 10 | 42 | 55635 | 383947 | 12794 | 12217 | 373 | 3064 | 375 |
+
+The exact spectra are therefore {1,2,3,4} for six and seven parts, and {1,2,3,4,6} for eight through ten parts. Attainability follows from the regular and period-two examples above and the following explicit witnesses. Each row lists the number of parts, period, positive sizes, modulus and residue, and transient length.
+
+| Parts | Period | Sizes | m | r | Transient |
+|---:|---:|---|---:|---:|---:|
+|6|3|1,1,1,2,3,3|5|0|0|
+|6|4|1,1,2,2,3,3|4|1|0|
+|7|3|1,1,1,1,2,2,3|5|0|0|
+|7|4|5,1,1,1,1,2,2|5|2|0|
+|8|3|1,1,1,1,1,2,2,4|6|0|0|
+|8|4|1,1,1,1,1,2,2,3|5|0|0|
+|8|6|1,1,1,2,4,4,6,6|8|0|0|
+|9|3|1,1,1,1,1,1,2,2,5|7|0|0|
+|9|4|1,1,1,1,1,1,2,2,4|6|0|0|
+|9|6|7,1,1,1,2,2,2,5,5|7|4|0|
+|10|3|1,1,1,1,1,2,2,3,3,4|6|0|3|
+|10|4|1,1,1,1,1,1,2,2,3,3|4|1|0|
+|10|6|1,1,1,1,1,5,5,8,8,9|9|5|0|
+|11|5|1,1,1,2,2,2,5,5,7,7,4|9|0|0|
+|11|8|1,1,1,1,5,5,7,7,9,9,3|10|0|0|
+
+The certificate independently switches the full vertex adjacency matrices and confirms the exact periods and pairwise distinct degree multisets before the indicated return. This excludes shorter isomorphism periods. Every divisor of a retained period is already in its spectrum, giving the upper bounds also up to isomorphism. In particular the minimum part count is 8 for period 6 and 11 for each of periods 5 and 8. **The minimum part count is not monotone in the desired period.** The full spectrum beyond ten parts remains open; these are minimum part counts, not minimum vertex counts. The exact integer certificate was replayed independently.
+
+## Every larger exact part count
+
+For k≥2 and ℓ≥floor(5k/2)−1 append ℓ−(floor(5k/2)−1) parts of size M to the quadratic construction above, with M=6B. These new parts share the zero residue and have total residue zero. At each of the first k switches the new class is on the unswitched side of nonzero residue (initially 1, then a_(j+1)); it is not selected. The original classes therefore move exactly as before. After k switches the original classes share a side of residue 1 and the new class occupies the other side of residue 0. If padding is nonempty, the next step selects the original class of residue 1 and all of the zero class. This grouping is the complement of the grouping at step 1. Steps 1 through k−1 have two connected multipartite components (the suffix always contains at least the zero class and one original part); their part sizes recover the original classes and the zero class. At step k one component contains all original parts, while the second consists solely of padding (possibly isolated vertices). These k states are distinct up to isomorphism, since their groupings can be recovered up to exchange, and are disconnected unlike the connected initial graph. Consequently the transient is exactly one with padding, zero without padding, and the period remains k in both senses. The graph has at most Mℓ≤9kℓ vertices. Thus a period k occurs for every sufficiently large exact part count, not merely at one part count.
