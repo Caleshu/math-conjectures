@@ -41,3 +41,49 @@ The odd-order least common multiple is necessarily odd, establishing the parity 
 ## Remaining gap
 
 This determines the complete power of two and gives a compact recurrence for the characteristic polynomial, not a simple direct arithmetic expression for the odd period in terms of $t$ alone. The attempted signed-digit formula in the Lab output lacked its central definitions and derivation, so it is not asserted here. No new conjecture closure is claimed.
+
+
+## Extension to every even path order
+
+For every even \(n\ge4\), put \(d=n/2-1\), \(z=1+(n/2\bmod2)\in\mathbb F_2\), and \(Y=X+z\). Let \(F_j\) be the Fibonacci polynomials used above. Write \(d=2j\) or \(d=2j+1\) as appropriate. The cyclic characteristic polynomial of the affine recurrence is now
+
+\[
+f_n(X)=
+\begin{cases}
+F_{j+1}(Y)^2+Y F_j(Y)^2,&d=2j,\\
+Y F_{j+1}(Y)^2+F_j(Y)^2,&d=2j+1.
+\end{cases}
+\]
+
+It is squarefree for every even order. The transient length is exactly
+
+\[
+\tau_n=[\,n\equiv6\pmod8\text{ or }n\equiv8\pmod{12}\,].
+\]
+
+Put \(g_n=f_n/X^{\tau_n}\). The exact eventual period is the least positive \(p\) for which \((X+1)g_n\mid X^p+1\). In particular, \(p\ge n/2-\tau_n\), and the complete power of two is
+
+\[
+v_2(p)=
+\begin{cases}1,&n\equiv6\pmod{12}\text{ or }n\equiv4\pmod8,\\
+0,&\text{otherwise}.
+\end{cases}
+\]
+
+These statements concern labeled orbits for every even \(n\ge4\); both the transient and period also agree with the isomorphism orbit for \(n\ge10\) (the transient agreement itself holds without an order restriction by the source's Proposition 2.3). This extends the isolated one-step transient at order 22 in the source and the earlier parity formula.
+
+**Proof.** Keep a cumulative switching set relative to the original path. Reflection commutes with the degree rule; reflection-symmetric sets have even size at even order. In a switch between two even-sized sides degrees retain their parity, so the two original odd-degree endpoints are never selected. With both endpoint bits zero, use \(d\) independent interior pair bits \(x\), set \(x_0=0,\ x_{d+1}=x_d\), and write \(s=\sum_i x_i\). For a vertex in pair \(i\), half the number of vertices on its opposite cut side is \(s+(n/2\bmod2)x_i\) modulo two: there are \(s\) selected pairs modulo two if \(x_i=0\), and the complementary number of pairs otherwise. The parity of crossing edges of the original path is \(x_{i-1}+x_{i+1}\). The current degree is the original degree two, plus the size of the opposite cut side, minus twice the crossing degree. Thus the next selection bit for the degree condition \(2\bmod4\) equals \(1+s+(n/2\bmod2)x_i+x_{i-1}+x_{i+1}\). Adding this bit to the cumulative bit yields the affine update
+\[
+x'=Ax+\mathbf1,\qquad A=B+J+zI,
+\]
+where \(B\) is the symmetric path tridiagonal matrix with additional last diagonal entry one, \(J=\mathbf1\mathbf1^\mathsf T\). This extends the source's affine calculation. The cumulative switching sets give distinct labeled graphs since they all omit the endpoints. By the source's Lemma 6.1, for order at least nine an isomorphism between path switches preserves the original path. Its only choices are identity and reflection, which fix the present states, so equal isomorphism types imply equal labeled graphs.
+
+The vector \(\mathbf1\) is cyclic. Indeed \(B\mathbf1=e_1\) (including \(d=1\)), \(d\bmod2=z\) and therefore \(A\mathbf1=e_1\). For \(i<d\), \((A+zI)e_i=e_{i-1}+e_{i+1}+\mathbf1\), with \(e_0=0\). Induction puts every \(e_i\) in the span of powers of \(A\) on \(\mathbf1\). Alternatively a determinant-free expression is \(f_n=1+\sum_{i=1}^d P_i\), where \(P_0=0,P_1=X,P_{i+1}=(X+z)P_i+P_{i-1}+1\): the relations show \(P_i(A)\mathbf1=e_i\), and the displayed monic degree-\(d\) polynomial annihilates the cyclic vector.
+
+For the closed form, the determinant rank-one update used above gives \(f_n(X)=h(Y)+h'(Y)\), \(h(Y)=F_{d+1}(Y)+F_d(Y)\). For \(d=2j\), insert \(F_{2j}=YF_j^2,\ F_{2j+1}=F_{j+1}^2+F_j^2\), giving \(h=F_{j+1}^2+(Y+1)F_j^2\). For \(d=2j+1\), these identities give \(h=(Y+1)F_{j+1}^2+F_j^2\). Differentiation in characteristic two yields the two claimed forms. Their derivatives are \(F_j(Y)^2\) and \(F_{j+1}(Y)^2\), respectively, coprime to the original expressions because consecutive Fibonacci polynomials are coprime. In particular all roots are simple.
+
+If \(d\) is even, \(z=0\) and \(f_n(0)=F_{j+1}(0)^2\), vanishing exactly when \(j\) is odd, or \(n=4j+2\equiv6\pmod8\). If \(d\) is odd, \(z=1\), \(f_n(0)=F_{j+2}(1)^2\); the values at one repeat \(0,1,1\), giving \(j\equiv1\pmod3\), or \(n=4j+4\equiv8\pmod{12}\). Therefore the multiplicity of zero is exactly \(\tau_n\).
+
+The difference between affine iterates at steps \(a\) and \(a+p\) is \(A^a(I+\cdots+A^{p-1})\mathbf1\). By cyclicity, it vanishes precisely when \(f_n\mid X^a(1+\cdots+X^{p-1})\). The sum has constant coefficient one, so the first possible repeat starts at \(a=\tau_n\). The least positive period satisfies the displayed criterion; it exists because \(X\) is a unit modulo \((X+1)g_n\) over the finite field. Degree gives \(p\ge d+1-\tau_n\). The nonzero roots of \(g_n\) have odd orders, and are all simple. Consequently \(v_2(p)=1\) exactly when \(f_n(1)=0\) (the extra factor \(X+1\) then doubles its multiplicity). For even \(d\), \(f_n(1)=F_{j+2}(1)^2\), which vanishes when \(j\equiv1\pmod3\), i.e. \(n\equiv6\pmod{12}\). For odd \(d\), \(f_n(1)=F_j(0)^2\), vanishing when \(j\) is even, i.e. \(n\equiv4\pmod8\). This proves the extension. \(\square\)
+
+**Checks.** [Direct adjacency and polynomial checker](check-even-path-seidel.js) verifies all even orders from 4 to 36, replays the source's reported periods, and tests each proper divisor of the observed period. It also independently compares the closed Fibonacci form with the cyclic recurrence and checks the two congruence laws. Illustrative triples \((n,\tau_n,p)\): \((16,0,127),(20,1,254),(24,0,1785),(28,0,630),(30,1,234),(32,1,127),(36,0,42966)\). The odd part of the period still has no simple direct formula here; odd-order paths are not covered. No new full-conjecture closure is claimed.
