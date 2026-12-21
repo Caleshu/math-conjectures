@@ -2,6 +2,8 @@
 
 **Independent proofs of both parts** of [Vaios Laschos, arXiv:2612.29309v1, Section 12, Question 2](https://arxiv.org/html/2612.29309v1#S12). Multiple reversals exist, but every fixed word length has a finite uniform bound on the number of reversals, independent of alphabet size and positive letter probabilities. **Prior work update (December 21, 2026):** [Laschos v2, submitted December 18, §14](https://arxiv.org/html/2612.29309v2#S14), already proves both affirmative answers, with an explicit bound in Theorem 36. That version predates this note. Our proofs, examples and arbitrary-delay theorem are retained as independent work; no priority or formal verification claim.
 
+**[Quantitative follow-up](late-reversal-timing.md):** as the heads probability approaches $1-1/\sqrt{2}$ from above, the final reversal index equals $(\sqrt{2}-1)/(8(h-1+1/\sqrt{2}))+O(1)$. This refines the delayed-reversal discussion in Laschos v2. The exact checker finds switches at tosses 50 and 469 through 500 for $h=0.293$.
+
 Toss a coin with heads probability 293/1000. Alice counts HTTTTH and Bob counts TTHHTT, including overlapping occurrences in the same string. Both words have the same probability in any six-toss window.
 
 | Number of tosses | Alice strict win | Bob strict win | Favored |

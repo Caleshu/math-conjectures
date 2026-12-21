@@ -4,6 +4,7 @@ These write-ups record scoped results and obstructions separately from the repos
 
 | Topic | Result |
 |---|---|
+| [Quantitative timing of the last Litt-game reversal](LittGameReversals/late-reversal-timing.md) | For Laschos’s coin pair, the last reversal is $(\sqrt2-1)/(8\delta)+O(1)$ at excess bias $\delta$ over the critical bias. Independent quantitative refinement; not a new resolution of the earlier question. [Exact checker](LittGameReversals/check-late-reversal.js). |
 | [Rajchgot-index generating-function denominator](RajchgotDenominator.md) | Dugan–Park–Selover equation (6) proved for all nonnegative deficit pairs, with a finite numerator procedure. [Article](RajchgotDenominator.tex), [checker](check-rajchgot-denominator.js). |
 | [Grid coloring without bichromatic paths on six vertices](GridP6ColorBound.md) | Every d-dimensional grid admits d+2 colors for k≥6; odd-dimensional parity-independent P5 construction obstructed; general P5 remains open. [Checker](check-grid-P6-colors.js). |
 | [Edge-distinguishing thresholds and counts of two-generator circulants](CirculantEdgeDistinguishingCounts.md) | Both parts of Slimani §12 direction 4 answered for every source-defined graph and subdivision: [threshold formula](CirculantEdgeDistinguishingThreshold.md), exact counts, five exceptional polynomials. [Article](CirculantEdgeDistinguishing.tex), [threshold checker](check-circulant-edge-threshold.js), [count checker](check-circulant-edge-counts.js). |
