@@ -1,0 +1,159 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue,urlcolor=blue}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newcommand{\T}{T}
+\title{Periods of Dynamic Seidel Switching on Complete Multipartite Graphs}
+\author{Andrew Caleshu}
+\date{December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We address the multipartite-period question of Gervacio and Detablan. Every positive integer occurs as the period of a complete multipartite graph under a modular switching rule. For $k\ge2$ this is achieved with $\lfloor5k/2\rfloor-1$ parts and $O(k^2)$ vertices, and also with every larger number of parts. We determine the attainable periods for each part count up to twelve using a finite symbolic certificate valid for arbitrary moduli. The minimum number of parts required for periods $3,4,5,6,8$ is respectively $6,5,11,8,11$. In particular this minimum is not monotone in the period. The construction is elementary; the small-part exclusion results are computer-assisted.
+\end{abstract}
+
+\section{Introduction and results}
+For a graph $G$, Seidel switching at $U\subseteq V(G)$ toggles adjacency precisely between $U$ and its complement. As in Gervacio and Detablan~\cite{GD}, the modular operator $T_{r,m}$ selects all vertices whose current degree is congruent to $r$ modulo $m$, then performs the switch. We assume $m\ge2$ and $0\le r<m$. Iterating this operator produces a finite orbit, with eventual period measured either on the original vertex labels or on isomorphism classes.
+
+Gervacio and Detablan describe the complete multipartite case in their Section 4.2 and ask in Section 8 how the possible periods depend on the number of parts. Our results show that every period occurs, and that the dependence on the part count is not monotone when expressed as the minimum number of parts for a given period.
+
+\begin{theorem}\label{thm:main}
+For each integer $k\ge2$ and every $\ell\ge\lfloor5k/2\rfloor-1$, there is a complete $\ell$-partite graph with at most $9k\ell$ vertices and period $k$ under a residue-zero modular rule, both on labels and up to isomorphism. Its transient is zero when $\ell=\lfloor5k/2\rfloor-1$ and one otherwise. For any complete $\ell$-partite starting graph and fixed modulus $m$, the labeled period is at most $2^{\min(m,\ell)-1}$.
+\end{theorem}
+
+\begin{theorem}\label{thm:spectrum}
+Over all positive part sizes and all modular rules, the exact eventual-period spectra for a given part count $\ell$ are as follows, on labels and up to isomorphism:
+\[
+\begin{array}{c|l}
+\ell&\text{Periods}\\\hline
+1,2&1\\
+3,4&1,2\\
+5&1,2,4\\
+6,7&1,2,3,4\\
+8,9,10&1,2,3,4,6\\
+11,12&1,2,3,4,5,6,8
+\end{array}
+\]
+The minimum part counts for periods $3,4,5,6,8$ are $6,5,11,8,11$, respectively.
+\end{theorem}
+
+\section{Reduction to residue classes}
+Write the original graph as $K_{n_1,\ldots,n_\ell}$. The selected set is always a union of original parts: vertices in each part have identical neighborhoods and hence identical degrees. The cumulative switching set records which original parts have been selected an odd number of times. It separates the parts into two groups; each group induces a complete multipartite graph and there are no edges between them. For a group whose total size is $S$, a vertex in an original part of size $n_i$ has degree $S-n_i$.
+
+Parts of equal size modulo $m$ have identical cumulative membership throughout: they start together, and on any step in which they are together their selection tests agree. Let $a_1,\ldots,a_h$ denote the distinct size residues and let $c_1,\ldots,c_h$ be their positive multiplicities. We call the collection of parts with a common residue a class. If one side is a set $U$ of classes, its total residue is $s(U)=\sum_{i\in U}c_i a_i$. The next step moves exactly the class with residue $s(U)-r$, if present in $U$. At most one class moves from each side. The two sides are unordered, so the grouping has at most $2^{h-1}$ possible states, where $h\le\min(m,\ell)$. This proves the bound in Theorem~\ref{thm:main}.
+
+\section{An arbitrary-period construction}
+For $k\ge2$ put $c_k=1$, and for $1\le i<k$ put $c_i=3$ if $i$ is odd and $c_i=2$ otherwise. Define integers
+\[
+a_1=1,\qquad a_{i+1}=(1-c_i)a_i\quad(1\le i\le k).
+\]
+The first $k$ terms are $1,-2,2,-4,4,-8,8,\ldots$ and $a_{k+1}=0$. The sum of multiplicities is $\lfloor5k/2\rfloor-1$.
+
+Set $q=\lfloor k/2\rfloor$, and choose $B=3^{h_0-1}$ to be the least power of three not smaller than $q$. Take $M=6B=2\cdot3^{h_0}$. Use $c_i$ original parts of size equal to the least positive residue of $a_i$ modulo $M$.
+
+\begin{lemma}
+The first $k$ terms have distinct nonzero residues modulo $M$.
+\end{lemma}
+\begin{proof}
+The even terms are signed powers $\pm2^j$, $1\le j\le q$, and are nonzero modulo $3^{h_0}$. If two such residues with different exponents coincide modulo $M$, squaring modulo $3^{h_0}$ gives $4^{|j-j'|}\equiv1$. The order of $4$ modulo $3^{h_0}$ is $3^{h_0-1}=B$: for $z\equiv1\pmod3$, the factorization of $z^3-1$ gives $v_3(z^3-1)=v_3(z-1)+1$, and the geometric sum shows that raising to an exponent prime to three preserves that valuation. Since $v_3(4-1)=1$, the order formula follows. But $0<|j-j'|<B$. Opposite signs with equal exponents are distinct since the modulus has an odd factor. Finally $a_1=1$ has odd residue modulo the even modulus, unlike all other terms.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}, construction]
+The total size is congruent to $\sum_i c_i a_i=\sum_i(a_i-a_{i+1})=1$. Apply $T_{0,M}$. At time $j$ for $0\le j<k$, let the first side consist precisely of classes $1,\ldots,j$. Its residue is $1-a_{j+1}$, while the other side has residue $a_{j+1}$. The latter therefore moves precisely class $j+1$. For $j>0$, the first residue is odd and is not $1$ modulo $M$. Its only odd class is class 1, of residue 1, so the first side moves nothing. At $j=0$ the first side is empty. Induction therefore gives exactly the prefix groupings at steps $0,1,\ldots,k$, with the final all-class grouping equal to the initial graph. The intermediate prefixes are all distinct up to complement, yielding labeled period $k$.
+
+For $1\le j\le k-2$ both sides contain at least two original parts and induce connected components. A complete multipartite component determines its multiset of part sizes (nonadjacency identifies the parts). Since distinct residue classes have distinct positive sizes, an isomorphism recovers the two class groupings up to exchange. Thus these states are distinct. At $j=k-1$ the final singleton class forms isolated vertices, distinguishing this state from all earlier ones. The initial graph is connected, whereas every noninitial state is disconnected. The isomorphism period is also $k$.
+
+To increase the number of parts to $\ell$, append the requisite number of parts of size $M$. These form one zero-residue class. If this class is nonempty then, during the first $k$ switches, it is on the unswitched side of nonzero residue and does not move. At time $k$ the original classes are together, of total residue 1, and the added zero class is on the opposite side. The next step moves class 1 and the zero class. The resulting grouping is the complement of that at time 1, hence the same graph. For times 1 through $k-1$, both sides induce connected multipartite components and their part sizes identify the class groupings. At time $k$ one component contains every original part, and the other side has only the added class (isolated vertices if there is only one added part). All these $k$ states are distinct up to exchange of components, and disconnected, unlike time 0. Thus the transient is one and the period $k$, in both senses.
+
+Since $B<3q$ and $q\le k/2$, we have $M\le9k$, and each part has size at most $M$. The bound on vertices follows.
+\end{proof}
+
+For example, $k=3$ yields $K_{1,1,1,4,4,2}$ with rule $T_{0,6}$: the edge set returns after three switches. The next section establishes that six parts are necessary.
+
+\section{A certificate valid over all moduli}
+For one or two original parts no nontrivial cycle exists: in the bipartite case, if exactly one original part is selected, the graph becomes empty and remains empty. With three parts there are at most three residue classes. The tripartite analysis of~\cite[Section 4.2]{GD} gives periods at most two. For four or more parts we use the following exact enumeration, which does not bound the modulus or the sizes.
+
+Fix an integer partition $c=(c_1,\ldots,c_h)$ of $\ell$. This lists all multiplicities up to renaming residue classes. Treat the residues and the rule as an unknown vector $x=(a_1,\ldots,a_h,r)$ modulo an arbitrary $m$. For a set $U$ and $i\in U$ put
+\[
+u(U,i)=(c_j\mathbf{1}_{j\in U}-\mathbf{1}_{j=i})_{j=1}^h\ \mathbin{\|}\ (-1).
+\]
+Class $i$ moves if and only if $u(U,i)x=0$ modulo $m$. Normalize a grouping by complementing all bits whenever the first bit is one. Starting with the zero grouping and disequalities $a_i-a_j\ne0$, enumerate every branch by choosing at most one selected class on each side (including the choice of none). Append its selection equality and all other nonselection disequalities. Flip the selected bits, normalize, and recurse until a grouping repeats. The difference of its two visit indices is the candidate period. A true orbit follows a branch of this tree for its fixed parameters.
+
+We prune a branch only when a required nonzero row lies in the integer span of the required zero rows. This is sound for every modulus: an integer linear combination of zero congruences is zero modulo $m$. To compute this span, use integer row swaps, sign changes and addition of integer multiples of other rows to obtain an echelon basis. At each column, Euclidean division of pivot entries followed by swaps reduces the nonzero entries below the pivot to zero. All operations preserve the integer row span. For a membership test, subtract the required multiple of each pivot row from left to right; reject membership when the leading coefficient is not divisible by the pivot. Accept only when the residual is zero. No division of congruences is used. Invalid branches may survive, but no true orbit is removed. The depth cannot exceed $2^{h-1}+1$, even without pruning.
+
+The exact integer-arithmetic implementation is linked in the reproducibility statement. Table~\ref{tab:counts} gives the full replay totals, including every retained repeated-state leaf. These counts certify upper bounds, not the number of realizable parameter choices. Since the isomorphism period divides the labeled period~\cite[Proposition 2.3]{GD} and the period sets are closed under taking divisors, the bounds hold in both senses.
+
+\begin{table}[ht]
+\centering\scriptsize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{rrrrrrrrrrr}
+\toprule
+$\ell$&Partitions&Nodes&Pruned&$p=1$&$p=2$&$p=3$&$p=4$&$p=5$&$p=6$&$p=8$\\
+\midrule
+4&5&131&209&37&46&0&0&0&0&0\\
+5&7&349&793&90&115&0&7&0&0&0\\
+6&11&968&3073&226&287&1&39&0&0&0\\
+7&15&2612&10698&522&776&8&143&0&0&0\\
+8&22&7026&35140&1419&1895&36&427&0&5&0\\
+9&30&19891&118081&4394&4732&140&1157&0&64&0\\
+10&42&55635&383947&12794&12217&373&3064&0&375&0\\
+11&56&160219&1284716&37740&31552&804&9333&4&1783&44\\
+12&77&478457&4429177&114281&84838&1363&28289&130&7305&575\\
+\bottomrule
+\end{tabular}
+\caption{Symbolic exhaustion totals. Nodes include terminal repeats.}\label{tab:counts}
+\end{table}
+
+\section{Witnesses and sharp minimums}
+Period one occurs on a regular graph. For each $\ell\ge3$, period two occurs on $\ell-1$ singleton parts plus one part of size $\ell-1$ under $T_{0,\ell-1}$. The large part is isolated on the first step, then rejoined on the second. These two graphs are not isomorphic.
+
+Table~\ref{tab:witness} provides all remaining attainable periods through twelve parts. In each row the listed sizes determine the complete multipartite starting graph; repeated sizes are abbreviated using exponents in parentheses to denote multiplicity. Direct vertex-adjacency iteration, independently of the symbolic grouping calculation, confirms the first repeat is at time $\mu+p$ and equals the state at $\mu$, with distinct degree multisets at all earlier times. This proves the exact isomorphism periods as well. As one compact example, the five-part $K_{4,1,1,3,3}$ under $T_{1,4}$ has successive edge counts $54,18,22,34,54$, with the last graph equal to the first.
+
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{rrlrrr}
+\toprule
+$\ell$&$p$&Part sizes&$m$&$r$&$\mu$\\
+\midrule
+5&4&$4,1^{(2)},3^{(2)}$&4&1&0\\
+6&3&$1^{(3)},2,3^{(2)}$&5&0&0\\
+6&4&$1^{(2)},2^{(2)},3^{(2)}$&4&1&0\\
+7&3&$1^{(4)},2^{(2)},3$&5&0&0\\
+7&4&$5,1^{(4)},2^{(2)}$&5&2&0\\
+8&3&$1^{(5)},2^{(2)},4$&6&0&0\\
+8&4&$1^{(5)},2^{(2)},3$&5&0&0\\
+8&6&$1^{(3)},2,4^{(2)},6^{(2)}$&8&0&0\\
+9&3&$1^{(6)},2^{(2)},5$&7&0&0\\
+9&4&$1^{(6)},2^{(2)},4$&6&0&0\\
+9&6&$7,1^{(3)},2^{(3)},5^{(2)}$&7&4&0\\
+10&3&$1^{(5)},2^{(2)},3^{(2)},4$&6&0&3\\
+10&4&$1^{(6)},2^{(2)},3^{(2)}$&4&1&0\\
+10&6&$1^{(5)},5^{(2)},8^{(2)},9$&9&5&0\\
+11&3&$1^{(3)},2,3^{(7)}$&5&0&0\\
+11&4&$4^{(3)},1^{(2)},3^{(6)}$&4&1&0\\
+11&6&$7,1^{(4)},2^{(3)},3^{(3)}$&7&3&0\\
+11&5&$1^{(3)},2^{(3)},5^{(2)},7^{(2)},4$&9&0&0\\
+11&8&$1^{(4)},5^{(2)},7^{(2)},9^{(2)},3$&10&0&0\\
+12&3&$1,2^{(2)},3^{(9)}$&5&0&0\\
+12&4&$4^{(4)},1^{(2)},3^{(6)}$&4&1&0\\
+12&5&$1^{(3)},2^{(3)},4^{(3)},5,7^{(2)}$&9&0&0\\
+12&6&$7,1^{(5)},2^{(4)},3^{(2)}$&7&3&0\\
+12&8&$9,1^{(2)},2^{(4)},3^{(2)},8^{(3)}$&9&3&0\\
+\bottomrule
+\end{tabular}
+\caption{Explicit witnesses; $\mu$ is transient length.}\label{tab:witness}
+\end{table}
+
+Together with the exhaustive upper bounds, these witnesses prove Theorem~\ref{thm:spectrum}. In particular a six-cycle is possible with fewer parts than a five-cycle. The minimum number of vertices for a given period is a different question, not addressed here.
+
+\section{Further directions}
+The upper bound on the requisite part count grows linearly with the desired period. The exact minimum function for arbitrary periods remains undetermined. It would be interesting to derive general lower bounds sharper than the bound based on the number of grouping states, or to replace the symbolic enumeration by mathematical classification arguments. The independent question concerning periods of fans under a fixed rule is not settled here.
+
+\paragraph{Reproducibility and disclosure.}
+The proofs and computations were developed with AI assistance and are offered for mathematical review. The symbolic certificate uses exact integer arithmetic; the explicit witnesses are checked by direct adjacency iteration. Source code: \href{https://github.com/Caleshu/math-conjectures/blob/main/ResearchNotes/check-dynamic-seidel-small-parts.js}{four and five parts}; \href{https://github.com/Caleshu/math-conjectures/blob/main/ResearchNotes/check-dynamic-seidel-6-to-10.js}{six through ten parts}; \href{https://github.com/Caleshu/math-conjectures/blob/main/ResearchNotes/check-dynamic-seidel-11-to-12.js}{eleven and twelve parts}. No claim of formal proof-assistant verification or independent human peer review is made.
+
+\begin{thebibliography}{1}
+\bibitem{GD} S. V. Gervacio and D. S. Detablan, \emph{Dynamic Seidel Switching}, arXiv:2612.27647v1, 2026. \url{https://arxiv.org/abs/2612.27647}.
+\end{thebibliography}
+\end{document}
