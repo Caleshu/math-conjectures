@@ -665,3 +665,9 @@ title = "Gałązka–Wdowicka’s one-leaf certified-domination counting questio
 category = "proved"
 result = "Exact counting is #P-complete even on connected bipartite bases of degrees two and three; the reduction from #BIS preserves the count."
 verification = "Written proof; independent AI proof audit; not Lean-verified"
+
+[LvZhouAldousTransition]
+title = "Lv–Zhou Problem 7.2: exact Aldous eigenvalue transition"
+category = "proved"
+result = "Explicit O(n^(2/3))-step integer recurrence locates the lexicographic transition; equality is impossible for sufficiently large n in the exceptional regime."
+verification = "Written proof; exact arithmetic replays; independent AI audit; not Lean-verified"

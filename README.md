@@ -5,6 +5,8 @@ Conjectures I'm working on, each with an informal write-up and a formal statemen
 
 See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and reproducible checks.
 
+**[Lv–Zhou’s exact eigenvalue transition (Problem 7.2)](ResearchNotes/LvZhouAldousTransition.md) is settled.** A fast explicit recurrence finds the adjacent transition words and proves no equality can occur for sufficiently large n.
+
 **[Gałązka–Wdowicka’s one-leaf counting question](ResearchNotes/OneLeafCertifiedDominationCounting.md) is settled.** Counting minimum certified dominating sets is #P-complete even on connected bipartite bases of degrees two and three.
 
 **[Both parts of Laschos’s Litt-game reversal question are answered](ResearchNotes/LittGameReversals/).** Two equally probable coin patterns swap the advantage twice, and a second or later reversal can occur arbitrarily late. Nevertheless, at each fixed word length the number of reversals has a finite uniform bound, independent of alphabet size and letter probabilities.
@@ -109,7 +111,7 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 
 | ✅ Proved (true) | ❌ Disproved (false) | ⏳ Open |
 |:-:|:-:|:-:|
-| **60** | **36** | **29** |
+| **61** | **36** | **29** |
 
 *Verification* says how a result is known. **Lean-verified**: checked by the Lean kernel. **Computer-assisted / computer-checked**: an exact computation, reproducible from the folder. **AI research**: produced by MathResearchLab's AI agents and not yet checked by a human. Treat it as a lead, not a theorem. Problems marked 🤖 were found and researched by MathResearchLab (`platform/`). New folders are picked up automatically. To change a problem's category or summary, edit `problems.toml`.
 
@@ -154,6 +156,7 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 | [Kuca's conjecture, V(2,5)](Conjectures/KucaV25/) | **Proved** for n = 5: even terms are 2, 10, 52 (period 694 from 2131) | Computer-assisted; Lean formalization in progress |
 | [Laschos’s Litt-game reversal question (Section 12, Question 2)](Conjectures/LittGameReversals/) | Both parts affirmative: multiple reversals and arbitrary delay; a finite universal number of reversals at each fixed word length. | Exact examples; AI-reviewed analytic argument; not Lean-verified |
 | [Local Irregularity Conjecture, subcubic](Conjectures/LocalIrregularity/) | **Proved, sharp**: every decomposable subcubic graph has a locally irregular edge-coloring with at most three colors. | Independent proof audit; Lean-checked local certificates |
+| [Lv–Zhou Problem 7.2: exact Aldous eigenvalue transition](Conjectures/LvZhouAldousTransition/) | Explicit O(n^(2/3))-step integer recurrence locates the lexicographic transition; equality is impossible for sufficiently large n in the exceptional regime. | Written proof; exact arithmetic replays; independent AI audit; not Lean-verified |
 | [Mandal's modified totient: at most four distinct primes](Conjectures/MandalPhiPlusFourPrimeRange/) | 4 is the only composite solution within this prime-factor range. General existence remains open. | Proof and exhaustive exact finite reduction |
 | [Li–Yang–Xu–Jin’s dissociation equality question](Conjectures/LiYangXuJinDissociationEquality/) | Every equality graph has minimum order; on each pentagon its exposed dissociation vertex pairs by a bridge with the exposed vertex of another pentagon. | Written structural proof and independent review; not Lean-verified |
 | [Bergeron–Ceballos–Küstner’s rational q-FiboCatalan positivity](Conjectures/RationalQFiboCatalanPositivity/) | For gcd(m,n) equal to 1 or 2, the rational q-FiboCatalan polynomial has nonnegative integer coefficients. | Written graded complete-intersection proof; independently reviewed, not Lean-verified |

@@ -4,6 +4,7 @@ These write-ups record scoped results and obstructions separately from the repos
 
 | Topic | Result |
 |---|---|
+| [Exact Aldous eigenvalue transition](LvZhouAldousTransition.md) | Full solution of Lv–Zhou Problem 7.2: strict transition, no equality and sublinear prefix recurrence. [Article](AldousTransition.tex). |
 | [One-leaf certified domination counting](OneLeafCertifiedDominationCounting.md) | Full resolution of Gałązka–Wdowicka's bipartite fixed-leaf question, including connected subcubic bases. [Article](OneLeafCertifiedDominationCounting.tex). |
 | [Dynamic Seidel switching: arbitrary multipartite periods](DynamicSeidelMultipartitePeriods.md) | Every positive period occurs with floor(5k/2)−1 or any larger part count and O(kℓ) vertices. Exact spectra through twelve parts over all moduli; minimum part counts for periods 3,4,5,6,8 are 6,5,11,8,11 (not monotone). [Article](MultipartiteSwitchingPeriods.tex). General minimum-part function remains open. |
 | [Dynamic Seidel switching: unbounded fixed-rule fan periods](DynamicSeidelFanPeriods.md) | Every fan F_(8t+7) under T_(3,4) is periodic with equal labeled/isomorphism periods at least 4t+5; exact polynomial criterion and parity. [Consolidated article](MultipartiteSwitchingPeriods.tex). Full fan spectrum remains open. |
