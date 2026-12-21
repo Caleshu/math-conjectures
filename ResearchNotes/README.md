@@ -4,6 +4,7 @@ These write-ups record scoped results and obstructions separately from the repos
 
 | Topic | Result |
 |---|---|
+| [Rainbow-partition anti-Ramsey formula](RainbowPartitionAntiRamseyLargeOrders.md) | Janjić–Kamčev–Tukara Question 6.1 proved for every n≥32; remaining small orders still open. |
 | [Sharp four-point two-cover bound](MinimalFourPointTwoCovers.md) | Bai–Gu–Patkós–Zang Conjecture 2.1 for p=i=2: sharp asymptotic k^4/16 and exact even-k bound. General parameters remain open. |
 | [Exact five-vertex degree-monotone saturation](DegreeMonotoneP5Saturation.md) | All-order formula, four remaining residues and n=9 exception. [Article](DegreeMonotoneP5Saturation.tex) and [checker](check-dm5-saturation.js). |
 | [Exact Aldous eigenvalue transition](LvZhouAldousTransition.md) | Full solution of Lv–Zhou Problem 7.2: strict transition, no equality and sublinear prefix recurrence. [Article](AldousTransition.tex). |
