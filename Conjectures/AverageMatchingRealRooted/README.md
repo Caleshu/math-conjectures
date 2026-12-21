@@ -1,0 +1,5 @@
+# Mira-Albanés Conjecture 6.6: averaged acyclic-orientation matching determinants
+
+**Status: Proved.** [Original conjecture](https://arxiv.org/html/2612.29742v1#S6) asks if the matching determinant averaged over vertex labellings has only real zeros. A stronger multivariate claim holds for all finite graphs and real symmetric edge weights. The proof chooses labels independently in a finite set, represents their determinant average by differentiating a Hermitian block matrix determinant, and takes the no-tie limit. The block selection lemma is also a special case of Ravichandran's earlier strongly Rayleigh sampling theorem; no general theorem priority claim.
+
+[Proof](../../ResearchNotes/AverageMatchingRealRooted.md), [LaTeX article](../../ResearchNotes/AverageMatchingRealRooted.tex), [exact supplementary checker](../../ResearchNotes/check-block-determinants.py). The limited supported-matrix consequence of Remark 6.7 is discussed in the proof; automorphism-equivariance and nonzero weight on every edge are not asserted. AI-assisted written argument, not Lean-formalized or human-refereed.

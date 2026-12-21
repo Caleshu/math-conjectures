@@ -697,3 +697,9 @@ title = "Dugan–Park–Selover’s Rajchgot generating-function denominator con
 category = "proved"
 result = "For every fixed nonnegative i,j, (1−2x)^(i+1)(1−x)^j V_{i,j}(x) is an integer polynomial."
 verification = "Written all-parameter cutoff and compression proof; independent exact coefficient checks; not Lean-verified"
+
+[AverageMatchingRealRooted]
+title = "Mira-Albanés Conjecture 6.6: averaged acyclic-orientation matching determinants"
+category = "proved"
+result = "Real-rooted for every finite graph; multivariate determinant average is real stable. Supported weighted matching representation (zeros allowed)."
+verification = "Written proof via block derivatives and discrete-label limit; exact 150 checks; not Lean-verified."
