@@ -4,7 +4,7 @@ These write-ups record scoped results and obstructions separately from the repos
 
 | Topic | Result |
 |---|---|
-| [Dynamic Seidel switching: arbitrary multipartite periods](DynamicSeidelMultipartitePeriods.md) | Every positive period occurs; explicit residue-zero construction with floor(5k/2)−1 parts for period k≥2, and a fixed-modulus upper bound. Optimal period versus part count remains open. |
+| [Dynamic Seidel switching: arbitrary multipartite periods](DynamicSeidelMultipartitePeriods.md) | Every positive period occurs with floor(5k/2)−1 parts and O(k²) vertices; five parts are necessary and sufficient for exact period four across all modular rules. The general minimum-part function remains open. |
 | [Dynamic Seidel path-period parity](DynamicSeidelPathPeriodParity.md) | Explicit squarefree Fibonacci-polynomial formula and exact power of two in the period; odd part still open. |
 | [Litt’s game: strict-half partial results](LittGameReversals/strict-half-partial.md) | Two uniform-in-horizon analytic regimes for Laschos’s Question 1 (strong bias without a heavy-only cross-extension, and distinct single non-heavy letters); the unrestricted question remains open. |
 | [Litt’s game: multiple reversals](LittGameReversals/) | Answers both parts of Laschos’s Question 2: multiple reversals, arbitrary delay, and a uniform bound for each word length over all letter laws. |
