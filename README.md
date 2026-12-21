@@ -17,7 +17,7 @@ See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and rep
 
 **[Gałązka–Wdowicka’s one-leaf counting question](ResearchNotes/OneLeafCertifiedDominationCounting.md) is settled.** Counting minimum certified dominating sets is #P-complete even on connected bipartite bases of degrees two and three.
 
-**[Both parts of Laschos’s Litt-game reversal question are answered](ResearchNotes/LittGameReversals/).** Two equally probable coin patterns swap the advantage twice, and a second or later reversal can occur arbitrarily late. Nevertheless, at each fixed word length the number of reversals has a finite uniform bound, independent of alphabet size and letter probabilities.
+**[Litt’s game: independent reversal proofs and arbitrary delay](ResearchNotes/LittGameReversals/).** Laschos’s [earlier v2 (December 18, 2026), §14](https://arxiv.org/html/2612.29309v2#S14) already establishes multiple reversals and an explicit uniform bound. This note gives independent proofs and examples, including an arbitrarily late second or later reversal.
 
 **[Completely mobile convex segment disjointness graphs](ResearchNotes/CompletelyMobileConvexSegments/).** Exact number for every convex polygon: five holes suffice from 17 vertices, whereas six are necessary and sufficient for 12–16. [Five holes also suffice for arbitrary point sets with at least 17 full-hull vertices](ResearchNotes/CompletelyMobileConvexSegments/full-hull-threshold.md), exactly with up to three interior points. [The exact completely mobile number is now determined for every double chain (N−5 from order 14)](ResearchNotes/CompletelyMobileConvexSegments/double-chains.md). [For ordinary mobility, nine convex points suffice for N−9 and eleven suffice for the sharp uniform N−6 bound](ResearchNotes/CompletelyMobileConvexSegments/ordinary-nonagon.md), scoped improvements to Question 7.7. [Universal bound N−9 now holds from 33 points, N−7 from 124, and sharp worst-case N−5 from 965](ResearchNotes/CompletelyMobileConvexSegments/ordinary-separated-blocks.md). [Nine holes suffice for every set with at least eight full-hull vertices](ResearchNotes/CompletelyMobileConvexSegments/ordinary-octagon.md).
 
@@ -119,7 +119,7 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 
 | ✅ Proved (true) | ❌ Disproved (false) | ⏳ Open |
 |:-:|:-:|:-:|
-| **64** | **37** | **29** |
+| **63** | **37** | **29** |
 
 *Verification* says how a result is known. **Lean-verified**: checked by the Lean kernel. **Computer-assisted / computer-checked**: an exact computation, reproducible from the folder. **AI research**: produced by MathResearchLab's AI agents and not yet checked by a human. Treat it as a lead, not a theorem. Problems marked 🤖 were found and researched by MathResearchLab (`platform/`). New folders are picked up automatically. To change a problem's category or summary, edit `problems.toml`.
 
@@ -162,7 +162,6 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 | [Graffiti.pc Conjecture 412e](Conjectures/Graffiti412e/) | A leaf swap in a maximum independent set proves the support-neighborhood degree bound. | Written proof; not Lean-verified |
 | [Graffiti.pc Conjecture 416](Conjectures/Graffiti416/) | A sharp stronger inequality removes the subtraction of two. | Written proof; independent mathematical check |
 | [Kuca's conjecture, V(2,5)](Conjectures/KucaV25/) | **Proved** for n = 5: even terms are 2, 10, 52 (period 694 from 2131) | Computer-assisted; Lean formalization in progress |
-| [Laschos’s Litt-game reversal question (Section 12, Question 2)](Conjectures/LittGameReversals/) | Both parts affirmative: multiple reversals and arbitrary delay; a finite universal number of reversals at each fixed word length. | Exact examples; AI-reviewed analytic argument; not Lean-verified |
 | [Local Irregularity Conjecture, subcubic](Conjectures/LocalIrregularity/) | **Proved, sharp**: every decomposable subcubic graph has a locally irregular edge-coloring with at most three colors. | Independent proof audit; Lean-checked local certificates |
 | [Lv–Zhou Problem 7.2: exact Aldous eigenvalue transition](Conjectures/LvZhouAldousTransition/) | Explicit O(n^(2/3))-step integer recurrence locates the lexicographic transition; equality is impossible for sufficiently large n in the exceptional regime. | Written proof; exact arithmetic replays; independent AI audit; not Lean-verified |
 | [Mandal's modified totient: at most four distinct primes](Conjectures/MandalPhiPlusFourPrimeRange/) | 4 is the only composite solution within this prime-factor range. General existence remains open. | Proof and exhaustive exact finite reduction |
@@ -269,6 +268,8 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 | [Van Rees's obstruction for full queen placements on a non-toroidal cube](Conjectures/VanReesSObstruction/) 🤖 | AI research run finished; see the folder's report. | AI research (not human-reviewed) |
 
 ## 📝 Notes and handoffs
+
+- [Litt’s game: independent reversal results](Conjectures/LittGameReversals/): Laschos’s December 18 revision proved both parts first; independent proofs, examples and arbitrary-delay strengthening retained.
 
 - [A000247: Unit-primitive matrix identity](Conjectures/A000247N2N/): Resolved by a short walk count; listed as a reference identity, not as a new research result.
 - [A000332: Adamson’s generating-function product](Conjectures/A000332BinomialCoefficientBinomial/): Resolved by telescoping the finite geometric sums; listed as a reference identity.

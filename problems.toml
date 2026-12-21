@@ -656,8 +656,8 @@ verification = "Written proof using the cutoff exchanges; not Lean-verified"
 
 [LittGameReversals]
 title = "Laschos’s Litt-game reversal question (Section 12, Question 2)"
-category = "proved"
-result = "Both parts affirmative: multiple reversals and arbitrary delay; a finite universal number of reversals at each fixed word length."
+category = "notes"
+result = "Independent proofs of both affirmative answers; Laschos v2 (Dec 18, 2026), §14, predates this work. Arbitrary delay and additional examples retained."
 verification = "Exact examples; AI-reviewed analytic argument; not Lean-verified"
 
 [OneLeafCertifiedDominationCounting]

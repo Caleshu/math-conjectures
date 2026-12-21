@@ -1,6 +1,6 @@
 # Two reversals in Litt's game
 
-**Resolved:** both parts of [Vaios Laschos, arXiv:2612.29309v1, Section 12, Question 2](https://arxiv.org/html/2612.29309v1#S12). Multiple reversals exist, but every fixed word length has a finite uniform bound on the number of reversals, independent of alphabet size and positive letter probabilities. No literary priority or formal verification claim.
+**Independent proofs of both parts** of [Vaios Laschos, arXiv:2612.29309v1, Section 12, Question 2](https://arxiv.org/html/2612.29309v1#S12). Multiple reversals exist, but every fixed word length has a finite uniform bound on the number of reversals, independent of alphabet size and positive letter probabilities. **Prior work update (December 21, 2026):** [Laschos v2, submitted December 18, §14](https://arxiv.org/html/2612.29309v2#S14), already proves both affirmative answers, with an explicit bound in Theorem 36. That version predates this note. Our proofs, examples and arbitrary-delay theorem are retained as independent work; no priority or formal verification claim.
 
 Toss a coin with heads probability 293/1000. Alice counts HTTTTH and Bob counts TTHHTT, including overlapping occurrences in the same string. Both words have the same probability in any six-toss window.
 
@@ -22,4 +22,4 @@ The [expanded paper](full-paper.tex) proves existence of a finite uniform bound 
 
 ## Separate question: strict winning probability below one half
 
-[Two sufficient regimes for Laschos’s Question 1](strict-half-partial.md), independently audited after a grant run. The unrestricted strict-half question remains open; this does not modify the completed Question 2 result.
+[Two sufficient regimes for Laschos’s Question 1](strict-half-partial.md), independently audited after a grant run. The unrestricted strict-half bound was also proved in [Laschos v2](https://arxiv.org/abs/2612.29309v2); these two regimes remain independent restricted arguments.

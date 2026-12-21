@@ -1,5 +1,7 @@
 # Two sufficient regimes for the strict-half bound in Litt's game
 
+**Prior work update (December 21, 2026):** [Laschos v2](https://arxiv.org/abs/2612.29309v2), submitted December 18, proves the general strict-half bound for words of length at least two. The restricted arguments below are retained as independent work.
+
 **Scope.** This partially answers [Laschos, Question 1, §12](https://arxiv.org/html/2612.29309v1#S12), concerning absolute winning probabilities, not Question 2 on reversals. Let A and B be distinct words of common length ℓ and common probability π under a positive i.i.d. finite alphabet law. Their weighted self-overlap polynomials differ. Let c be the most probable letter, of probability p, and q=1−p. Occurrences may overlap and are counted in the same string. We prove both strict winning probabilities are below 1/2 at every horizon in either of these regimes:
 
 1. p≥0.99, at least one word has two or more letters other than c, and neither direction of proper cross-overlap appends exclusively copies of c.
@@ -60,4 +62,4 @@ The identities in this case were additionally checked exactly on 715 placements 
 
 ## Status
 
-Astra's grant-funded attempt supplied several promising reductions and reached its output cap. The two regimes above were independently reconstructed and audited; the first uses a sharper elementary estimate and deliberately excludes the cancellation regime. The attempt's truncated claims about all sufficiently long words and about the full near-cancellation case are not asserted here. Question 1 remains open in general; these results do not affect the earlier Question 2 answer. No Lean formalization or human review is claimed.
+Astra's grant-funded attempt supplied several promising reductions and reached its output cap. The two regimes above were independently reconstructed and audited; the first uses a sharper elementary estimate and deliberately excludes the cancellation regime. The attempt's truncated claims about all sufficiently long words and about the full near-cancellation case are not asserted here. These regimes do not cover the general case, which was proved in Laschos v2, cited above. No Lean formalization or human review is claimed.
