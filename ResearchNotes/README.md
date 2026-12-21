@@ -5,7 +5,7 @@ These write-ups record scoped results and obstructions separately from the repos
 | Topic | Result |
 |---|---|
 | [Counterexamples to recursively doubled chromatic equality](VoloshinDoublingCounterexamples.md) | Gionfriddo–Voloshin Problem 2 disproved at every h≥11; exact feasible set {h−1,h}, minimal order 2047. [Article](VoloshinDoublingCounterexamples.tex), [construction certificate](check-voloshin-doubling.js), [minimality checker](check-voloshin-1023.js). |
-| [Rainbow-partition anti-Ramsey formula](RainbowPartitionAntiRamseyLargeOrders.md) | Janjić–Kamčev–Tukara Question 6.1 proved for every n≥32; remaining small orders still open. |
+| [Rainbow-partition anti-Ramsey formula](RainbowPartitionAntiRamseyLargeOrders.md) | Janjić–Kamčev–Tukara Question 6.1 proved for every n≥20 and n=16; remaining small orders open. [Exact finite checker](check-rainbow-partition-finite.js). |
 | [Sharp four-point two-cover bound](MinimalFourPointTwoCovers.md) | Bai–Gu–Patkós–Zang Conjecture 2.1 for p=i=2: sharp asymptotic k^4/16 and exact even-k bound. General parameters remain open. |
 | [Exact five-vertex degree-monotone saturation](DegreeMonotoneP5Saturation.md) | All-order formula, four remaining residues and n=9 exception. [Article](DegreeMonotoneP5Saturation.tex) and [checker](check-dm5-saturation.js). |
 | [Exact Aldous eigenvalue transition](LvZhouAldousTransition.md) | Full solution of Lv–Zhou Problem 7.2: strict transition, no equality and sublinear prefix recurrence. [Article](AldousTransition.tex). |

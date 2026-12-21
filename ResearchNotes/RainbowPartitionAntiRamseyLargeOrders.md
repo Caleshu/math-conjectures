@@ -1,11 +1,12 @@
-# The rainbow-partition anti-Ramsey formula for all orders at least 32
+# The rainbow-partition anti-Ramsey formula for all orders at least 20, and order 16
 
-**Scope.** Janjić, Kamčev and Tukara, [Anti-Ramsey problems for matchings, partitions and linear equations](https://arxiv.org/html/2612.30376v1#S6), Question 6.1. This AI-assisted proof establishes the proposed formula for **every \(n\ge32\)**. Orders below 32 not already covered by the source remain to be settled; the original all-orders question is not marked solved. No human review, formal verification or priority claim is made.
+**Scope.** Janjić, Kamčev and Tukara, [Anti-Ramsey problems for matchings, partitions and linear equations](https://arxiv.org/html/2612.30376v1#S6), Question 6.1. This AI-assisted proof establishes the proposed formula for **every \(n\ge20\), as well as \(n=16\)** (the uniform proof covers \(n\ge32\), and Section 7 supplies exact finite certificates for order 16 and orders 20–31). Other orders below 20 not already covered by the source remain to be settled; the original all-orders question is not marked solved. No human review, formal verification or priority claim is made.
 
 Let \(a^*(n)\) be the maximum number of colors used on nonempty proper subsets of \([n]\) with no rainbow partition. Put \(m=\lceil n/2\rceil\), and let \(c(m)\) denote the maximum number of colors on nonzero residues mod \(m\) avoiding any rainbow zero-sum sequence. The source proves the lower bound and evaluates \(c(m)\) (Theorem 4.3 and Proposition 4.6), so it suffices to show
 \[
-a^*(n)\le \binom{n-1}{m}+c(m),\qquad n\ge32.
+a^*(n)\le \binom{n-1}{m}+c(m).
 \]
+Sections 1–6 treat \(n\ge32\); Section 7 handles the additional finite orders.
 
 ## 1. A weighted circular-order bound
 
@@ -112,4 +113,105 @@ If \(t\le k-3\), then \(s\le p\); hence \(w_t\le k(k-1)(k-2)/[(k+1)(k+2)(k+3)]\l
 
 The weighted-pair, capacity and common-padding inequalities were also independently replayed with exact integer binomials for both parities, \(16\le k\le120\), covering 48,488 compatible size pairs. This is a check, not the reason for the all-orders result.
 
-**Remaining work:** the small orders \(5\le n<32\) where not already established in the source. A finite range is left, rather than an unbounded asymptotic gap.
+## 7. Finite improvement: all orders 20–31 and order 16
+
+The following exact verification extends the formula to all \(n\ge20\) and also proves the case \(n=16\), leaving only orders \(7\le n\le19\), other than 16, where not already resolved. It combines a finite weighted circular-order calculation with two sharper counting arguments. It does not enumerate arbitrary colourings.
+
+### 7.1 A finite circular-order certificate
+
+For each \(n\) in the table below put \(k=\lfloor n/2\rfloor\), \(m=\lceil n/2\rceil\), \(h=\lfloor m/2\rfloor\), \(Z=\binom nk\). Take all cyclic intervals of lengths \(h+1,\ldots,k\) on the \(n\) points. Two intervals are compatible unless one contains the other, or they are disjoint of lengths \(s\le t\) with \(2s+t>n\). Section 1 proves that the large representatives appearing in any circular order form a clique in this compatibility graph.
+
+Choose the positive rational gap \(g=G/1000\) listed in the table. Assign integer weight \(1000\binom nj\) to a length-\(j\) interval for \(j<k\), and weight \((1000-G)Z\) to a length-\(k\) interval. We certify that every clique containing no three intervals that partition all \(n\) points has total weight at most \(k(1000-G)Z\). Equivalently its original normalized weight is at most \(k(1-g)+gl\) where \(l\) is its number of top intervals. Taking expectations, as in Section 1, proves
+\[
+M\le B-g(B-a),\qquad B=\binom{n-1}{k-1}.
+\]
+
+Here is the exhaustive algorithm used in the [standalone exact checker](check-rainbow-partition-finite.js). By rotation, any nonempty clique can be rotated so that one of its longest intervals begins at 0. For each possible longest length, include that interval and take as candidates its compatible intervals of no greater length. Recursively branch by including a candidate and intersecting the remaining candidates with its compatibility neighbors, then deleting that candidate before continuing. If a newly included interval and an earlier included one are disjoint, remove their union-complement from the candidates if that complement is itself a listed interval: the three would form a forbidden rainbow partition. For a pruning bound, greedily partition the remaining candidates into independent sets in the compatibility graph. A clique can take at most one per independent set, so its additional weight is at most the sum of the largest weights in those sets. Store candidates grouped by these independent sets in order, with the cumulative weight of full groups as a valid bound for each prefix. Traverse the grouped list backwards, deleting each processed candidate; prune if its prefix bound plus the already included weight is at most the claimed budget. Check the included weight at every node. These operations cover every allowed clique (the empty one is trivial) and each weight prune is justified solely by an upper bound. The checker uses BigInt masks and integer weights exactly. No optimization solver or external data is used. The optional reverse-greedy ordering was independently replayed for every instance, reaching the same bounds and charge conclusions with a different search tree.
+
+### 7.2 Improved failure charge by nested chains
+
+As in Sections 2–4, assume \(M+q>B+c(m)\). Set \(\eta=1-a/B\). The finite circular bound and integrality imply
+\[
+q\ge c(m)+1,\qquad
+0\le\eta\le\frac{q-c(m)-1}{gB}.
+\]
+Use the exact partner ratios instead of \(6R\):
+\[
+P=\sum_{s=2}^h\begin{cases}
+\binom ns/\binom{k+s}s,&n\text{ even},\\
+\binom ns/\binom{k+1+s}s+2\binom ns/\binom{k+s}s,&n\text{ odd}.
+\end{cases}
+\]
+These follow from the marginal uniformity in Section 2, with partner lengths \(k-s\) and (for the odd case) \(k+1-s\).
+
+For a fixed \(k\)-set \(W\), let \(r_s(W)\) be the number of chosen size-\(s\) representatives contained in \(W\). For nested chosen representatives \(A\subsetneq D\), necessarily \(|D|\ge2|A|\): their colours are distinct, the split \(A,D\setminus A\) must be monochromatic since \(D\) is a minimum-size representative, and hence \(|D\setminus A|\ge |A|\) by minimality of \(A\).
+
+On a uniform maximal chain inside \(W\), sizes of any chosen representatives thus at least double. Define \(F(0)=0\) and \(F(j)=\binom nj+F(\lfloor j/2\rfloor)\) for \(j\ge1\). Among chains with selected sizes at most \(j\le h\), the sum of the weights \(\binom ns\) is at most \(F(j)\) by induction on the largest chosen size (these binomial coefficients and \(F\) are increasing throughout this range). Taking expectations over chains, we obtain
+\[
+\sum_{s=1}^h\binom ns\,\frac{r_s(W)}{\binom ks}\le F(h).
+\]
+If \(2h=k\), refine this bound: at most one complementary pair of \(h\)-sets in \(W\) can have both members chosen, since the colour of \(W\) would have to equal one of their colours by the union rule, and chosen representative colours are distinct. Hence \(r_h(W)\le\tfrac12\binom kh+1\). The probability that the chain contains a chosen \(h\)-set is at most \(p=\tfrac12+1/\binom kh\); otherwise its total weight is at most \(F(h-1)\). Thus the preceding inequality holds with right side
+\[
+T_*=\begin{cases}pF(h)+(1-p)F(h-1),&2h=k,\\F(h),&2h\ne k.\end{cases}
+\]
+For any given size \(s\), the sum of conditional failure probabilities over chosen representatives of that size is
+\(\binom ns\mathbb E[1_{\mathrm{failure}}r_s(W)]/\binom ks\).
+This is exactly the conditioning argument of Section 2, even if the odd-case failure also depends on neighboring vertices. The pointwise bound on the weighted sum inside \(W\) shows that the initial charge improves to \(q\le n+\eta T_*+P\). Likewise it applies to any subset of representatives in the second charge.
+
+### 7.3 The predominant palette already obeys the cyclic colour bound
+
+Write \(u=1\) for even \(n\) and \(u=1+3k/2\) for odd \(n\). As before, \(\mu\le u\eta\), where \(\mu\) bounds the bad fraction of good candidate sets. When \(2\mu<1\), the collision argument of Section 4 gives a predominant colour of fraction at least \(1-2\mu\) on every inside/outside layer of sizes \(1,\ldots,k-1\) (only outside layers in the even case). Let \(\mathcal P\) denote their palette, of size at most \(k-1\) even and \(2(k-1)\) odd.
+
+In fact, if \(9\mu<1\), then \(|\mathcal P|\le c(m)\) without requiring exact layer constancy. To see this, choose random good-set candidates and random splits, with each part uniform in its own layer by permutation symmetry. A candidate is bad with probability at most \(\mu\), and any particular part fails to have its predominant colour with probability at most \(2\mu\). By the union bound, we can force a candidate to be good and up to four indicated parts to have their predominant colours simultaneously.
+
+In the even case a good \(m\)-set split into sizes \(s,m-s\) forces the two predominant outside colours to agree. In the odd case use good outside \(m\)-sets to obtain this for \(2\le s\le k-1\), and use selected \(k\)-sets through \(x\) split into inside size \(s\) and outside size \(k-s\), \(1\le s\le k-1\), to identify all inside colours with outside colours. Thus all predominant colours are among \(\beta_j\), \(1\le j<m\), with \(\beta_j=\beta_{m-j}\). (For odd \(n\), define the colour at the unused outside index \(k\) by this symmetry.)
+
+For positive \(a,b,c\) summing to \(m\), these three colours cannot be distinct. If \(c>h\), choose uniformly random disjoint outside sets of sizes \(a,b\); their union has size \(m-c\le h\). The three sets can all have their predominant colours because \(6\mu<1\), contradicting the union rule if the colours are distinct. Otherwise choose one part \(c\ge2\), which is possible since \(m>3\) here, and choose a random outside \(m\)-set and its split into the three sizes. The candidate \(m\)-set can be good and the three parts and the union of the \(a,b\) parts can all have their predominant colours (failure probability at most \(9\mu<1\)). The union and the \(c\)-part must have equal colours by minimality of the selected top representative, as both sizes are less than \(k\) in the odd case. The union rule again precludes three distinct colours. As in Section 5, sign symmetry and the no-rainbow-zero-sum triple rule imply absence of longer rainbow zero-sums. Hence Proposition 4.6 of the source proves \(|\mathcal P|\le c(m)\).
+
+A singleton representative outside \(\mathcal P\) is necessarily nonpredominant. So at most \(\lfloor 2\mu n\rfloor\) singleton representatives in the even case and \(\lfloor 2\mu (n-1)\rfloor\) in the odd case are outside the palette: the singleton through \(x\) is included. Repeating the partner charge just for colours outside the palette, every partner layer (of sizes \(1,\ldots,k-1\)) has at most fraction \(2\mu\) outside it. Combining these observations gives
+\[
+q\le|\mathcal P|+\lfloor 2\mu v\rfloor+\eta T_*+2\mu P,
+\quad v=\begin{cases}n&n\text{ even},\\n-1&n\text{ odd}.\end{cases}
+\]
+The charge to \(T_*\) is still valid because its bound is for all selected representatives, so also for the subfamily outside the palette.
+
+### 7.4 Exact contraction to a contradiction
+
+Put \(d_0=T_* /(gB)\), \(d_1=(T_*+2uP)/(gB)\). In each row of the table both are strictly below one. The initial count gives
+\[
+q\le Q_0=\left\lfloor\frac{n+P-(c(m)+1)d_0}{1-d_0}\right\rfloor.
+\]
+At any current upper bound \(Q\ge c(m)+1\), put
+\(\mu_Q=u(Q-c(m)-1)/(gB)\). If \(Q\le c(m)\), we already have a contradiction. Otherwise \(2\mu_{Q_0}<1\) in every row, and later bounds are decreasing, so the palette exists. Set \(J_Q=c(m)\) if \(9\mu_Q<1\); otherwise take \(J_Q=k-1\) even or \(2(k-1)\) odd. The preceding second count then implies a new bound
+\[
+Q'=\left\lfloor\frac{J_Q+\lfloor2\mu_Q v\rfloor-(c(m)+1)d_1}{1-d_1}\right\rfloor.
+\]
+Iterate this inequality as long as \(Q>c(m)\). All of these calculations are rational; the checker produces the following exact outputs.
+
+| \(n\) | \(1000g\) | Circular recursion nodes | \(c(m)\) | Successive upper bounds on \(q\) |
+|---:|---:|---:|---:|---|
+| 16 | 222 | 244 | 3 | 221, 85, 4, -8 |
+| 20 | 116 | 531 | 3 | 1222, 381, 4, -38 |
+| 21 | 111 | 1134 | 2 | 270, 135, 107, 14, -3 |
+| 22 | 77 | 1426 | 2 | 1786, 53, -48 |
+| 23 | 228 | 93 | 3 | 341, 4, 0 |
+| 24 | 68 | 33 | 3 | 2065, 4, -41 |
+| 25 | 68 | 1512 | 2 | 366, 3, -1 |
+| 26 | 50 | 1653 | 2 | 512, -7 |
+| 27 | 130 | 39 | 3 | 533, 0 |
+| 28 | 60 | 50 | 3 | 196, 1 |
+| 29 | 60 | 728 | 3 | 313, 2 |
+| 30 | 35 | 4495 | 3 | 298, -1 |
+| 31 | 110 | 56 | 4 | 452, 3 |
+
+A terminal bound \(q\le c(m)\) contradicts the original assumption. Negative bounds simply indicate an even stronger contradiction. This completes the finite verification at order 16 and every order 20–31; the uniform argument of Sections 1–6 covers all larger orders.
+
+Consequently in the notation of Janjić–Kamčev–Tukara's Theorem 1.1 the exact rainbow perfect-matching threshold is known for every uniformity \(r\ge19\), for sufficiently large numbers of matching edges \(s\):
+\[
+\operatorname{ar}(rs,r,M_s)=\binom{rs-r-1}{r}+
+\binom{r}{\lceil(r+1)/2\rceil}+c(\lceil(r+1)/2\rceil)+1.
+\]
+This is a full infinite-range result, not a resolution of Question 6.1 at every order.
+
+**Remaining work:** orders \(7\le n\le19\), excluding 16, not already established in the source (the source discusses \(n=5,6\)). No new solved-problem tally entry.
+
