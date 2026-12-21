@@ -681,5 +681,5 @@ verification = "Written structural proof and exact finite certificates; not Lean
 [VoloshinDoublingCounterexamples]
 title = "Gionfriddo–Voloshin’s recursively doubled chromatic equality (Problem 2)"
 category = "disproved"
-result = "**False** for every h ≥ 11: a recursively doubled system of order 2^h−1 has feasible set {h−1,h}; the difference is unbounded in the class."
+result = "**False** for every h ≥ 11: a recursively doubled system of order 2^h−1 has feasible set {h−1,h}; 2047 is the smallest counterexample order in this class, and the chromatic-number difference is unbounded."
 verification = "Written construction and exact integer certificate; independent AI audit; not Lean-verified"
