@@ -5,6 +5,8 @@ Conjectures I'm working on, each with an informal write-up and a formal statemen
 
 See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and reproducible checks.
 
+**[Gionfriddo’s 2002 chromatic-number equality conjecture](ResearchNotes/VoloshinDoublingCounterexamples.md) is false.** A counterexample exists at every order 2^h−1 for h≥11, starting at 2047; the chromatic-number difference is unbounded within recursively doubled systems.
+
 **[Exact five-vertex degree-monotone path saturation](ResearchNotes/DegreeMonotoneP5Saturation.md) is settled at every order.** Four remaining residue classes determined, with the unique exception at nine vertices.
 
 **[Lv–Zhou’s exact eigenvalue transition (Problem 7.2)](ResearchNotes/LvZhouAldousTransition.md) is settled.** A fast explicit recurrence finds the adjacent transition words and proves no equality can occur for sufficiently large n.
@@ -113,7 +115,7 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 
 | ✅ Proved (true) | ❌ Disproved (false) | ⏳ Open |
 |:-:|:-:|:-:|
-| **62** | **36** | **29** |
+| **62** | **37** | **29** |
 
 *Verification* says how a result is known. **Lean-verified**: checked by the Lean kernel. **Computer-assisted / computer-checked**: an exact computation, reproducible from the folder. **AI research**: produced by MathResearchLab's AI agents and not yet checked by a human. Treat it as a lead, not a theorem. Problems marked 🤖 were found and researched by MathResearchLab (`platform/`). New folders are picked up automatically. To change a problem's category or summary, edit `problems.toml`.
 
@@ -188,6 +190,7 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 
 | Problem | Result | Verification |
 |---|---|---|
+| [Gionfriddo–Voloshin’s recursively doubled chromatic equality (Problem 2)](Conjectures/VoloshinDoublingCounterexamples/) | **False** for every h ≥ 11: a recursively doubled system of order 2^h−1 has feasible set {h−1,h}; the difference is unbounded in the class. | Written construction and exact integer certificate; independent AI audit; not Lean-verified |
 | [A000364: Bala’s pure periodicity conjecture for secant numbers](Conjectures/A000364EulerOrSecant/) | Modulo 27, a(1) ≡ 1 and a(19) ≡ 10, although φ(27)=18. Pure periodicity holds exactly when no odd prime cube divides the modulus. | Prior formal refutation; checked independently |
 | [A320140: Plouffe’s weighted theta evaluation](Conjectures/A320140PlouffeThetaValue/) | The printed Gamma expression equals the reciprocal of the weighted sum; the sequence itself is correct. | Exact theta and Gamma identities; independent algebraic checker |
 | [Alkin–Khromin–Skopenkov spatial linking conjecture (4.5)](Conjectures/AlkinKhrominSkopenkovLinking45/) | Every embedding of a sufficiently large complete graph contains three disjoint triangles whose pairwise linking numbers are all even. | Written Ramsey-parity proof |

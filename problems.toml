@@ -677,3 +677,9 @@ title = "Ranđelović’s exact five-vertex degree-monotone saturation question"
 category = "proved"
 result = "For n=6t+r, t≥1, exact values are 7t+(0,2,4,5,6,7)[r], except h(9,5)=11; small orders determined."
 verification = "Written structural proof and exact finite certificates; not Lean-verified"
+
+[VoloshinDoublingCounterexamples]
+title = "Gionfriddo–Voloshin’s recursively doubled chromatic equality (Problem 2)"
+category = "disproved"
+result = "**False** for every h ≥ 11: a recursively doubled system of order 2^h−1 has feasible set {h−1,h}; the difference is unbounded in the class."
+verification = "Written construction and exact integer certificate; independent AI audit; not Lean-verified"
