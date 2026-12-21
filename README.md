@@ -5,6 +5,8 @@ Conjectures I'm working on, each with an informal write-up and a formal statemen
 
 See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and reproducible checks.
 
+**[Both parts of Slimani’s edge-distinguishing circulant question](ResearchNotes/CirculantEdgeDistinguishingCounts.md) are answered.** Exact thresholds and counting formulas for all connected two-generator circulants and their source-defined subdivisions, including explicit polynomials for five exceptional graphs.
+
 **[Gionfriddo’s 2002 chromatic-number equality conjecture](ResearchNotes/VoloshinDoublingCounterexamples.md) is false.** A counterexample exists at every order 2^h−1 for h≥11, with smallest counterexample order 2047 (exact exclusion of order 1023); the chromatic-number difference is unbounded within recursively doubled systems.
 
 **[Exact five-vertex degree-monotone path saturation](ResearchNotes/DegreeMonotoneP5Saturation.md) is settled at every order.** Four remaining residue classes determined, with the unique exception at nine vertices.
@@ -115,7 +117,7 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 
 | ✅ Proved (true) | ❌ Disproved (false) | ⏳ Open |
 |:-:|:-:|:-:|
-| **62** | **37** | **29** |
+| **63** | **37** | **29** |
 
 *Verification* says how a result is known. **Lean-verified**: checked by the Lean kernel. **Computer-assisted / computer-checked**: an exact computation, reproducible from the folder. **AI research**: produced by MathResearchLab's AI agents and not yet checked by a human. Treat it as a lead, not a theorem. Problems marked 🤖 were found and researched by MathResearchLab (`platform/`). New folders are picked up automatically. To change a problem's category or summary, edit `problems.toml`.
 
@@ -180,6 +182,7 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 | [Propp’s horizontal-tetromino parity conjecture (A356523)](Conjectures/ProppAztecHorizontalTetrominoParity/) | At every positive order n, the parity is Fibonacci F_(n−1) modulo 2, so the count is even exactly when n is 1 modulo 3. | Combinatorial proof by quadrant reduction and a forced staircase |
 | [Propp’s three-tetromino divisibility conjecture (A356514)](Conjectures/ProppAztecThreeTetrominoDivisibility/) | For every order n, the count with square, horizontal straight, and horizontal skew tetrominoes is divisible by 2^⌊n/2⌋. | Exact binary nullity and planar matching divisibility |
 | [Ranđelović’s exact five-vertex degree-monotone saturation question](Conjectures/DegreeMonotoneP5Saturation/) | For n=6t+r, t≥1, exact values are 7t+(0,2,4,5,6,7)[r], except h(9,5)=11; small orders determined. | Written structural proof and exact finite certificates; not Lean-verified |
+| [Slimani’s edge-distinguishing circulant question (direction 4)](Conjectures/CirculantEdgeDistinguishing/) | Exact edge-distinguishing thresholds and inequivalent-coloring counts for every connected two-generator circulant and its source-defined subdivisions. | Written all-order formula proofs, explicit finite polynomials, independently checked examples; not Lean-verified |
 | [Raney numbers: exact families of zero-run lengths](Conjectures/RaneyZeroRunFamilies/) | The lengths modulo each prime form computable exponential families plus finitely many individual lengths. | Mathematical proof |
 | [Side-five modular queens: affine packings in dimensions 4 and 6](Conjectures/ModularQueensAffine54And6/) | Exactly 2,700 and 9,975,000 affine maximum subsets, respectively; does not classify nonlinear packings. | Proof in dimension 4; exact enumeration in dimension 6 |
 | [Square-free Hamiltonian cycles in every hypercube of dimension at least eight](Conjectures/HypercubeSquareFreeAllDimensions/) | Every Q_n for n ≥ 8 has a Hamiltonian cycle containing no opposite edge pair of any square. | Combinatorial induction with exact finite base checks |

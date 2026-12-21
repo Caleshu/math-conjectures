@@ -683,3 +683,10 @@ title = "Gionfriddo–Voloshin’s recursively doubled chromatic equality (Probl
 category = "disproved"
 result = "**False** for every h ≥ 11: a recursively doubled system of order 2^h−1 has feasible set {h−1,h}; 2047 is the smallest counterexample order in this class, and the chromatic-number difference is unbounded."
 verification = "Written construction and exact integer certificate; independent AI audit; not Lean-verified"
+
+
+[CirculantEdgeDistinguishing]
+title = "Slimani’s edge-distinguishing circulant question (direction 4)"
+category = "proved"
+result = "Exact edge-distinguishing thresholds and inequivalent-coloring counts for every connected two-generator circulant and its source-defined subdivisions."
+verification = "Written all-order formula proofs, explicit finite polynomials, independently checked examples; not Lean-verified"
