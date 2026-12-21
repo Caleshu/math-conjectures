@@ -690,3 +690,10 @@ title = "Slimani’s edge-distinguishing circulant question (direction 4)"
 category = "proved"
 result = "Exact edge-distinguishing thresholds and inequivalent-coloring counts for every connected two-generator circulant and its source-defined subdivisions."
 verification = "Written all-order formula proofs, explicit finite polynomials, independently checked examples; not Lean-verified"
+
+
+[RajchgotDenominator]
+title = "Dugan–Park–Selover’s Rajchgot generating-function denominator conjecture"
+category = "proved"
+result = "For every fixed nonnegative i,j, (1−2x)^(i+1)(1−x)^j V_{i,j}(x) is an integer polynomial."
+verification = "Written all-parameter cutoff and compression proof; independent exact coefficient checks; not Lean-verified"
