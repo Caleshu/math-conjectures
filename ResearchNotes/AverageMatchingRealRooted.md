@@ -65,6 +65,23 @@ Write \(\bar A(G;x,-1)=x^{n-2r}\prod_{j=1}^r(x^2-\rho_j^2)\), listing the positi
 
 Select \(r\) disjoint edges and put \(\rho_j,-\rho_j\) in the two entries for the \(j\)-th chosen edge, zero elsewhere. Each \(2\times2\) block gives \(x^2-\rho_j^2\) in \(\det(xI+\mathrm{i}X_0)\). Hence \(\det(w_1 I+sX_0)=w_1^{n-2r}\prod_j(w_1^2+s^2\rho_j^2)\), equal to \(\bar A(G;w_1,s^2)\) by homogeneity and the specialization \(w_2=-1\). A deterministic rule on labeled vertices can choose the lexicographically first suitable matching, sorted roots and orientations. This does **not** establish a nonzero entry on every edge or an automorphism-equivariant construction. In fact strict invariance under all graph automorphisms is impossible in general: for \(K_2\) its endpoint swap negates any supported skew matrix, forcing zero if invariant, whereas the polynomial is \(w_1^2+w_2\).
 
+
+## Exact number of nonzero roots
+
+Put \(k=\nu(G)\), with the matching number taken in the nonzero support if weights are used. The Pfaffian argument above shows that \(P(x)=\bar A(G;x,-1)\) is divisible by \(x^{n-2k}\). To see that the multiplicity is exactly \(n-2k\), choose a maximum matching \(M\) and order its endpoints as \(k\) consecutive pairs, with the unmatched vertices last. Swap each pair independently. In fixed vertex coordinates, only the signs of the edges of \(M\) change. In the Pfaffian on the \(2k\) endpoints, the coefficient of the product of the \(k\) sign variables is the signed product of the \(k\) nonzero matched weights: no other matching in the Pfaffian uses all these edges. Distinct square-free sign monomials are linearly independent as functions on \(\{-1,1\}^{k}\), so at least one order gives a nonzero Pfaffian. The coefficient of \(x^{n-2k}\) in \(P\) is \((-1)^k\) times a sum of averages of squared real Pfaffians, one for each set of \(2k\) vertices. It cannot vanish. Thus there are exactly \(2k\) nonzero roots counted with multiplicity.
+
+## Using every edge when positive roots are distinct
+
+If the \(k\) positive roots of \(P\) are distinct, the full-support representation follows directly from [Monfared–Mallik, Theorem 3.6](https://arxiv.org/abs/1602.03590): prescribe the skew eigenvalues \(\pm i\rho_j\) and \(n-2k\) zeros on the given graph. The matching number calculation verifies the hypothesis. This argument also applies separately to each connected component, allowing repetitions between components. It does not establish full support in the presence of repeated positive roots within a component, or a canonical choice of the matrix.
+
+## Acyclic orientation with a bounded spectral radius
+
+For any nonempty graph let \(\rho\) be the largest root of \(P\). Some vertex ordering has skew-adjacency spectral radius at most \(\rho\); equivalently, the largest eigenvalue of its Hermitian skew-adjacency is at most \(\rho\).
+
+In the block selection lemma use states \((v,a)\), where \(a\) is a label and \(v\) has a fixed index. The entry between \((u,a)\) and \((v,b)\) is \(i A_{uv}\) times the sign of the comparison of \((b,v)\) with \((a,u)\) in lexicographic order. This is Hermitian and every transversal now gives an actual total order, even at ties. The lemma holds for arbitrary independent laws on the finite label sets: for rational probabilities replicate states with a common block size and the same entries, and then use coefficient limits for real probabilities. In particular a label law may be deterministic.
+
+Expose the labels one vertex at a time. For a fixed prefix, every convex combination of the child conditional characteristic averages is real-rooted, because it merely changes the independent law of the next label. These monic polynomials therefore have a common interlacing, and some child has largest root at most the parent's, by the interlacing-family lemmas of [Marcus–Spielman–Srivastava](https://cs-www.cs.yale.edu/homes/spielman/PAPERS/Marcus_Spielman_SrivastavaIFI.pdf). Repeating gives an actual order whose largest root is at most that of the finite-label average. Under independent uniform labels the average converges to \(P\) as the label set grows, since ties have probability at most \(\binom n2/m\). Root continuity and finiteness of the set of vertex orders give the claimed inequality. The spectrum of \(iB\) is symmetric about zero, so the largest root equals the spectral radius. This result uses the largest root of the acyclic-order average, not the universal-cover bound for unrestricted orientations.
+
 ## References and checks
 
 - J. J. Mira-Albanés, *On matching polynomials and matching matrices of graphs*, arXiv:2612.29742v1, Conjecture 6.6 and Remark 6.7.

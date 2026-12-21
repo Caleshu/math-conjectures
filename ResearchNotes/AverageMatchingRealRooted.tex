@@ -140,6 +140,51 @@ invariance under all graph automorphisms is impossible in general: for
 \(K_2\) its endpoint swap negates any supported skew matrix, forcing
 zero if invariant, whereas the polynomial is \(w_1^2+w_2\).
 
+
+\section{Further consequences}
+\paragraph{Exact multiplicity at zero.}
+Let \(k=\nu(G)\). The zero multiplicity is exactly \(n-2k\).
+Choose a maximum matching and order its endpoints as consecutive matched
+pairs; put the other vertices last. Swapping independently inside each pair
+changes only its own edge sign in fixed coordinates. In the Pfaffian on the
+matched endpoints, the coefficient of the product of the \(k\) sign variables
+is the signed product of the matched weights, which is nonzero. No other
+Pfaffian term contains all those edges. Independence of the square-free
+sign monomials on \(\{-1,1\}^{k}\) implies that some such order gives a
+nonzero Pfaffian. The coefficient of \(x^{n-2k}\) is \((-1)^k\) times a
+sum of expected squared Pfaffians, so cannot vanish. The same proof
+works with real weights, on their nonzero support.
+
+\paragraph{Full support with distinct positive roots.}
+When the \(k\) positive roots \(\rho_j\) are distinct,
+\href{https://arxiv.org/abs/1602.03590}{Monfared--Mallik, Theorem 3.6}
+gives a real skew matrix with graph exactly \(G\), by prescribing
+eigenvalues \(\pm i\rho_j\) and \(n-2k\) zeros. This also works
+componentwise, allowing repetition between components. It does not
+establish full support when positive roots repeat within a component,
+nor does it give a canonical realization.
+
+\paragraph{An acyclic orientation with bounded spectral radius.}
+For every nonempty \(G\) some vertex order has spectral radius at most
+the largest root of \(\bar A(G;x,-1)\). To see this, modify the block
+construction by comparing \((a,u)\) and \((b,v)\) lexicographically for
+the entry between the states \((u,a)\) and \((v,b)\), using fixed vertex
+indices to break ties. The matrix is still Hermitian and each
+transversal gives an actual total order. The block lemma extends to
+arbitrary independent label distributions: replicate slots to realize
+rational probabilities with equal block sizes, then use coefficient
+limits. Expose the labels one at a time. At every prefix, any convex
+combination of the conditional polynomials of the children merely
+changes the independent law of the next label and is real-rooted.
+The \href{https://cs-www.cs.yale.edu/homes/spielman/PAPERS/Marcus_Spielman_SrivastavaIFI.pdf}{Marcus--Spielman--Srivastava interlacing lemmas}
+therefore give a child whose largest root is no larger than the parent's.
+Iterate to obtain an order. For uniform labels, the finite-label averages
+converge to the uniform-order average since tie probability tends to zero.
+Continuity of the largest root and finiteness of the set of orders give the
+claim. Skew spectral symmetry identifies the largest root with the spectral
+radius. The bound is in terms of the averaged polynomial, not the
+universal-cover bound for unrestricted orientations.
+
 \section{References and checks}\label{references-and-checks}
 
 \begin{itemize}
