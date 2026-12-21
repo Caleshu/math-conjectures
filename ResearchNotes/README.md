@@ -4,6 +4,7 @@ These write-ups record scoped results and obstructions separately from the repos
 
 | Topic | Result |
 |---|---|
+| [Litt’s game: strict-half partial results](LittGameReversals/strict-half-partial.md) | Two uniform-in-horizon analytic regimes for Laschos’s Question 1 (strong bias without a heavy-only cross-extension, and distinct single non-heavy letters); the unrestricted question remains open. |
 | [Litt’s game: multiple reversals](LittGameReversals/) | Answers both parts of Laschos’s Question 2: multiple reversals, arbitrary delay, and a uniform bound for each word length over all letter laws. |
 | [Completely mobile convex segment disjointness graphs](CompletelyMobileConvexSegments/) | Exact completely mobile number for every convex polygon; six-hole bound for any convex 14-point subset [sharp five-hole threshold at 17 full-hull vertices, exact with at most three interior points](CompletelyMobileConvexSegments/full-hull-threshold.md), and [complete classification for every double chain of order at least five](CompletelyMobileConvexSegments/double-chains.md); [ordinary mobility universal nine-hole bound from 33 points](CompletelyMobileConvexSegments/ordinary-separated-blocks.md). |
 | [Ordinary mobility: nine and eleven convex points](CompletelyMobileConvexSegments/ordinary-nonagon.md) | Analytic N−9 for a convex nonagon and sharp uniform N−6 for a convex eleven-point subset, arbitrary additional points; Question 7.7 remains open in general. |
