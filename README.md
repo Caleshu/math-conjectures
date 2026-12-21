@@ -5,6 +5,8 @@ Conjectures I'm working on, each with an informal write-up and a formal statemen
 
 See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and reproducible checks.
 
+**[Gałązka–Wdowicka’s one-leaf counting question](ResearchNotes/OneLeafCertifiedDominationCounting.md) is settled.** Counting minimum certified dominating sets is #P-complete even on connected bipartite bases of degrees two and three.
+
 **[Both parts of Laschos’s Litt-game reversal question are answered](ResearchNotes/LittGameReversals/).** Two equally probable coin patterns swap the advantage twice, and a second or later reversal can occur arbitrarily late. Nevertheless, at each fixed word length the number of reversals has a finite uniform bound, independent of alphabet size and letter probabilities.
 
 **[Completely mobile convex segment disjointness graphs](ResearchNotes/CompletelyMobileConvexSegments/).** Exact number for every convex polygon: five holes suffice from 17 vertices, whereas six are necessary and sufficient for 12–16. [Five holes also suffice for arbitrary point sets with at least 17 full-hull vertices](ResearchNotes/CompletelyMobileConvexSegments/full-hull-threshold.md), exactly with up to three interior points. [The exact completely mobile number is now determined for every double chain (N−5 from order 14)](ResearchNotes/CompletelyMobileConvexSegments/double-chains.md). [For ordinary mobility, nine convex points suffice for N−9 and eleven suffice for the sharp uniform N−6 bound](ResearchNotes/CompletelyMobileConvexSegments/ordinary-nonagon.md), scoped improvements to Question 7.7. [Universal bound N−9 now holds from 33 points, N−7 from 124, and sharp worst-case N−5 from 965](ResearchNotes/CompletelyMobileConvexSegments/ordinary-separated-blocks.md). [Nine holes suffice for every set with at least eight full-hull vertices](ResearchNotes/CompletelyMobileConvexSegments/ordinary-octagon.md).
@@ -107,7 +109,7 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 
 | ✅ Proved (true) | ❌ Disproved (false) | ⏳ Open |
 |:-:|:-:|:-:|
-| **59** | **36** | **29** |
+| **60** | **36** | **29** |
 
 *Verification* says how a result is known. **Lean-verified**: checked by the Lean kernel. **Computer-assisted / computer-checked**: an exact computation, reproducible from the folder. **AI research**: produced by MathResearchLab's AI agents and not yet checked by a human. Treat it as a lead, not a theorem. Problems marked 🤖 were found and researched by MathResearchLab (`platform/`). New folders are picked up automatically. To change a problem's category or summary, edit `problems.toml`.
 
@@ -131,6 +133,7 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 | [Equi-independence number α₌(Qₙ) of the hypercube (Sagols–Morales-Luna)](Conjectures/EquiIndependenceNumberHypercube/) | Ben Barber’s Theorem 1 gives the exact maximum in every positive dimension. In particular Q₆ = 20 and Q₇ = 44. | Published proof (Barber, Theorem 1) |
 | [Exactly sixteen positive fourth powers: eventual threshold](Conjectures/FourthPowersExactSixteen/) | Every sufficiently large integer is a sum of exactly 16 positive fourth powers, but not every sufficiently large integer is a sum of 15. Complete small-exception lists are not claimed. | Corollary of Wang–Zhao; exact bounded checks |
 | [Gonality of Q_6](Conjectures/GonalityQ6/) | **gon(Q_6) = 32** (written proof using Huang’s signed matrix) | Written proof; original computational proof retained |
+| [Gałązka–Wdowicka’s one-leaf certified-domination counting question](Conjectures/OneLeafCertifiedDominationCounting/) | Exact counting is #P-complete even on connected bipartite bases of degrees two and three; the reduction from #BIS preserves the count. | Written proof; independent AI proof audit; not Lean-verified |
 | [Graffiti.pc Conjecture 157](Conjectures/Graffiti157/) | Radial-circle edges and pendant vertices give a sharp spanning-tree leaf bound. | Earlier proof credited; independent proof and sharpness |
 | [Graffiti.pc Conjecture 208](Conjectures/Graffiti208/) | A matching-number bound in terms of the missing edges forces a Hamiltonian path. | Earlier Lean proof credited; independent written proof |
 | [Graffiti.pc Conjecture 232](Conjectures/Graffiti232/) | A radius–periphery bound follows from total domination. | Written proof; independent mathematical check |

@@ -659,3 +659,9 @@ title = "Laschos’s Litt-game reversal question (Section 12, Question 2)"
 category = "proved"
 result = "Both parts affirmative: multiple reversals and arbitrary delay; a finite universal number of reversals at each fixed word length."
 verification = "Exact examples; AI-reviewed analytic argument; not Lean-verified"
+
+[OneLeafCertifiedDominationCounting]
+title = "Gałązka–Wdowicka’s one-leaf certified-domination counting question"
+category = "proved"
+result = "Exact counting is #P-complete even on connected bipartite bases of degrees two and three; the reduction from #BIS preserves the count."
+verification = "Written proof; independent AI proof audit; not Lean-verified"

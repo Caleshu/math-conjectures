@@ -1,0 +1,92 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.85in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[colorlinks=true,linkcolor=blue,urlcolor=blue,citecolor=blue]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newcommand{\IS}{\mathsf{IS}}
+\newcommand{\BIS}{\mathsf{BIS}}
+\newcommand{\opt}{\mathsf{Opt}}
+\title{Counting Minimum Certified Dominating Sets\\ in One-Leaf Subdivided Coronas}
+\author{Andrew Caleshu\\ \small AI-assisted research note}
+\date{December 20, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Ga{\l}\k{a}zka and Wdowicka (2026) established $\#\mathrm{P}$-completeness for counting minimum certified dominating sets in subdivided coronas with variable leaf multiplicities, leaving the fixed one-leaf case open on bipartite bases. We settle this case by a count-preserving reduction from bipartite independent sets. The constructed bases are connected and bipartite, with all degrees two or three. The optimum size is computable in polynomial time, but counting the optimum sets is $\#\mathrm{P}$-complete (even under polynomial-time metric reductions). The reduction also preserves relative approximation.
+\end{abstract}
+
+\section{The problem}
+A certified dominating set of a graph is a dominating set $D$ such that every vertex in $D$ has either zero or at least two neighbours outside $D$. Let $G(H)$ be obtained from a finite simple graph $H$ by attaching a single new leaf to each vertex of $H$ and subdividing each edge of the resulting corona once. The original graph $H$ is called the base; we take its construction labels as part of the input, as in \cite{GW}.
+
+For $X\subseteq V(H)$ put
+\[
+ f_H(X)=2|X|+|E(H-X)|.
+\]
+Theorem 2.1 of \cite{GW} gives a bijection from the minimizing sets $X$ to the minimum certified dominating sets of $G(H)$, which have size $|V(H)|+\min_X f_H(X)$. In Section 5 the authors prove hardness when leaf multiplicities are variable, and leave the corresponding fixed one-leaf counting question unresolved. Here is a resolution for the bipartite bases considered there.
+
+\begin{theorem}\label{thm:main}
+Given a connected bipartite base $H$ with every vertex of degree two or three, counting the minimum certified dominating sets of $G(H)$ is $\#\mathrm P$-complete under polynomial-time metric reductions. There is a parsimonious reduction from exact counting of independent sets in bipartite graphs.
+\end{theorem}
+
+\section{A count-preserving construction}
+Let $Q=(A\sqcup B,F)$ be an arbitrary finite simple bipartite input graph with $n\ge1$ vertices and $m$ edges. Write $\IS(Q)$ for its number of independent sets, including the empty set. We will construct a connected bipartite graph $H$ whose number of minimizers of $f_H$ is exactly $\IS(Q)$.
+
+\paragraph{Variable cycles.}
+For each vertex $v$ of $Q$, take a disjoint cycle $C_v$ of length $2k_v$, where initially $k_v=d_Q(v)+3$. Increase one of the $k_v$ by the unique $\delta\in\{0,1,2\}$ for which $K-m$ is a multiple of three, where $K=\sum_v k_v$ after the increase. Colour the vertices of each cycle black and white in alternation. The designated port colour of $C_v$ is black when $v\in A$ and white when $v\in B$.
+
+For every edge $uv$ of $Q$ choose a fresh vertex of the port colour on each of $C_u$ and $C_v$, and join the two chosen vertices by an edge. Distinct incident edges of $Q$ use distinct ports. Denote the set of these new edges by $F'$. It is a matching: each cycle vertex has at most one of these edges, and their endpoints always have opposite colours.
+
+\paragraph{Completing the base.}
+Exactly $K-m$ vertices of each colour have not been used as ports. Each cycle has at least three such vertices of either colour. Partition all unused vertices into monochromatic triples as follows. Order the cycles $C_1,\ldots,C_n$. On each $C_i$ select three distinct unused black vertices $a_i,b_i,c_i$, and first reserve the triples $\{a_i,b_i,c_{i+1}\}$, with indices modulo $n$. These triples are disjoint, including when $n=1$. Partition the remaining black vertices into arbitrary triples, and do the same with all unused white vertices. The divisibility condition ensures this is possible.
+
+For each triple, add a centre of its colour and join it to its three members by three internally disjoint paths of length two, each using its own new internal vertex of the opposite colour. Write $Z$ for the centres and $P$ for the edges of these paths. This finishes $H$. Its cycles and centres have degree three; the path interiors have degree two. All edges respect the black-white bipartition. The reserved black triples join successive cycles into a connected graph, and all other vertices attach to these cycles. The graph is simple and has $O(n+m)$ vertices and edges, since $K=2m+3n+\delta$.
+
+\paragraph{Why every optimum has exactly two states per cycle.}
+For an edge set $J$ let $e_J(X)$ count its edges with both ends in $X$. Let $b_v(X)$ count the edges of $C_v$ with one end in $X$. Counting incidences gives
+\begin{align*}
+ f_H(X)&=|E(H)|+\sum_{u\in X}(2-d_H(u))+|E(H[X])|,\\
+ 2|X\cap V(C_v)|&=2e_{E(C_v)}(X)+b_v(X).
+\end{align*}
+The degree description lets us combine these identities:
+\begin{equation}\label{eq:slack}
+ \begin{split}
+ f_H(X)={}&|E(H)|-|Z|-K+|Z\setminus X|\\
+ &+\sum_{v\in V(Q)}(k_v-b_v(X)/2)
+   +e_{F'}(X)+e_P(X).
+ \end{split}
+\end{equation}
+Each term after the constant is nonnegative, because $b_v(X)\le2k_v$.
+
+Take an independent set $I$ of $Q$. On $C_v$ select the entire designated port colour if $v\in I$, and the opposite colour otherwise. Select all centres and no path interior. Each cycle alternates between selected and unselected vertices, so all its edges cross the cut. No edge of $F'$ has both endpoints selected, by independence of $I$; no path edge has both ends selected either. Every nonconstant term in \eqref{eq:slack} vanishes. In particular $I=\varnothing$ proves that the lower bound in \eqref{eq:slack} is attained.
+
+Conversely any minimizer must make all these terms vanish. Then all centres are selected, and the condition $e_P(X)=0$ excludes every path interior. Since $b_v(X)=2k_v$ on every cycle, each selected cycle set is exactly one of its two colour classes. Finally $e_{F'}(X)=0$ means that the vertices whose cycles select the designated port colour form an independent set in $Q$.
+
+These rules are inverse. Thus
+\[
+ \#\{X:f_H(X)=\min f_H\}=\IS(Q),
+ \qquad \min f_H=|E(H)|-|Z|-K.
+\]
+For the empty graph $Q$ use $H=K_{2,3}$: the two degree-three vertices form the unique minimizing set. In fact the identity above in its general incidence form reads $f_H(X)=6-|X\cap D|+|E(H[X])|$, with $D$ the degree-three side. It is at least four, with equality only at $X=D$.
+
+\section{Counting complexity}
+For a bipartite base $H=(L\sqcup R,E)$ construct a directed network with capacities two on arcs $s\to u$ for $u\in L$ and $v\to t$ for $v\in R$, and capacity one on $u\to v$ for $uv\in E$. A source-side cut $S$ corresponds to $X=(L\setminus S)\cup(R\cap S)$, with cut capacity exactly $f_H(X)$. Polynomial-time minimum cut thus computes the optimum. A nondeterministic machine guesses one bit for each vertex of $H$ and accepts exactly when the resulting $X$ attains this value. The count is in $\#\mathrm P$. The bijection in Theorem 2.1 of \cite{GW} preserves that count for $G(H)$.
+
+Exact counting of independent sets of bipartite graphs is $\#\mathrm P$-complete \cite{PB} (equivalently, counting their vertex covers). The preceding construction is parsimonious, proving the hardness claim under polynomial-time counting reductions. For completeness, the stronger metric-reduction assertion can be established by the short direct argument below. A metric reduction uses one oracle query and polynomial-time decoding of its answer.
+
+Let $\varphi$ be a Boolean formula in 3-CNF with $a$ variables and $b$ clauses. Form a graph $J$ with one clique of two possible assignments for each variable and one clique of satisfying local assignments for each clause. Join vertices of distinct cliques if their partial assignments disagree on a shared variable. An independent set of size $q=a+b$ chooses one vertex in every clique and hence corresponds bijectively to a satisfying assignment. All independent sets have size at most $q$.
+
+Write $N=|V(J)|$ and $B_0=2^{N+2}-1$. Replace each vertex by $N+2$ independent twins and each edge by a complete bipartite graph between its two twin classes. The resulting graph $J'$ has independent-set count $\sum_{i=0}^{q}c_i B_0^i$, where $c_i$ counts independent sets of $J$ of size $i$. Each $c_i\le2^N<B_0$, so the top coefficient is recovered by integer division by $B_0^q$.
+
+Let $r=|V(J')|+1$. Form a bipartite graph $Q$ with left side $V(J')$ and $r$ right vertices for each edge of $J'$, each adjacent to both endpoints of that edge. A selected left subset $S$ has $2^{r|E(J'-S)|}$ possible independent right subsets. Therefore $\IS(Q)\bmod 2^r$ equals the number of vertex covers of $J'$, which equals $\IS(J')$ by complementation; the residue is exact since $\IS(J')<2^r$. One call for the count on $G(H)$ from Section 2, followed by these remainder and division operations, returns the number of satisfying assignments of $\varphi$. All sizes and binary integer lengths are polynomial. Counting satisfying assignments of 3-CNF is $\#\mathrm P$-complete, using the usual uniquely extended gate variables in a Boolean circuit encoding. This proves Theorem \ref{thm:main}.
+
+Because the reduction directly from $\BIS$ preserves the count, it also preserves any multiplicative approximation to the number of optima. This establishes $\#\BIS$-hardness under approximation-preserving reductions, without claiming that exact $\#\mathrm P$-hardness alone rules out efficient approximation. The restriction to degree two or three bases is stronger than the unrestricted bipartite one-leaf question; no membership claim is made here for arbitrary nonbipartite bases.
+
+\paragraph{Acknowledgment of AI assistance.}
+This argument was developed and checked with GPT-6.3 Astra and ChatGPT in an AI-assisted research workflow. It is a written proof, not a Lean formalization or a human-refereed result. The original question and the cost/certified-set correspondence are due to Ga{\l}\k{a}zka and Wdowicka. No priority claim is made.
+
+\begin{thebibliography}{9}
+\bibitem{GW} M. Ga{\l}\k{a}zka and H. Wdowicka, \emph{Minimum certified dominating sets in subdivided corona graphs}, arXiv:2612.01611v2 (2026), Theorems 2.1 and 3.1 and Section 5. \url{https://arxiv.org/abs/2612.01611v2}.
+\bibitem{PB} J. S. Provan and M. O. Ball, \emph{The complexity of counting cuts and of computing the probability that a graph is connected}, SIAM J. Comput. 12 (1983), 777--788. \href{https://doi.org/10.1137/0212053}{doi:10.1137/0212053}.
+\end{thebibliography}
+\end{document}
