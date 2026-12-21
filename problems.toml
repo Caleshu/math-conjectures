@@ -671,3 +671,9 @@ title = "Lv–Zhou Problem 7.2: exact Aldous eigenvalue transition"
 category = "proved"
 result = "Explicit O(n^(2/3))-step integer recurrence locates the lexicographic transition; equality is impossible for sufficiently large n in the exceptional regime."
 verification = "Written proof; exact arithmetic replays; independent AI audit; not Lean-verified"
+
+[DegreeMonotoneP5Saturation]
+title = "Ranđelović’s exact five-vertex degree-monotone saturation question"
+category = "proved"
+result = "For n=6t+r, t≥1, exact values are 7t+(0,2,4,5,6,7)[r], except h(9,5)=11; small orders determined."
+verification = "Written structural proof and exact finite certificates; not Lean-verified"

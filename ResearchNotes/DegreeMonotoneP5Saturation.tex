@@ -1,0 +1,163 @@
+\documentclass[11pt]{article}
+\usepackage[margin=.8in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[colorlinks=true,linkcolor=blue,urlcolor=blue,citecolor=blue]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\title{Exact Saturation Numbers for\\ Five-Vertex Degree-Monotone Paths}
+\author{Andrew Caleshu\\[-1mm]\small AI-assisted research note}
+\date{December 21, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Let $h(n,5)$ be the minimum edge count of an $n$-vertex graph with no degree-nondecreasing path on five vertices, but in which each missing edge insertion creates such a path. Ran{\dj}elovi\'c (2026) determined the exact values for orders congruent to zero and one modulo six and left the other four residue classes open. We give the remaining exact values. The lower bound follows from a classification of graphs with small edge defect; the upper bound uses explicit fixed-size blocks, whose saturation and compatibility are verified by complete finite checks.
+\end{abstract}
+
+\section{Main result}
+A path is \emph{degree-monotone} if the degrees of its distinct vertices, in their order along the path, are weakly increasing. A graph is \emph{saturated} here if it has no such path on five vertices, but inserting any nonedge creates one, with degrees recomputed after the insertion.
+
+Ran{\dj}elovi\'c \cite{R} proves $h(6t,5)=7t$ and $h(6t+1,5)=7t+2$ for $t\ge1$, and asks for the other four residue classes in Section 5. Independently, Davoodi \cite{D} obtains the lower bound $\lceil7n/6\rceil$ for $n>4$ (his forbidden order is $q+1=5$). We use his structural restrictions and improve this lower bound except at one order.
+
+\begin{theorem}\label{thm}
+For every $t\ge1$,
+\[
+\begin{array}{c|rrrrrr}
+r&0&1&2&3&4&5\\ \hline
+h(6t+r,5)&7t&7t+2&7t+4&7t+5&7t+6&7t+7
+\end{array}
+\]
+with the sole exception $h(9,5)=11$ instead of $12$. For $1\le n\le4$, $h(n,5)=\binom n2$, and $h(5,5)=9$.
+\end{theorem}
+
+All graphs considered below are finite and simple. For $G$ of order $n$ and size $m$, write $d(v)$ for degree, $B=\{v:d(v)\ge3\}$, and $F=G[B]$. Define the defect $\delta=6m-7n=\sum_v(3d(v)-7)$.
+
+\section{Small-defect structure}
+We use two facts from \cite[Lemma 2.2]{D}, also developed in \cite[Lemmas 6--7]{R}: if $G$ is saturated and $n\ge6$, every component meets $B$; the degree-two vertices induce only singletons and pairs; there is at most one leaf; if a leaf is present then its neighbour is the unique global maximum and has degree at least four. In particular no isolated vertices occur. A \emph{paired neighbour} is a degree-two vertex in a two-vertex component of the degree-two subgraph; a \emph{singleton neighbour} is one in a one-vertex component. Each pair has two incident edges to $B$, counted with multiplicity at their high-degree endpoints.
+
+When inserting $xy$, a new nondecreasing direction on an old edge can only be directed into a raised vertex from a neighbour previously of strictly larger degree. Raising a local maximum creates no new direction on its old edges. We will use this observation repeatedly.
+
+\begin{lemma}\label{lem:leaf}
+If $G$ is saturated, $n\ge6$, and $\delta\le4$, then $G$ has minimum degree at least two.
+\end{lemma}
+\begin{proof}
+Suppose the unique leaf $x$ is adjacent to $u$, the unique maximum of degree $D\ge4$. Every other vertex $v\in B$ must have a strictly higher-degree neighbour: if it were a local maximum, inserting $xv$ would create no new direction on any old edge, and the new edge could only appear as the two-vertex path $x,v$ ($x$ cannot have a predecessor; $v$ is a sink).
+
+There can be no degree-two pair $a,b$ with $a$ adjacent to $v\in B$. Insert $xa$. The only new direction on an old edge that could be usable is $v\to a$ if $d(v)=3$. A path using $xa$ must start $x,a$ and may continue only to $v$; replacing its initial $x$ by $b$ gives an old monotone path, since $b$ cannot occur later. A newly monotone path not using the insertion must end at $a$ through $v$ of degree three. Its four-vertex prefix ending at $v$ could in the old graph be extended to a strictly higher-degree neighbour of $v$, because $v\ne u$. Both alternatives are impossible.
+
+All degree-two vertices are thus singletons joining distinct vertices of $B$. Let $b_v=d_F(v)$. Charge the contribution $-1$ of each singleton equally to its two neighbours, and the leaf contribution $-4$ to $u$. The resulting contributions of high-degree vertices are
+\[
+ w_v=\tfrac52d(v)-7+\tfrac12b_v\quad(v\ne u),
+ \qquad w_u=\tfrac52D-\tfrac{21}{2}+\tfrac12 b_u.
+\]
+Every cubic vertex other than $u$ has a higher neighbour and gives at least one; any other degree at least four gives at least three. If $D\ge5$ and another vertex has degree at least four, then $\delta\ge5$. Otherwise, when $D\ge5$, there must be a cubic vertex $v$ (singletons need two distinct high neighbours). Inserting $xv$ creates no new direction on old edges because no old vertex has degree four. A new path can only be $x,v,u$, or shorter. This contradicts saturation.
+
+It remains that $D=4$. All other high vertices are cubic and adjacent to $u$; their number $c$ is odd by parity of the degree sum, and at most three. If $c=1$ there are just five vertices (the leaf, two high vertices and two singletons), contrary to $n\ge6$. If $c=3$, let $f$ count edges among the three cubic vertices. The displayed charge gives $\delta=4+f$, so $f=0$. Inserting an edge from $x$ to a cubic vertex leaves independent degree-two vertices, independent remaining degree-three vertices, and only two degree-four vertices. No increasing path on five vertices is possible. This finishes the contradiction.
+\end{proof}
+
+\begin{lemma}\label{lem:defect}
+For a saturated graph of order $n\ge6$ with $\delta\le4$, either $\delta=0$ and $6\mid n$, or $(n,m)=(9,11)$.
+\end{lemma}
+\begin{proof}
+By Lemma \ref{lem:leaf}, the minimum degree is at least two. For $v\in B$ let $b_v=d_F(v)$, and let $s_v,p_v$ count singleton and paired neighbours, respectively. Charge each singleton equally to its two ends and each pair one unit to each end. Then
+\begin{equation}\label{eq:charge}
+ \delta=\sum_{v\in B}w_v,\qquad
+ w_v=2d(v)-7+b_v+\tfrac12s_v
+     =\tfrac52d(v)-7+\tfrac12(b_v-p_v).
+\end{equation}
+
+\paragraph{An insertion restriction.}
+A cubic vertex $v$ with $b_v=1$ cannot have $s_v=p_v=1$. To see this, write $z$ for its unique high neighbour, $a,b$ for its adjacent pair with $va$ an edge, and $r$ for the singleton neighbour. The old path $b,a,v,z$ forces $z$ to have no neighbour other than $v$ of degree at least $d(z)$; such a neighbour would extend the path to five vertices. Thus $z$ is a local maximum. Insert $az$. The only new possibilities are the new edge $a\to z$ (with $z$ a sink) or the newly usable direction $v\to a$ (as $a$ is raised to three). Before $a$ one can use $b$, which has no predecessor of degree at most two, or $v$, which can only be preceded by $r$, itself with no such predecessor. These paths have at most four vertices including $z$, a contradiction.
+
+\paragraph{Case 1: a vertex of degree at least four exists.}
+A cubic vertex with no higher neighbour must have a four-vertex increasing path ending at it: insert an edge to a global maximum, to which it is nonadjacent. Both raised vertices were local maxima, and the inserted edge must be last, directed toward the global maximum. Since degree-two strings have length at most two, such a cubic vertex must have a neighbour in $F$. Therefore every cubic vertex has $b_v\ge1$, and \eqref{eq:charge} gives $w_v\ge0$.
+
+If no high vertex of degree at least four has a paired neighbour, each such vertex contributes at least three. There is only one, say $u$, and its degree must be four. Then $w_u=3+b_u/2$. Its $4-b_u$ singleton incidences terminate at cubic vertices, whose combined weights are at least $(4-b_u)/2$. The defect is at least five, a contradiction.
+
+Otherwise let $u$ have degree at least four with paired neighbour $a$, whose partner is $b$. Every other $z\in B$ must have a strictly higher-degree neighbour. If $z$ were a local maximum, adding $az$ would create no new direction on old edges (the old neighbours of $a$ have degrees two and at least four). The only new path using the edge could end at raised $z$, with at most $b,a$ before it. Thus $u$ is the unique maximum. If two of its paired neighbours were nonadjacent, inserting an edge between them would permit at most the path consisting of a partner, the two raised vertices and $u$, since $u$ is the unique maximum and no old edge gains a direction. Hence $p_u\le2$, and equality requires the two neighbours to be partners.
+
+By \eqref{eq:charge}, $w_u\ge(5/2)d(u)-8$; if $d(u)\ge5$, this exceeds four. All remaining terms are nonnegative: cubic vertices have nonnegative weight, and any other vertex of degree at least four has no paired neighbour by uniqueness of the maximum just proved for such a vertex. We get $d(u)=4$ and all other high vertices are cubic, adjacent to $u$. Their number $c$ is even, and $c\le4-p_u\le3$. It is nonzero: otherwise $u$ could not fill its four incidences with at most two paired neighbours and no possible singleton neighbour. Thus $c=2$; call the cubics $v,w$.
+
+Now $w_u=4-p_u/2$. If $vw$ is an edge, each cubic weight is at least one, exceeding the total defect budget. Otherwise each has $b=1$ so, by the insertion restriction, it has either two paired or two singleton neighbours. If $p_u=1$, the singleton incidence at $u$ forces a cubic weight of at least one, so $\delta>4$. If $p_u=2$ and some cubic has a singleton, then both cubics have two singleton neighbours (all such singletons link the two cubics), again exceeding the budget. The remaining case is $p_u=2$, both cubics having two paired neighbours. Hence $\delta=3$, $|B|=3$, and six degree-two vertices, so $(n,m)=(9,11)$.
+
+\paragraph{Case 2: all vertices of $B$ are cubic.}
+Call a vertex of $B$ short if no monotone four-vertex path of $G$ ends there. Any two short vertices must be adjacent: inserting an edge between nonadjacent ones raises both from three to four, produces no new direction on old edges and requires a four-vertex prefix before the new final edge.
+
+Every component of $F$ is a $K_4$, a triangle, a star, an isolated vertex or a single edge. Indeed, if $F$ contains a four-vertex path, neither endpoint can have any neighbour outside that path in $G$ (its addition to the path would give a five-vertex monotone path, starting at a degree-two neighbour or making a five-vertex cubic path). Both endpoints therefore have all three other path vertices as neighbours, forcing a $K_4$ component since every path vertex then has three neighbours there. Connected graphs without a four-vertex path are stars, singletons or triangles.
+
+Their minimum contributions to \eqref{eq:charge}, and the required short vertices, are as follows.
+\[
+\begin{array}{c|c|l}
+\text{Component of }F&\text{weight}&\text{reason}\\ \hline
+K_4&8&b=3\text{ at each vertex}\\
+K_3&9/2&\text{all three external incidences are singletons}\\
+K_{1,2}&\ge3&\text{both leaves have two singleton neighbours; centre short}\\
+K_{1,3}&5&\text{all three leaves have two singleton neighbours; centre short}\\
+K_1&\ge-1&\text{isolated cubic is short}\\
+K_2&0\text{ or }\ge1&\text{zero iff all external incidences paired}
+\end{array}
+\]
+For the triangle, a paired incidence would begin a path traversing the three cubic vertices, giving a five-vertex monotone path. For a star with at least two leaves, any pair incident with a leaf would similarly give such a path through the centre to another leaf. The centre is short: a path ending at it uses at most two cubic vertices of the star, and the leaves are incident only with singletons; a pair entering the centre directly gives at most three vertices. An isolated cubic is short since at most two degree-two vertices can precede it. For $K_2$, the insertion restriction makes each endpoint's external incidences both paired or both singletons. If one endpoint uses singletons then its mate is short, because the prefix through that endpoint has at most three vertices, and a prefix entering the mate directly also has at most three.
+
+There can be at most one component containing short vertices. All other components are therefore weight-zero single edges, triangles or $K_4$ components. A $K_4$ is impossible even if the exceptional component contributes $-1$. At most one triangle is possible by the same weight bound. Since the number of cubic vertices is even, if a triangle occurs the exceptional component must have odd order.
+
+An exceptional single edge with singleton incidences cannot occur: parity forbids a triangle, all other components have only paired incidences, and the singletons must join its two vertices internally. This gives a noncomplete component of four vertices; inserting an internal missing edge cannot create a five-vertex path. A three-leaf star costs five; a two-leaf star has odd order and forces a triangle, exceeding the budget. The only unresolved possibility is an isolated vertex of $F$ together with one triangle.
+
+A singleton cannot join two triangle corners. Otherwise inserting the edge to the third corner raises that corner to four and the singleton to three. The first two corners have all their neighbours inside the resulting four-vertex subgraph; the raised third corner is a sink. Any newly monotone path involving the singleton remains in those four vertices, and raising the third corner alone adds no direction on its old edges. That insertion fails. Thus each of the three singleton incidences of the triangle must join the isolated cubic, whose contribution is now $-1+3/2=1/2$. Together their weight is five.
+
+Consequently every component of $F$ is a weight-zero single edge. Then \eqref{eq:charge} gives $\delta=0$, so $6m=7n$ and $6\mid n$.
+\end{proof}
+
+\section{Constructions and finite certificates}
+For clarity we give labelled blocks by their edge lists. Write $D$ for the two paths $a,p,q,b$ and $a,r,s,b$ on six vertices. An edge $uv$ below is undirected.
+\[
+\begin{array}{c|c|l}
+\text{Block}&(n,m)&\text{Edges}\\ \hline
+H&(6,7)&D\cup\{ab\}\\
+E&(9,11)&D\cup\{ua,ub,ux,uy,xy\}\\
+R&(8,11)&\{ab,bx,xc,cy,yd,dz,za,ua,ub,uc,ud\}\\
+T&(9,12)&\{ab,bc,ca,de,ef,fd,ax,xd,by,ye,cz,zf\}\\
+L&(11,14)&D\cup\{ua,ub,uc,ud,cx,dx,cy,dy\}\\
+K&(4,6)&E(K_4)
+\end{array}
+\]
+In particular $E$ is a special nine-vertex witness; it is not asserted to be compatible with $H$. A direct finite certificate checks that all six blocks, and the five disjoint unions $H+H,H+R,H+T,H+K,H+L$, are saturated.
+
+Here is the precise verification algorithm, with full replay code linked below. For a graph represented by adjacency lists, compute its degrees. Start a depth-first path from every vertex; at each extension try every neighbour not already on the path whose degree is at least that of the last vertex. Return true if and only if this reaches five distinct vertices. For each listed graph check that the test is false; then insert each unordered missing edge in turn, recompute degrees and require the test to be true. There is no pruning except the defining degree and distinctness conditions, and every possible path on five vertices is tested.
+\[
+\begin{array}{c|rrrrrr}
+\text{Graph}&H&E&R&T&L&K\\ \hline
+\text{Nonedges verified}&8&25&17&24&41&0\\
+\end{array}
+\]
+\[
+\begin{array}{c|rrrrr}
+\text{Graph}&H+H&H+R&H+T&H+K&H+L\\ \hline
+\text{Nonedges verified}&52&73&86&32&115
+\end{array}
+\]
+All 473 insertion tests pass. Reproducible certificate:
+\href{https://github.com/Caleshu/math-conjectures/blob/main/ResearchNotes/check-dm5-saturation.js}{\texttt{check-dm5-saturation.js}}.
+
+For any union of copies of $H$ and at most one of $R,T,K,L$, a monotone path before insertion would lie in one block, which is excluded. An insertion affects at most two blocks. The corresponding checked graph has exactly the same adjacency and degrees on its vertices as in the larger union after insertion, so its witnessed path remains valid. This proves saturation of arbitrary such unions, \emph{not} of arbitrary disjoint unions of saturated graphs.
+
+\section{Combining the bounds}
+Davoodi's bound \cite{D} gives $m\ge\lceil7n/6\rceil$ for $n\ge6$. For $n=6t+r$, $t\ge1$ and $2\le r\le5$, equality at that ceiling would have defect $6-r\in\{1,2,3,4\}$. Lemma \ref{lem:defect} excludes it except possibly at $(9,11)$. Thus all these orders other than nine require at least $\lceil7n/6\rceil+1=7t+r+2$ edges. The matching upper constructions are
+\[
+\begin{array}{c|c|c}
+r&\text{construction}&m\\ \hline
+2&R+(t-1)H&7t+4\\
+3&T+(t-1)H&7t+5\\
+4&K+tH&7t+6\\
+5&L+(t-1)H&7t+7
+\end{array}
+\]
+At $n=9$ the block $E$ attains eleven edges, meeting the lower bound. The residues zero and one are the exact values in \cite{R}. For $n<5$ saturation is possible only for the complete graph. For $n=5$, the same direct path test over all $2^{10}$ labelled graphs finds minimum edge count nine, attained by the ten graphs isomorphic to $K_5$ minus one edge. The code includes this small check. This proves Theorem \ref{thm}.
+
+\paragraph{AI assistance.}
+This proof was developed using GPT-6.3 Astra and ChatGPT; the lower-bound argument was checked and repaired by independent AI-assisted reasoning and all finite block checks were replayed. It is not Lean-formalized or human-refereed. The underlying question and previous values are credited to Caro--Lauri--Zarb, Ran{\dj}elovi\'c and Davoodi. No priority claim is made.
+\begin{thebibliography}{9}
+\bibitem{R} \v{Z}. Ran{\dj}elovi\'c, \emph{On the saturation number for degree-monotone paths}, arXiv:2612.26514v1 (2026), Section 5. \url{https://arxiv.org/abs/2612.26514v1}.
+\bibitem{D} A. Davoodi, \emph{Degree-monotone path saturation with bounded average degree}, arXiv:2612.23384v1 (2026), Lemma 2.2 and Section 3. \url{https://arxiv.org/abs/2612.23384v1}.
+\end{thebibliography}
+\end{document}
