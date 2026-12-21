@@ -2,7 +2,7 @@
 
 **Theorem.** For every integer k≥2 there exists a complete multipartite graph having exactly floor(5k/2)−1 parts on at most (45/2)k² vertices whose dynamic Seidel switching orbit under a residue-zero rule has period exactly k, both on labels and up to isomorphism, with no transient. Period one is of course possible. For any fixed modulus m and any ℓ-part complete multipartite starting graph, the period is at most 2^(min(m,ℓ)−1). Thus periods can be arbitrarily large when the number of parts and modulus vary, but not when the modulus is fixed.
 
-This is a response to the multipartite direction in [Gervacio and Detablan, *Dynamic Seidel Switching*, §8](https://arxiv.org/html/2612.27647v1#S8), distinct from their open path-period formula. The general minimum-part function remains open. We also prove that five parts are necessary and sufficient for period four, and at most four parts never yield eventual period greater than two.
+This is a response to the multipartite direction in [Gervacio and Detablan, *Dynamic Seidel Switching*, §8](https://arxiv.org/html/2612.27647v1#S8), distinct from their open path-period formula. The general minimum-part function remains open. We also determine the entire eventual-period spectra for four and five parts: respectively {1,2} and {1,2,4}, for labeled graphs and up to isomorphism. In particular the minimum number of parts is five for period four, and six for period three.
 
 ## Part-size dynamics
 
@@ -67,6 +67,46 @@ From the initial connected state, if no class or all classes are selected, the g
 | 3 | 4,3,3 | 1,1 | 34 |
 | 4 | 4,1,1,3,3 | empty | 54 |
 
-Each transition follows by testing $S-n_i\equiv1\pmod4$ within each group. The exact repeated state is the initial graph. Distinct edge counts at the first four states exclude any shorter isomorphism period. This proves sharpness with five parts. The general five-part spectrum, in particular whether period three is possible on five parts, is not inferred from this theorem.
+Each transition follows by testing $S-n_i\equiv1\pmod4$ within each group. The exact repeated state is the initial graph. Distinct edge counts at the first four states exclude any shorter isomorphism period. This proves sharpness with five parts. The next section completes the five-part spectrum by a separate finite symbolic certificate, and in particular excludes period three.
 
 Independent direct adjacency replay gave the stated edge counts. A separate exact check over 61,798 configurations with one to four parts and moduli 2 through 12 found only periods one or two; the proof above covers all moduli. The improved construction was checked by its residue induction for all $2\le k\le500$. These checks are supplemental to the proofs.
+
+
+## Complete four- and five-part spectra: a modulus-independent certificate
+
+**Theorem.** For precisely four original parts the set of possible eventual periods, over all choices of positive part sizes and all modular switching rules, is $\{1,2\}$. For precisely five parts it is $\{1,2,4\}$. Both assertions apply to labeled periods and periods up to isomorphism. In particular the minimum number of parts for exact period three is six.
+
+The proof of the five-part upper bound uses a small, reproducible exhaustive calculation on *symbolic congruences*, not a search over a bounded set of moduli or numerical part sizes. The self-contained certificate is [check-dynamic-seidel-small-parts.js](check-dynamic-seidel-small-parts.js). Here are the full construction and the correctness argument.
+
+Fix the multiplicities $c_1,\dots,c_h$ of distinct residue classes, an integer partition of the number of parts. Let the unknown class residues be $a_1,\dots,a_h$ modulo the arbitrary modulus $m\ge2$, and let the unknown rule residue be $r$. For each subset $S$ of classes and each $i\in S$, the integer row vector
+
+$$u(S,i)=(c_1[1\in S]-[1=i],\ldots,c_h[h\in S]-[h=i],-1)$$
+
+encodes selection of block $i$ by the homogeneous congruence $u(S,i)\cdot(a_1,\ldots,a_h,r)=0$ modulo $m$. Distinct residues imply at most one selected block in each side. Normalize a grouping by complementing its bits whenever the first class is on side 1. There are at most $2^{h-1}\le16$ normalized states.
+
+Start at the one-group state with the inequalities $a_i-a_j\ne0$ for all $i<j$. At every state enumerate all choices of one selected class or none on each side. For each choice append the corresponding zero congruence for each selected class and nonzero congruences for every other class on the same side. The next state is obtained by flipping the selected bits and renormalizing. Continue until a state repeats within the current branch; the difference in its two visit indices is the eventual period.
+
+The only pruning test is the following elementary implication: if a required nonzero row belongs to the **integer** row span of the required zero rows, that branch is impossible over *every* modulus. Membership in this integer span is determined by exact Euclidean integer row operations; only unimodular row swaps, sign changes and additions of integer multiples of another row are used. In the resulting echelon basis the first nonzero columns increase strictly. Membership is checked from left to right by subtracting the unique required integer multiple of each pivot row, rejecting if the current coefficient is not divisible by the pivot; the residual row must vanish. This process never divides a congruence by a potentially noninvertible integer. It may retain some impossible branches, but cannot prune any actual trajectory. Thus if all retained branches have periods in the claimed set, the universal upper bound holds. Finiteness follows from the stopping rule upon repetition of a normalized state, regardless of the pruning test.
+
+The following are the complete certificate counts. A node is a retained recursive visit (including a terminal repeated state). A pruned branch is a proposed transition whose congruence restrictions imply a required inequality is zero. Counts of repeated-state leaves by period need not be counts of realizable residue parameters.
+
+| Multiplicities | Nodes | Pruned transitions | Period 1 leaves | Period 2 leaves | Period 4 leaves |
+|---|---:|---:|---:|---:|---:|
+| 4 | 3 | 0 | 2 | 0 | 0 |
+| 3,1 | 11 | 1 | 5 | 3 | 0 |
+| 2,2 | 10 | 2 | 3 | 4 | 0 |
+| 2,1,1 | 33 | 38 | 10 | 11 | 0 |
+| 1,1,1,1 | 74 | 168 | 17 | 28 | 0 |
+| 5 | 3 | 0 | 2 | 0 | 0 |
+| 4,1 | 11 | 1 | 5 | 3 | 0 |
+| 3,2 | 12 | 0 | 5 | 4 | 0 |
+| 3,1,1 | 37 | 46 | 12 | 11 | 0 |
+| 2,2,1 | 53 | 66 | 14 | 15 | 4 |
+| 2,1,1,1 | 116 | 300 | 26 | 37 | 3 |
+| 1,1,1,1,1 | 117 | 380 | 26 | 45 | 0 |
+
+Every possible multiplicity partition is represented up to renaming the classes, and no other period occurs among the retained leaves. The arbitrary-modulus conclusion is therefore exact. The proof uses only a few hundred small integer row-reduction calculations, with arbitrary-precision arithmetic, independent of $m$. It does not require solving symbolic inequalities completely.
+
+For attainability, period one is realized by equal-sized parts (the graph is regular). For $\ell=4,5$, period two is witnessed by $\ell-1$ singleton parts and one part of size $\ell-1$, under $T_{0,\ell-1}$: the large part is isolated and then rejoined; the connected and disconnected states are not isomorphic. The twelve-vertex witness above gives exact period four with five parts. Every isomorphism period divides the labeled period, so these witnesses and upper bounds prove both spectra. The earlier arbitrary-period construction with $k=3$ gives period three using exactly six parts, while the five-part and at-most-four-part upper bounds exclude it below six. Thus six is sharp.
+
+The Astra grant run suggested these spectra but stopped at its output limit before proving all cases. This separate symbolic certificate closes the missing cases. It does not claim a computer-free proof of the five-part upper bound. The general spectrum and minimum part count for larger periods remain open.
