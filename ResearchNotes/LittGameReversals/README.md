@@ -19,3 +19,7 @@ The note credits Laschos for his word pair and asymptotic theorem. The results w
 ## Full result: a uniform bound
 
 The [expanded paper](full-paper.tex) proves existence of a finite uniform bound for each word length. Its proof uses a marked overlap generating function, an elementary spectral lower bound on the singular scale, uniform coefficient asymptotics with a discrete Chebyshev argument for long horizons, and linear independence of rare-word scaling profiles to control the transition region. The grant candidate's difficult exceptional degeneration is eliminated by the independent spectral path estimate. The analytic arguments were reviewed with AI assistance only; the revised manuscript expands uniform continuation, coefficient asymptotics, the determinant derivation and exact certificate details. Neither human peer review nor Lean verification is claimed.
+
+## Separate question: strict winning probability below one half
+
+[Two sufficient regimes for Laschos’s Question 1](strict-half-partial.md), independently audited after a grant run. The unrestricted strict-half question remains open; this does not modify the completed Question 2 result.
