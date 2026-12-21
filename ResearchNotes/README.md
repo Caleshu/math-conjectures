@@ -4,6 +4,7 @@ These write-ups record scoped results and obstructions separately from the repos
 
 | Topic | Result |
 |---|---|
+| [Grid coloring without bichromatic paths on six vertices](GridP6ColorBound.md) | Every d-dimensional grid admits d+2 colors for k≥6; odd-dimensional parity-independent P5 construction obstructed; general P5 remains open. [Checker](check-grid-P6-colors.js). |
 | [Edge-distinguishing thresholds and counts of two-generator circulants](CirculantEdgeDistinguishingCounts.md) | Both parts of Slimani §12 direction 4 answered for every source-defined graph and subdivision: [threshold formula](CirculantEdgeDistinguishingThreshold.md), exact counts, five exceptional polynomials. [Article](CirculantEdgeDistinguishing.tex), [threshold checker](check-circulant-edge-threshold.js), [count checker](check-circulant-edge-counts.js). |
 | [Counterexamples to recursively doubled chromatic equality](VoloshinDoublingCounterexamples.md) | Gionfriddo–Voloshin Problem 2 disproved at every h≥11; exact feasible set {h−1,h}, minimal order 2047. [Article](VoloshinDoublingCounterexamples.tex), [construction certificate](check-voloshin-doubling.js), [minimality checker](check-voloshin-1023.js). |
 | [Rainbow-partition anti-Ramsey formula](RainbowPartitionAntiRamseyLargeOrders.md) | Janjić–Kamčev–Tukara Question 6.1 proved for every n≥20 and n=16; remaining small orders open. [Exact finite checker](check-rainbow-partition-finite.js). |
