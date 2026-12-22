@@ -2,6 +2,8 @@
 
 Source: Brešar–Henning–Rall, [Total Dominating Sequences in Graphs](https://arxiv.org/abs/1601.07525), Discrete Mathematics 339 (2016), 1665–1676, §9 Problem 3, also problem 6 in the [2024 domination workshop booklet](https://www.renyi.hu/conferences/graphdom/dominationworkshopbooklet.pdf#page=5). The 2020 Brešar–Brezovnik classification of ordinary and Z-Grundy domination is a different question. AI-assisted written argument; independently audited, not human-refereed or Lean-formalized. No priority claim.
 
+**Prior conference announcement.** Tim Kos, reporting joint work with Graciela Nasini and Pablo Torres, announced a characterization of the bipartite cubic and 4-regular equality cases in the [2017 Ljubljana–Leoben seminar abstract, p. 9](https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-RE5ZQC7V/be0249de-5298-48c9-84b4-720f9818c737/PDF#page=22). The abstract does not list the graphs or give proofs. The bipartite result below is therefore an independent derivation of a previously announced classification, rather than a priority claim; the double-cover argument handles the nonbipartite case. The broader question was restated in the 2024 workshop. We have not established whether the complete classification was published earlier.
+
 **Theorem.** A connected simple cubic graph \(G\not\cong K_{3,3}\) of order \(n\) satisfies \(\gamma^t_{\rm gr}(G)=n/2\) iff it is one of:
 * \(K_4\);
 * the cube \(Q_3\) (the original paper already illustrates an eight-vertex equality example);
