@@ -11,3 +11,5 @@ Replace the labels of T in the circular word on B by their order-reversed mates 
 For C = (1,2,3,5,4), its complement is (1,2,5,4,3) up to rotation. Lifting gives the pair above. Reverse-complementation, with or without inversion, moves the unique fixed point from 1 to 6, and neither the first long cycle nor its inverse (2,5,6,4,3) equals the second.
 
 [LaTeX article](CycleWilfNontrivial.tex) · [Independent exact checker](check-cycle-wilf.js). The checker verifies the correspondence for each of the 46,234 host permutations of sizes 0–8 using direct pattern restrictions; common avoidance counts at n = 6,7,8 are 719, 5003, 39435. The computer check is not needed for the proof. AI-assisted written proof, independently audited; not human-refereed or Lean-formalized.
+
+Follow-up: [Adding any number of smallest singletons preserves and reflects cycle-Wilf equivalence](CycleWilfSingletonLift.md).

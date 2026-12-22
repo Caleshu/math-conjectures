@@ -4,6 +4,8 @@ These write-ups record scoped results and obstructions separately from the repos
 
 | Topic | Result |
 |---|---|
+| [Growth of single-pattern cycle-avoidance](CycleAvoidanceGrowth.md) | Saddle-point equivalent for one forbidden cycle; explicit leading constant and factorial-logarithmic equivalent for forbidden permutations with several cycles. |
+| [Smallest singleton lifts](CycleWilfSingletonLift.md) | Exact preservation and reflection of cycle-Wilf equivalence, with the first differing host size shifted by the number of anchors. |
 | [Nontrivial cycle-Wilf equivalence](CycleWilfNontrivial.md) | Elizalde–Quail–Rombach Question 7.1, full affirmative answer by a cycle-support-preserving bijection. [Article](CycleWilfNontrivial.tex), [checker](check-cycle-wilf.js). |
 | [Real-rooted averaged orientation determinants](AverageMatchingRealRooted.md) | Mira-Albanés Conjecture 6.6 for every graph; stronger multivariate stability. [Article](AverageMatchingRealRooted.tex), [checker](check-block-determinants.py). |
 | [Quantitative timing of the last Litt-game reversal](LittGameReversals/late-reversal-timing.md) | For Laschos’s coin pair, the last reversal is $(\sqrt2-1)/(8\delta)+O(1)$ at excess bias $\delta$ over the critical bias. Independent quantitative refinement; not a new resolution of the earlier question. [Exact checker](LittGameReversals/check-late-reversal.js). |
