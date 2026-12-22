@@ -739,3 +739,9 @@ title = "Dravec Problem 3: extremal closed and L-Grundy domination"
 category = "proved"
 result = "Complete obstruction characterizations of closed and L-Grundy upper equality; polynomial-time recognition and a unique path-family description for closed equality."
 verification = "Written proof; independently checked 33,867 closed and 28,263 L cases; not Lean-verified"
+
+[UpperTotalZGrundyEquality]
+title = "Brešar–Cornet–Dravec–Henning Problem 3: upper total versus Z-Grundy equality"
+category = "proved"
+result = "Eight necessary conditions fail at order 8 (smallest possible); exact incidence-transversal characterization and corrected join formula."
+verification = "Written proof; independently checked 28,263 graphs and 64 join cases; not Lean-verified"

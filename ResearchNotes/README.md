@@ -4,6 +4,7 @@ These write-ups record scoped results and obstructions separately from the repos
 
 | Topic | Result |
 |---|---|
+| [Upper total versus Z-Grundy equality](UpperTotalZGrundyEquality.md) | Smallest counterexample to sufficiency of Proposition 17; exact structural criterion and corrected join formula. [Checker](check-upper-total-z-grundy.js). |
 | [Closed and L-Grundy equality](ClosedLGrundyEquality.md) | Remaining two variants of Dravec’s CALDAM 2024 Problem 3; obstruction and path characterization, polynomial recognition. [Checker](check-closed-l-grundy-equality.js). |
 | [Radić’s k-limited domination equality](RadicLimitedDominationEquality.md) | Full Open Problem 2: recursive structural characterization, fixed-k polynomial recognition and coNP-completeness. [Checker](check-radic-limited-domination-equality.js). |
 | [4-regular Grundy total domination equality](FourRegularGrundyTotalDomination.md) | Full 2016 Problem 4, precisely two extremal graphs; earlier bipartite announcement credited. [Checker](check-four-regular-grundy-total-domination.js). |
