@@ -4,6 +4,7 @@ These write-ups record scoped results and obstructions separately from the repos
 
 | Topic | Result |
 |---|---|
+| [Cubic Grundy total domination equality](CubicGrundyTotalDomination.md) | Full answer to 2016 Problem 3: exactly three extremal cubic graphs. [Checker](check-cubic-grundy-total-domination.js). |
 | [Extremal Grundy total domination](GrundyTotalDominationEquality.md) | Complete answer to 2016 Problem 1 with unique-matching and path/leaf-pair descriptions; polynomial-time recognition. [Checker](check-grundy-total-domination-equality.js). |
 | [Growth of single-pattern cycle-avoidance](CycleAvoidanceGrowth.md) | Saddle-point equivalent for one forbidden cycle; explicit leading constant and factorial-logarithmic equivalent for forbidden permutations with several cycles. |
 | [Smallest singleton lifts](CycleWilfSingletonLift.md) | Exact preservation and reflection of cycle-Wilf equivalence, with the first differing host size shifted by the number of anchors. |

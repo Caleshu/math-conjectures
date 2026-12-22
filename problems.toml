@@ -715,3 +715,9 @@ title = "Brešar–Henning–Rall Problem 1: extremal Grundy total domination"
 category = "proved"
 result = "Complete structural characterization of equality γᵗ_gr(G)=n−δ+1 via uniquely matchable residual bipartite graphs, with polynomial-time recognition."
 verification = "Written proof; independent exhaustive checks on 28,263 graphs; not Lean-verified"
+
+[CubicGrundyTotalDomination]
+title = "Brešar–Henning–Rall Problem 3: cubic Grundy total domination equality"
+category = "proved"
+result = "Exactly three connected cubic equality graphs for γᵗ_gr(G)=n/2: K4, the cube Q3, and a 12-vertex edge-switched pair of K3,3 graphs."
+verification = "Written structural proof; independent exact checks of all 621 connected cubic graphs through order 14; not Lean-verified"
