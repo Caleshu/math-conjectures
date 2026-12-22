@@ -9,3 +9,5 @@ Start with a triangle x,h₁,h₂. Add k≥6 disjoint copies of K₄, each with 
 The core and the k+2 copies form a clique partition, and choosing x and one nonport in each copy attains α=k+3. Every 2-dominating set selects at least two vertices in each copy: with at most one selected, an unchosen nonport has at most one chosen neighbor. It also selects at least one core vertex to meet the condition at x. Equality is attained by selecting x, every port, and one nonport from each copy. Both hubs see x and a selected port, and the remaining unchosen vertices lie in the copies. The minimum is 2k+5, exceeding (3(k+3)+6)/2 for k≥6. For k=6 the graph has 35 vertices and the two sides are 17 and 16.5.
 
 This note makes no priority claim and has not been formalized in Lean.
+
+**Prior work and scope:** Earlier counterexamples predate this work; this construction is an independent verification, not a new disproof. The earlier reported witness has 11 vertices. [Written on the Wall II, current catalogue](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/). Exact citations to individual earlier submissions remain to be verified.

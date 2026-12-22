@@ -11,3 +11,5 @@ The neighborhood of the first port induces three disjoint cliques: the other por
 The leaf must belong to any 2-dominating set; so must at least two vertices of each copy, since an unchosen nonport has no neighbors outside its copy. The leaf together with a port and nonport from each copy is a 2-dominating set. The minimum is exactly 2k+1, exceeding 3(k+2)/2 for k≥5. With k=5, the order is 21 and the two sides are 11 and 10.5.
 
 This note makes no priority claim and has not been formalized in Lean.
+
+**Prior work and scope:** Earlier counterexamples predate this work; this construction is an independent verification, not a new disproof. The earlier reported witness has 10 vertices. [Written on the Wall II, current catalogue](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/). Exact citations to individual earlier submissions remain to be verified.

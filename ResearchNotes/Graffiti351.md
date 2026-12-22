@@ -11,3 +11,5 @@ The supports are z, both sᵢ, and a,b,c in each gadget: 15 pairwise nonadjacent
 Take the 15 supports, w, and all four gadget vertices h. The set totally dominates: w and the central supports dominate one another, h and its adjacent supports dominate one another, each leaf sees its support, dᵢ sees sᵢ, and yᵢ sees an a. Conversely, the leaves force all 15 supports, the four b vertices each require an additional neighbor from its own pair {h,leaf(b)}, and s₁ needs one further vertex from {w,d₁,leaf(s₁)}, disjoint from the four pairs. Thus the optimum is exactly 20, below 15+6=21.
 
 This note makes no priority claim and has not been formalized in Lean.
+
+**Prior work and scope:** An earlier counterexample predates this work; this is a smaller witness than the one reported in the catalogue. [Written on the Wall II, current catalogue](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/). Exact citations to individual earlier submissions remain to be verified.

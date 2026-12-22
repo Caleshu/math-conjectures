@@ -70,7 +70,7 @@ See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and rep
 
 **[Independent verification of a 13-gon Ehrhart counterexample](ResearchNotes/PolygonOrderPolytopeEhrhartCounterexample.md).** [True Turing previously certified the same negative coefficient](https://the-omega-institute.github.io/trureturing-mdbook/Problems/crown-order-polytope-ehrhart-nonnegativity.html). The linked checker also confirms all smaller polygons have positive coefficients.
 
-**[Graffiti.pc Conjecture 138](ResearchNotes/Graffiti138SquaredDegreeDistanceCounterexample.md) is false.** An 11-vertex tree has largest induced path of order 9 against the proposed lower bound of 12. The construction gives an unbounded gap even among trees.
+**[Graffiti.pc Conjecture 138: smaller counterexample and unbounded-gap family](ResearchNotes/Graffiti138SquaredDegreeDistanceCounterexample.md).** An earlier refutation is recorded by the catalogue; this construction improves the reported order. An 11-vertex tree has largest induced path of order 9 against the proposed lower bound of 12. The construction gives an unbounded gap even among trees.
 
 **[Graffiti.pc Conjecture 217: an alternate proof](ResearchNotes/Graffiti217StructuralProof.md).** A structural argument replaces the classification of 39 degree sequences. Kenta Kitamura’s earlier Lean proof settled the conjecture; this is not a new solve.
 
@@ -135,7 +135,7 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 
 | ✅ Proved (true) | ❌ Disproved (false) | ⏳ Open |
 |:-:|:-:|:-:|
-| **71** | **37** | **29** |
+| **71** | **32** | **29** |
 
 *Verification* says how a result is known. **Lean-verified**: checked by the Lean kernel. **Computer-assisted / computer-checked**: an exact computation, reproducible from the folder. **AI research**: produced by MathResearchLab's AI agents and not yet checked by a human. Treat it as a lead, not a theorem. Problems marked 🤖 were found and researched by MathResearchLab (`platform/`). New folders are picked up automatically. To change a problem's category or summary, edit `problems.toml`.
 
@@ -230,17 +230,12 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 | [Clarke’s dimension-three obstruction question (6.7)](Conjectures/ClarkeDimensionThreeObstruction/) | No three-dimensional lattice polytope of involution type (2,0,1) has both a polynomial equivariant h*-series and an obstructing face. | Written proof using the second Ehrhart coefficient’s period |
 | [Digital anomalies (Seraj)](Conjectures/DigitalAnomalies/) | **Conjecture 4.6 false; infinitely many two-digit anomalies** (Pell family x = B²/2) | Lean-verified |
 | [Evnin: polynomial recurrence for a nonlocal quartic model](Conjectures/EvninNonlocalQuarticRecurrence/) | No fixed-width polynomial-coefficient linear recurrence for the specified Gaussian-field perturbation. The broader question for local interactions remains open. | Mathematical proof |
-| [Graffiti.pc Conjecture 138](Conjectures/Graffiti138/) | An 11-vertex tree has longest induced path of order 9, below the proposed 12; the gap is unbounded in a family of trees. | Explicit counterexample and written proof |
 | [Graffiti.pc Conjecture 247](Conjectures/Graffiti247/) | A two-hub construction refutes the bound in every regular degree at least seven. | Earlier disproof credited; improved degree threshold |
 | [Graffiti.pc Conjecture 267](Conjectures/Graffiti267/) | The sharp distance-to-total-domination ratio is two, even at arbitrarily large prescribed girth. | Earlier disproof credited; sharp extension |
 | [Graffiti.pc Conjecture 281](Conjectures/Graffiti281/) | A 15-vertex counterexample beats the proposed total-domination bound. | Earlier disproof credited; smaller explicit witness |
 | [Graffiti.pc Conjecture 287](Conjectures/Graffiti287/) | A 27-vertex tree refutes the Havel–Hakimi total-domination bound. | Earlier disproof reported; independent explicit counterexample |
 | [Graffiti.pc Conjecture 302](Conjectures/Graffiti302/) | A 22-vertex graph disproves the even-distance bound; the gap is unbounded. | Explicit counterexample and written check |
-| [Graffiti.pc Conjecture 351](Conjectures/Graffiti351/) | A 44-vertex tree has total domination number 20 against the claimed lower bound 21. | Explicit tree and written proof |
 | [Graffiti.pc Conjecture 354](Conjectures/Graffiti354/) | A 36-vertex tree gives 14 against a proposed lower bound of 15, with an unbounded gap. | Explicit disproof and sharp asymptotic replacement bound |
-| [Graffiti.pc Conjecture 382c](Conjectures/Graffiti382c/) | A 35-vertex graph has 2-domination number 17 against a proposed upper bound of 16.5. | Explicit family and written proof |
-| [Graffiti.pc Conjecture 382d](Conjectures/Graffiti382d/) | A 21-vertex graph has 2-domination number 11 against a proposed upper bound of 10.5. | Explicit family and written proof |
-| [Graffiti.pc Conjecture 382e](Conjectures/Graffiti382e/) | A 29-vertex graph has 2-domination number 6, but Maxine plus domination equals 5. | Explicit graph, written proof, and independent exhaustive check |
 | [Graffiti.pc Conjecture 398](Conjectures/Graffiti398/) | A five-vertex graph gives 2-domination number 3 against a proposed bound of 1. | Explicit counterexample and written check |
 | [Graffiti.pc Conjecture 435](Conjectures/Graffiti435/) | The four-vertex path has 2-independence number 3 against the conjectured bound of 2. | Earlier erratum credited; independent literal counterexample |
 | [Graffiti.pc Conjecture 76](Conjectures/Graffiti76/) | An 18-vertex tree of triangles refutes the induced-tree claim. | Earlier disproof credited; independent construction |
@@ -292,6 +287,16 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 | [Van Rees's obstruction for full queen placements on a non-toroidal cube](Conjectures/VanReesSObstruction/) 🤖 | AI research run finished; see the folder's report. | AI research (not human-reviewed) |
 
 ## 📝 Notes and handoffs
+
+- [Graffiti.pc #382e](Conjectures/Graffiti382e/): A 29-vertex graph has 2-domination number 6, but Maxine plus domination equals 5. Earlier disproof; independent construction.
+
+- [Graffiti.pc #382d](Conjectures/Graffiti382d/): A 21-vertex graph has 2-domination number 11 against a proposed upper bound of 10.5. Earlier disproof; independent construction.
+
+- [Graffiti.pc #382c](Conjectures/Graffiti382c/): A 35-vertex graph has 2-domination number 17 against a proposed upper bound of 16.5. Earlier disproof; independent construction.
+
+- [Graffiti.pc #351](Conjectures/Graffiti351/): A 44-vertex tree has total domination number 20 against the claimed lower bound 21. Earlier disproof; smaller witness.
+
+- [Graffiti.pc #138](Conjectures/Graffiti138/): An 11-vertex tree has longest induced path of order 9, below the proposed 12; the gap is unbounded in a family of trees. Earlier disproof; smaller witness.
 
 - [Litt’s game: independent reversal results](Conjectures/LittGameReversals/): Laschos’s December 18 revision proved both parts first; independent proofs, examples and arbitrary-delay strengthening retained.
 

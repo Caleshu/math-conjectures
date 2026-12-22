@@ -514,26 +514,26 @@ verification = "Written proof; exact checks in dimension three"
 
 [Graffiti138]
 title = "Graffiti.pc Conjecture 138"
-category = "disproved"
-result = "An 11-vertex tree has longest induced path of order 9, below the proposed 12; the gap is unbounded in a family of trees."
+category = "notes"
+result = "An 11-vertex tree has longest induced path of order 9, below the proposed 12; the gap is unbounded in a family of trees. Earlier disproof; smaller witness."
 verification = "Explicit counterexample and written proof"
 
 [Graffiti351]
 title = "Graffiti.pc Conjecture 351"
-category = "disproved"
-result = "A 44-vertex tree has total domination number 20 against the claimed lower bound 21."
+category = "notes"
+result = "A 44-vertex tree has total domination number 20 against the claimed lower bound 21. Earlier disproof; smaller witness."
 verification = "Explicit tree and written proof"
 
 [Graffiti382c]
 title = "Graffiti.pc Conjecture 382c"
-category = "disproved"
-result = "A 35-vertex graph has 2-domination number 17 against a proposed upper bound of 16.5."
+category = "notes"
+result = "A 35-vertex graph has 2-domination number 17 against a proposed upper bound of 16.5. Earlier disproof; independent construction."
 verification = "Explicit family and written proof"
 
 [Graffiti382d]
 title = "Graffiti.pc Conjecture 382d"
-category = "disproved"
-result = "A 21-vertex graph has 2-domination number 11 against a proposed upper bound of 10.5."
+category = "notes"
+result = "A 21-vertex graph has 2-domination number 11 against a proposed upper bound of 10.5. Earlier disproof; independent construction."
 verification = "Explicit family and written proof"
 
 [ClarkeEffectiveDilates]
@@ -555,8 +555,8 @@ verification = "Written Ramsey-parity proof"
 
 [Graffiti382e]
 title = "Graffiti.pc Conjecture 382e"
-category = "disproved"
-result = "A 29-vertex graph has 2-domination number 6, but Maxine plus domination equals 5."
+category = "notes"
+result = "A 29-vertex graph has 2-domination number 6, but Maxine plus domination equals 5. Earlier disproof; independent construction."
 verification = "Explicit graph, written proof, and independent exhaustive check"
 
 [PatternPackingFirstFive]

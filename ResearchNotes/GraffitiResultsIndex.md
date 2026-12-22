@@ -1,16 +1,18 @@
 # Graffiti.pc results and independent verifications
 
-This index covers the repository’s checked notes on [Ermelinda DeLaViña’s Written on the Wall II](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/). Sections distinguish recent counterexamples, other checked write-ups, and notes that credit earlier results. This is not a claim of priority or a change to the catalogue’s official status. The projects used AI assistance; consult the linked result pages for the proof and verification scope.
+This index covers the repository’s checked notes on [Ermelinda DeLaViña’s Written on the Wall II](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/). Sections distinguish improvements, independent counterexamples, and other checked write-ups. This is not a claim of priority or a change to the catalogue’s official status. The projects used AI assistance; consult the linked result pages for the proof and verification scope.
 
-## Recent counterexamples
+## Previously resolved conjectures: smaller counterexamples and independent constructions
+
+These five conjectures had earlier counterexamples. The #138 and #351 witnesses improve the reported orders; the remaining three are independent constructions. Exact individual prior-submission references still need verification. They are not counted as first resolutions.
 
 | Conjecture | Outcome | Result | Verification or context |
 |---|---|---|---|
-| [#138](../Conjectures/Graffiti138/README.md) | Counterexample | An 11-vertex tree has longest induced path of order 9, below the proposed 12; the gap is unbounded in a family of trees. | Explicit counterexample and written proof |
-| [#351](../Conjectures/Graffiti351/README.md) | Counterexample | A 44-vertex tree has total domination number 20 against the claimed lower bound 21. | Explicit tree and written proof |
-| [#382c](../Conjectures/Graffiti382c/README.md) | Counterexample | A 35-vertex graph has 2-domination number 17 against a proposed upper bound of 16.5. | Explicit family and written proof |
-| [#382d](../Conjectures/Graffiti382d/README.md) | Counterexample | A 21-vertex graph has 2-domination number 11 against a proposed upper bound of 10.5. | Explicit family and written proof |
-| [#382e](../Conjectures/Graffiti382e/README.md) | Counterexample | A 29-vertex graph has 2-domination number 6, but Maxine plus domination equals 5. | Explicit graph, written proof, and independent exhaustive check |
+| [#138](../Conjectures/Graffiti138/README.md) | Smaller counterexample | An 11-vertex tree has longest induced path of order 9, below the proposed 12; the gap is unbounded in a family of trees. | Explicit counterexample and written proof; earlier refutation credited. |
+| [#351](../Conjectures/Graffiti351/README.md) | Smaller counterexample | A 44-vertex tree has total domination number 20 against the claimed lower bound 21. | Explicit tree and written proof; earlier refutation credited. |
+| [#382c](../Conjectures/Graffiti382c/README.md) | Independent counterexample | A 35-vertex graph has 2-domination number 17 against a proposed upper bound of 16.5. | Explicit family and written proof; earlier refutation credited (11 vertices). |
+| [#382d](../Conjectures/Graffiti382d/README.md) | Independent counterexample | A 21-vertex graph has 2-domination number 11 against a proposed upper bound of 10.5. | Explicit family and written proof; earlier refutation credited (10 vertices). |
+| [#382e](../Conjectures/Graffiti382e/README.md) | Independent counterexample | A 29-vertex graph has 2-domination number 6, but Maxine plus domination equals 5. | Explicit graph, written proof, and independent exhaustive check; earlier refutation credited. |
 
 ## Other checked proofs and counterexamples
 

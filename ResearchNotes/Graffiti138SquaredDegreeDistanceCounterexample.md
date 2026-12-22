@@ -1,6 +1,6 @@
 # Graffiti.pc Conjecture 138 is false, even for trees
 
-[Written on the Wall II, Conjecture 138](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/wowiiaii.pdf#page=80) proposes a lower bound on the order `path(G)` of the largest induced path in terms of the closest two vertices of maximum degree in the square `G²`. Let `u(G)` be 1 when the maximum independent set is unique and 0 otherwise. The stated factor multiplying the distance is `2 + u(G)`. The live catalogue checked December 17, 2026 lists the conjecture as open. This counterexample does not rely on whether distances between the selected vertices are measured in `G` or in `G²`; the smaller witness uses the catalogue's stated `G` distance.
+[Written on the Wall II, Conjecture 138](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/) proposes a lower bound on the order `path(G)` of the largest induced path in terms of the closest two vertices of maximum degree in the square `G²`. Let `u(G)` be 1 when the maximum independent set is unique and 0 otherwise. The stated factor multiplying the distance is `2 + u(G)`. This counterexample does not rely on whether distances between the selected vertices are measured in `G` or in `G²`; the smaller witness uses the catalogue's stated `G` distance.
 
 ## Construction and proof
 
@@ -13,3 +13,5 @@ Fix an even integer d ≥ 4. Start with the path v₀–v₁–⋯–v_d. At eac
 The two square-degree maximizers are at distance d in G, so the conjecture asks for d+5 ≥ 3d. It already fails at d=4: **the 11-vertex tree has path number 9, not at least 12**. Even if distance is taken in G², it is d/2 (a square edge traverses at most two tree edges, and consecutive two-edge steps attain the bound). At d=12 the 19-vertex tree has path number **17**, below **18** by that interpretation and below **36** by the stated one. The gap is unbounded for either interpretation.
 
 *Verification:* written proof; the 19-vertex witness was independently checked by exact distances and exhaustive enumeration of independent sets. AI-assisted; no priority or Lean-verification claim.
+
+**Prior work and scope:** An earlier counterexample predates this work; this is a smaller witness than the one reported in the catalogue. [Written on the Wall II, current catalogue](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/). Exact citations to individual earlier submissions remain to be verified.
