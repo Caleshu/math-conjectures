@@ -727,3 +727,9 @@ title = "Brešar–Henning–Rall Problem 4: 4-regular Grundy total domination e
 category = "proved"
 result = "Exactly two connected 4-regular equality graphs for γᵗ_gr(G)=n/3: K₂,₂,₂ and the independent-pair blow-up of C₆. Earlier bipartite classification announcement credited."
 verification = "Written structural proof; independent exact checks of 1,561 connected graphs; not Lean-verified"
+
+[RadicLimitedDominationEquality]
+title = "Radić Open Problem 2: intermediate-degree k-limited domination equality"
+category = "proved"
+result = "Complete recursive structural characterization of γₖᴸ=n−k when δ≤k<Δ; strict bound without isolates or universal vertices; fixed-k polynomial recognition and coNP-completeness when k is input."
+verification = "Written constructive proof; independently checked 77,432 graph–parameter pairs; not Lean-verified"
