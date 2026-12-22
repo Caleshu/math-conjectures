@@ -4,6 +4,7 @@ These write-ups record scoped results and obstructions separately from the repos
 
 | Topic | Result |
 |---|---|
+| [Strong list edge coloring of block chains](StrongListBlockChains.md) | Eight-list extension over two consecutive blocks; exact cyclic-chain indices. Scoped result toward Problem 14; not a full solution. [Checker](check-strong-list-block-chains.py). |
 | [Upper total versus Z-Grundy equality](UpperTotalZGrundyEquality.md) | Smallest counterexample to sufficiency of Proposition 17; exact structural criterion and corrected join formula. [Checker](check-upper-total-z-grundy.js). |
 | [Closed and L-Grundy equality](ClosedLGrundyEquality.md) | Remaining two variants of Dravec’s CALDAM 2024 Problem 3; obstruction and path characterization, polynomial recognition. [Checker](check-closed-l-grundy-equality.js). |
 | [Radić’s k-limited domination equality](RadicLimitedDominationEquality.md) | Full Open Problem 2: recursive structural characterization, fixed-k polynomial recognition and coNP-completeness. [Checker](check-radic-limited-domination-equality.js). |
