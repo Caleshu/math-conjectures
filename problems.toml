@@ -733,3 +733,9 @@ title = "Radić Open Problem 2: intermediate-degree k-limited domination equalit
 category = "proved"
 result = "Complete recursive structural characterization of γₖᴸ=n−k when δ≤k<Δ; strict bound without isolates or universal vertices; fixed-k polynomial recognition and coNP-completeness when k is input."
 verification = "Written constructive proof; independently checked 77,432 graph–parameter pairs; not Lean-verified"
+
+[ClosedLGrundyEquality]
+title = "Dravec Problem 3: extremal closed and L-Grundy domination"
+category = "proved"
+result = "Complete obstruction characterizations of closed and L-Grundy upper equality; polynomial-time recognition and a unique path-family description for closed equality."
+verification = "Written proof; independently checked 33,867 closed and 28,263 L cases; not Lean-verified"

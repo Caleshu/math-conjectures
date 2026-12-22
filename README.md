@@ -5,6 +5,8 @@ Conjectures I'm working on, each with an informal write-up and a formal statemen
 
 See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and reproducible checks.
 
+**[Closed and L-Grundy extremal graphs](ResearchNotes/ClosedLGrundyEquality.md).** Complete answer to the remaining two variants in Dravec’s CALDAM 2024 Problem 3, with polynomial-time recognition.
+
 **[Radić’s k-limited domination equality question](ResearchNotes/RadicLimitedDominationEquality.md).** Complete structural test in the intermediate degree range and a fixed-k polynomial algorithm; uniform recognition is coNP-complete.
 
 **[Exactly two extremal 4-regular graphs for Grundy total domination](ResearchNotes/FourRegularGrundyTotalDomination.md).** Independent full classification of Problem 4 (2016), with the bipartite announcement credited.
@@ -131,7 +133,7 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 
 | ✅ Proved (true) | ❌ Disproved (false) | ⏳ Open |
 |:-:|:-:|:-:|
-| **69** | **37** | **29** |
+| **70** | **37** | **29** |
 
 *Verification* says how a result is known. **Lean-verified**: checked by the Lean kernel. **Computer-assisted / computer-checked**: an exact computation, reproducible from the folder. **AI research**: produced by MathResearchLab's AI agents and not yet checked by a human. Treat it as a lead, not a theorem. Problems marked 🤖 were found and researched by MathResearchLab (`platform/`). New folders are picked up automatically. To change a problem's category or summary, edit `problems.toml`.
 
@@ -139,6 +141,7 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 
 | Problem | Result | Verification |
 |---|---|---|
+| [Dravec Problem 3: extremal closed and L-Grundy domination](Conjectures/ClosedLGrundyEquality/) | Complete obstruction characterizations of closed and L-Grundy upper equality; polynomial-time recognition and a unique path-family description for closed equality. | Written proof; independently checked 33,867 closed and 28,263 L cases; not Lean-verified |
 | [Radić Open Problem 2: intermediate-degree k-limited domination equality](Conjectures/RadicLimitedDominationEquality/) | Complete recursive structural characterization of γₖᴸ=n−k when δ≤k<Δ; strict bound without isolates or universal vertices; fixed-k polynomial recognition and coNP-completeness when k is input. | Written constructive proof; independently checked 77,432 graph–parameter pairs; not Lean-verified |
 | [Brešar–Henning–Rall Problem 4: 4-regular Grundy total domination equality](Conjectures/FourRegularGrundyTotalDomination/) | Exactly two connected 4-regular equality graphs for γᵗ_gr(G)=n/3: K₂,₂,₂ and the independent-pair blow-up of C₆. Earlier bipartite classification announcement credited. | Written structural proof; independent exact checks of 1,561 connected graphs; not Lean-verified |
 | [Brešar–Henning–Rall Problem 3: cubic Grundy total domination equality](Conjectures/CubicGrundyTotalDomination/) | Exactly three connected cubic equality graphs for γᵗ_gr(G)=n/2: K4, the cube Q3, and a 12-vertex edge-switched pair of K3,3 graphs. | Written structural proof; independent exact checks of all 621 connected cubic graphs through order 14; not Lean-verified |
