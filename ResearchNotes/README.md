@@ -4,6 +4,7 @@ These write-ups record scoped results and obstructions separately from the repos
 
 | Topic | Result |
 |---|---|
+| [4-regular Grundy total domination equality](FourRegularGrundyTotalDomination.md) | Full 2016 Problem 4, precisely two extremal graphs; earlier bipartite announcement credited. [Checker](check-four-regular-grundy-total-domination.js). |
 | [Cubic Grundy total domination equality](CubicGrundyTotalDomination.md) | Full answer to 2016 Problem 3: exactly three extremal cubic graphs. [Checker](check-cubic-grundy-total-domination.js). |
 | [Extremal Grundy total domination](GrundyTotalDominationEquality.md) | Complete answer to 2016 Problem 1 with unique-matching and path/leaf-pair descriptions; polynomial-time recognition. [Checker](check-grundy-total-domination-equality.js). |
 | [Growth of single-pattern cycle-avoidance](CycleAvoidanceGrowth.md) | Saddle-point equivalent for one forbidden cycle; explicit leading constant and factorial-logarithmic equivalent for forbidden permutations with several cycles. |

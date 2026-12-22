@@ -721,3 +721,9 @@ title = "Brešar–Henning–Rall Problem 3: cubic Grundy total domination equal
 category = "proved"
 result = "Exactly three connected cubic equality graphs for γᵗ_gr(G)=n/2: K4, the cube Q3, and a 12-vertex edge-switched pair of K3,3 graphs."
 verification = "Written structural proof; independent exact checks of all 621 connected cubic graphs through order 14; not Lean-verified"
+
+[FourRegularGrundyTotalDomination]
+title = "Brešar–Henning–Rall Problem 4: 4-regular Grundy total domination equality"
+category = "proved"
+result = "Exactly two connected 4-regular equality graphs for γᵗ_gr(G)=n/3: K₂,₂,₂ and the independent-pair blow-up of C₆. Earlier bipartite classification announcement credited."
+verification = "Written structural proof; independent exact checks of 1,561 connected graphs; not Lean-verified"
