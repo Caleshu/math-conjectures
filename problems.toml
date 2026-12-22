@@ -709,3 +709,9 @@ title = "Elizalde–Quail–Rombach, Question 7.1: nontrivial cycle-Wilf equival
 category = "proved"
 result = "Two six-label patterns have the same cycle-avoidance counts for every size, but are not related by the trivial symmetries."
 verification = "Written all-order bijection; independently checked through size eight; not Lean-verified"
+
+[GrundyTotalDominationEquality]
+title = "Brešar–Henning–Rall Problem 1: extremal Grundy total domination"
+category = "proved"
+result = "Complete structural characterization of equality γᵗ_gr(G)=n−δ+1 via uniquely matchable residual bipartite graphs, with polynomial-time recognition."
+verification = "Written proof; independent exhaustive checks on 28,263 graphs; not Lean-verified"

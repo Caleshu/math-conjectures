@@ -5,6 +5,8 @@ Conjectures I'm working on, each with an informal write-up and a formal statemen
 
 See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and reproducible checks.
 
+**[Grundy total domination: the extremal graphs](ResearchNotes/GrundyTotalDominationEquality.md).** A complete characterization of Problem 1 from Brešar–Henning–Rall (2016), with a polynomial-time equality test.
+
 **[An affirmative answer to Elizalde–Quail–Rombach’s cycle-Wilf question](ResearchNotes/CycleWilfNontrivial.md).** Two six-label patterns have the same avoidance counts at every size, despite not being related by the usual symmetries.
 
 **[Mira-Albanés’s real-rooted matching-determinant conjecture](ResearchNotes/AverageMatchingRealRooted.md) is proved for every graph.** In fact the multivariate average is real stable; a block-matrix derivative turns independent random labels into an exact stable polynomial.
@@ -123,7 +125,7 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 
 | ✅ Proved (true) | ❌ Disproved (false) | ⏳ Open |
 |:-:|:-:|:-:|
-| **65** | **37** | **29** |
+| **66** | **37** | **29** |
 
 *Verification* says how a result is known. **Lean-verified**: checked by the Lean kernel. **Computer-assisted / computer-checked**: an exact computation, reproducible from the folder. **AI research**: produced by MathResearchLab's AI agents and not yet checked by a human. Treat it as a lead, not a theorem. Problems marked 🤖 were found and researched by MathResearchLab (`platform/`). New folders are picked up automatically. To change a problem's category or summary, edit `problems.toml`.
 
@@ -131,6 +133,7 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 
 | Problem | Result | Verification |
 |---|---|---|
+| [Brešar–Henning–Rall Problem 1: extremal Grundy total domination](Conjectures/GrundyTotalDominationEquality/) | Complete structural characterization of equality γᵗ_gr(G)=n−δ+1 via uniquely matchable residual bipartite graphs, with polynomial-time recognition. | Written proof; independent exhaustive checks on 28,263 graphs; not Lean-verified |
 | [Elizalde–Quail–Rombach, Question 7.1: nontrivial cycle-Wilf equivalence](Conjectures/CycleWilfNontrivial/) | Two six-label patterns have the same cycle-avoidance counts for every size, but are not related by the trivial symmetries. | Written all-order bijection; independently checked through size eight; not Lean-verified |
 | [Mira-Albanés Conjecture 6.6: averaged acyclic-orientation matching determinants](Conjectures/AverageMatchingRealRooted/) | Real-rooted for every finite graph; multivariate determinant average is real stable. Supported weighted matching representation (zeros allowed). | Written proof via block derivatives and discrete-label limit; exact 150 checks; not Lean-verified. |
 | [A common right descent decreases the length-thirteen Kazhdan–Lusztig coefficient by at most four](Conjectures/CommonRightDescentDecreases/) 🤖 | **Proved, sharp**: the maximum coefficient drop is four (PatternMiner B.4.7). | Computer-assisted proof; two exact replays |
