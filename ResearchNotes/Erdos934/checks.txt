@@ -1,0 +1,19 @@
+Charge tests: 196 vertex states, 442 edge states.
+Maximum 4m at degree 3: 237 before rounding. Original last case: [(61, 0, 0, 7)]
+Four-cycle test: 1697 local support multisets.
+Count profiles by order, including the order-30 control: {30: 102, 31: 60, 32: 34, 33: 17, 34: 8, 35: 3}
+Grid: 1280 relaxed row/column count pairs across n=31..35.
+Only candidate for H_x=6 before the last column test: [('star', 4, 10, 1)]
+Tested ordered outer configurations by order: {31: 399, 32: 936, 33: 705, 34: 21, 35: 48}
+Valid path strings through order 18: 396 with matching omissions: 96
+Internal edge pairs tested: 1431 passing the same-branch girth test: 1323
+10-cycle + order-3 path: all 48 two-partition labelings fail a branch link.
+Root 31: labeled support/edge types with a distinguished low branch: 120
+After symmetry reduction: 3 classes.
+Cycle orders, path order, matched branch, other branches.
+Each pair gives parent assignments before/after the geodesic test.
+  ((6,), 7, (24, 24), [(6, 0), (24, 0)])
+  ((6, 6), 0, (36, 36), [(36, 0), (36, 0)])
+  ((8,), 5, (4, 4), [(4, 0), (4, 0)])
+Independent KG(7,3) check: 35 roots. Line distances: {1: 210, 2: 630, 3: 1575}
+All finite tests passed.

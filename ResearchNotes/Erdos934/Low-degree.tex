@@ -1,0 +1,139 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[letterpaper,left=.91in,right=.91in,top=.90in,bottom=.87in,headheight=15pt,headsep=17pt,footskip=31pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,fancyhdr,microtype,xcolor,hyperref}
+\definecolor{ink}{HTML}{142D42}
+\definecolor{sea}{HTML}{006560}
+\definecolor{tint}{HTML}{EAF5F3}
+\definecolor{grayblue}{HTML}{445F73}
+\definecolor{url}{HTML}{075E83}
+\hypersetup{pdftitle={A low-degree bound for line diameter three},pdfauthor={OpenAI Codex},pdfsubject={A supplementary result for Erdos problem 934},colorlinks=true,urlcolor=url,linkcolor=sea}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5.1pt}
+\setlength{\emergencystretch}{1.5em}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\bfseries\color{sea}ERD\H OS 934\hspace{7pt}\textcolor{grayblue}{/ \hspace{4pt} Supplementary proof}}
+\fancyhead[R]{\small\sffamily\color{grayblue}\pagename}
+\fancyfoot[L]{\small\sffamily\color{grayblue}Private research note \quad 26 December 2026}
+\fancyfoot[R]{\sffamily\bfseries\color{sea}\thepage}
+\renewcommand{\headrulewidth}{.4pt}
+\pdfstringdefDisableCommands{\def\quad{ }}
+\newcommand{\pagename}{Low degree}
+\newcommand{\partpage}[2]{\clearpage\renewcommand{\pagename}{#1}\pdfbookmark[1]{#2}{page\thepage}{\sffamily\bfseries\color{ink}\fontsize{19}{22}\selectfont #2\par}\vspace{2pt}}
+\newcommand{\hdr}[1]{\par\vspace{2pt}{\sffamily\bfseries\color{sea}#1}\par\nobreak}
+\newcommand{\key}[1]{\textbf{\color{sea}#1}\enspace}
+\newcommand{\panel}[1]{\par\begingroup\setlength{\fboxsep}{8pt}\colorbox{tint}{\parbox{\dimexpr\linewidth-2\fboxsep}{#1}}\par\endgroup}
+\newcommand{\Kg}{\mathrm{KG}(7,3)}
+\newcommand{\dist}{\operatorname{dist}}
+\newcommand{\sm}{\setminus}
+\newcommand{\je}{\mathcal D}
+\newcommand{\dg}{\deg}
+\newcommand{\done}{\hfill\(\square\)}
+\begin{document}
+\fontsize{11.80}{15.35}\selectfont
+\setlength{\abovedisplayskip}{5pt}
+\setlength{\belowdisplayskip}{5pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{3pt}
+\color{ink}
+
+\pdfbookmark[1]{The low-degree bound}{low}
+{\sffamily\bfseries\fontsize{22}{25}\selectfont A low-degree bound for line diameter three\par}
+\panel{\textbf{Proposition.} Let \(G\) be a finite simple graph of maximum degree at most four whose line graph has diameter at most three. If \(G\) has a vertex of degree one, two or three, then \(G\) has at most \textbf{57 edges}.}
+In particular 59 edges are impossible, since a 4-regular graph has an even edge count. A graph with 58 edges must be 4-regular on 29 vertices after isolated vertices are removed. This supplements the private 61--69 gap audit. It leaves the 4-regular cases of orders 29 and 30 undecided.
+
+\hdr{A count valid at either degree}
+Delete isolated vertices. Write \(m=|E(G)|\) and suppose \(m\ge58\). A search from an edge \(xy\) gives \(m\le1+13(\dg x+\dg y-2)\), since after the first step a shortest sequence of edges has at most three choices at each step. This excludes degrees one and two.
+
+For a root of degree \(d\), let \(A,B,T\) be its first layer, second layer and remaining vertices, excluding the root. Denote internal and crossing edge counts by \(e\), and put
+\[
+ a=e(A),\ q=e(A,B)\le3d-2a,\ r=e(B),\ D=\sum_{z\in B}(4-\dg z).
+\]
+Write \(k_z=|N(z)\cap A|\), \(K=\sum_{z\in B}k_z(k_z-1)\). For \(x\in T\), let \(b_x,f_x\) count its neighbors in \(B,T\) and put \(p_x=\sum_{z\in N(x)\cap B} k_z\). Counting from \(B\) yields \(\sum p_x\le3q-K-2r-D\). For \(xy\in E(T)\), each root neighbor reaches \(x\) or \(y\) via \(B\), by comparison with its incident root edge. Thus \(p_x+p_y\ge d\).
+
+Use the following weights \(w(p)\), constant for \(p\ge3\).
+\begin{center}
+\begin{tabular}{cccccc}
+\toprule
+\(d\)& \(w(0)\)&\(w(1)\)&\(w(2)\)&\(w(p),\ p\ge3\)&\(\lambda\)\\
+\midrule
+3 &0& \(1/2\)& \(3/2\)&2&\(7/2\)\\
+4 &0& 0&1&2&3\\
+\bottomrule
+\end{tabular}
+\end{center}
+By \(b_x\le p_x\) and \(b_x+f_x\le4\), the loss \(\delta_x=\lambda p_x-2b_x-f_xw(p_x)\) is nonnegative in both rows. The excess \(\epsilon_{xy}=w(p_x)+w(p_y)-2\) is nonnegative on each outer edge. Let \(L=\sum_{x\in T}\delta_x+\sum_{xy\in E(T)}\epsilon_{xy}\). Summing gives
+\[
+ 2m+L\le 2d+2a+(2+3\lambda)q-\lambda(K+D)-(2\lambda-2)r .\tag{1}
+\]
+
+\hdr{At every degree-three root}
+Using \(q\le9-2a\), (1) yields
+\[
+ 4m+2L\le237-46a-7(K+D)-10r .
+\]
+Thus \(m\le59\), \(a=K=D=r=0\), and \(q=9\) since losing even one unit of \(q\) costs 25. In particular no degree-three vertex lies on a triangle or 4-cycle.
+
+\partpage{Low degree \enspace / \enspace Outer layer}{The three remaining profiles}
+Choose a degree-three root \(u\). Its three neighbors have degree four, and \(B\) consists of three disjoint triples \(B_i\), one below each neighbor. All nine vertices of \(B\) have degree four, and \(B\) is independent. Hence
+\[
+ p_x=b_x,\quad \sum_{x\in T} b_x=27,\qquad t:=e(T)=m-39\in\{19,20\}.
+\]
+We have \(2L\le5\). Here are the vertex costs, using minimum degree three.
+\begin{center}
+\begin{tabular}{cccccc}
+\toprule
+\(b_x\)&0&1&2&3&4\\
+\midrule
+\(2\delta_x,\ \dg x=4\)&0&0&0&5&12\\
+\(2\delta_x,\ \dg x=3\)&0&1&3&9&---\\
+\bottomrule
+\end{tabular}
+\end{center}
+A vertex with \(b_x=0\) needs at least three neighbors with \(b_y\ge3\), too expensive. There must be another vertex of degree three by parity, necessarily in \(T\). It now costs at least one unit, so no vertex with \(b_x\ge3\) is possible.
+
+\hdr{Separate the two types}
+Let \(U,V\) consist of the vertices in \(T\) of types \(b_x=1,2\) respectively. Write \(\alpha,\beta\) for their respective numbers of degree-three vertices and \(c=e(V)\). There are no edges in \(U\), and each edge in \(V\) costs \(2\epsilon_{xy}=2\). Thus \(c\le2\). We have
+\[
+ |U|+2|V|=27,\quad 3|U|-\alpha=t-c,\qquad 2|V|-\beta=t+c .
+\]
+The last equality gives \(|V|\ge10\), so \(|U|\le7\). The middle equality gives \(3|U|\ge17\), and \(|U|\) is odd. Thus \(|U|=7,\ |V|=10\). The three possibilities are
+\begin{center}
+\begin{tabular}{ccccc}
+\toprule
+\(m\)&\(t\)&\(\alpha\)&\(\beta\)&\(c\)\\
+\midrule
+59&20&1&0&0\\
+58&19&2&1&0\\
+58&19&3&0&1\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\hdr{Separate the branches}
+Every vertex of \(V\) has a neighbor in \(U\). Indeed if \(c=1\) all vertices of \(V\) have two outer neighbors, and if \(c=0\) every outer neighbor belongs to \(U\). On an edge from \(U\) to \(V\) the three contacts must use all three branches. Partition \(U\) into \(U_i\) according to the branch used, and \(V\) into \(V_i\) according to the branch omitted. Edges from \(U_i\) go within \(T\) only to \(V_i\). A possible edge inside \(V\) joins different groups, since equal omissions would leave a branch uncovered.
+
+\partpage{Low degree \enspace / \enspace A second root}{Why each profile is impossible}
+Use \(\alpha_i,\beta_i\) for the deficient counts within \(U_i,V_i\) and put \(\gamma_i=1\) if the possible edge inside \(V\) has an endpoint in \(V_i\), zero otherwise. We have \(\beta_i+\gamma_i\le1\) by the table. The nine edges from \(B_i\) to \(T\) give \(9=|U_i|+10-|V_i|\). Counting \(U_i,V_i\) edges then gives
+\[
+ |V_i|=|U_i|+1,\qquad 3|U_i|-\alpha_i=2|V_i|-\beta_i-\gamma_i,\qquad
+ |U_i|=2+\alpha_i-\beta_i-\gamma_i .
+\]
+
+\hdr{Every group must contain a deficient vertex in \(U_i\)}
+Suppose \(\alpha_i=0\). If \(\beta_i+\gamma_i=1\), then \(|U_i|=1,\ |V_i|=2\), but three edges are required between them. Otherwise \(|U_i|=2,\ |V_i|=3\) and all six possible edges occur. Write \(U_i=\{x,x'\}\), \(V_i=\{y_1,y_2,y_3\}\), and let \(p\in B_i\) be the parent of \(x\).
+
+Change the root to \(x\), denoting the new layers and parameters by primes. Its four neighbors are \(p,y_1,y_2,y_3\). The vertex \(x'\) belongs to \(B'\) and has \(k'_{x'}\ge3\). The degree-four row of (1) gives
+\[
+ 116\le 2m\le140-20a'-3K'-3D'-4r'-L'.
+\]
+Thus \(6\le K'\le8\), and \(k'_{x'}=3\). In particular \(p\) does not touch \(x'\). If \(K'=8\), all other losses vanish. Then \(x'\) must have one neighbor in \(T'\) since it has degree four and \(r'=0\). That neighbor has \(p_y'>b_y'\) and hence positive loss by the degree-four row, a contradiction. Therefore \(K'=6\), and \(r'\le1\).
+
+Each \(y_j\) has one parent in each of the two original branches other than \(i\). These six parents are all distinct, since a repetition would add to \(K'\). Thus both other branches lie entirely in \(B'\). The two children of \(p\) besides \(x\) belong to \(V\), as \(p\) cannot touch \(x'\). Each lies in \(B'\) and has its other original parent in one of those two branches. These are two distinct internal edges of \(B'\), contradicting \(r'\le1\).
+
+\hdr{The remaining profile}
+It follows that \(\alpha_i\ge1\) for all three groups. Only the last row of the table remains, with every \(\alpha_i=1\). Choose a group incident to the edge in \(V\). Then \(|U_i|=2\) and \(|V_i|=3\). The full-degree vertex of \(U_i\) sees all three vertices of \(V_i\), and the degree-three vertex sees two. This gives a 4-cycle through a degree-three vertex, forbidden on page 1. \done
+
+{\small\textcolor{grayblue}{This supplementary argument uses the weighted-layer idea of \href{https://arxiv.org/pdf/2103.11898\#page=9}{Cambie et al., Proposition 13 and the following remark}, with the two specific weight rows from the independent gap audit. It makes no priority claim.}}
+\end{document}
+

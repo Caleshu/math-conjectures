@@ -1,0 +1,291 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[letterpaper,left=.91in,right=.91in,top=.90in,bottom=.87in,headheight=15pt,headsep=17pt,footskip=31pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,fancyhdr,microtype,xcolor,hyperref}
+\definecolor{ink}{HTML}{142D42}
+\definecolor{sea}{HTML}{006560}
+\definecolor{tint}{HTML}{EAF5F3}
+\definecolor{grayblue}{HTML}{445F73}
+\definecolor{url}{HTML}{075E83}
+\hypersetup{pdftitle={The 61--69 edge gap at maximum degree four},pdfauthor={OpenAI Codex},pdfsubject={Independent audit and shorter proof for Erdos problem 934},colorlinks=true,urlcolor=url,linkcolor=sea}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5.1pt}
+\setlength{\emergencystretch}{1.5em}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\bfseries\color{sea}ERD\H OS 934\hspace{7pt}\textcolor{grayblue}{/ \hspace{4pt} Independent audit}}
+\fancyhead[R]{\small\sffamily\color{grayblue}\pagename}
+\fancyfoot[L]{\small\sffamily\color{grayblue}Private research note \quad 26 December 2026}
+\fancyfoot[R]{\sffamily\bfseries\color{sea}\thepage}
+\renewcommand{\headrulewidth}{.4pt}
+\pdfstringdefDisableCommands{\def\quad{ }}
+\newcommand{\pagename}{Findings}
+\newcommand{\partpage}[2]{\clearpage\renewcommand{\pagename}{#1}\pdfbookmark[1]{#2}{page\thepage}{\sffamily\bfseries\color{ink}\fontsize{19}{22}\selectfont #2\par}\vspace{2pt}}
+\newcommand{\hdr}[1]{\par\vspace{2pt}{\sffamily\bfseries\color{sea}#1}\par\nobreak}
+\newcommand{\key}[1]{\textbf{\color{sea}#1}\enspace}
+\newcommand{\panel}[1]{\par\begingroup\setlength{\fboxsep}{8pt}\colorbox{tint}{\parbox{\dimexpr\linewidth-2\fboxsep}{#1}}\par\endgroup}
+\newcommand{\Kg}{\mathrm{KG}(7,3)}
+\newcommand{\dist}{\operatorname{dist}}
+\newcommand{\sm}{\setminus}
+\newcommand{\je}{\mathcal D}
+\newcommand{\dg}{\deg}
+\newcommand{\done}{\hfill\(\square\)}
+\begin{document}
+\fontsize{11.90}{15.40}\selectfont
+\setlength{\abovedisplayskip}{5pt}
+\setlength{\belowdisplayskip}{5pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{3pt}
+\color{ink}
+\pdfbookmark[1]{Findings}{opening}
+{\sffamily\bfseries\fontsize{23}{26}\selectfont The 61--69 edge gap\\[-1pt] at maximum degree four\par}
+\panel{\key{Verdict.}The gap proof in the supplied 13-page note is valid. I found no invalid implication on pages 4--12. The argument below also shortens the degree reduction, the quadrilateral count and the last two cases at order 31.}
+\hdr{What the proof establishes}
+Let \(G\) be a finite simple graph of maximum degree at most four. Suppose every two distinct edges have endpoints within distance two of one another. Equivalently, the line graph has diameter at most three, since the distance between distinct edges is one plus the minimum distance between their endpoints.
+
+\panel{\textbf{Theorem.} If \(G\) has at least \(61\) edges, deleting its isolated vertices leaves the odd graph \(\Kg\). It has \(35\) vertices and \(70\) edges.}
+Consequently \(h_3(4)=71\) in the convention that asks how many edges force a pair at minimum endpoint distance at least three. The question examined here is the interval below the maximum. This theorem does not settle whether \(60\) is attainable or solve the general Erd\H os problem.
+
+\hdr{What changed in the proof}
+\key{Low degree.}At a degree-three root, half-integral weights give \(m\le59\) in one count. The original proof used a degree-four neighbor and a second deficient vertex.
+
+\key{Four-cycles.}A vertex with exactly one contact and only single-index neighbors contributes six units of deficit. Using all three unused indices removes the need to interpolate two lower bounds.
+
+\key{Order 31.}A missing partition forces an exact matching of branch indices. Changing the root to a neighbor on just one pentagon makes all path ends omit the same branch. This contradicts equal branch counts and removes the split into two final configurations.
+
+\hdr{How to read this audit}
+Pages 2--8 give a self-contained proof. It retains the branch and path ideas of the private note and credits the earlier literature on page 11. Pages 8--10 check the original argument separately, including the cases bypassed in the shorter proof. The accompanying finite checks are supplementary. This is a mathematical review by OpenAI Codex, without external refereeing or proof-assistant certification.
+
+\partpage{Proof \enspace / \enspace Local counts}{1 \quad Count from a low-degree root}
+Remove all isolated vertices and write \(n=|V(G)|,\ m=|E(G)|\). All edges belong to one component. Assume \(m\ge61\). For every edge \(xy\), a breadth-first search in the line graph gives
+\[
+ m\le 1+(\dg x+\dg y-2)(1+3+9).
+\]
+A shortest sequence of edges must leave each intermediate edge through the endpoint opposite its entry. Thus minimum degree is at least three, as an edge meeting a vertex of degree at most two would give \(m\le53\).
+
+At a root \(v\) of degree \(d\in\{3,4\}\), write \(A=N(v)\), let \(B\) be the vertices at distance two, and let \(T\) be all remaining vertices except \(v\). Write \(e(U)\) and \(e(U,V)\) for internal and crossing edge counts on disjoint sets. Put
+\[
+ a=e(A),\quad q=e(A,B)\le 3d-2a,\quad r=e(B),\quad s=e(B,T).
+\]
+For \(z\in B\) put \(k_z=|N(z)\cap A|\) and \(K=\sum_{z\in B}k_z(k_z-1)\). For \(x\in T\) let \(b_x,f_x\) count its neighbors in \(B,T\) respectively and put \(p_x=\sum_{z\in N(x)\cap B}k_z\). Comparing \(xy\in E(T)\) with each edge at \(v\) shows that every vertex of \(A\) reaches \(x\) or \(y\) in two steps via \(B\). Hence \(p_x+p_y\ge d\). Also
+\[
+ \sum_{x\in T}p_x
+ =\sum_{z\in B}k_z(\dg z-k_z-\dg_B z)\le 3q-K-2r .
+\]
+\hdr{Two weight choices}
+Choose \(w(p)\) and \(\lambda\) from the corresponding row.
+\begin{center}
+\begin{tabular}{cccccc}
+\toprule
+\(d\)& \(w(0)\)&\(w(1)\)&\(w(2)\)&\(w(p),\ p\ge3\)&\(\lambda\)\\
+\midrule
+3 &0& \(1/2\)& \(3/2\)&2&\(7/2\)\\
+4 &0& 0&1&2&3\\
+\bottomrule
+\end{tabular}
+\end{center}
+On each outer edge the weights sum to at least two. Also \(2b_x+f_xw(p_x)\le\lambda p_x\), by \(b_x\le p_x\) and \(b_x+f_x\le4\). For \(p=1,2\) the maxima are \(7/2,7\) in the first row and \(2,6\) in the second. For \(p\ge3\) use \(8\). Summing yields
+\[
+ 2m\le 2d+2a+(2+3\lambda)q-\lambda K-(2\lambda-2)r .\tag{A}
+\]
+At \(d=3\) this gives \(2m\le6+9(25/2)=118.5\). Thus \(G\) is 4-regular and \(m=2n\). At every root,
+\[
+ 4n=2m\le140-20a-3K-4r .
+\]
+Hence \(31\le n\le35\). Triangles are impossible. Three common neighbors of two vertices would give \(K\ge6\) at either vertex, also impossible.
+
+\partpage{Proof \enspace / \enspace Four-cycles}{2 \quad The graph has girth at least five}
+Suppose \(v_1v_2v_3v_4v_1\) is a cycle. Let \(R_i\) be the two off-cycle neighbors of \(v_i\). These pairs are disjoint, since adjacent indices would give a triangle and opposite indices a third common neighbor. Put \(R=\bigcup R_i,\ p=e(R)\). The remaining \(n-12\) vertices form \(W\) and induce \(H\). For \(x\in W\) set
+\[
+ s_x=|N(x)\cap R|,\quad h_x=\dg_H x=4-s_x,\qquad c_x=\lfloor h_x^2/4\rfloor.
+\]
+Let \(U_i\) consist of vertices touching \(R_i\), restricted to \(W\). The support of \(x\) is the set of \(i\) with \(x\in U_i\). On each edge of \(H\) the combined support meets every cycle edge and therefore contains opposite indices. Write \(N_j=|\{x:s_x=j\}|\), and let \(b\) count vertices with \(s_x=2\) and just one index. Put \(\ell_i(x)=|N_H(x)\cap U_i|\) and
+\[
+ \je=\sum_i\sum_{x\in W\sm U_i}\big[c_x-\ell_i(x)(h_x-\ell_i(x))\big].
+\]
+Every summand is nonnegative.
+\hdr{An upper bound from two required paths}
+On any edge of \(H-U_i\), both members of \(R_i\) need a two-step path to an endpoint, by comparison with their edges to \(v_i\). The cycle vertex \(v_i\) is too far away and neither member touches an endpoint. Via \(W\), counting once per intermediate vertex, endpoint and edge gives \(\sum_{x\notin U_i}\ell_i(x)(h_x-\ell_i(x))\).
+
+An intermediate vertex touching both members can provide at most \(4h_x\) extra paths, hence at most \(8b+4N_3\) in total. For a route via \(R\), each oriented internal edge of \(R\) allows at most two next vertices in \(W\), each on at most three edges of \(H\). This adds at most \(12p\). No cycle vertex can serve. Now
+\[
+ 2e(H-U_i)\ge\sum_{x\notin U_i}h_x-\sum_{x\in U_i}h_x .
+\]
+Summing, a vertex of support size \(j\) contributes at most \(jh_x-(4-j)(h_x-c_x)\) before corrections. For \(s_x=0,1,2,3,4\) the respective bounds are \(0,0,2,2,0\). Hence \(\je\le2N_2+6N_3+8b+12p\).
+\hdr{Using all three unused indices}
+Among vertices with \(s_x\ge2\), exactly \(C=2N_2+N_3-4N_0\) incidences remain after edges to zero-support vertices. The \(b\) repeated-index vertices use \(2b\) of them. At least \(U=N_1-C+2b\) single-contact vertices have only single-index neighbors, all opposite their own index. At each unused index \(\ell_i=0\) or \(3\), giving \(\je\ge6U\).
+
+Use \(\sum N_j=n-12,\ \sum jN_j=24-2p\). These give \(C=144-4n-8p-2N_2-7N_3-12N_4\ge2b\) and \(U=4n-120+6p+4N_3+8N_4+2b\). Substitution in the two bounds gives
+\[
+ 28n+32p+25N_3+60N_4+6b\le864,
+\]
+impossible since \(28\cdot31=868\).
+
+\partpage{Proof \enspace / \enspace Third layer}{3 \quad Unique shortest paths of length three}
+At each root \(v\), let \(A=\{a_1,\ldots,a_4\}\), \(B_i=N(a_i)\sm\{v\}\), four disjoint triples. Edges inside \(B\) correspond exactly to pentagons through \(v\). Let \(r_v=e(B)\), and let \(r_i\) count those containing \(va_i\). Call the neighbors of \(x\in T\) in \(B\) its parents, and \(x\) their child. Each \(x\) has at most one parent in each \(B_i\) by girth. Let \(S_x\) be their indices. Then
+\[
+ |S_x|=b_x=4-f_x,\qquad S_x\cup S_y=[4]\quad(xy\in E(T)).
+\]
+Thus \(b_x=0\) is impossible, for a neighbor would need four parents. All of \(T\) is at distance three, and the type \(b_x\) counts shortest paths to \(v\).
+
+Type one forces a star with three type-three leaves. Type four gives an isolate. Other components are paths with type-three ends and type-two interiors, or even cycles of length at least six. Adjacent type-two supports are complementary. Let \(L_v,F_v,P_v\) count stars, isolates and paths, allowing a path with just one edge. Since \(\sum b_x=36-2r_v\), \(|T|=n-17\), and each noncycle component contributes two to \(\sum(b_x-2)\),
+\[
+ r_v+L_v+F_v+P_v=35-n,\qquad
+ H_i:=|\{x\in T:i\in S_x\}|=9-r_i .\tag{B}
+\]
+The second equality counts the edges from \(B_i\) to \(T\).
+
+\hdr{A grid forced by a unique path}
+Suppose \(x,a,p,y\) is a unique shortest path of length three. Set \(U=N(x)\sm\{a\}\), \(V=N(y)\sm\{p\}\), \(A'=N(a)\sm\{x,p\}\) and \(P'=N(p)\sm\{a,y\}\). For \(u\in U,\ w\in V\), comparing \(xu,yw\) forces a common neighbor \(z_{uw}\) of \(u,w\). A shorter connection, or a different choice of near endpoints, would contradict uniqueness. Each lies at distance two from both \(x,y\), since adjacency would contradict uniqueness. By girth the nine vertices are distinct and adjacent to neither \(a\) nor \(p\).
+
+For each \(w\), its three column entries and \(y\) exhaust \(N(w)\). Thus \(a,w\) have distance three, with one path via \(p,y\) and one per edge from \(A'\) to that column. Each such edge gives a distinct pentagon \(a,a',z_{uw},u,x,a\). An empty column gives a star centered at \(w\) at root \(a\). Hence \(r_a+L_a\ge3\). By (B), \(n\ge33\) is impossible. For \(n=32\), only stars and even cycles remain, of impossible total order \(15\).
+
+At \(n=31\), call a row empty if no edge joins it to \(P'\). At an intersection of an empty row and column, \(z=z_{uw}\) is a leaf of the star centered at \(w\) at root \(a\). Its three parents occupy branches \(x\) and the two vertices in \(A'\). Since \(u\) is its parent in branch \(x\), the other two neighbors of \(z\) besides \(u,w\) each touch a different member of \(A'\). Symmetry makes them touch different members of \(P'\) as well. This yields two more pentagons \(a,a',t,p',p,a\) avoiding \(x\). Then \(r_a+L_a\ge5\), impossible.
+
+\partpage{Proof \enspace / \enspace Branch counts}{4 \quad Three partitions of the four branches}
+Interchange the ends of \(x,a,p,y\) if necessary so all columns are nonempty. Since \(L_x\ge1\), we have \(r_x\le3\). Each column therefore has exactly one edge from \(A'\). The resulting three pentagons exhaust those through \(x\), all using \(xa\).
+
+At root \(a\), this gives \(r_a\ge3\) and \(H_x=6\), using branch names. Among \(14\) outer vertices there is at most one noncycle component. A lone isolate is impossible by parity. Cycles use each branch on half the vertices and an even-order path uses each on at least half by its disjoint alternate edges. Therefore a star is required, leaving a single 10-cycle. The star's center must have support \(\{x\}\) to give \(H_x=6\). Every other branch occurs eight times.
+
+The three \(w\in V\) are type two at \(a\), each supported on \(p\) and an element of \(A'\). On the 10-cycle their supports share \(p\), so alternation makes them identical. All three column edges use the same \(a'\in A'\), giving \(H_{a'}\le6\), a contradiction. Thus \(L_v=0\) everywhere.
+
+\hdr{What a missing branch requires}
+Return to an arbitrary root \(v\). If \(i\notin S_t\) for \(t\in T\), then \(a_i,t\) have distance three. Exactly \(f_t+e(B_i,N(t)\cap B)\) shortest paths join them. Each neighbor in \(T\) supplies one by the union rule and all others use an edge inside \(B\). Thus every path end missing \(i\) must touch the far endpoint of such an edge from \(B_i\). In particular
+\[
+ r_v=0\ \Longrightarrow\ P_v=0 .\tag{C}
+\]
+
+For a partition \(\pi=ij\mid kl\) of the four indices, let \(E_\pi\) count type-two vertices with either pair, and let \(H_{ij}\) count all supports containing both \(i,j\). Then
+\[
+ H_{ij}+H_{kl}=E_\pi+2(P_v+F_v)\ge6-r_v,\qquad
+ E_\pi\ge 2n-64+r_v .\tag{D}
+\]
+Indeed, each path end contains one full pair and each isolate both. For each \(z\in B_i\), either it touches \(B_j\) or \(z,a_i,v,a_j\) is shortest and needs a second path. The latter uses a two-edge link to \(B_j\) through \(B\) or \(T\). Repeat for \(B_k,B_l\). Links via \(T\) are counted by \(H_{ij}+H_{kl}\). Each direct edge handles one requirement. Links via \(B\) use two crossing edges of the partition, and a middle vertex has at most one neighbor in each opposite branch by girth. Hence there are at most half the sum of crossing degrees such links, proving (D) by (B).
+
+Finally, each \(i\in S_x\cap S_y\) on an outer edge \(xy\) yields a pentagon through \(a_i\) avoiding \(v\), via distinct parents in \(B_i\). Different edges give different cycles for fixed \(i\). A path contributes two overlaps, even if it is one edge, and cycles none. Here \(r_{a_i}\) counts all pentagons at \(a_i\), and \(\sum_i r_i=2r_v\). Thus
+\[
+ 2P_v\le\sum_{i=1}^4 r_{a_i}-2r_v .\tag{E}
+\]
+
+\partpage{Proof \enspace / \enspace Orders 31--34}{5 \quad Bounding the number of pentagons}
+If all three \(E_\pi\) are positive, each requires a different component. When \(P_v=0\) we need at least \(18\) outer vertices. When \(P_v=1\) we need at least
+\[
+ 12+2+\min_\pi E_\pi+F_v .
+\]
+Indeed two cycles require at least \(12\) vertices and the path has two ends. Choose two cycles on different partitions. All vertices of the third partition are additional to those cycles and the two path ends.
+
+For \(31\le n\le34\), (B) and (D) give the following impossible cases, compared with the actual size \(n-17\). The final column uses the weaker of the two component bounds.
+\begin{center}
+\begin{tabular}{ccccc}
+\toprule
+\(n\)&assumption&\(P_v+F_v\)&lower bound on \(\min E_\pi\)&required / available\\
+\midrule
+34 & any \(r_v\) &\(\le1\)&4&18 / 17\\
+33 & \(r_v\ge1\)&\(\le1\)&3&17 / 16\\
+32 & \(r_v\ge2\)&\(\le1\)&2&16 / 15\\
+31 & \(r_v\ge3\)&\(\le1\)&1&15 / 14\\
+\bottomrule
+\end{tabular}
+\end{center}
+When \(n=33,\ r_v=0\), (C) forbids paths and (D) still requires three cycles. At \(n=32\) every root now has \(r_v\le1\). If \(r_v=1\), (E) gives \(P_v\le1\). Here \(P_v+F_v=2\) and \(\min E_\pi\ge1\), so even one path requires at least \(12+2+1+1=16\) vertices. Thus \(r_v=0\) everywhere at order 32.
+
+\hdr{A root on no pentagon}
+At \(n=31\) or \(32\), if \(r_v=0\), then \(B\) is independent and there are no paths by (C). Every \(a_i\) also lies on no pentagon. One avoiding \(v\) would require two parents in \(B_i\) and an outer edge with both supports containing \(i\), forbidden by alternation. Connectivity propagates this to all roots.
+
+Now all distance-three pairs have two or four shortest paths. For \(i\ne j\) and each \(z\in B_j\), the number to \(a_i\) is one via \(v\) plus the number of children of \(z\) supported on \(i\). Hence \(H_{ij}\) is a sum of three odd numbers and is odd. The cycles have total size \(2n-52\) after \(35-n\) isolates. At order 31 a single 10-cycle misses a partition, giving \(H_{ij}=4\), impossible.
+
+At order 32 each \(H_{ij}\) includes three isolates. Two 6-cycles on different partitions would give \(H_{ij}=6\) for an occurring pair. So all cycles use a single partition. For paired indices \(i,j\), the sets \(S(a_i), S(a_j)\), where \(S(u)=\{u\}\cup\{z:\dist(u,z)=2\}\), coincide. Both contain exactly \(N(v)\), the isolates and the same sides of the cycles.
+
+\partpage{Proof \enspace / \enspace Order 31 and equality}{6 \quad Change the root at order 31}
+At order 32 no three vertices can have the same set \(S\). The union of their neighborhoods would have size at least \(12-3=9\) by girth. Only seven vertices have all neighbors in a given \(S(u)\), namely \(N(u)\) and the three outer isolates. Every equal pair lies together in just one neighborhood, since its members are at distance two. At most \(n/2\) neighborhoods can therefore contain such a pair, contradicting the conclusion at every root on page 6. This uses the equal-set method of [4].
+
+\hdr{One argument for both cases at order 31}
+At order 31 we now have \(r_v\in\{1,2\}\) everywhere. Both values occur since \(\sum r_v\) is a multiple of five. By connectivity take \(v\) with \(r_v=2\) adjacent to \(a_i\) with \(r_{a_i}=1\). Then \(2P_v\le7-4\) by (E), so \(P_v\le1,\ P_v+F_v=2\). With just \(14\) outer vertices, some partition \(\pi=ij\mid kl\) is missing.
+
+In (D), \(H_{ij}+H_{kl}=4\), so the two edges inside \(B\) must account for two requirements. One crossing edge gives no link and two give at most one. Thus both are within the pairs of \(\pi\). If \(d\) edges join \(B_i,B_j\), tightness gives \(H_{ij}=3-d\). Every support meets \(\{i,j\}\), since no type-two support is \(kl\). Consequently
+\[
+ 18-2d=H_i+H_j=14+H_{ij}=17-d .
+\]
+Hence \(d=1\). Write \(p_ip_j\) for this edge. Each of the two vertices of \(B_j\sm\{p_j\}\) has exactly two shortest paths to \(a_i\), one via \(v\) and one via \(T\), since these two vertices need both links counted by \(H_{ij}=2\).
+
+At root \(a_i\) the unique pentagon gives the sole second-layer edge \(a_jp_j\), in branches \(v,p_i\), respectively. By the path-end condition on page 5 every end misses one of these branches. An end missing \(p_i\) must touch \(a_j\), hence belong to \(B_j\sm\{p_j\}\), just shown to have type two. Thus all ends miss \(v\) and contain \(p_i\). Each path contributes at least \(2-1=1\) to \(H_{p_i}-H_v\), since its interior alternates. Cycles and isolates contribute zero. Yet both counts equal eight by (B). No paths remain. Three isolates leave \(11\) vertices for even cycles, a contradiction.
+
+\panel{\key{A parity check.}An edge cannot join two ends missing the same branch. On a longer path with both ends missing \(v\), the first and last interior supports must both contain \(v\). By alternation the interior has odd size, so the path has odd order. The three path or isolate components in total, together with even cycles, cannot cover 14 vertices.}
+
+\hdr{Equality}
+Only \(n=35\) remains. At each root (B) gives \(r_v=L_v=F_v=P_v=0\). Every distance-three pair has precisely two shortest paths and the girth is at least six. The explicit reconstruction on the next page identifies \(G\) and completes the proof.
+
+\partpage{Proof and audit \enspace / \enspace Original pp. 2--4}{7 \quad Equality and the original degree argument}
+\hdr{Recovering the triples}
+Fix \(v\) and denote the branch indices by \(I=\{1,2,3,4\}\). Put \(X_{ij}=\{x\in T:S_x=\{i,j\}\}\). For \(p\in B_i,\ j\ne i\), there is the path \(p,a_i,v,a_j\) and exactly one other shortest path through \(X_{ij}\) and \(B_j\), since \(B\) is independent. Reversing roles gives a perfect matching between \(B_i,B_j\) with one intermediate vertex for each matched pair.
+
+If \(x\in X_{jk}\) has parents \(q,q'\) and \(I\sm\{j,k\}=\{i,l\}\), its two outer neighbors are in \(X_{il}\). They use two different parents in \(B_i\). The unused \(p\in B_i\) is at distance three from \(x\), by the independence of \(B\) and this choice. No length-three path can enter \(x\) via an outer neighbor. A common neighbor of \(p\) and that outer neighbor would have to lie in \(T\), with support containing \(i\) and equal to \(\{j,k\}\). The two paths must use \(q,q'\), one each by girth. Thus \(p\) is matched to both \(q,q'\).
+
+Name \(B_1\) by the three elements of a set \(R\) disjoint from \(I\) and propagate by the matchings. The preceding argument gives consistency on every triangle of branch indices. With \(s\) the common name, map
+\[
+ v\mapsto R,\quad a_i\mapsto I\sm\{i\},\quad
+ p_{i,s}\mapsto\{i\}\cup(R\sm\{s\}),\quad
+ x_{ij,s}\mapsto\{s\}\cup(I\sm\{i,j\}).
+\]
+Each triple occurs once. Adjacent outer vertices have complementary pairs and different names by the unused-parent argument. Thus every edge joins disjoint triples. Both graphs have 70 edges. Conversely two edges of \(\Kg\) each cover six symbols. Their overlap of at least five symbols splits among four cross-intersections. Two endpoint triples thus coincide or share two symbols, in which case the complement of their union is a common neighbor [2]. \done
+
+\hdr{Audit of the original reduction}
+For \(d=4\), retain \(\delta_x=3p_x-2b_x-f_xw(p_x)\) from the second row on page 2 and \(D_B=\sum_{z\in B}(4-\dg z)\). Restoring these losses in (A) gives original (1) with \(2m+\sum\delta_x\) on the left and \(-3D_B\) on the right, since \(k_z\ge1\). Zero deficit requires \(p_x=0\) or \((p_x,b_x,f_x)=(2,2,2)\).
+
+At a neighbor \(v\) of a degree-three vertex \(u\), the initial edge bound forces \(\dg v=4\). With \(q\le11-2a\), original (1) gives \(a=0,\ q=11\) and a loss budget of seven. Positive \(K\) could only be two, with \(m=61,\ r=D_B=0\). The double-parent vertex has two distinct outer neighbors with \(p_x>b_x\), costing at least two units against a remaining budget of one.
+
+\partpage{Audit \enspace / \enspace Original pp. 4--9}{8 \quad Checking the original inequalities}
+\hdr{Page 4 \enspace / \enspace The last deficient case}
+With \(K=0,\ p_x=b_x\), an outer vertex cannot have \(b_x=0\) by the edge condition. Counting gives \(s=33-2r-D_B\) and \(e(T)=m-48+r+D_B\). Any \(f_x=3\) creates a disjoint star of total deficit at least four, so there is at most one. The two children of \(u\) reach at most six outer vertices, covering all outer edges. Their total outer degree is at most 13. Therefore \(m=61,\ r=D_B=0,\ e(T)=13\), with one reached vertex having \(f_x=3,\ b_x=1\).
+
+A second degree-three vertex \(w\) exists by parity. Distance one is excluded by the edge bound, two by \(q\le10\) at a common neighbor, and three by \(D_B=0\) at each neighbor of \(u\). For \(v'\in N(u), z\in N(w)\), comparison forces distance two between \(v',z\). For fixed \(v'\), repeated intermediates would make a 4-cycle through \(z\), contradicting \(a=K=0\) at that neighbor of \(w\). Thus the three intermediates exhaust \(N(v')\sm\{u\}\). In the original layers all \(z\) are in \(B\), so each outer vertex reached from \(u\) has two distinct parents, as claimed.
+
+\hdr{Pages 5--6 \enspace / \enspace The original quadrilateral bound}
+The upper count on page 3 proves original (2), including the repeated-contact and \(R\)-edge corrections. The exact cut identity behind it has an extra nonnegative \(2e(H[U_i])\) on the right of the lower bound for \(2e(H-U_i)\). The original uses \(\je\ge4U\), valid since even two unused indices suffice. At least \(N_2-C\) vertices with two contacts have only zero-support neighbors, since every exception consumes a separate incidence from \(C\). Each contributes at least two more, disjointly. Negative lower bounds remain valid. Combining gives
+\[
+ 3\je\ge12U+2N_2-2C
+ =56n-1728+88p+6N_2+62N_3+120N_4+24b .
+\]
+Subtracting three times the upper bound gives \(4(14n+13p+11N_3+30N_4-432)\le0\). This already fails by eight at \(n=31\), before the nonnegative terms.
+
+\hdr{Pages 7--9 \enspace / \enspace Layers, stars and partitions}
+Equations (B), (D), (E) rederive original (3)--(6). In the grid, two entries sharing a row or column cannot coincide by girth at \(x\) or \(y\), and neither can entries differing in both indices. At root \(a\) the only routes to a column's \(w\) besides \(a,p,y,w\) go through \(A'\), since no entry touches \(x\) or \(p\), and \(y\) touches no \(A'\). The empty-row and empty-column argument therefore counts two genuinely additional pentagons. For (E), a one-edge path has overlap \(3+3-4=2\). A longer path contributes one at each end. No count assumes all pentagons avoiding \(v\) arise this way.
+
+\partpage{Audit \enspace / \enspace Original pp. 10--12}{9 \quad Checking the original exceptional orders}
+\hdr{Page 10 \enspace / \enspace Orders 32, 33 and 34}
+The table on page 6 checks all high-\(r_v\) cases. In the order-32 girth-six case, \(S(u)\) has size 13 and is independent. The counts of neighbors in \(S(u)\) are \(0,2,4\) according to whether the vertex lies in \(S(u)\), on an outer cycle, or among the seven vertices with all neighbors in \(S(u)\). The equal-pair count on page 7 gives a root with four distinct neighboring sets. They consist of the seven common vertices and one side of each cycle, so all four side choices on two 6-cycles occur.
+
+Two neighbors \(u,w\) whose choices differ on one cycle satisfy \(|S(u)\sm S(w)|=3\). But counting length-two walks from \(u\) to \(S(w)\) gives \(4+|S(u)\cap S(w)|-1\), even by the three possible neighbor counts. The four returns are valid since \(u\in S(w)\). Each other vertex is reached once by girth. Thus the intersection is odd and the difference even. This parity proof is valid and follows [4].
+
+\hdr{Pages 11--12 \enspace / \enspace The selected root at order 31}
+When \(r_v=0\), a missing pair gives four isolate links spread over three parents. All three need one, forcing \(2,1,1\), hence a type-three vertex at a neighbor with no pentagons. At the selected \(r_v=2\) root, tightness for a missing partition forces both edges within its pairs. Each edge specifies just one partition, so exactly one is missing. The calculation on page 7 independently proves there is one edge per pair.
+
+For the missing \(ij\mid kl\) with \(r_{a_i}=1\), a vertex of \(B_k\cup B_l\) has distance three from \(a_i\) but touches neither \(a_j\) nor \(p_j\), endpoints of its only second-layer edge. Thus it cannot have type three. With two isolates, both present partitions require 6-cycles. The two unmatched parents in \(B_k\) get one isolate each by tightness. On the \(ik\) side all three parents occur once since two same-side vertices share a cycle neighbor. These parents have exactly three paths to \(a_i\), a contradiction.
+
+\hdr{Page 12 \enspace / \enspace One isolate and one path}
+The cycle length \(L\) is \(6,8\) or \(10\), leaving \(11-L\) internal path vertices, odd. With first and last pair \(ab\), the other labels \(c,d\) occur \(L/2+(10-L)/2+2+1=8\) times. Rename the missing partition \(ac\mid bd\). Equal counts force different omissions at the ends, so both \(u_a,u_b\) receive extra pentagons. Take \(r_{u_c}=1\).
+
+In \(B_b\), the direct parent \(p\), isolate parent \(z\), and \(bcd\)-end parent \(z'\) are distinct by tightness. Links to \(a,c\) force \(p\) to use one \(ab\) and one \(bc\) child. The vertex \(z'\) needs \(ab\), leaving at most one \(bc\). Even one gives exactly three paths to \(u_c\), impossible. Thus \(L/2\le1+2=3\). Equality repeats \(z\) on a 6-cycle side, creating a 4-cycle. The original final implication holds.
+
+\hdr{Independent check of the last cases}
+The 10-cycle in the original size table fails earlier. Its sole internal \(ab\) vertex and the isolate supply just two \(ab\) links where three are needed. The script checks all 48 two-partition labelings of that shape. In the other cases it assigns children to the three parents in each branch separately, testing the forbidden three-path count. No assignment survives in either unmatched branch for any of the three remaining shapes.
+
+\partpage{Verification and prior work}{10 \quad Evidence, scope and attribution}
+\hdr{Source under review}
+The private note \emph{The unique 70-edge obstruction at maximum degree four}, dated 26 December 2026, consists of 13 pages. I read the saved PDF and checked the mathematical text against the supplied \LaTeX{} source. I have left both originals unchanged. The weighted-layer method, the grid and the branch partitions in this review build on that note. The changes on page 1 describe the shorter arguments developed for this audit.
+
+\hdr{What the checks establish}
+The companion Python script uses exact integers and standard-library functions. It checks the local inequalities, contact counts, branch patterns and the consequences of changing roots. It also reconstructs the odd graph independently and tests the asserted distances. It examines 1,697 local support multisets around a quadrilateral, 1,431 pairs of possible edges in \(B\), and 396 ordered path support sequences. The accompanying log records the counts. The calculations test finite implications of the proof. They do not exhaust all possible graphs, certify the external literature, or establish priority.
+
+\hdr{Prior results}
+\key{[1]}Stijn Cambie, Wouter Cames van Batenburg, R\'emi de Joannis de Verclos and Ross J. Kang, \href{https://arxiv.org/pdf/2103.11898\#page=9}{\emph{Maximising line subgraphs of diameter at most \(t\)}}, SIAM Journal on Discrete Mathematics 36 (2022), 939--950. The remark following Proposition 13 on page 9 of arXiv:2103.11898v2 gives the sharper local maximum. At \(t=3,\ \Delta=4\) it yields \(4+12+\tfrac32(36)=70\) for the full graph. Proposition 13 alone states a weaker inequality.
+
+\key{[2]}Hitesh Kumar, Bojan Mohar and Shivaramakrishna Pragada, \href{https://arxiv.org/pdf/2607.02698\#page=9}{\emph{An improved bound for the strong clique index of graphs}}, arXiv:2607.02698v1 (2026), Lemma 3.1. They give the odd-graph example and its endpoint-intersection argument. Together [1] and [2] already imply the numerical threshold.
+
+\key{[3]}The \href{https://github.com/bitterlemma/erdos-934}{Bitter Lemma project} separately \href{https://erdosproblems.ai/wiki/problems/extremal_graph_theory/E0934/claims/2026_08_17_bitterlemma}{announced the value} in August 2026. Its repository describes a Lean reduction with external refutations of 123 formulas. It expressly leaves uniqueness and the attainable sizes below 70 open. I did not rerun this pipeline.
+
+\key{[4]}OpenAI Codex for Cinna Davis's collection, \href{https://itsdavis.com/solved-conjectures/results/erdos-934-line-diameter/girth-six/}{\emph{Regular graphs of girth at least six and line diameter at most three}} (December 2026). This unreviewed proof covers the regular girth-six subclass, including uniqueness there, and supplies the equal-set method. Its hypotheses leave the low-degree and shorter-cycle exclusions to be proved.
+
+\hdr{Limits of the literature search}
+I checked these primary sources, the \href{https://erdosproblems.ai/wiki/problems/extremal_graph_theory/E0934}{problem index}, and targeted searches for degree four, the odd graph, uniqueness and gaps in realizable sizes. I found no earlier statement excluding all of \(61,\ldots,69\) under the unrestricted hypotheses here. This is a bounded search and supports no claim of priority.
+\end{document}
+

@@ -745,3 +745,16 @@ title = "Brešar–Cornet–Dravec–Henning Problem 3: upper total versus Z-Gru
 category = "proved"
 result = "Eight necessary conditions fail at order 8 (smallest possible); exact incidence-transversal characterization and corrected join formula."
 verification = "Written proof; independently checked 28,263 graphs and 64 join cases; not Lean-verified"
+
+
+[DirectionalLocalizationProducts]
+title = "Jones–Kinnersley Question 6.1: directional localization on hypercubes"
+category = "proved"
+result = "Exact partial-feedback number n for Qₙ, and 1 + Σ(qᵢ−1) − min(qᵢ−1) for products of complete graphs."
+verification = "AI-assisted written proof; independently checked mathematically; not Lean-verified or refereed"
+
+[DirectionalLocalizationFullFeedback]
+title = "Jones–Kinnersley Question 6.4: full-feedback directional localization"
+category = "proved"
+result = "Affirmative and unbounded: diameter-two examples have exact full-feedback number k+1 for every k≥1."
+verification = "AI-assisted written proof; independently checked mathematically; not Lean-verified or refereed"

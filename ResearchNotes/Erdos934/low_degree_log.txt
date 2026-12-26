@@ -1,0 +1,6 @@
+Profiles (m, alpha, beta, c): [(58, 2, 1, 0), (58, 3, 0, 1), (59, 1, 0, 0)]
+(58, 2, 1, 0) {'4-cycle or full K2,3 obstruction': 9, 'no matrix': 9}
+(58, 3, 0, 1) {'no matrix': 21, '4-cycle or full K2,3 obstruction': 9}
+(59, 1, 0, 0) {'4-cycle or full K2,3 obstruction': 3}
+Second-root parent placements: {'K>8': 1206, 'K=8, positive loss': 216, 'K=6, two internal edges': 36}
+All low-degree checks passed.

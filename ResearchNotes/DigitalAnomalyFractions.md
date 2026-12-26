@@ -38,3 +38,6 @@ Put N=B^k and d=N−y. Then x=Ny²/d is integral exactly when d divides N³, bec
 Both methods give exactly seven anomalies through base 5,000, in bases 6, 42, 204, 390, 2,310, 3,150 and 3,588. The bounded scan finds no anomaly with three digits through base 200,000, four through 9,700, five through 1,500 or six through 450. The only near-window candidate for those four runs is B=2, k=3, y=4, x=32, which violates the digit bound. The existence question for k≥3 remains open. The checker also constructs witnesses for all 122 reduced nonsquare fractions with denominator at most 20 and tests 100 members of the nonsquare-y family. [Checker](check-digital-anomaly-fractions.cjs)
 
 **Further results:** [Complete classification in base ten](./DecimalDigitalAnomalies.md), [denominator restrictions and fixed-fraction bounds](./DigitalAnomalyDenominatorAndThue.md), and [verified exclusions for longer lengths](./DigitalAnomalyAbc.md). The unrestricted existence question at length three or more remains open.
+
+
+**December 26 follow-up:** [shorter direct Pell construction](DigitalAnomalyPellFamily.md), with [Shivam Patel's earlier special case at 1/2](https://mathdb.com/p/d3f63a2e1844/the-conjecture-on-digital-anomalies-with-exponent-two) credited. The all-fractions theorem above is retained, not counted again.

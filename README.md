@@ -5,6 +5,14 @@ Conjectures I'm working on, each with an informal write-up and a formal statemen
 
 See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and reproducible checks.
 
+**[Jones–Kinnersley Question 6.1](ResearchNotes/DirectionalLocalizationProducts.md).** Exact partial-feedback number n for Qₙ, and 1 + Σ(qᵢ−1) − min(qᵢ−1) for products of complete graphs.
+
+**[Jones–Kinnersley Question 6.4](ResearchNotes/DirectionalLocalizationFullFeedback.md).** Affirmative and unbounded: diameter-two examples have exact full-feedback number k+1 for every k≥1.
+
+**[Erdős #934, maximum degree four](ResearchNotes/Erdos934/).** The 70-edge extremal graph is unique, 61–69 and 59 edges are impossible, and the known 60-edge propeller qualifies. The general problem remains open; the numerical threshold 71 was already known.
+
+**[Two-digit digital anomalies](ResearchNotes/DigitalAnomalyPellFamily.md).** Shorter proof of the existing all-nonsquare-fractions theorem; Patel's earlier one-half case credited. Not a newly counted result.
+
 **[Upper total versus Z-Grundy equality](ResearchNotes/UpperTotalZGrundyEquality.md).** The eight proposed necessary conditions are insufficient, with a smallest eight-vertex counterexample and a corrected all-order characterization.
 
 **[Closed and L-Grundy extremal graphs](ResearchNotes/ClosedLGrundyEquality.md).** Complete answer to the remaining two variants in Dravec’s CALDAM 2024 Problem 3, with polynomial-time recognition.
@@ -135,7 +143,7 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 
 | ✅ Proved (true) | ❌ Disproved (false) | ⏳ Open |
 |:-:|:-:|:-:|
-| **71** | **32** | **29** |
+| **73** | **32** | **29** |
 
 *Verification* says how a result is known. **Lean-verified**: checked by the Lean kernel. **Computer-assisted / computer-checked**: an exact computation, reproducible from the folder. **AI research**: produced by MathResearchLab's AI agents and not yet checked by a human. Treat it as a lead, not a theorem. Problems marked 🤖 were found and researched by MathResearchLab (`platform/`). New folders are picked up automatically. To change a problem's category or summary, edit `problems.toml`.
 
@@ -143,6 +151,8 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 
 | Problem | Result | Verification |
 |---|---|---|
+| [Jones–Kinnersley Question 6.1: directional localization on hypercubes](Conjectures/DirectionalLocalizationProducts/) | Exact partial-feedback number n for Qₙ, and 1 + Σ(qᵢ−1) − min(qᵢ−1) for products of complete graphs. | AI-assisted written proof; independently checked mathematically; not Lean-verified or refereed |
+| [Jones–Kinnersley Question 6.4: full-feedback directional localization](Conjectures/DirectionalLocalizationFullFeedback/) | Affirmative and unbounded: diameter-two examples have exact full-feedback number k+1 for every k≥1. | AI-assisted written proof; independently checked mathematically; not Lean-verified or refereed |
 | [Brešar–Cornet–Dravec–Henning Problem 3: upper total versus Z-Grundy equality](Conjectures/UpperTotalZGrundyEquality/) | Eight necessary conditions fail at order 8 (smallest possible); exact incidence-transversal characterization and corrected join formula. | Written proof; independently checked 28,263 graphs and 64 join cases; not Lean-verified |
 | [Dravec Problem 3: extremal closed and L-Grundy domination](Conjectures/ClosedLGrundyEquality/) | Complete obstruction characterizations of closed and L-Grundy upper equality; polynomial-time recognition and a unique path-family description for closed equality. | Written proof; independently checked 33,867 closed and 28,263 L cases; not Lean-verified |
 | [Radić Open Problem 2: intermediate-degree k-limited domination equality](Conjectures/RadicLimitedDominationEquality/) | Complete recursive structural characterization of γₖᴸ=n−k when δ≤k<Δ; strict bound without isolates or universal vertices; fixed-k polynomial recognition and coNP-completeness when k is input. | Written constructive proof; independently checked 77,432 graph–parameter pairs; not Lean-verified |
