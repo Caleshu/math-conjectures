@@ -9,7 +9,7 @@ See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and rep
 
 **[Jones–Kinnersley Question 6.4](ResearchNotes/DirectionalLocalizationFullFeedback.md).** Affirmative and unbounded: diameter-two examples have exact full-feedback number k+1 for every k≥1.
 
-**[Erdős #934, maximum degree four](ResearchNotes/Erdos934/).** The 70-edge extremal graph is unique, 61–69 and 59 edges are impossible, and the known 60-edge propeller qualifies. The general problem remains open; the numerical threshold 71 was already known.
+**[Erdős #934, maximum degree four](ResearchNotes/Erdos934/).** Every qualifying graph with at least 58 edges is, up to isolated vertices, either the unique 60-edge propeller or the unique 70-edge Odd graph (computer-assisted classification). The general problem remains open; the numerical threshold 71 was already known.
 
 **[Two-digit digital anomalies](ResearchNotes/DigitalAnomalyPellFamily.md).** Shorter proof of the existing all-nonsquare-fractions theorem; Patel's earlier one-half case credited. Not a newly counted result.
 

@@ -1,0 +1,378 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[letterpaper,left=.88in,right=.88in,top=.90in,bottom=.86in,headheight=15pt,headsep=17pt,footskip=31pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,fancyhdr,microtype,xcolor,hyperref}
+\definecolor{ink}{HTML}{152F43}
+\definecolor{sea}{HTML}{00625E}
+\definecolor{tint}{HTML}{E8F5F3}
+\definecolor{slate}{HTML}{466175}
+\definecolor{link}{HTML}{075B86}
+\hypersetup{pdftitle={The two largest edge counts at maximum degree four and line diameter three},pdfauthor={OpenAI Codex},pdfsubject={A computer-assisted classification for the degree-four case of Erdos problem 934},colorlinks=true,urlcolor=link,linkcolor=sea}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5.1pt}
+\setlength{\emergencystretch}{1.5em}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\bfseries\color{sea}ERD\H OS 934\hspace{8pt}\textcolor{slate}{/ \hspace{4pt} Maximum degree four}}
+\fancyhead[R]{\small\sffamily\color{slate}\pagename}
+\fancyfoot[L]{\small\sffamily\color{slate}Private research note \quad 26 December 2026}
+\fancyfoot[R]{\sffamily\bfseries\color{sea}\thepage}
+\renewcommand{\headrulewidth}{.4pt}
+\pdfstringdefDisableCommands{\def\quad{ }}
+\newcommand{\pagename}{Classification}
+\newcommand{\partpage}[2]{\clearpage\renewcommand{\pagename}{#1}\pdfbookmark[1]{#2}{page\thepage}{\sffamily\bfseries\color{ink}\fontsize{19}{22}\selectfont #2\par}\vspace{2pt}}
+\newcommand{\hdr}[1]{\par\vspace{1.8pt}{\sffamily\bfseries\color{sea}#1}\par\nobreak}
+\newcommand{\key}[1]{\textbf{\color{sea}#1}\enspace}
+\newcommand{\panel}[1]{\par\begingroup\setlength{\fboxsep}{8pt}\colorbox{tint}{\parbox{\dimexpr\linewidth-2\fboxsep}{#1}}\par\endgroup}
+\newcommand{\Kg}{\mathrm{KG}(7,3)}
+\newcommand{\Prp}{\mathrm{Pr}_{10}(4,3,2)}
+\newcommand{\dist}{\operatorname{dist}}
+\newcommand{\sm}{\setminus}
+\newcommand{\done}{\hfill\(\square\)}
+\newcommand{\half}{\tfrac12}
+\newcommand{\set}[1]{\{#1\}}
+\newcommand{\src}[1]{\textsf{\textcolor{link}{#1}}}
+\begin{document}
+\fontsize{11.55}{14.9}\selectfont
+\setlength{\abovedisplayskip}{5pt}
+\setlength{\belowdisplayskip}{5pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{3pt}
+\color{ink}
+\pdfbookmark[1]{Classification}{main}
+{\sffamily\bfseries\fontsize{23}{26.5}\selectfont The two largest edge counts\\at maximum degree four\par}
+\panel{\textbf{Theorem (computer-assisted).} Let \(G\) be a finite simple graph of maximum degree at most four whose line graph has diameter at most three. If \(G\) has at least 58 edges, then after deletion of isolated vertices it is isomorphic to one of exactly two graphs.}
+\begin{center}
+\begin{tabular}{lrrc}
+\toprule
+Graph & Vertices & Edges & Line diameter\\
+\midrule
+Propeller graph \(\Prp\), census \(\mathrm{C4}[30,5]\) & 30 & \textbf{60} & 3\\
+Odd graph \(\Kg\) & 35 & \textbf{70} & 3\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Thus \textbf{58 and 59 edges are impossible}, as are 61 through 69. The next attainable size below the maximum is 60, and its graph is unique up to isomorphism and isolated vertices. In particular the order-29 regular case is empty.
+
+\hdr{The 60-edge graph in one formula}
+On vertices \(A_i,B_i,C_i\), indexed modulo ten, take the following six edges for every \(i\).
+\[
+ A_iA_{i+1},\quad A_iB_i,\quad B_iA_{i+4},\quad
+ B_iC_{i+3},\quad C_iB_i,\quad C_iC_{i+2}.
+\]
+This is a known graph [1,2]. Page 9 gives a short hand check of its line diameter. It does not require any enumeration. The finite searches are used for the exclusions and uniqueness.
+
+\hdr{Proof outline}
+For distinct edges \(e,f\), their distance in the line graph is one plus the minimum distance in \(G\) between an endpoint of \(e\) and an endpoint of \(f\). A shortest path between endpoints gives one direction, and the internal edges of a shortest line-graph path give the other. Thus the condition is that \emph{some two cross-endpoints are within distance two}.
+
+Pages 2--4 use this condition to force regularity, exclude triangles and limit common neighbors. Pages 5--6 treat a chosen quadrilateral. Its remaining vertices reduce to paths between vertices with prescribed degrees. Pages 7--8 enumerate the girth-at-least-five cases by completing four branches at a root. All search tests use exact integer arithmetic. Page 9 checks every surviving isomorphism class, and page 10 gives reproduction instructions and sources.
+
+\hdr{Scope}
+The degree-four maximum and the 70-edge example are earlier results [3--5]. This note continues a private gap audit and its low-degree supplement [6]. It is a finite classification for the stated parameters. It leaves the general \href{https://www.erdosproblems.com/934}{Erd\H os problem} open and makes no priority claim.
+
+\partpage{Reduction / Vertex layers}{1 \quad A weighted layer count}
+\fontsize{11.17}{14.1}\selectfont
+Remove isolated vertices, and put \(m=|E(G)|\ge58\), \(n=|V(G)|\). All edges are in one component. From an edge \(xy\), a shortest sequence of adjacent edges must leave each intermediate edge at the opposite endpoint from the one where it entered. Hence
+\[
+ m\le1+(\deg x+\deg y-2)(1+3+9).
+\]
+A vertex of degree at most two would give \(m\le53\). All degrees are three or four.
+
+\hdr{Count paths out of the second layer}
+At a root \(v\) of degree \(d\), let \(A=N(v)\), let \(B\) be its second distance layer, and put \(T=V(G)\sm(\{v\}\cup A\cup B)\). Use \(e\) for internal or crossing edge counts, and set
+\[
+ a=e(A),\quad q=e(A,B)\le3d-2a,\quad r=e(B),\quad
+ D=\sum_{z\in B}(4-\deg z).
+\]
+For \(z\in B\) write \(k_z=|N(z)\cap A|\), and let \(K=\sum_{z\in B}k_z(k_z-1)\). For \(x\in T\), write \(b_x=|N(x)\cap B|\), \(f_x=|N(x)\cap T|\), and \(p_x=\sum_{z\in B\cap N(x)} k_z\).
+For \(xy\in E(T)\), compare it to all edges at \(v\). Every member of \(A\) must reach \(x\) or \(y\) via \(B\) in two steps. In particular \(p_x+p_y\ge d\). Also
+\[
+ \sum_{x\in T}p_x=\sum_{z\in B} k_z(\deg z-k_z-\deg_B z)
+ \le 3q-K-D-2r .
+\]
+
+\hdr{Use one of two weight rows}
+\begin{center}
+\begin{tabular}{cccccc}
+\toprule
+\(d\)& \(w(0)\)&\(w(1)\)&\(w(2)\)&\(w(p)\) for \(p\ge3\)& \(\lambda\)\\
+\midrule
+3 &0&\(1/2\)&\(3/2\)&2&\(7/2\)\\
+4 &0&0&1&2&3\\
+\bottomrule
+\end{tabular}
+\end{center}
+Put \(\delta_x=\lambda p_x-2b_x-f_x w(p_x)\) and \(\epsilon_{xy}=w(p_x)+w(p_y)-2\) on outer edges. These are nonnegative by \(b_x\le p_x\), \(b_x+f_x\le4\) and the edge condition. For example, when \(p_x\ge3\), \(2b_x+f_xw(p_x)\le8\). Write \(L=\sum\delta_x+\sum\epsilon_{xy}\). Adding to the degree count gives
+\[
+ \begin{aligned}
+ 2m+L&=2d+2a+2q+2r+\lambda\sum_{x\in T}p_x\\
+ &\le 2d+2a+(2+3\lambda)q-\lambda(K+D)-(2\lambda-2)r .
+ \end{aligned}\tag{1}
+\]
+\panel{For \(d=4\) this gives \(2m+L\le140-20a-3(K+D)-4r\). A vertex with \(p_x>b_x\) then has strictly positive \(\delta_x\).}
+For \(d=3\) we have \(4m+2L\le237-46a-7(K+D)-10r\). Thus \(m\le59\), \(a=K=D=r=0\), and \(q=9\) since a lost unit of \(q\) costs 25. In particular, a degree-three vertex lies on no triangle or quadrilateral.
+
+\hdr{No triangles}
+A triangle would have three degree-four vertices and six distinct outside neighbors, since \(a\le1\). Of the other \(n-9\) vertices, let \(N_j\) have \(j\) contacts with those six. At most 18 contacts give \(N_0\ge n-27+N_2+2N_3+3N_4\). On each edge among the remaining vertices, the contacts must reach at least two triangle vertices via their outside neighbors, by comparison with all triangle edges. Thus a vertex with zero contacts has neighbors with at least two, so \(3N_0\le2N_2+N_3\), impossible since \(n\ge m/2\ge29\).
+
+\partpage{Reduction / Low degree}{2 \quad No degree-three vertex}
+\fontsize{11.55}{14.9}\selectfont
+Assume a degree-three root \(u\). Its neighbors have degree four. Each has three further neighbors, giving three disjoint triples \(B_i\) in \(B\). All nine vertices of \(B\) have degree four and \(B\) is independent. Thus \(p_x=b_x\), \(\sum b_x=27\), and \(t=e(T)=m-39\in\{19,20\}\).
+
+We have \(2L\le5\). For \(b_x=0,1,2,3,4\), the costs \(2\delta_x\) at degree four are \(0,0,0,5,12\). At degree three the first four costs are \(0,1,3,9\). A vertex with \(b_x=0\) would have at least three neighbors with \(b_y\ge3\), too costly. By parity another degree-three vertex exists, necessarily in \(T\). It costs at least one, excluding \(b_x\ge3\).
+
+\hdr{The three profiles}
+Let \(U,V\) consist of the vertices of \(T\) with \(b_x=1,2\), respectively. Write \(\alpha,\beta\) for their degree-three counts and \(c=e(V)\). The set \(U\) is independent and every edge of \(V\) costs two units of \(2L\). Therefore \(c\le2\) and
+\[
+ |U|+2|V|=27,\qquad 3|U|-\alpha=t-c,\qquad 2|V|-\beta=t+c .
+\]
+Thus \(|V|\ge10\), \(|U|\le7\) and \(3|U|\ge17\). Oddness forces \(|U|=7,\ |V|=10\).
+\begin{center}
+\begin{tabular}{rrrrr}
+\toprule
+\(m\)&\(t\)&\(\alpha\)&\(\beta\)&\(c\)\\
+\midrule
+59&20&1&0&0\\
+58&19&2&1&0\\
+58&19&3&0&1\\
+\bottomrule
+\end{tabular}
+\end{center}
+Each member of \(V\) has a neighbor in \(U\), since if \(c=1\) all have two neighbors in \(T\). On every \(U,V\) edge the three contacts use all three branches. Group \(U\) by the index used, and \(V\) by the index omitted. Edges from \(U_i\) go within \(T\) only to \(V_i\). A possible \(V,V\) edge joins different groups. Use subscripts on \(\alpha,\beta\) and let \(\gamma_i\) count its endpoints in \(V_i\). Then \(\beta_i+\gamma_i\le1\). Counting the nine contacts from \(B_i\) and then the edges from \(U_i\) gives
+\[
+ 9=|U_i|+10-|V_i|,\qquad 3|U_i|-\alpha_i=2|V_i|-\beta_i-\gamma_i,
+ \qquad |U_i|=2+\alpha_i-\beta_i-\gamma_i .
+\]
+
+\hdr{Every \(\alpha_i\) is positive}
+Suppose \(\alpha_i=0\). The case \(|U_i|=1,|V_i|=2\) is impossible because the sole vertex in \(U_i\) needs three distinct neighbors in \(V_i\). Thus we have all six edges between \(U_i=\{x,x'\}\) and \(V_i=\{y_1,y_2,y_3\}\). Let \(p\in B_i\) be adjacent to \(x\). At the new root \(x\), we have \(k_{x'}\ge3\) and \(6\le K\le8\) by (1). If \(K=8\), then \(r=L=0\), yet \(x'\) has three first-layer neighbors and a fourth neighbor in the new \(T\), of positive cost. So \(K=6,\ r\le1\), and \(x'\) misses \(p\). The six original parents of the \(y_j\) are distinct, since any repetition would increase \(K\). They fill the other two original triples in the new \(B\). The other two children of \(p\) are in \(V\) and each touches one of these six. This gives two edges in the new \(B\), impossible.
+
+Only the last profile remains, with every \(\alpha_i=1\). Take \(\gamma_i=1\). Then \(|U_i|=2,\ |V_i|=3\). The vertices of \(U_i\) share two neighbors, a quadrilateral through a degree-three vertex. This contradiction proves regularity.
+
+\partpage{Reduction / Common neighbors}{3 \quad No pair has three common neighbors}
+Now \(G\) is 4-regular, \(m=2n\), and at any root (1) yields
+\[
+ 29\le n\le35,\qquad 20a+3K+4r+L\le140-4n\le24. \tag{2}
+\]
+\hdr{One exceptional vertex in the second layer}
+Suppose \(u,v\) have at least three common neighbors. At root \(u\), \(v\in B\) and \(k_v=3\), since four would violate (2). Thus \(K=6\) or 8. The latter forces \(r=L=0\), yet \(v\) then has a neighbor \(z\in T\) with \(p_z>b_z\). Hence \(K=6\), and \(B\) consists of \(v\) and nine vertices with one first-layer neighbor each. Number the neighbors of \(u\) so that the first three are common to \(u,v\). Each two-step path from an outer vertex to a neighbor of \(u\) via \(B\) counts as a contact with the corresponding branch. Every edge of \(T\) must cover all four branches. Call \(b_x\) the type of \(x\).
+
+At most one outer vertex \(z\) touches \(v\). Call all other outer vertices ordinary, with \(p_x=b_x\). None has \(b_x=0\), since it would need four neighbors with \(p_y\ge4\), impossible for ordinary neighbors on outer edges. Each ordinary vertex with \(b_x=1\) needs at least two ordinary neighbors with \(b_y=3\), each of outer degree one. If there are \(\ell\) such type-one ordinary vertices,
+\[
+ 58-2n-2r=(28-2r)-2(n-15)=\sum_{x\in T}(b_x-2)\ge\ell-1 .
+\]
+The left side is even and nonpositive. Thus \(n=29,\ r=0\), \(z\) exists and \(e(T)=14\). The ordinary vertices contribute at least \(\ell\) to the sum, so \(b_z\le 2-\ell\). Adjacent ordinary type-two vertices use complementary pairs of branches, since all four must be covered.
+
+\hdr{Fourteen edges must cover each shared branch}
+Each shared branch has two unshared parents with three children each, plus the contact through \(v\) at \(z\). If \(b_z=2\), all outer vertices have \(b=2\), and each shared branch has exactly \(7\cdot2=14\) edge incidences available. Thus neither neighbor of \(z\) can use a shared branch. The other edge at either such neighbor would then fail to cover all three shared branches. Hence \(b_z=1\).
+
+If \(\ell=1\), the ordinary type-one vertex must touch \(z\) and its two required type-three neighbors, which exhaust the positive contributions to the sum. It uses branch 4, so both type-three vertices use all three shared branches. Each shared branch then covers at most \(6\cdot2-2+3=13\) edges.
+
+Otherwise there is one type-three vertex \(t\) and twelve type-two vertices. If \(zt\) is an edge, removing \(t\) leaves cycles. Those avoiding \(z\) alternate complementary pairs and are even. Thus the cycle through \(z\) has an even number of type-two vertices. Their alternating supports cannot both start and end with branch 4 present, as required at \(z\).
+
+If \(zt\) is absent, let \(c\) count the shared-branch contacts of \(t\), and \(h\) those of the three neighbors of \(z\). The 18 ordinary contacts with the shared branches give \(36-c\) edge incidences. The three contacts via \(v\) give nine more. The \(h\) incidences on edges from \(z\) duplicate coverage. Therefore
+\[
+ 42+h\le45-c.
+\]
+Yet \(c\ge1\) since the sole outer neighbor of \(t\) has type two. Also \(h\ge3\) unless a neighbor of \(z\) uses only branch 4. That vertex must touch \(t\), forcing \(c=3\), and each other neighbor of \(z\) must use a shared branch, giving \(h\ge2\). Both cases contradict the inequality.
+
+\partpage{Quadrilaterals / Counts}{4 \quad Reduce the quadrilateral case}
+Let \(v_0v_1v_2v_3v_0\) be a quadrilateral. Let \(R_i\) be the two off-cycle neighbors of \(v_i\). These pairs are disjoint by pages 2 and 4. Put \(R=\bigcup_i R_i\), \(p=e(R)\), and let \(H\) be induced by the remaining \(n-12\) vertices. Write \(s_x=|N(x)\cap R|\), \(N_j=|\{x:s_x=j\}|\). Call \(i\) a label of \(x\) for each contact with \(R_i\), allowing repetitions. Then
+\[
+ \deg_H x=4-s_x,\qquad \sum_j jN_j=24-2p .
+\]
+
+\hdr{Two requirements on an edge \(xy\) in \(H\)}
+The combined labels at \(x,y\) meet each cycle edge, so they contain an opposite pair. Further, for every missing \(i\), both members of \(R_i\) must have a two-step path to \(x\) or \(y\). Indeed, compare \(xy\) with each edge from \(v_i\) to \(R_i\). The vertex \(v_i\) is too far away and neither member touches an endpoint. The intermediate vertex is in \(H\) or \(R\).
+
+Call vertices with zero, one or at least two contacts zeros, singles and multiples. Let \(g\) count edges between multiples. For a single \(x\), write \(k_x\) for its number of multiple neighbors. Zeros touch only multiples, so
+\[
+ \begin{aligned}
+ \sum_{\rm singles} k_x&=2N_2+N_3-4N_0-2g,\\
+ \sum_{\rm singles}(k_x-1)&=4(30-n)-6p-4N_3-8N_4-2g .
+ \end{aligned}\tag{3}
+\]
+On a single-single edge the labels are opposite. The other two labels require four paths in total. Other single neighbors cannot supply them since their labels must also be opposite to their respective neighbor. Each multiple neighbor supplies at most two, plus one if it has three contacts. A four-contact vertex has no edges in \(H\).
+
+\hdr{Sum the four-path demand}
+Each single lies on \(3-k_x\) single-single edges. Summing the basic allowance minus demand \(2(k_x+k_y)-4\) over these edges gives \(\sum_{\rm singles}2(3-k_x)(k_x-1)\). Each three-contact neighbor adds at most two overall, since its sole neighbor in \(H\) can lie on at most two single-single edges. Each internal edge of \(R\) adds at most 12, since each of its ends can touch at most two singles, each on at most three such edges. With \(Q=\sum_{\rm singles}(k_x-1)^2\), (3) now gives
+\[
+ 0\le16(30-n)-12p-14N_3-32N_4-8g-2Q . \tag{4}
+\]
+Thus \(n\le30,\ N_4=0\). If \(p>0\), necessarily \(p=1,\ n=29,\ N_3=g=0\), and (3) gives \(Q\ge2\). Equality is needed in (4) including all 12 extra paths. That requires four distinct singles with \(k_x=0\), impossible since \(Q\le2\).
+
+If \(N_3>0\), then \(N_3=1,\ n=29,\ g=0\). Equations (3)--(4) give \(\sum(k_x-1)=0,\ Q\le1\), hence every \(k_x=1\). The singles form alternating even cycles. Every two-contact vertex touching a zero has opposite labels. The same holds if it touches a single \(x\). Of the two single neighbors of \(x\), at least one also touches a two-contact vertex, since the sole triple has outer degree one. Their single-single edge needs all four contacts of the two multiples on the missing labels. Each multiple must use both missing labels to cover its own edge to a single. Thus each opposite pair gets an even number of contacts from singles and doubles. Each needs 12 in all, impossible with three contacts left.
+
+\partpage{Quadrilaterals / Enumeration}{5 \quad Complete the quadrilateral search}
+We have \(p=N_3=N_4=0\). Call the multiples doubles. Write \(s,d,z\) for the numbers of singles, doubles and zeros, respectively. Their degrees in \(H\) are \(3,2,4\). Equations (3)--(4) and degree counting give
+\[
+ s=2(n-24-z),\quad d=12-s/2,\quad 0\le g\le2(30-n),\quad
+ e(H[\text{singles}])=s-2(30-n)+g .
+\]
+The program \src{squares.cpp} enumerates these possibilities for \(0\le z\le n-24\).
+
+\hdr{First choose the graph on the remaining vertices}
+On a single-single edge \(xy\), the four-path demand forces \(k_x+k_y\ge2\). Thus the endpoint degrees within the singles sum to at most four. A degree-three vertex forms a three-leaf star. The other components are paths, including singletons, and even cycles of length at least four, by alternation of opposite labels. There are exactly \(2(30-n)-g\) tree components by the edge count. Enumerate all such component sizes and types.
+
+The subgraph on doubles has maximum degree two and only \(g\le2\) edges, hence is a union of paths, including singletons. Each path with \(\ell\) doubles connects two remaining degree slots at singles or zeros and spends \(\ell-1\) of the \(g\) edges. Use the first vertex with a free slot, choose a second slot and \(\ell\in\{1,2,3\}\), and repeat in lexicographic order of the endpoint pair and \(\ell\). Allow equal endpoints when \(\ell=3\). For \(\ell=1\), adjacent endpoints or endpoints already sharing two neighbors are forbidden by pages 2 and 4. Each actual graph has such a sorted list, with the doubles named along the paths. This supplies all of \(H\).
+
+\hdr{Then assign labels and split each pair}
+Choose a starting label per single component, fixing the first to 0 by rotation. Alternate opposite labels. Give every double an unordered pair with repetition from the four labels, requiring six occurrences per label. On every \(H\)-edge apply the two requirements of page 5. Since \(p=0\), a missing label must occur at least twice in the combined \(H\)-neighborhood.
+
+Split each label's six occurrences into two sets of three vertices for its two members of \(R_i\). A repeated label puts its vertex in both sets. Exchange of members allows one ordering. At every stage let \(F\) contain the fixed edges. Obtain \(U\) by allowing both named members at every contact of an unsplit label. Apply the distance test below, splitting labels with fewer choices first.
+
+\panel{\textbf{Distance test used throughout.} For every edge \(xy\) of \(F\), the vertices outside both closed radius-two balls of \(x,y\) in \(U\) must induce no edge in \(F\). Indeed \(F\subseteq G\subseteq U\) in any completion. This test is exact when \(U=F\).}
+
+\begin{center}
+\begin{tabular}{rrrrrrr}
+\toprule
+\(n\)&Graphs \(H\)&Labelings&Before splits&After 1&After 2&After 3\\
+\midrule
+29&123,511&101,843&28,729&3,167&28&0\\
+30&19,465&78,930&22,180&80&0&0\\
+\bottomrule
+\end{tabular}
+\end{center}
+Counts are search records, allowing repeats. Neither order reaches a full assignment. This excludes quadrilaterals, and the graph now has girth at least five.
+
+\partpage{Girth at least five / Structure}{6 \quad The structure of the last layer}
+Return to the layers of page 2. Choose a vertex \(v\) lying on as many pentagons as possible. Its first layer consists of \(a_0,\ldots,a_3\). Each branch \(B_i=N(a_i)\sm\{v\}\) has three vertices, and the branches are disjoint by girth. Every edge inside their union \(B\) gives exactly one pentagon through \(v\), and conversely. Thus \(r=e(B)\) is the maximum number of pentagons through a vertex. The edges between any two branches form a matching, since a repeated endpoint would give a quadrilateral.
+
+\hdr{Supports and components}
+Let \(S_x=\{i:N(x)\cap B_i\ne\varnothing\}\) for \(x\in T\), calling its neighbors in \(B\) its parents. No vertex has two parents in one branch. Comparison with the edges at \(v\) gives
+\[
+ |S_x|=b_x=4-f_x,\qquad S_x\cup S_y=\{0,1,2,3\}\quad(xy\in E(T)).
+\]
+A vertex with \(b_x=0\) would need a neighbor with four parents and no outer edge, impossible. This leaves the following complete list.
+\begin{center}
+\begin{tabular}{lll}
+\toprule
+Component in \(T\)&Support sizes&Condition\\
+\midrule
+Isolated vertex&4&Full support\\
+Three-leaf star&1 at center, 3 at leaves&Leaves complement the center\\
+Path of order at least two&3 at ends, 2 inside&Adjacent supports cover all four\\
+Even cycle of length at least six&2 throughout&Alternate complementary pairs\\
+\bottomrule
+\end{tabular}
+\end{center}
+Indeed, each outer degree-three vertex forces three leaves. All remaining nontrivial components have maximum degree two. Adjacent two-element supports are complementary, so each cycle is even.
+
+\hdr{Two bounds from pentagons}
+Let \(c\) count the noncycle components and \(P\) the paths of order at least two, excluding stars. Each noncycle component contributes two to \(\sum(b_x-2)\), while cycles contribute zero. There are \(n-17\) outer vertices and \(36-2r\) edges between \(B\) and \(T\), so
+\[
+ 2c=36-2r-2(n-17),\qquad c=35-n-r . \tag{5}
+\]
+For each \(i\), write \(U_i=\{x\in T:i\in S_x\}\), \(d_i=9-|U_i|\) and \(o_i=e(U_i)\). The number of \(B\)-edges incident to \(B_i\) is \(d_i\), by counting the nine slots after the three edges to \(a_i\). Thus \(d_i\) pentagons contain \(v a_i\).
+
+An edge of \(U_i\) has two different parents in \(B_i\), since a shared parent gives a triangle. This yields a pentagon through \(a_i\) avoiding \(v\), distinct for each edge. The maximal choice of \(v\) gives
+\[
+ d_i+o_i\le r,\qquad \sum_i d_i=2r,\qquad \sum_i o_i=2P,\qquad P\le r. \tag{6}
+\]
+For the overlap sum each edge contributes the size of the intersection of its supports. A path of one edge has overlap two. Longer paths contribute one at each end. Every other edge has zero overlap.
+
+\partpage{Girth at least five / Enumeration}{7 \quad Complete the four branches}
+The enumeration in \src{branches.cpp} uses (5)--(6). It tries every \(n=29,\ldots,35\) and every \(r=0,\ldots,35-n\). Its only input is this range and the structural conditions above.
+
+\hdr{1. Choose the outer graph and its supports}
+List all allowed labeled components of order at most 18 from page 7. On paths try every permitted support sequence up to reversal. On cycles one alternating sequence per complementary pair suffices by rotation. Choose a multiset of \(35-n-r\) noncycle components and any multiset of cycles, with total order \(n-17\) and \(P\le r\). Require nonnegative \(d_i\) and \(d_i+o_i\le r\). Permuting the four branches allows \(d_0\le d_1\le d_2\le d_3\).
+
+\hdr{2. Place all edges within \(B\)}
+Use the \(d_i\) as remaining branch degrees. Take the first positive branch and pair it with a later positive branch, keeping the sequence of branch pairs nondecreasing. Try all endpoints subject to the matching condition. In each branch a previously unused vertex must be the next unused name. This is complete because any realization can have its edges sorted by branch pair, then its vertices named in order of first appearance. Vertices never used get the remaining names. Once all degrees are spent, call the resulting partial graph a base.
+
+\hdr{3. Complete the parents one branch at a time}
+For each \(i\), partition \(U_i\) into three labeled sets of children. A parent \(p\in B_i\) requires exactly \(3-\deg_B p\) children. Parents unused in step 2 are interchangeable, so give them child sets in increasing order of their binary masks. Test each branch separately on the base, then try every combination of the surviving choices in order of increasing list sizes.
+
+At each test reject any fixed triangle or quadrilateral. For the distance test of page 6, the upper graph adds every edge from an unfinished parent in \(B_i\) to \(U_i\) except when the endpoints already have fixed distance at most three. Such an addition would close a triangle or quadrilateral, or repeat an edge. Reject any upper degree below four. Every valid completion of the base survives each separate test and the same tests after combining branches. At the last branch every edge is fixed.
+
+\begin{center}
+\begin{tabular}{rrrrrrr}
+\toprule
+\(n\)&Outer patterns&Bases&All lists nonempty&After 2&After 3&Complete\\
+\midrule
+29&1,255&38,365&19,382&44,031&4,320&0\\
+30&723&7,465&4,827&8,816&36&36\\
+31&500&2,003&1,359&1,932&0&0\\
+32&183&454&377&240&0&0\\
+33&80&116&105&180&0&0\\
+34&18&18&18&0&0&0\\
+35&31&31&31&120&36&36\\
+\bottomrule
+\end{tabular}
+\end{center}
+Each column counts records after the stated stage. In particular the 36 completions at each surviving order are labeled records and can represent the same graph. The order-30 records all have \(r=2\), and the order-35 records all have \(r=0\).
+
+\partpage{Identification / Positive examples}{8 \quad Identify and verify the two graphs}
+For every completed graph the accompanying file \src{mappings.txt} gives a bijection \(\phi\) to the corresponding reference below. The separate checker \src{verify.py} tests bijectivity and
+\[
+ \{\phi(y):y\in N(x)\}=N_{\rm ref}(\phi(x))\quad\text{at every vertex }x.
+\]
+This verifies all 72 isomorphisms directly, without any assumption that degree, girth or distances characterize a graph.
+
+\hdr{Order 30. A six-symbol description}
+Set \(X=(\mathbb Z/5\mathbb Z)\cup\{\infty\}\). Use all 30 ordered pairs of distinct elements as vertices. For each \(i\) modulo five take the triples \(\{\infty,i,i+1\}\) and \(\{i,i+1,i+3\}\). When \(\{a,b,c\}\) is a listed triple, join \((a,b)\) to \((a,c)\) and \((b,a)\) to \((c,a)\). With \(5=\infty\), the cyclic orders below give the same rule for both rows and columns. Each vertex has two neighbors of each kind.
+\begin{center}
+\begin{tabular}{c@{\quad}cccccc}
+\toprule
+Fixed symbol &0&1&2&3&4&5\\
+\midrule
+Other coordinate &13245&03425&03514&01452&02135&01234\\
+\bottomrule
+\end{tabular}
+\end{center}
+The following array gives the images of \(A_i,B_i,C_i\) from page 1, reading each row from index 0 through 9. For instance \(01\) means \((0,1)\). The six edge rules can be checked against the cycles.
+\[
+ \begin{array}{c|*{10}{c}}
+ A&01&03&23&25&15&10&30&32&52&51\\
+ B&05&13&20&35&12&50&31&02&53&21\\
+ C&04&43&24&45&14&40&34&42&54&41
+ \end{array}
+\]
+
+Translation by one on the finite symbols and \((5\;0)(2\;3)\) preserve the triples by substitution. They act transitively on the symbols. Transposing coordinates also preserves edges. Thus any edge can be moved into row 5 and translated to \(e=\{(5,0),(5,1)\}\). Its endpoints and their neighbors are
+\[
+ (5,0),(5,1),(5,2),(5,4),(0,1),(1,0),(2,1),(4,0).
+\]
+One further step in the table reaches all vertices except
+\[
+ (0,2),\quad (1,4),\quad (2,3),\quad (3,5),\quad (4,3).
+\]
+These are independent. Only column 3 repeats and 2 and 4 are nonconsecutive there. Thus every edge is within line distance three of \(e\). The edge \(\{(0,2),(0,3)\}\) is at exactly that distance.
+
+\hdr{Order 35. The Odd graph}
+Take all triples on seven symbols, joined when disjoint. Each triple has four neighbors and there are 70 edges. As in [4], the two six-symbol unions of any two edges share at least five symbols. Some cross-intersection of their endpoints has size at least two. The triples either coincide or have a common neighbor, namely the complement of their union. This gives line diameter at most three. In either graph a ball of radius two about an edge in the line graph has at most \(1+6+18=25\) edges, so the diameter is three. The theorem follows. \done
+
+\partpage{Reproduction / Attribution}{9 \quad Evidence and prior work}
+\fontsize{11.3}{14.5}\selectfont
+\hdr{Reproduce the classification}
+Unpack the source archive and run \src{python3 run.py} in its top-level directory. This needs Python 3.9 or later and a C++20 compiler, with no third-party libraries, graph databases, network requests or external solvers. The default compiler is \src{g++}. Set \src{CXX} to select another compiler. A second run with \src{python3 run.py -{}-sanitize} enables undefined-behavior checks and standard-library assertions under GCC.
+
+The driver builds both searches in a temporary directory and compares their complete tables to \src{expected/squares.log} and \src{expected/branches.log}. It checks the output masks against \src{expected/hits.txt}, checks the supplied isomorphisms, and computes them again. Each graph record is \(n\) followed by \(n\) nonnegative integers. Bit \(j\) of integer \(i\), both indexed from zero, records adjacency to \(j\). Each mapping record starts with \(n\) and lists the image of each vertex. Reference labels are \(A_0,\ldots,C_9\) in three consecutive groups of ten, or the triples of \(\{0,\ldots,6\}\) in lexicographic order, numbered from zero.
+
+\begin{center}
+\begin{tabular}{lrrrr}
+\toprule
+Reference & Edge pairs & Distance 1 & Distance 2 & Distance 3\\
+\midrule
+Propeller&1,770&180&540&1,050\\
+Odd graph&2,415&210&630&1,575\\
+\bottomrule
+\end{tabular}
+\end{center}
+Python verifies the isomorphisms and computes distances both in the line graph and between original endpoints. The exclusions require exhaustive search. A second implementation, \src{python3 cross/replay.py}, assigns quadrilateral contacts one label at a time and allows any root in the branch search. It tests intersections of closed endpoint neighborhoods and confirms the same two classes. This computer-assisted proof has no proof-assistant certification or external refereeing.
+
+\hdr{Sources and scope}
+{\fontsize{10.55}{13.25}\selectfont
+\key{[1]}Steve Wilson and Primo\v z Poto\v cnik, \href{https://arxiv.org/abs/1608.04158}{\emph{Recipes for Edge-Transitive Tetravalent Graphs}}, and the associated census \href{https://jan.ucc.nau.edu/swilson/C4FullSite/N030/N030i005/N030i005.html}{summary} and \href{https://jan.ucc.nau.edu/swilson/C4FullSite/N030/N030i005/Forms.html}{edge list} for \(\mathrm{C4}[30,5]\). Its name there is \(\mathrm{Pr}_{10}(1,4,3,2)\). The census diameter is the ordinary vertex diameter. Page 9 establishes the line-graph property.
+
+\key{[2]}Matthew C. Sterns, \href{https://arxiv.org/pdf/1510.08491}{\emph{Classification of edge-transitive propeller graphs}}, Definition 2.1 and Section 3.4. In his notation the graph is \(\Prp\). Negating the indices gives \(\mathrm{Pr}_{10}(6,7,2)\) in his fourth family.
+
+\key{[3]}Stijn Cambie, Wouter Cames van Batenburg, R\'emi de Joannis de Verclos and Ross J. Kang, \href{https://arxiv.org/pdf/2103.11898\#page=9}{\emph{Maximising line subgraphs of diameter at most \(t\)}}, SIAM J. Discrete Math. 36 (2022), 939--950. The remark after Proposition 13 gives \(4+12+\tfrac32\cdot36=70\) for this case and motivates the weighted count.
+
+\key{[4]}Hitesh Kumar, Bojan Mohar and Shivaramakrishna Pragada, \href{https://arxiv.org/pdf/2607.02698\#page=9}{\emph{An improved bound for the strong clique index of graphs}}, Lemma 3.1. They give the Odd graph and the intersection argument.
+
+\key{[5]}The \href{https://github.com/bitterlemma/erdos-934}{Bitter Lemma verification project} addresses \(h_3(4)=71\) and explicitly separates the questions of uniqueness and lower realizable sizes. The \href{https://itsdavis.com/solved-conjectures/results/erdos-934-line-diameter/girth-six/}{girth-six study in Cinna Davis's collection} treats that regular subclass. Neither source is used as a premise here.
+
+\key{[6]}Private notes dated 26 December 2026, \emph{The unique 70-edge obstruction at maximum degree four}, \emph{The 61--69 edge gap at maximum degree four} and \emph{A low-degree bound for line diameter three}. Pages 2--3 adapt their weights and low-degree proof. The quadrilateral contacts and outer branch decomposition also originate there. The present study adds the small-order reductions, exhaustive completions and 60-edge identification. The source search was bounded and cannot establish priority.\par}
+\end{document}
+

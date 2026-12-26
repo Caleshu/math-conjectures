@@ -1,0 +1,300 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,geometry,fancyhdr,microtype,xcolor,hyperref}
+\geometry{left=0.83in,right=0.83in,top=0.91in,bottom=0.86in,headheight=15pt,headsep=14pt,footskip=29pt}
+\definecolor{ink}{HTML}{152D43}
+\definecolor{teal}{HTML}{006864}
+\definecolor{slate}{HTML}{446074}
+\definecolor{pale}{HTML}{EAF5F3}
+\definecolor{amber}{HTML}{8C4419}
+\definecolor{saffron}{HTML}{FBF0E3}
+\color{ink}
+\hypersetup{colorlinks=true,urlcolor=teal,linkcolor=teal,pdftitle={Erdos 934 | Audit of 58-edge exclusion and 60-edge uniqueness},pdfauthor={Independent computational audit},pdfsubject={Maximum degree four, line diameter at most three}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4.8pt plus 0.3pt minus 0.5pt}
+\setlength{\abovedisplayskip}{5pt}
+\setlength{\belowdisplayskip}{5pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{3pt}
+\setlength{\tabcolsep}{7.5pt}
+\renewcommand{\arraystretch}{1.11}
+\raggedbottom
+\pagestyle{fancy}
+\fancyhf{}
+\newcommand{\topic}{Findings}
+\fancyhead[L]{\small\sffamily\bfseries\color{teal}ERD\H{O}S 934\hspace{10pt}\color{slate}/\hspace{10pt}Independent audit}
+\fancyhead[R]{\small\sffamily\color{slate}\topic}
+\fancyfoot[L]{\small\sffamily\color{slate}Private research note\hspace{14pt}26 December 2026}
+\fancyfoot[R]{\small\sffamily\bfseries\color{teal}\thepage\hspace{3pt}/\hspace{3pt}9}
+\renewcommand{\headrulewidth}{0.45pt}
+\newcommand{\heading}[2]{\pdfbookmark[1]{#2}{s#1}\noindent{\sffamily\bfseries\fontsize{19}{22}\selectfont\textcolor{teal}{#1}\hspace{12pt}#2\par}\vspace{1pt}}
+\newcommand{\subh}[1]{\par\addvspace{7.5pt}{\sffamily\bfseries\large\color{teal}#1\par}\nobreak\vspace{-2pt}}
+\newcommand{\newtopic}[1]{\newpage\renewcommand{\topic}{#1}}
+\newcommand{\callout}[2]{\par\addvspace{3pt}{\setlength{\fboxsep}{9pt}\colorbox{#1}{\begin{minipage}{\dimexpr\linewidth-2\fboxsep\relax}#2\end{minipage}}\par}\addvspace{1.5pt}}
+\newcommand{\source}[1]{\par\addvspace{5pt}{\small\color{slate}\textsf{#1}\par}}
+\newcommand{\file}[1]{\texttt{\small\detokenize{#1}}}
+\newcommand{\Prp}{\mathrm{Pr}_{10}(1,4,3,2)}
+\newcommand{\gt}{\geqslant}
+\newcommand{\lt}{\leqslant}
+\newcommand{\vset}{\{0,1,2,3\}}
+\newcommand{\one}{\mathbf{1}}
+\newcommand{\qq}{\qquad}
+\newenvironment{tabc}{\par\smallskip\noindent\begin{minipage}{\linewidth}\centering\small}{\end{minipage}\par\smallskip}
+\emergencystretch=1em
+\begin{document}
+\pdfbookmark[1]{Verdict and scope}{verdict}
+{\sffamily\bfseries\fontsize{25}{29}\selectfont The 58-edge exclusion and\\the unique 60-edge graph\par}
+\vspace{4pt}
+\callout{pale}{\textbf{Verdict.} Both conclusions hold under the stated hypotheses. I found one completeness error in the alternate computation. The primary proof uses a different ordering and remains valid. Correcting the alternate computation and performing a separate enumeration give the same classification.}
+Consider a finite simple graph $G$ of maximum degree at most four whose \emph{own} line graph has diameter at most three. Discard isolated vertices. The low-degree reduction makes $G$ 4-regular at either target size, so $m=|E(G)|=2n$ where $n=|V(G)|$.
+\begin{tabc}
+\begin{tabular}{@{}rrrll@{}}
+\toprule
+Edges & Vertices & Square cases surviving & Girth at least five & Conclusion\\
+\midrule
+58&29&0&0 records&Impossible\\
+60&30&0&36 primary records&One isomorphism class\\
+\bottomrule
+\end{tabular}
+\end{tabc}
+The 60-edge class is the known propeller $\Prp$, census C4[30,5]. In Sterns's notation it is $\mathrm{Pr}_{10}(4,3,2)$. On $A_i,B_i,C_i$ for $i\bmod 10$, its edges are
+\[
+ A_iA_{i+1},\quad A_iB_i,\quad B_iA_{i+4},\quad B_iC_{i+3},\quad C_iB_i,\quad C_iC_{i+2}.
+\]
+\subh{What changed in the alternate computation}
+In the supplied \file{cross/recount.py}, two paths of order two can occur in an inconsistent order when the program compares equivalent labelings. All representatives of a symmetry class can then be discarded. The corrected copy sorts the menu before it forms combinations. Page 7 gives a concrete failure at both orders.
+\begin{tabc}
+\begin{tabular}{@{}rrrrrr@{}}
+\toprule
+$n$ & Ordered patterns & Old orbits & Correct orbits & Missed & Missed within primary range\\
+\midrule
+29 &8,799&2,105&2,237&132&15\\
+30 &10,661&1,865&1,956&91&3\\
+\bottomrule
+\end{tabular}
+\end{tabc}
+The figures count patterns of the outer layer before attaching its parents. Here an orbit consists of patterns related by permutations of the four branches, component reorderings and symmetries of each component. The last column counts omitted orbits that satisfy the primary search's stronger root conditions. I checked all 19,460 degree-ordered patterns without this orbit filter. Only the propeller survived.
+\subh{Scope of the audit}
+I reviewed the reductions and both supplied implementations, rebuilt them, and wrote separate searches and certificate checks. The companion archive preserves the original primary sources and adds the correction and reproducible tests. Pages 2--8 explain the coverage arguments. Page 9 identifies the inputs and limits. This is a computer-assisted audit confined to the two edge counts.
+
+\newtopic{Local reductions / Source pages 2 and 3}
+\heading{1}{Vertex layers and triangles}
+For distinct edges $e,f$, their line distance is one plus the minimum distance between their endpoints. A shortest endpoint path gives a line walk, and the intermediate edges on a shortest line path give the reverse inequality. Thus every pair needs cross-endpoints at distance at most two. All nonisolated vertices are in one connected component.
+\subh{The weighted bound}
+At an edge $xy$, the line ball of radius three has at most $1+13(\deg x+\deg y-2)$ members. A shortest extension must leave each intermediate edge at the opposite end, giving factors $1,3,9$. Thus a degree of at most two forces $m\le53$. Every remaining vertex has degree three or four.\par
+At a root $v$ of degree $d$ let $A,B$ be the first two distance layers and $T$ the vertices at distance at least three. Put $a=e(A)$, $q=e(A,B)$, $r=e(B)$, $k_z=|N(z)\cap A|$ for $z\in B$ and
+\[
+ K=\sum_{z\in B} k_z(k_z-1),\qquad D=\sum_{z\in B}(4-\deg z).
+\]
+For $x\in T$ put $b_x=|N(x)\cap B|$, $f_x=\deg_T x$, and $p_x=\sum_{z\in B\cap N(x)} k_z$. On $xy\in E(T)$ each $a'\in A$ must reach $x$ or $y$ through $B$, by comparison with $va'$. Hence $p_x+p_y\ge d$. Also $q\le 3d-2a$ and
+\[
+ \sum_{x\in T}p_x=\sum_{z\in B}k_z(\deg z-k_z-\deg_B z)\le 3q-K-D-2r.
+\]
+The inequality uses $k_z\ge1$ on the deficit and internal-degree terms. For $p=0,1,2$ and $p\ge3$ use the four weights $w(p)$ of [P, p.~2]. They are $(0,0,1,2)$ at $d=4$ with $\lambda=3$ and $(0,\tfrac12,\tfrac32,2)$ at $d=3$ with $\lambda=\tfrac72$. The following costs are nonnegative by the degree and edge bounds.
+\[
+ \delta_x=\lambda p_x-2b_x-f_xw(p_x),\qquad
+ \epsilon_{xy}=w(p_x)+w(p_y)-2.
+\]
+Here $b_x\le p_x$ and $b_x+f_x\le4$. At $d=4$, $p_x>b_x$ gives strict vertex cost. For $p_x=2$ the cost is at least $2-b_x$ and for $p_x\ge3$ it is at least $3p_x-8$. The code also checks all integral possibilities with $p_x\le16$. Writing $L=\sum\delta_x+\sum\epsilon_{xy}$ cancels the $f_xw(p_x)$ terms and yields
+\[
+ 2m+L=2d+2a+2q+2r+\lambda\sum p_x.
+\]
+At $d=4$ this gives $2m+L\le140-20a-3(K+D)-4r$. At $d=3$ it gives $4m+2L\le237-46a-7(K+D)-10r$. In particular $a\le1$ and a cubic vertex cannot lie on a triangle.
+\subh{Triangle exclusion}
+The three triangle vertices would be quartic. Their six outside neighbors are distinct, since a shared one makes $a\ge2$ at a triangle vertex. Count the remaining $n-9$ vertices by their $j$ contacts with the six, obtaining counts $N_j$. At most 18 contacts give
+$N_0\ge n-27+N_2+2N_3+3N_4$. An edge among those remaining vertices must meet at least two triangle labels through its contacts to cover all three triangle edges. A zero-contact vertex therefore has only neighbors with $j\ge2$. Counting these edges gives $3N_0\le2N_2+N_3$, impossible for $n\ge29$.
+\source{Regularity uses the established low-degree lemma [P, p.~3]. Its application is detailed on page 3 of this audit.}
+
+\newtopic{Local reductions / Source page 4}
+\heading{2}{Three common neighbors}
+\textbf{Input from the low-degree lemma.} At 60 edges the cubic bound already fails. At 58, [P, p.~3] rules out a cubic root. Its two 58-edge profiles have seven outer vertices with one parent and ten with two. The counts of cubic vertices in these groups and of edges within the latter are $(2,1,0)$ or $(3,0,1)$. The earlier lemma excludes the first by forcing a cubic one-parent vertex in every branch, and the second by a square through one of them. I checked the profile arithmetic and used that established reduction here. Thus $G$ is quartic.
+\subh{Only three profiles need attention}
+Suppose $u,v$ share at least three neighbors. They are nonadjacent by triangle exclusion. At root $u$ the inequality $3K+4r+L\le140-4n\le24$ forces $k_v=3$ and $K=6$ or $8$. The case $8$ forces $r=L=0$. Then $v$ has a neighbor $z\in T$ with $p_z>b_z$, a contradiction. So $B$ consists of $v$ and nine vertices of multiplicity one.
+\par Call the three shared branches $1,2,3$ and the remaining branch 4. At most one $z\in T$ touches $v$. Other vertices are ordinary, with $p=b$. An ordinary vertex of type $b=0$ needs four neighbors with $p\ge4$ and only $z$ could qualify on an outer edge. Each ordinary type-one vertex needs at least two ordinary type-three neighbors. Each such neighbor has outer degree one, so it cannot serve two type-one vertices. If there are $\ell$ ordinary type-one vertices, then
+\[
+ \sum_{x\in T}(b_x-2)=(28-2r)-2(n-15)=58-2n-2r\ge\ell-1 .
+\]
+The left side is even and nonpositive. Hence $n=29$, $r=0$, $z$ exists, $e(T)=14$ and $b_z\le2-\ell$. Here $z$ must exist because $r=0$ forces the fourth edge of $v$ into $T$. Counting the ordinary vertices gives exactly these rows.
+\begin{tabc}
+\begin{tabular}{@{}rrrrrl@{}}
+\toprule
+$b_z$ & Type 1 & Type 2 & Type 3 & Type 4 & Obstruction\\
+\midrule
+2&0&13&0&0&No coverage to spare at $z$\\
+1&1&10&2&0&Only 13 incidences per shared branch\\
+1&0&12&1&0&Parity or duplicate coverage\\
+\bottomrule
+\end{tabular}
+\end{tabc}
+\textbf{First row.} Each shared branch has two unshared parents with three contacts each, plus one through $v$. Their $7\cdot2$ incidences must cover all 14 edges exactly once. Neither neighbor of $z$ can use a shared branch. Its other edge then cannot cover all three of them.
+\par\textbf{Second row.} The ordinary type-one vertex needs $z$ and both type-three vertices. It uses branch 4, forcing both type-threes to use all shared branches. Each shared branch has at most $6\cdot2-2+3=13$ incidences.
+\par\textbf{Third row.} Write $t$ for the type-three vertex. If $zt$ is present, deleting $t$ leaves cycles. Those avoiding $z$ are even by alternation of complementary pairs. Thus the cycle through $z$ has an even number of ordinary vertices, whose two ends cannot both use branch 4.
+\par Otherwise let $c$ and $h$ count shared contacts at $t$ and at the three neighbors of $z$ respectively, with multiplicities. The 18 ordinary shared contacts supply $36-c$ incidences, and $z$ supplies nine. Duplicates on edges at $z$ force $42+h\le45-c$. The sole outer neighbor of $t$ can cover only two labels, so $c\ge1$. Also $h\ge3$ unless a neighbor of $z$ uses only branch 4. Such a vertex must touch $t$, forcing $c=3$ and $h\ge2$ because $t$ has only one outer edge. This exhausts the cases.
+
+\newtopic{Quadrilaterals / Source page 5}
+\heading{3}{Counting the four required paths}
+Let $v_0v_1v_2v_3v_0$ be a square. Its off-cycle pairs $R_i$ are disjoint. A common neighbor of adjacent cycle vertices makes a triangle, and a common extra neighbor of opposite vertices gives them three common neighbors. Put $R=\bigcup_i R_i$, $p=e(R)$ and $H=G-(R\cup V(C_4))$. A vertex of $H$ has one label $i$ per contact with $R_i$, with repetitions allowed. Let $N_j$ count vertices with $j$ contacts. Thus $\sum N_j=n-12$ and $\sum jN_j=24-2p$.
+\subh{Why the demand is necessary}
+For $xy\in E(H)$ the labels at $x,y$ must cover all four cycle edges, so their union contains an opposite pair. For any missing $i$, the two edges from $v_i$ to $R_i$ each require a length-two path from $x$ or $y$ to their distinct ends in $R_i$. The intermediate vertex lies in $H$ or $R$. In particular a zero-contact vertex touches only vertices with multiple contacts.
+\par Write $g$ for the number of edges between multiples, and $k_x$ for the number of multiple neighbors of a single-contact vertex $x$. Counting the free incidences of the multiples gives
+\begin{align*}
+ \sum_{\text{singles}} k_x&=2N_2+N_3-4N_0-2g,\\
+ S=\sum_{\text{singles}}(k_x-1)&=4(30-n)-6p-4N_3-8N_4-2g.
+\end{align*}
+An edge between singles has opposite labels. The other two labels require four paths to four distinct ends. Other single neighbors supply none, because their labels also alternate. The baseline supply is at most $2(k_x+k_y)$ on this edge, with two sources of extra paths.
+\par\textbf{Triple contacts.} A triple has only one neighbor in $H$. If this is a single, it has at most two edges to singles. The extra allowance is at most two per triple over the entire sum. A four-contact vertex is isolated in $H$.
+\par\textbf{Edges within $R$.} Each end of one such edge can be incident to at most two singles, each on at most three edges to singles. Even with both directions counted, the allowance is at most $2\cdot2\cdot3=12$ per edge.
+\subh{Checking the exceptional cases}
+With $Q=\sum_{\text{singles}}(k_x-1)^2$, the baseline supply minus demand sums to
+$\sum 2(3-k_x)(k_x-1)=4S-2Q$. Substitution gives
+\[
+ 0\le16(30-n)-12p-14N_3-32N_4-8g-2Q.
+\]
+Thus $N_4=0$. If $p>0$, then $n=29$, $p=1$, $N_3=g=0$, $S=-2$, and $|S|\le Q\le2$ by integrality. Equality requires all 12 extra paths. Each end of the internal edge must then touch two singles having $k_x=0$. Those four singles are distinct, contradicting $Q=2$.
+\par If $N_3>0$, then $n=29$, $N_3=1$, $p=g=0$, $S=0$ and $Q\le1$. All $k_x=1$, since any single nonzero deviation would leave $S\ne0$. The singles induce cycles alternating opposite labels. Hence $N_1$ is even, whereas $N_1+2N_2+3=24$ makes it odd. This parity test also checks the longer exclusion in [P, p.~5]. In that argument if a double touches a single $x$, at least one of the two single neighbors of $x$ touches another double, since the lone triple has only one neighbor. All four contacts must then hit the missing labels. Covering the single-double edge forces both missing labels on each double. Thus each opposite pair gets an even contribution from singles and doubles, leaving two even residual counts that cannot sum to three.
+
+\newtopic{Quadrilaterals / Source page 6}
+\heading{4}{Exhausting the square case}
+Only singles, doubles and zeros remain in $H$, with counts $s,d,z$ and respective $H$-degrees $3,2,4$. Write $g$ for the number of double-double edges. The previous count gives
+\[
+ 0\le z\le n-24,\quad s=2(n-24-z),\quad d=12-s/2,\quad
+ 0\le g\le2(30-n),\quad e(H[\text{singles}])=s-2(30-n)+g.
+\]
+\subh{Coverage of the supplied searches}
+\textbf{Singles.} On an edge between singles the four-path condition gives $k_x+k_y\ge2$. The degree sum in the single graph is therefore at most four. A degree-three vertex forms a three-leaf star. The other components are paths, including singletons, or even cycles of length at least four. There must be $2(30-n)-g$ trees. Both generators retain both four-vertex tree types and allow $s=0$.
+\par\textbf{Doubles.} With at most two internal edges the double graph is a union of paths. A string of $\ell=1,2,3$ doubles uses $\ell-1$ internal edges and two slots at singles or zeros. A repeated endpoint is legal only for $\ell=3$. When $\ell=1$, adjacent endpoints make a triangle, and endpoints already sharing two neighbors acquire a third. Sorting strings by their endpoint pair and length preserves every realization, including identical strings. The alternate generator places the long strings first and assigns residual pair multiplicities with the same restrictions.
+\par\textbf{Contacts.} The first single can be rotated to label 0. Every component then has alternating opposite labels. All ten unordered label pairs for a double are considered, including repetitions. Each label must occur six times. For every missing index at an $H$-edge, two contacts must occur in the union of the endpoint neighborhoods. The primary code waits until all labels there are set. The alternate code builds one label at a time, rotating the resulting four rows together.
+\par\textbf{Splits.} Each label splits into two triples. A repeated contact puts its vertex in both. Swapping the two members of $R_i$ preserves the graph. In the primary search an unsplit contact can reach either member in the upper graph. The distance test on page 6 of this audit therefore applies.
+\begin{tabc}
+\begin{tabular}{@{}rrrrrrr@{}}
+\toprule
+$n$ & Graphs $H$ & Local labelings & Before split & After 1 & After 2 & After 3\\
+\midrule
+29&123,511&101,843&28,729&3,167&28&0\\
+30&19,465&78,930&22,180&80&0&0\\
+\bottomrule
+\end{tabular}
+\end{tabc}
+\subh{Separate check without partial-distance pruning}
+The separate program \file{audit/square_audit.cpp} fills slots from the largest endpoint and checks the two-common-neighbor cap after forming $H$. For any missing labels, the remaining path deficit cannot exceed twice the number of uncolored doubles in the combined neighborhood. Each named split must actually reach both required members for every edge missing the label. The program tries the full product of surviving splits and tests distances only on complete graphs.
+\par All 25 parameter rows agree through the local label counts. At orders 29 and 30 respectively, 47,703 and 44,047 labelings admit all four split lists. The resulting 372,731 and 209,357 complete assignments all fail. Counts include equivalent records.\par\source{Code inspected in [S] includes squares.cpp lines 43--266, cross/check\_squares.cpp lines 47--249 and cross/single\_shapes.py. The two supplied programs agree at every shared stage through the unsplit distance test.}
+
+\newtopic{Girth at least five / Source pages 7 and 8}
+\heading{5}{The primary branch enumeration}
+Let $v$ maximize the number of pentagons through a vertex. Its four neighbors $a_i$ have disjoint sets $B_i=N(a_i)\setminus\{v\}$ of three children each. There are $n-17$ vertices in $T$ beyond these layers. The $r$ edges in $B=\bigcup B_i$ correspond one-to-one to pentagons through $v$. Between each pair of branches they form a matching. A vertex in another branch or in $T$ cannot have two neighbors in $B_i$, since they would close a square through $a_i$.
+\subh{Which outer graphs are possible}
+Write $S_x=\{i:N(x)\cap B_i\ne\varnothing\}$ for $x\in T$. Each support index gives one parent. Thus $|S_x|=4-\deg_T x$ and $S_x\cup S_y=\vset$ for $xy\in E(T)$. An empty support would need a neighbor of outer degree zero. An outer degree-three vertex must have three degree-one neighbors. All remaining nontrivial components are paths and cycles.
+\begin{tabc}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Component & Support sizes & Constraint\\
+\midrule
+Isolate &4&All four indices\\
+Three-leaf star &1 at center, 3 at leaves&Leaf supports complement the center\\
+Path &3 at ends, 2 inside&Consecutive supports cover all four\\
+Cycle &2 throughout&Alternating complementary pairs, even length $\ge6$\\
+\bottomrule
+\end{tabular}
+\end{tabc}
+If $c$ counts noncycle components, then $2c=\sum_{x\in T}(|S_x|-2)=36-2r-2(n-17)$. Hence $c=35-n-r$ and $0\le r\le35-n$. Put $U_i=\{x:i\in S_x\}$, $d_i=9-|U_i|$ and $o_i=e(T[U_i])$. The $d_i$ internal branch edges incident to $B_i$ give pentagons through $v,a_i$. Each edge of $U_i$ yields a different pentagon through $a_i$ avoiding $v$, because its two parents in $B_i$ are distinct. Therefore
+\[
+ d_i+o_i\le r,\qquad \sum_i d_i=2r,\qquad \sum_i o_i=2P,\qquad P\le r .
+\]
+Here $P$ counts nonsingleton paths. Each contributes total overlap two, either on its sole edge or one at each end. Other components have zero overlap.
+\subh{Why the ordering and pruning are safe}
+\file{branches.cpp} generates multisets of the listed components, keeping one path direction and one rotation of each alternating cycle. A global branch permutation sorts the $d_i$. Sort the internal edges by branch pair, then name the parents of each branch in order of first use. This realizes the code's choices even for repeated pairs. Parents with no internal edge remain interchangeable and have disjoint nonempty child sets. Strict mask ordering for them is safe. Every parent needs exactly $3-\deg_B p$ children. The search tries all partitions of $U_i$ with these capacities. A zero capacity allows the empty set. Combining viable choices in order of increasing list size only changes the traversal order.
+\par For a fixed graph $F$ and upper graph $U$, every completion satisfies $F\subseteq G\subseteq U$. In the girth case a future parent edge joining vertices already at distance at most three repeats an edge or closes a short cycle. Removing these choices is safe. A degree below four in $U$ precludes completion. If a fixed edge has another fixed edge outside the two radius-two endpoint balls in $U$, it still fails in $G$. These tests are necessary even for one branch alone, and the distance test is exact at completion.\par The alternate test intersects the unions of closed endpoint neighborhoods for each pair of fixed edges. An intersection is equivalent to a path of length at most two between cross-endpoints. Enlarging the neighborhoods can only preserve such an intersection.\source{See [S], branches.cpp lines 17--233, graph.hpp lines 53--98 and cross/intersection.hpp lines 31--58.}
+
+\newtopic{Correction / Alternate generator}
+\heading{6}{A missing symmetry class}
+\callout{saffron}{\textbf{\textcolor{amber}{Confirmed defect.}} In [S], \file{cross/recount.py} lines 49--50, 63--66 and 96--104 use two orders for the same object. The claim that the old alternate enumeration retained a representative of every orbit is false. The primary search has no such comparison.}
+The support mask uses bit $i$ for branch $i$. For paths of order two, the original menu of oriented words, in generation order, is
+\[
+ (13,14),\ (11,14),\ (7,14),\ (11,13),\ (7,13),\ (7,11).
+\]
+Python's \file{combinations_with_replacement} follows this input order. The test in \file{canonical} sorts the image of each group lexicographically and compares it with the original group as generated. Even a symmetry fixing the group as a multiset can appear to make it smaller.
+\subh{Example rejected in every orientation}
+At $n=29$ take one alternating 8-cycle with masks $3,12$ and two single-edge paths with words $(13,14)$ and $(7,11)$. Here $r=4$, every $d_i=2$ and every $o_i=1$. At $n=30$ append an isolate of mask 15. Then $r=2$, every $d_i=1$ and each $o_i$ stays 1. Both patterns meet the primary root bounds.
+\par Swapping branch indices 0 and 1 fixes the cycle and preserves both path words up to reversal. Yet the transformed pair of paths is sorted as $((7,11),(13,14))$, smaller than the original $((13,14),(7,11))$. The original representative is rejected. All orientations with cycle masks beginning at 5 or 6 lose to one beginning at 3, since the degrees are equal. When the cycle begins at 3 the two path words above are forced within this orbit. Thus no representative survives.
+\subh{One-line repair and direct orbit check}
+Use \file{menu = sorted(labelings(length,kind))} before selecting multisets. The groups are now normalized in the same order as every transformed group. Among degree-ordered tuples the remaining permutations preserve the degree list. Each finite orbit has a lexicographic minimum, so the corrected test retains exactly one tuple per orbit.
+\begin{tabc}
+\begin{tabular}{@{}r|rrrr|rrrr@{}}
+\toprule
+& \multicolumn{4}{c|}{Order 29}&\multicolumn{4}{c}{Order 30}\\
+$r$&Ordered&Old&Fixed&Missed&Ordered&Old&Fixed&Missed\\
+\midrule
+0&654&35&56&21&4,026&194&244&50\\
+1&1,246&320&373&53&3,243&878&903&25\\
+2&4,640&1,052&1,098&46&2,900&642&658&16\\
+3&1,760&568&577&9&413&134&134&0\\
+4&470&117&120&3&79&17&17&0\\
+5&20&10&10&0&0&0&0&0\\
+6&9&3&3&0&\multicolumn{4}{c}{Outside range}\\
+\bottomrule
+\end{tabular}
+\end{tabc}
+The audit script \file{audit/layers.py} traverses the actual streamed components, normalizes orientations and tries all 24 branch permutations. It confirms each lost orbit and equality of the repaired orbit set with the independently generated one. Across the supplied full range the corrected transcript records 5,864 representatives instead of 5,571 from 34,699 degree-ordered patterns. Only orders 29 and 30 received this separate orbit audit.
+
+\newtopic{Independent enumeration / Certificates}
+\heading{7}{Rebuilding the branch search}
+\textbf{Outer layers.} I encoded a vertex by its \emph{missing} branch indices. Adjacent missing sets are disjoint, and the size of each is the outer degree. Even for an arbitrary root, $d_i\le r$ because its incident internal edges are among all $r$ edges. Extending paths under this condition, adding stars, isolates and cycles, and taking multisets of components produces all degree-ordered patterns for either order. Filtering this independent set by the maximal-root bound gives exactly the primary stream. I compared the records themselves after decoding the components.
+\begin{tabc}
+\begin{tabular}{@{}rrrrrrr@{}}
+\toprule
+$n$ & Primary patterns & Bases & Four lists & After 2 & After 3 & Complete\\
+\midrule
+29&1,255&38,365&19,382&44,031&4,320&0\\
+30&723&7,465&4,827&8,816&36&36\\
+\bottomrule
+\end{tabular}
+\end{tabc}
+\textbf{An independent construction of $B$.} In \file{audit/branch_audit.cpp} let $m_{ij}$ count edges between branches $i,j$. Given $x=m_{01}$ and $y=m_{02}$, the other four numbers satisfy
+\[
+ m_{03}=d_0-x-y,\quad m_{12}=r-d_3-x-y,\quad
+ m_{13}=d_1-x-m_{12},\quad m_{23}=d_2-y-m_{12}.
+\]
+Try $x,y$ from 0 to 3 and require every multiplicity in that range. Number the edges of each pair. In each branch partition their ends into at most three parent blocks, forbidding two ends to the same other branch in one block. First use names the blocks. This generates every matching pattern and recovers the primary base counts for each $(n,r)$ on its restricted range.
+\par\textbf{Completion.} Try ternary words assigning the ordered children of each branch to parents of prescribed capacities. Parents without a $B$-edge can be named by first appearance. Reject actual triangles and squares as edges enter. For a distance bound allow every unsaturated parent all children of its branch, even a choice that would close a short cycle. This deliberately looser upper graph also omits the primary degree test. The full search uses neither maximality nor the disputed orbit filter.
+\begin{tabc}
+\begin{tabular}{@{}rrrrrr@{}}
+\toprule
+$n$&Ordered patterns&Independent bases&After girth test&Completions&Classes\\
+\midrule
+29&8,799&59,191&55,581&0&0\\
+30&10,661&21,405&21,115&36&1\\
+\bottomrule
+\end{tabular}
+\end{tabc}
+The alternate program records, for each parent, which other branches it meets. These signatures can be sorted by renaming the three parents. It then tries every bijection between the two lists for each branch pair. It returned 0 and 6 completions after correction, or 0 and 36 when fed all independently generated patterns. The different record counts reflect different choices of labels. Every order-30 completion has $r=2$.
+\subh{Direct isomorphisms}
+I checked all 72 supplied mappings, comparing every unordered vertex pair for both edges and nonedges. For every order-30 output I also derived a new map from its twelve pentagons. Their two families of six supply row and column coordinates, with each row missing one column. The map search allows all simultaneous permutations of the six symbols and transposition. I checked each successful map on all 435 vertex pairs. Boolean powers of the line adjacency matrix with diagonal included give 180, 540 and 1,050 pairs at distances 1, 2 and 3, covering all 1,770 pairs.
+
+\newtopic{Reproduction / Attribution}
+\heading{8}{Evidence and limits}
+\subh{How to reproduce the checks}
+Unpack the companion archive and run these commands from its source root. I used Python 3.12.16 and GNU C++ 14.2.0 with C++20. The searches require no network, solver, private data service or external graph library.
+\begin{tabc}
+\begin{tabular}{@{}lp{0.56\linewidth}@{}}
+\toprule
+Command & What it checks\\
+\midrule
+\file{python3 -B run.py} & Both primary searches, full transcripts, output masks and supplied maps.\\
+\file{python3 -B cross/replay.py} & Alternate square and repaired branch searches, arithmetic and regenerated maps.\\
+\file{python3 -B audit/run_audit.py} & Independent outer sets and symmetry classes, both independent searches, alternate search without the orbit filter, and direct certificate checks.\\
+\bottomrule
+\end{tabular}
+\end{tabc}
+Appending \file{--sanitize} enables undefined-behavior checks and standard-library assertions in the GCC builds. I ran all three drivers in both modes. The two original drivers also reproduced their old transcripts in both modes. The ordering error illustrates why those matching transcripts could not establish coverage on their own.
+\par The package retains \file{audit/old_recount.py} for the regression test. In the supplied material I changed only the alternate generator, its two affected transcripts, the README and the integrity manifest. The new \file{audit/} directory contains independent code, tables, outputs and bijections. Primary sources and certificates are unchanged. Compare the per-file checksums in \file{SHA256SUMS} after unpacking.
+\subh{Private source records}
+\textbf{[P]} \file{Erdos-934-classification.pdf}, version 1. \emph{The two largest edge counts at maximum degree four} (26 December 2026). Pages 2--5 give the reductions, pages 6--8 the searches and pages 9--10 the identification and credits.
+\par{\footnotesize\ttfamily ced37339b8e7f0e4ed52daaa62216e0d322138d0cfa699f57b0ec1633f66aa56\par}
+\textbf{[S]} \file{Erdos-934-classification-source.zip}, version 1. All 23 entries in its original checksum manifest verified. The line references on page 7 refer to that original copy.
+\par{\footnotesize\ttfamily bc5e24ed555bc70c3816775982d5d86a4ea04e1f78cb98ac57b2a74312f10022\par}
+\textbf{[W]} \file{erdos-934-propeller-certificate.md}, version 0. This earlier witness check supplies the four-parameter convention. Its edge-deletion tests are unnecessary for uniqueness.
+\par{\footnotesize\ttfamily c97d762753e8e92a057ad4a42d69b1cfec032e1276c762e8b87ed8ac2c20fbb4\par}
+\par The strings above are SHA-256 digests. As credited in [P] and [W], Wilson and Poto\v{c}nik give the census graph, Sterns uses the three-parameter convention, and Cambie, Cames van Batenburg, de Joannis de Verclos and Kang motivate the weighted count. The prior private gap and low-degree notes are credited in [P, item 6]. The new checks and code correction belong to this audit.
+\callout{pale}{\textbf{Limits.} This audit accepts the prior low-degree lemma and checks its use. It does not independently classify other sizes, establish priority, verify external bibliographic claims, or settle the general problem. Ordinary code and mathematical review provide the evidence. There is no proof-assistant certificate.}
+\end{document}
+

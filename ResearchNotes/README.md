@@ -6,7 +6,7 @@ These write-ups record scoped results and obstructions separately from the repos
 |---|---|
 | [Directional localization of clique products](DirectionalLocalizationProducts.md) | Full answer to Jones–Kinnersley Q6.1; mixed alphabet formula. |
 | [Full-feedback directional localization](DirectionalLocalizationFullFeedback.md) | Full affirmative answer to Jones–Kinnersley Q6.4, unbounded even at diameter two. |
-| [Erdős #934, degree four](Erdos934/) | Unique 70-edge extremal graph; 61–69 and 59 impossible; known 60-edge propeller verified. General problem remains open. |
+| [Erdős #934, degree four](Erdos934/) | Only 60 and 70 edges attainable at sizes ≥58; both graphs unique (independently audited computer-assisted classification). General problem remains open. |
 | [Two-digit Pell family](DigitalAnomalyPellFamily.md) | Shorter verification of the previously recorded all-rational-fractions theorem, with prior credit. |
 | [Strong list edge coloring of block chains](StrongListBlockChains.md) | Eight-list extension over two consecutive blocks; exact cyclic-chain indices. Scoped result toward Problem 14; not a full solution. [Checker](check-strong-list-block-chains.py). |
 | [Upper total versus Z-Grundy equality](UpperTotalZGrundyEquality.md) | Smallest counterexample to sufficiency of Proposition 17; exact structural criterion and corrected join formula. [Checker](check-upper-total-z-grundy.js). |
