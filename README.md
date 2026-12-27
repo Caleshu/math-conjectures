@@ -5,11 +5,17 @@ Conjectures I'm working on, each with an informal write-up and a formal statemen
 
 See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and reproducible checks.
 
+**[Beck–Farahmand antimagic quasiperiods](ResearchNotes/AntimagicQuasiperiods.md).** The period-at-most-two and bipartite polynomial claims are false. The once-subdivided star family has least quasiperiod lcm(1,…,r−1) for weak counts and lcm(1,…,r) for injective positive counts.
+
+**[Jones–Kinnersley Question 6.3, scoped](ResearchNotes/DirectionalLocalizationCubic.md).** Three probes suffice for every connected subcubic graph, for quartic graphs with each edge in a triangle, and for line graphs of subcubic graphs. The unrestricted maximum-degree question remains open.
+
+**[Erdős #614, k=3](ResearchNotes/Erdos614/).** Ten exact values at orders 104–113; independently audited range 5818 ≤ f(114,3) ≤ 5820. The general problem remains open.
+
 **[Jones–Kinnersley Question 6.1](ResearchNotes/DirectionalLocalizationProducts.md).** Exact partial-feedback number n for Qₙ, and 1 + Σ(qᵢ−1) − min(qᵢ−1) for products of complete graphs.
 
 **[Jones–Kinnersley Question 6.4](ResearchNotes/DirectionalLocalizationFullFeedback.md).** Affirmative and unbounded: diameter-two examples have exact full-feedback number k+1 for every k≥1.
 
-**[Erdős #934, maximum degree four](ResearchNotes/Erdos934/).** The attainable edge counts from 54 through 70 are exactly 54, 56, 60 and 70 (independently audited computer-assisted classification). The 60- and 70-edge graphs are unique up to isolated vertices; no uniqueness is claimed at 54 or 56. The general problem remains open; the numerical threshold 71 was already known.
+**[Erdős #934, maximum degree four](ResearchNotes/Erdos934/).** The attainable edge counts from 52 through 70 are exactly 52, 53, 54, 56, 60 and 70. A computer-assisted classification gives 31 isomorphism classes at 52 and four at 53. The 60- and 70-edge graphs are unique up to isolated vertices; no uniqueness is claimed at 54 or 56. The general problem remains open; the numerical threshold 71 was already known.
 
 **[Two-digit digital anomalies](ResearchNotes/DigitalAnomalyPellFamily.md).** Shorter proof of the existing all-nonsquare-fractions theorem; Patel's earlier one-half case credited. Not a newly counted result.
 
@@ -143,7 +149,7 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 
 | ✅ Proved (true) | ❌ Disproved (false) | ⏳ Open |
 |:-:|:-:|:-:|
-| **73** | **32** | **29** |
+| **73** | **33** | **29** |
 
 *Verification* says how a result is known. **Lean-verified**: checked by the Lean kernel. **Computer-assisted / computer-checked**: an exact computation, reproducible from the folder. **AI research**: produced by MathResearchLab's AI agents and not yet checked by a human. Treat it as a lead, not a theorem. Problems marked 🤖 were found and researched by MathResearchLab (`platform/`). New folders are picked up automatically. To change a problem's category or summary, edit `problems.toml`.
 
@@ -234,6 +240,7 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 | [A320140: Plouffe’s weighted theta evaluation](Conjectures/A320140PlouffeThetaValue/) | The printed Gamma expression equals the reciprocal of the weighted sum; the sequence itself is correct. | Exact theta and Gamma identities; independent algebraic checker |
 | [Alkin–Khromin–Skopenkov spatial linking conjecture (4.5)](Conjectures/AlkinKhrominSkopenkovLinking45/) | Every embedding of a sufficiently large complete graph contains three disjoint triangles whose pairwise linking numbers are all even. | Written Ramsey-parity proof |
 | [Altitude of the hypercube](Conjectures/AltitudeQ4/) | **f(Q_d) = d fails for every d ≥ 4**: f(Q_d) ≤ d − ⌊d/4⌋ for all d (product bound + explicit Q_4 ordering); f(Q_3) = f(Q_4) = 3 | Lean-verified |
+| [Beck–Farahmand’s antimagic counting-period bound (Theorem 2)](Conjectures/AntimagicQuasiperiods/) | **False**: a once-subdivided star with r arms has least weak counting quasiperiod lcm(1,…,r−1), unbounded even for diameter-three trees. Distinct positive labels have least quasiperiod lcm(1,…,r). | Written exact counting and rational-function proof; independent finite checks; not Lean-verified |
 | [Blitvić–Kammoun–Steingrímsson’s five-term packing cutoff](Conjectures/PatternPackingFirstFive/) | Two patterns agree through five prescribed copies but differ at six, 174 versus 132. No universal finite cutoff works. | Written counting proof and independent exact linear-extension check |
 | [Calkin–Wilf: unrestricted coordinate criterion](Conjectures/CalkinWilfUnrestrictedCoordinateRule/) | False as an unrestricted extension; binary digits {0,1,2,3,4,5,7,10} are monotone although the coordinate test rejects them. | Proof; exact check of binary minimality |
 | [Chapoton’s proposed Hochschild core-label-order partnership](Conjectures/ChapotonHochschildCoreLabelOrder/) | The proposed zeta and M-triangle equalities both fail in every dimension at least three. | Written proof; exact checks in dimension three |
@@ -287,7 +294,7 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 | [Critical exponents of morphic images (Currie Conj. 1)](Conjectures/CurrieExponent/) | 4 of 10 morphisms proved, the rest reduce to two words; numerics consistent | Partial proof |
 | [Erdős #151: K₄-free clique transversal](Conjectures/ErdS151CliqueFree/) | Verified when H(n) ≤ 12 and n ≠ 53, hence at every order through 60 except 53. The all-orders K₄-free variant remains open. | External Lean proof with published Ramsey inputs (partial range) |
 | [Erdős Problem 366 — weaker](Conjectures/ErdS366Weaker/) 🤖 | AI research run finished; see the folder's report. | AI research (not human-reviewed) |
-| [Erdős Problem 614](Conjectures/Erdos614/) | Exact in the full ERSS band k+2 ≤ n ≤ 2k; exact beyond 2k through the five-halves transition for k ≥ 660. The all-n problem is still open in this work. [Proofs](ResearchNotes/Erdos614/). | Earlier range Lean-verified; extended proof with exact finite checks |
+| [Erdős Problem 614](Conjectures/Erdos614/) | Exact in the full ERSS band k+2 ≤ n ≤ 2k; exact beyond 2k through the five-halves transition for k ≥ 660. For k=3, exact at n=104–113; 5818 ≤ f(114,3) ≤ 5820. The all-n problem remains open. [Proofs](ResearchNotes/Erdos614/). | Earlier range Lean-verified; exact finite checks and separately audited scoped bounds |
 | [Erdős Problem 64 (Erdős–Gyárfás conjecture)](Conjectures/Erdos64/) | Statement formalized | Statement formalized in Lean |
 | [Full non-toroidal placements for all sufficiently large board sizes](Conjectures/FullNonToroidalPlacements/) 🤖 | AI research run finished; see the folder's report. | AI research (not human-reviewed) |
 | [Hypercubes with distant faulty vertices (Gregor–Škrekovski)](Conjectures/DistantFaults/) | Holds for n ≤ 6 in both forms (exhaustive) | Computational evidence |

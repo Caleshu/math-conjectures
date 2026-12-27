@@ -47,8 +47,8 @@ verification = "Statement formalized in Lean"
 [Erdos614]
 title = "Erdős Problem 614"
 category = "open"
-result = "Exact in the full ERSS band k+2 ≤ n ≤ 2k; exact beyond 2k through the five-halves transition for k ≥ 660. The all-n problem is still open in this work. [Proofs](ResearchNotes/Erdos614/)."
-verification = "Earlier range Lean-verified; extended proof with exact finite checks"
+result = "Exact in the full ERSS band k+2 ≤ n ≤ 2k; exact beyond 2k through the five-halves transition for k ≥ 660. For k=3, exact at n=104–113; 5818 ≤ f(114,3) ≤ 5820. The all-n problem remains open. [Proofs](ResearchNotes/Erdos614/)."
+verification = "Earlier range Lean-verified; exact finite checks and separately audited scoped bounds"
 
 [PCFColouring]
 title = "Proper conflict-free colouring, Δ = 4"
@@ -758,3 +758,9 @@ title = "Jones–Kinnersley Question 6.4: full-feedback directional localization
 category = "proved"
 result = "Affirmative and unbounded: diameter-two examples have exact full-feedback number k+1 for every k≥1."
 verification = "AI-assisted written proof; independently checked mathematically; not Lean-verified or refereed"
+
+[AntimagicQuasiperiods]
+title = "Beck–Farahmand’s antimagic counting-period bound (Theorem 2)"
+category = "disproved"
+result = "**False**: a once-subdivided star with r arms has least weak counting quasiperiod lcm(1,…,r−1), unbounded even for diameter-three trees. Distinct positive labels have least quasiperiod lcm(1,…,r)."
+verification = "Written exact counting and rational-function proof; independent finite checks; not Lean-verified"

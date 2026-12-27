@@ -1,6 +1,8 @@
 # Erdős Problem 614
 
 **Status:** Open in general.
+
+**Update (27 December 2026):** [Scoped exact values at k=3, n=104–113, and independently audited bounds at n=114](../../ResearchNotes/Erdos614/). These supplement the older ledger below; they do not solve the all-order problem.
 - **Formula:** f(n,k) = (n−k−1)(n+k−2)/2 for k+2 ≤ n ≤ (3k+2)/2. Proved here, with a complete
   Lean 4 proof (no `sorry`).
 - **Sharpness:** the formula fails for every n ≥ 2k+1. Proved on paper and checked by computer;

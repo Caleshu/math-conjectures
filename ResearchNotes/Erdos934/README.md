@@ -1,8 +1,8 @@
-# Erdős #934: attainable sizes 54–70 at maximum degree four
+# Erdős #934: attainable sizes 52–70 at maximum degree four
 
 Let $G$ be a finite simple graph of maximum degree at most four whose line graph has diameter at most three (equivalently, for every pair of edges there are endpoints within distance two).
 
-**Verified scoped results.** The complete attainable spectrum from 54 through 70 inclusive is $\{54,56,60,70\}$. All graphs in this interval are 4-regular after discarding isolated vertices. The 60- and 70-edge graphs are unique; no full enumeration or uniqueness claim is made for the 54- or 56-edge cases.
+**Verified scoped results.** The attainable spectrum from 52 through 70 inclusive is $\{52,53,54,56,60,70\}$. At 52 there are exactly 31 isomorphism classes, all quartic; at 53 there are exactly four classes (see below). All graphs with 54–70 edges are 4-regular after discarding isolated vertices. The 60- and 70-edge graphs are unique; no full enumeration or uniqueness claim is made for the 54- or 56-edge cases.
 
 - If $G$ has at least 61 edges, removing isolated vertices gives the 70-edge Odd graph $KG(7,3)$. In particular the sizes 61–69 are impossible and the extremal graph is unique. See [independent mathematical proof](Gap-audit.tex) and [finite supplementary checks](independent_checks.py).
 - If $G$ has any nonisolated vertex of degree at most three, it has at most 57 edges. In particular 59 edges are impossible, since a 4-regular graph has an even number of edges. See [low-degree proof](Low-degree.tex) and [checks](low_degree_checks.py).
@@ -19,3 +19,11 @@ The [proof and primary/alternate source archive](Erdos-934-spectrum-54-57.zip) g
 The original archive contains its 11-page PDF and TeX source, plus the construction certificates. The audit archive contains its 7-page PDF and TeX source, separate implementation, reproducibility commands, expected logs and checksums. Extract and run `python3 run.py --sanitize` in the original `review` directory (use two ASCII hyphens; the original printed command has a typography erratum). Run `python3 run_audit.py` or `python3 run_audit.py --sanitize` in the independent audit directory. See its README for the optional source comparison and exact original archive SHA-256.
 
 A short equivalent construction of the 54-edge graph, including the relationship to the projective plane and local tests of modifications to the 56-edge witness, is in [Projective-plane surgery](Projective-surgery.md). The local tests are not a uniqueness proof.
+
+## Complete finite classification at 52 and 53 edges
+
+The [proof, complete catalogue, source and certificate archive](Erdos-934-52-53-verification.zip) establishes 31 isomorphism classes at 52 edges (all 4-regular on 26 vertices) and four at 53 edges (on 27 vertices). All 35 are triangle-free. At 53 edges, one graph has a single vertex of degree two; the other three have two degree-three vertices at distance 1, 2, or 3. All other vertices have degree four. The incidence graph of PG(2,3) and its subdivision are known examples credited to Cambie et al.
+
+The proof gives direct constructions and a hand reduction for edges of degree sum at most six. Remaining cases use two finite searches with distinct implementations of the main enumerations, explicit successful-output isomorphisms, and separate checks of all 46,618 unordered edge pairs in the catalogue. Extract the archive and read its README.md and Proof.pdf. Run `python3 -B Erdos-934-all-witnesses.py` to construct each class from the plane, `python3 -B run.py` to check the archived data, or `python3 -B run.py --rebuild all` for the full search replay (C++20 required). These are computational completeness claims subject to the correctness of the proof and programs; not independently peer-reviewed or Lean-formalized. No priority or general Erdős problem resolution is claimed.
+
+Archive SHA-256: `96df42af9b8bf69cc7cc484b51950fa8a4688924b42fd617f51e1a48d8c3e0fb`.

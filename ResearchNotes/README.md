@@ -4,9 +4,12 @@ These write-ups record scoped results and obstructions separately from the repos
 
 | Topic | Result |
 |---|---|
+| [Antimagic counting quasiperiods](AntimagicQuasiperiods.md) | Exact unbounded periods for once-subdivided stars; Beck–Farahmand Theorem 2 is false. [Checker](check-antimagic-periods.py). |
+| [Three-probe directional localization](DirectionalLocalizationCubic.md) | All subcubic graphs and triangle-covered quartic graphs; general Q6.3 remains open. [Checker](check-q63-median.cpp). |
+| [Erdős #614, orders 104–114](Erdos614/) | Ten exact values at k=3 and n=104–113; audited interval at 114, not exact. |
 | [Directional localization of clique products](DirectionalLocalizationProducts.md) | Full answer to Jones–Kinnersley Q6.1; mixed alphabet formula. |
 | [Full-feedback directional localization](DirectionalLocalizationFullFeedback.md) | Full affirmative answer to Jones–Kinnersley Q6.4, unbounded even at diameter two. |
-| [Erdős #934, degree four](Erdos934/) | Exactly 54, 56, 60 and 70 edges attainable at sizes 54–70; 60 and 70 unique (independently audited computer-assisted classification). General problem remains open. |
+| [Erdős #934, degree four](Erdos934/) | Attainable sizes 52–70 are 52, 53, 54, 56, 60, 70. Complete computer-assisted catalogues of 31 at 52 and four at 53; 60 and 70 unique. General problem open. |
 | [Two-digit Pell family](DigitalAnomalyPellFamily.md) | Shorter verification of the previously recorded all-rational-fractions theorem, with prior credit. |
 | [Strong list edge coloring of block chains](StrongListBlockChains.md) | Eight-list extension over two consecutive blocks; exact cyclic-chain indices. Scoped result toward Problem 14; not a full solution. [Checker](check-strong-list-block-chains.py). |
 | [Upper total versus Z-Grundy equality](UpperTotalZGrundyEquality.md) | Smallest counterexample to sufficiency of Proposition 17; exact structural criterion and corrected join formula. [Checker](check-upper-total-z-grundy.js). |
