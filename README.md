@@ -5,6 +5,10 @@ Conjectures I'm working on, each with an informal write-up and a formal statemen
 
 See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and reproducible checks.
 
+**[Allagan–Gao–Testart Problem 7.3: higher Lehmer stabilization](ResearchNotes/LehmerHigherStabilization.md).** A unique local coloring characterizes stabilization by each k in both domains (indeed for any integer word).
+
+**[Adamczewski–Klostermeyer’s smaller Gamma–Theta example question](ResearchNotes/GammaThetaSmallerExample.md).** A 45-vertex example has domination and eternal domination numbers 3 and clique-cover number 5; the earlier refutation is credited.
+
 **[Beck–Farahmand antimagic quasiperiods](ResearchNotes/AntimagicQuasiperiods.md).** The period-at-most-two and bipartite polynomial claims are false. The once-subdivided star family has least quasiperiod lcm(1,…,r−1) for weak counts and lcm(1,…,r) for injective positive counts.
 
 **[Jones–Kinnersley Question 6.3, scoped](ResearchNotes/DirectionalLocalizationCubic.md).** Three probes suffice for every connected subcubic graph, for quartic graphs with each edge in a triangle, and for line graphs of subcubic graphs. The unrestricted maximum-degree question remains open.
@@ -15,7 +19,7 @@ See [Research notes](ResearchNotes/) for scoped proofs, counterexamples, and rep
 
 **[Jones–Kinnersley Question 6.4](ResearchNotes/DirectionalLocalizationFullFeedback.md).** Affirmative and unbounded: diameter-two examples have exact full-feedback number k+1 for every k≥1.
 
-**[Erdős #934, maximum degree four](ResearchNotes/Erdos934/).** The attainable edge counts from 52 through 70 are exactly 52, 53, 54, 56, 60 and 70. A computer-assisted classification gives 31 isomorphism classes at 52 and four at 53. The 60- and 70-edge graphs are unique up to isolated vertices; no uniqueness is claimed at 54 or 56. The general problem remains open; the numerical threshold 71 was already known.
+**[Erdős #934, maximum degree four](ResearchNotes/Erdos934/).** The first missing positive exact edge count is 51: every size 1–50 occurs, and a computer-assisted census gives 122 isomorphism classes at 50. Sizes 52–70 occur exactly at 52, 53, 54, 56, 60 and 70. The at-least threshold 71 was already known; the general problem remains open.
 
 **[Two-digit digital anomalies](ResearchNotes/DigitalAnomalyPellFamily.md).** Shorter proof of the existing all-nonsquare-fractions theorem; Patel's earlier one-half case credited. Not a newly counted result.
 
@@ -149,7 +153,7 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 
 | ✅ Proved (true) | ❌ Disproved (false) | ⏳ Open |
 |:-:|:-:|:-:|
-| **73** | **33** | **29** |
+| **75** | **33** | **29** |
 
 *Verification* says how a result is known. **Lean-verified**: checked by the Lean kernel. **Computer-assisted / computer-checked**: an exact computation, reproducible from the folder. **AI research**: produced by MathResearchLab's AI agents and not yet checked by a human. Treat it as a lead, not a theorem. Problems marked 🤖 were found and researched by MathResearchLab (`platform/`). New folders are picked up automatically. To change a problem's category or summary, edit `problems.toml`.
 
@@ -157,6 +161,8 @@ Plouffe’s numerically fitted polynomial for the theta ratio at 289i is [proved
 
 | Problem | Result | Verification |
 |---|---|---|
+| [Allagan–Gao–Testart Problem 7.3: higher Lehmer stabilization](Conjectures/LehmerHigherStabilization/) | A unique local coloring characterizes stabilization by each k in both domains (indeed for any integer word). | AI-assisted written proof; archived Lean 4.19.0 check; independently audited proof |
+| [Adamczewski–Klostermeyer’s smaller Gamma–Theta example question](Conjectures/GammaThetaSmallerExample/) | A 45-vertex example has domination and eternal domination numbers 3 and clique-cover number 5; the earlier refutation is credited. | AI-assisted mathematical proof and exact attack checks |
 | [Jones–Kinnersley Question 6.1: directional localization on hypercubes](Conjectures/DirectionalLocalizationProducts/) | Exact partial-feedback number n for Qₙ, and 1 + Σ(qᵢ−1) − min(qᵢ−1) for products of complete graphs. | AI-assisted written proof; independently checked mathematically; not Lean-verified or refereed |
 | [Jones–Kinnersley Question 6.4: full-feedback directional localization](Conjectures/DirectionalLocalizationFullFeedback/) | Affirmative and unbounded: diameter-two examples have exact full-feedback number k+1 for every k≥1. | AI-assisted written proof; independently checked mathematically; not Lean-verified or refereed |
 | [Brešar–Cornet–Dravec–Henning Problem 3: upper total versus Z-Grundy equality](Conjectures/UpperTotalZGrundyEquality/) | Eight necessary conditions fail at order 8 (smallest possible); exact incidence-transversal characterization and corrected join formula. | Written proof; independently checked 28,263 graphs and 64 join cases; not Lean-verified |

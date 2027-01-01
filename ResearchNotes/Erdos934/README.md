@@ -1,8 +1,10 @@
-# Erdős #934: attainable sizes 52–70 at maximum degree four
+# Erdős #934: exact edge counts at maximum degree four
 
 Let $G$ be a finite simple graph of maximum degree at most four whose line graph has diameter at most three (equivalently, for every pair of edges there are endpoints within distance two).
 
-**Verified scoped results.** The attainable spectrum from 52 through 70 inclusive is $\{52,53,54,56,60,70\}$. At 52 there are exactly 31 isomorphism classes, all quartic; at 53 there are exactly four classes (see below). All graphs with 54–70 edges are 4-regular after discarding isolated vertices. The 60- and 70-edge graphs are unique; no full enumeration or uniqueness claim is made for the 54- or 56-edge cases.
+**New first-gap and 50-edge result.** Every positive exact size 1–50 occurs, and size 51 is impossible. The [computer-assisted proof, catalogue, and replay instructions](50-51/) classify 122 graphs at size 50 up to isomorphism and isolated vertices.
+
+**Verified scoped results above the first gap.** The attainable spectrum from 52 through 70 inclusive is $\{52,53,54,56,60,70\}$. At 52 there are exactly 31 isomorphism classes, all quartic; at 53 there are exactly four classes (see below). All graphs with 54–70 edges are 4-regular after discarding isolated vertices. The 60- and 70-edge graphs are unique; no full enumeration or uniqueness claim is made for the 54- or 56-edge cases.
 
 - If $G$ has at least 61 edges, removing isolated vertices gives the 70-edge Odd graph $KG(7,3)$. In particular the sizes 61–69 are impossible and the extremal graph is unique. See [independent mathematical proof](Gap-audit.tex) and [finite supplementary checks](independent_checks.py).
 - If $G$ has any nonisolated vertex of degree at most three, it has at most 57 edges. In particular 59 edges are impossible, since a 4-regular graph has an even number of edges. See [low-degree proof](Low-degree.tex) and [checks](low_degree_checks.py).

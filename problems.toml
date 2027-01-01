@@ -764,3 +764,15 @@ title = "Beck–Farahmand’s antimagic counting-period bound (Theorem 2)"
 category = "disproved"
 result = "**False**: a once-subdivided star with r arms has least weak counting quasiperiod lcm(1,…,r−1), unbounded even for diameter-three trees. Distinct positive labels have least quasiperiod lcm(1,…,r)."
 verification = "Written exact counting and rational-function proof; independent finite checks; not Lean-verified"
+
+[LehmerHigherStabilization]
+title = "Allagan–Gao–Testart Problem 7.3: higher Lehmer stabilization"
+category = "proved"
+result = "A unique local coloring characterizes stabilization by each k in both domains (indeed for any integer word)."
+verification = "AI-assisted written proof; archived Lean 4.19.0 check; independently audited proof"
+
+[GammaThetaSmallerExample]
+title = "Adamczewski–Klostermeyer’s smaller Gamma–Theta example question"
+category = "proved"
+result = "A 45-vertex example has domination and eternal domination numbers 3 and clique-cover number 5; the earlier refutation is credited."
+verification = "AI-assisted mathematical proof and exact attack checks"
